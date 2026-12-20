@@ -1,0 +1,1710 @@
+{
+  "is_example": false,
+  "year": 2026,
+  "identity": {
+    "display_name": "Jack Haldorsson",
+    "first_name": "Jack",
+    "role_line": "Founder, Lunar Strategy & how.marketing",
+    "location": "Portugal & Japan",
+    "bio_short": "Building marketing systems, shipping open-source growth tools, and documenting founder life across Lisbon, Algarve, and Tokyo.",
+    "portrait_path": "/photos/desk.jpg",
+    "cover_photos": [
+      "/photos/desk.jpg",
+      "/photos/tennis.jpg",
+      "/photos/japan.jpg",
+      "/photos/lisbon.jpg",
+      "/photos/coast.jpg"
+    ],
+    "wireframe_tags": [
+      "1,146 posts",
+      "3.1M views",
+      "Lisbon to Tokyo",
+      "how.marketing",
+      "Lunar Strategy"
+    ]
+  },
+  "totals": {
+    "posts": 1146,
+    "views": 3112489,
+    "likes": 58093,
+    "replies": 22244,
+    "bookmarks": 8292,
+    "active_days": 327,
+    "media_days": 199,
+    "photos_count": 548
+  },
+  "signals": {
+    "media_ratio": 0.609,
+    "reply_ratio": 0.277,
+    "avg_active_days_per_month": 27.2,
+    "max_viral_multiplier": 2.77,
+    "launch_mentions": 19,
+    "collab_mentions": 14,
+    "travel_cities_count": 5,
+    "quiet_months_count": 1
+  },
+  "highlights": {
+    "narratives": [
+      {
+        "title": "Distribution beats product alone",
+        "detail": "Repeated GTM breakdowns showing why repeatable funnels and SEO outlast launch hype.",
+        "posts_count": 94
+      },
+      {
+        "title": "AI-native marketing stacks",
+        "detail": "Open-sourcing Creator Wire, how.marketing, and YC marketing trackers for growth teams.",
+        "posts_count": 68
+      },
+      {
+        "title": "Building in public without fluff",
+        "detail": "Sharing real client waitlist numbers, loft sale logistics, and daily gym routines.",
+        "posts_count": 52
+      }
+    ],
+    "mantras": [
+      "gm, gym, work, go touch some grass",
+      "distribution is the moat most founders notice too late",
+      "always do your own research before trusting a peg",
+      "ship the tool first, explain the framework after",
+      "compound SEO for years and inbound stops feeling random"
+    ],
+    "tribe": [
+      {
+        "name": "Lunar Strategy team",
+        "note": "Lisbon office sessions, BASE meetups, and campaign sprints"
+      },
+      {
+        "name": "Crypto GTM founders",
+        "note": "Comparing real waitlist numbers and token launch funnels"
+      },
+      {
+        "name": "Cracked marketers",
+        "note": "Early testers of how.marketing and Creator Wire"
+      },
+      {
+        "name": "Lisbon & Algarve crew",
+        "note": "Weekend coffee runs, family time, and coastal resets"
+      }
+    ],
+    "silent_supporters": [
+      {
+        "label": "8,292 bookmarks",
+        "detail": "Readers quietly saving GTM frameworks and SEO playbooks for Monday morning"
+      },
+      {
+        "label": "30+ monthly inbound leads",
+        "detail": "Founders who never replied publicly but read for months before reaching out"
+      },
+      {
+        "label": "13k follower milestone",
+        "detail": "Steady organic growth through November's open-source tool launches"
+      }
+    ],
+    "brands_collabs": [
+      {
+        "name": "Lunar Strategy",
+        "moment": "Lisbon BASE office nights & 20k+ waitlist launches"
+      },
+      {
+        "name": "how.marketing",
+        "moment": "November open-source launch for growth marketers"
+      },
+      {
+        "name": "Creator Wire",
+        "moment": "Creator opportunities tab & agency workflows"
+      },
+      {
+        "name": "YC Marketing Tracker",
+        "moment": "December viral launch tracking 2025 to 2026 YC companies"
+      }
+    ],
+    "travel_stops": [
+      {
+        "place": "Algarve, Portugal",
+        "month": "January",
+        "note": "Family weekends and coastal reset"
+      },
+      {
+        "place": "Lisbon, Portugal",
+        "month": "March",
+        "note": "Lunar Strategy office & loft chapter"
+      },
+      {
+        "place": "Stockholm, Sweden",
+        "month": "June",
+        "note": "Nordic summer & strategy deep work"
+      },
+      {
+        "place": "Tokyo, Japan",
+        "month": "November",
+        "note": "Autumn trip, ramen runs & shipping how.marketing"
+      },
+      {
+        "place": "Kyoto, Japan",
+        "month": "November",
+        "note": "Quiet streets and morning coffee walks"
+      }
+    ],
+    "reasons_to_follow": [
+      "Real client numbers instead of vague growth threads",
+      "Open-source marketing tools shipped straight to the feed",
+      "Honest founder life: loft sales, gym mornings, and travel",
+      "Zero hype cycles, just repeatable GTM systems"
+    ],
+    "hot_takes": [
+      "Hiring one growth marketer to do everything on a tiny budget rarely works",
+      "Most teams ignore SEO until paid ads get too expensive",
+      "A 20,000-person waitlist means nothing without a real activation loop"
+    ],
+    "signature_quote": "Ship useful tools in public, compound the boring channels, and still make time to touch grass.",
+    "offscreen_note": {
+      "month": "June",
+      "headline": "Quieter feed, deeper work",
+      "detail": "Lowest posting month of the year at 68 posts while writing long-form articles and resetting offline.",
+      "screen_time_label": "24 active days, 68 posts"
+    }
+  },
+  "matrix": {
+    "words": [
+      "MARKETING",
+      "LUNAR",
+      "GROWTH",
+      "SHIP",
+      "LISBON",
+      "TOKYO",
+      "SEO",
+      "CREATOR",
+      "GTM",
+      "GRASS"
+    ],
+    "numbers": [
+      "2026",
+      "1146",
+      "3.1M",
+      "13K",
+      "548",
+      "327"
+    ]
+  },
+  "months": [
+    {
+      "month_num": 1,
+      "name": "January",
+      "posts": 183,
+      "active_days": 29,
+      "media_days": 22,
+      "views": 169743,
+      "likes": 5189,
+      "is_viral": false,
+      "is_quiet": false,
+      "milestone": "feels good when your stablecoin sits not at $1 but at $0.77 always do re",
+      "top_post": {
+        "text": "feels good when your stablecoin sits not at $1 but at $0.77 always do research on ur stables",
+        "views": 6602,
+        "likes": 76,
+        "day": 24
+      },
+      "snippets": [
+        {
+          "day": 1,
+          "text": "the pre-TGE arena is",
+          "accent": true
+        },
+        {
+          "day": 12,
+          "text": "standX just launched on",
+          "accent": false
+        },
+        {
+          "day": 14,
+          "text": "polygon comeback arc hon…",
+          "accent": true
+        },
+        {
+          "day": 15,
+          "text": "sentient was set to",
+          "accent": false
+        },
+        {
+          "day": 16,
+          "text": "the best opportunity now",
+          "accent": true
+        },
+        {
+          "day": 17,
+          "text": "was scrolling X almost",
+          "accent": false
+        },
+        {
+          "day": 18,
+          "text": "at Lunar we've over",
+          "accent": true
+        },
+        {
+          "day": 2,
+          "text": "big week ahead excited",
+          "accent": false
+        },
+        {
+          "day": 20,
+          "text": "about to ship some",
+          "accent": true
+        },
+        {
+          "day": 21,
+          "text": "been seeing Lunar Strategy",
+          "accent": false
+        },
+        {
+          "day": 22,
+          "text": "we're soon going to",
+          "accent": true
+        },
+        {
+          "day": 24,
+          "text": "feels good when your",
+          "accent": false
+        }
+      ],
+      "photos": [
+        {
+          "day": 19,
+          "path": "/photos/desk.jpg",
+          "caption": "out touching grass this weekend now at the battle station lo"
+        },
+        {
+          "day": 9,
+          "path": "/photos/office.jpg",
+          "caption": "gm home workout, a bit of work, coffee let’s go after things"
+        },
+        {
+          "day": 10,
+          "path": "/photos/tennis.jpg",
+          "caption": "gm in algarve over the weekend, with my family touching some"
+        },
+        {
+          "day": 3,
+          "path": "/photos/japan.jpg",
+          "caption": "gm gym, work, go touch some grass ⚡️"
+        },
+        {
+          "day": 8,
+          "path": "/photos/kyoto.jpg",
+          "caption": "see you all tonight at our office Lunar Strategy at our BASE"
+        },
+        {
+          "day": 11,
+          "path": "/photos/lisbon.jpg",
+          "caption": "gm spent the weekend in Algarve with my family, working abit"
+        },
+        {
+          "day": 4,
+          "path": "/photos/coast.jpg",
+          "caption": "gm started to setup a new home office in the apartment how’s"
+        },
+        {
+          "day": 6,
+          "path": "/photos/coffee.jpg",
+          "caption": "kicking off the year big Lunar Strategy we're doing a base a"
+        },
+        {
+          "day": 5,
+          "path": "/photos/gym.jpg",
+          "caption": "gm happy monday gym, back to business, let’s go after it ⚡️"
+        },
+        {
+          "day": 13,
+          "path": "/photos/travel.jpg",
+          "caption": "some of the leading VCs are going risk on 2026 on AI & b"
+        }
+      ]
+    },
+    {
+      "month_num": 2,
+      "name": "February",
+      "posts": 102,
+      "active_days": 25,
+      "media_days": 17,
+      "views": 123185,
+      "likes": 3791,
+      "is_viral": false,
+      "is_quiet": false,
+      "milestone": "the rainbow $RNBW launch is now coming launching with a Uniswap CCA auct",
+      "top_post": {
+        "text": "the rainbow $RNBW launch is now coming launching with a Uniswap CCA auction and then the token becomes tradeable on exchanges right now it's expect...",
+        "views": 4244,
+        "likes": 39,
+        "day": 2
+      },
+      "snippets": [
+        {
+          "day": 10,
+          "text": "as a creator agency",
+          "accent": true
+        },
+        {
+          "day": 14,
+          "text": "I probably wouldn’t have",
+          "accent": false
+        },
+        {
+          "day": 16,
+          "text": "our vision with blixt",
+          "accent": true
+        },
+        {
+          "day": 2,
+          "text": "so many brands butcher",
+          "accent": false
+        },
+        {
+          "day": 20,
+          "text": "YieldRun epoch 1 closed",
+          "accent": true
+        },
+        {
+          "day": 21,
+          "text": "should we make a",
+          "accent": false
+        },
+        {
+          "day": 23,
+          "text": "looks like and the",
+          "accent": true
+        },
+        {
+          "day": 24,
+          "text": "we're launching GrowthDe…",
+          "accent": false
+        },
+        {
+          "day": 26,
+          "text": "big things changing on",
+          "accent": true
+        },
+        {
+          "day": 27,
+          "text": "I've been big on",
+          "accent": false
+        },
+        {
+          "day": 28,
+          "text": "I've had some personal",
+          "accent": true
+        },
+        {
+          "day": 4,
+          "text": "selecting creators is a",
+          "accent": false
+        }
+      ],
+      "photos": [
+        {
+          "day": 15,
+          "path": "/photos/city.jpg",
+          "caption": "gm sending my tweets from here today ⚡️"
+        },
+        {
+          "day": 3,
+          "path": "/photos/laptop.jpg",
+          "caption": "gm let’s go after it today ⚡️"
+        },
+        {
+          "day": 11,
+          "path": "/photos/hands.jpg",
+          "caption": "gm let’s go after it today ⚡️"
+        },
+        {
+          "day": 6,
+          "path": "/photos/studio.jpg",
+          "caption": "gm market is down? good time to go after it today regardless"
+        },
+        {
+          "day": 1,
+          "path": "/photos/meeting.jpg",
+          "caption": "when u get roasted in the group chat for saying copper is a"
+        },
+        {
+          "day": 17,
+          "path": "/photos/food.jpg",
+          "caption": "been reading quite abit lately right now reading “reality tr"
+        },
+        {
+          "day": 18,
+          "path": "/photos/street.jpg",
+          "caption": "0 , , > shipped product has never been easier we’re hosting"
+        },
+        {
+          "day": 12,
+          "path": "/photos/train.jpg",
+          "caption": "I'm a certified creator on big moves from our friends at Xee"
+        },
+        {
+          "day": 13,
+          "path": "/photos/garden.jpg",
+          "caption": "got a stacked deck so far with legends time to collect a few"
+        }
+      ]
+    },
+    {
+      "month_num": 3,
+      "name": "March",
+      "posts": 90,
+      "active_days": 28,
+      "media_days": 19,
+      "views": 120449,
+      "likes": 2764,
+      "is_viral": false,
+      "is_quiet": false,
+      "milestone": "$100m GTM framework and GTM fundamentals that works in crypto I've been ",
+      "top_post": {
+        "text": "$100m GTM framework and GTM fundamentals that works in crypto I've been working with GTMs for over 6 years, and our firm Lunar Strategy have done o...",
+        "views": 26034,
+        "likes": 207,
+        "day": 3
+      },
+      "snippets": [
+        {
+          "day": 11,
+          "text": "I see people say",
+          "accent": true
+        },
+        {
+          "day": 12,
+          "text": "$100m GTM framework in",
+          "accent": false
+        },
+        {
+          "day": 13,
+          "text": "introducing our Research…",
+          "accent": true
+        },
+        {
+          "day": 14,
+          "text": "cook or cooked I",
+          "accent": false
+        },
+        {
+          "day": 15,
+          "text": "I'm working on releasing",
+          "accent": true
+        },
+        {
+          "day": 16,
+          "text": "did a breakdown of",
+          "accent": false
+        },
+        {
+          "day": 17,
+          "text": "signal 4 months ago",
+          "accent": true
+        },
+        {
+          "day": 18,
+          "text": "why people get 0",
+          "accent": false
+        },
+        {
+          "day": 19,
+          "text": "what's your marketing pe…",
+          "accent": true
+        },
+        {
+          "day": 2,
+          "text": "been chatting with Gyo",
+          "accent": false
+        },
+        {
+          "day": 20,
+          "text": "are you this old?",
+          "accent": true
+        },
+        {
+          "day": 21,
+          "text": "we’re live in our",
+          "accent": false
+        }
+      ],
+      "photos": [
+        {
+          "day": 31,
+          "path": "/photos/night.jpg",
+          "caption": "gm time to go after it today ⚡️"
+        },
+        {
+          "day": 5,
+          "path": "/photos/market.jpg",
+          "caption": "gm let’s go after it today ⚡️"
+        },
+        {
+          "day": 30,
+          "path": "/photos/notes.jpg",
+          "caption": "gm lets go after it today ⚡️"
+        },
+        {
+          "day": 23,
+          "path": "/photos/desk.jpg",
+          "caption": "gm time to go after it today ⚡️"
+        },
+        {
+          "day": 22,
+          "path": "/photos/office.jpg",
+          "caption": "this is me yesterday I've now been in marketing for 7+ years"
+        },
+        {
+          "day": 29,
+          "path": "/photos/tennis.jpg",
+          "caption": "gm having a classic Swedish breakfast today 🇸🇪"
+        },
+        {
+          "day": 10,
+          "path": "/photos/japan.jpg",
+          "caption": "gm time to build the future of ai ⚡️"
+        },
+        {
+          "day": 28,
+          "path": "/photos/kyoto.jpg",
+          "caption": "just published another youtube video on my channel $100m soc"
+        }
+      ]
+    },
+    {
+      "month_num": 4,
+      "name": "April",
+      "posts": 80,
+      "active_days": 29,
+      "media_days": 23,
+      "views": 594929,
+      "likes": 5672,
+      "is_viral": true,
+      "is_quiet": false,
+      "milestone": "I'm selling my apartment in Portugal 🇵🇹 it's a incredible loft (lived he",
+      "top_post": {
+        "text": "I'm selling my apartment in Portugal 🇵🇹 it's a incredible loft (lived here for 1 year) in Central, Lisbon - 2x bedroom - 2x balcony with sun all da...",
+        "views": 288482,
+        "likes": 247,
+        "day": 21
+      },
+      "snippets": [
+        {
+          "day": 10,
+          "text": "the growth squad group",
+          "accent": true
+        },
+        {
+          "day": 11,
+          "text": "gm vibing codeing some",
+          "accent": false
+        },
+        {
+          "day": 12,
+          "text": "gm cooking something big",
+          "accent": true
+        },
+        {
+          "day": 13,
+          "text": "It’s hard to make",
+          "accent": false
+        },
+        {
+          "day": 14,
+          "text": "gm sitting at the",
+          "accent": true
+        },
+        {
+          "day": 17,
+          "text": "introducing Media Kit ge…",
+          "accent": false
+        },
+        {
+          "day": 19,
+          "text": "gm - coffee in",
+          "accent": true
+        },
+        {
+          "day": 2,
+          "text": "first eco project of",
+          "accent": false
+        },
+        {
+          "day": 23,
+          "text": "baby whale 😂 I",
+          "accent": true
+        },
+        {
+          "day": 25,
+          "text": "creator wire ai, coming",
+          "accent": false
+        },
+        {
+          "day": 26,
+          "text": "gm spending my weekend",
+          "accent": true
+        },
+        {
+          "day": 3,
+          "text": "we just closed Epoch",
+          "accent": false
+        }
+      ],
+      "photos": [
+        {
+          "day": 15,
+          "path": "/photos/lisbon.jpg",
+          "caption": "dinner yesterday at chateau de versailles today we will be i"
+        },
+        {
+          "day": 18,
+          "path": "/photos/coast.jpg",
+          "caption": "gm im at the airport about to fly back to portugal great few"
+        },
+        {
+          "day": 27,
+          "path": "/photos/coffee.jpg",
+          "caption": "gm coffee run, big week ahead ⚡️"
+        },
+        {
+          "day": 20,
+          "path": "/photos/gym.jpg",
+          "caption": "recap of retail: not so bullish institutions: more confident"
+        },
+        {
+          "day": 22,
+          "path": "/photos/travel.jpg",
+          "caption": "gm time to go after it kicking of with a new prediction mark"
+        },
+        {
+          "day": 28,
+          "path": "/photos/city.jpg",
+          "caption": "gm a great day to go after it today ⚡️"
+        },
+        {
+          "day": 16,
+          "path": "/photos/laptop.jpg",
+          "caption": "what a week so far > dinner at chateau de versailles >"
+        },
+        {
+          "day": 21,
+          "path": "/photos/hands.jpg",
+          "caption": "gm let’s go after it ⚡️"
+        },
+        {
+          "day": 29,
+          "path": "/photos/studio.jpg",
+          "caption": "gm the great lock in is forever, time to go after it today ⚡"
+        },
+        {
+          "day": 24,
+          "path": "/photos/meeting.jpg",
+          "caption": "gm friday, great day to go after it shipping stuff with Crea"
+        }
+      ]
+    },
+    {
+      "month_num": 5,
+      "name": "May",
+      "posts": 83,
+      "active_days": 28,
+      "media_days": 19,
+      "views": 176971,
+      "likes": 5438,
+      "is_viral": false,
+      "is_quiet": false,
+      "milestone": "x.com/i/article/2057…",
+      "top_post": {
+        "text": "x.com/i/article/2057…",
+        "views": 26388,
+        "likes": 235,
+        "day": 20
+      },
+      "snippets": [
+        {
+          "day": 1,
+          "text": "gm lovely friday >",
+          "accent": true
+        },
+        {
+          "day": 11,
+          "text": "gm big week for",
+          "accent": false
+        },
+        {
+          "day": 12,
+          "text": "just added another chrome",
+          "accent": true
+        },
+        {
+          "day": 13,
+          "text": "excited for this one",
+          "accent": false
+        },
+        {
+          "day": 14,
+          "text": "had our first Growth",
+          "accent": true
+        },
+        {
+          "day": 15,
+          "text": "gm ship it ⛴️",
+          "accent": false
+        },
+        {
+          "day": 16,
+          "text": "we're looking for develo…",
+          "accent": true
+        },
+        {
+          "day": 18,
+          "text": "crypto will become the",
+          "accent": false
+        },
+        {
+          "day": 19,
+          "text": "how to get users",
+          "accent": true
+        },
+        {
+          "day": 2,
+          "text": "business is not a",
+          "accent": false
+        },
+        {
+          "day": 25,
+          "text": "hello is kaito still",
+          "accent": true
+        },
+        {
+          "day": 27,
+          "text": "the problem I see",
+          "accent": false
+        }
+      ],
+      "photos": [
+        {
+          "day": 23,
+          "path": "/photos/food.jpg",
+          "caption": "gm touching grass big week ahead ⚡️"
+        },
+        {
+          "day": 10,
+          "path": "/photos/street.jpg",
+          "caption": "gm working on some deals today, big things coming up for us"
+        },
+        {
+          "day": 26,
+          "path": "/photos/train.jpg",
+          "caption": "4 coffees 2 bottles of water lock in"
+        },
+        {
+          "day": 24,
+          "path": "/photos/garden.jpg",
+          "caption": "on Sundays I like to plan my week ahead go over some of the"
+        },
+        {
+          "day": 20,
+          "path": "/photos/night.jpg",
+          "caption": "gm push ups, answering dms and doing some research let’s go"
+        },
+        {
+          "day": 3,
+          "path": "/photos/market.jpg",
+          "caption": "gm let’s go after it today recharge, plan and prep for the w"
+        },
+        {
+          "day": 17,
+          "path": "/photos/notes.jpg",
+          "caption": "gm working, playing some padel with Turtle & Lunar Strat"
+        },
+        {
+          "day": 21,
+          "path": "/photos/desk.jpg",
+          "caption": "excited to be collaborating with Monad foundation to bring t"
+        },
+        {
+          "day": 5,
+          "path": "/photos/office.jpg",
+          "caption": "gm let’s go after it today ⚡️"
+        }
+      ]
+    },
+    {
+      "month_num": 6,
+      "name": "June",
+      "posts": 68,
+      "active_days": 24,
+      "media_days": 17,
+      "views": 265589,
+      "likes": 4709,
+      "is_viral": false,
+      "is_quiet": false,
+      "milestone": "x.com/i/article/2069…",
+      "top_post": {
+        "text": "x.com/i/article/2069…",
+        "views": 60215,
+        "likes": 380,
+        "day": 23
+      },
+      "snippets": [
+        {
+          "day": 10,
+          "text": "me and are going",
+          "accent": true
+        },
+        {
+          "day": 12,
+          "text": "gm ship it 🚢",
+          "accent": false
+        },
+        {
+          "day": 14,
+          "text": "the ecosystem flywheel as",
+          "accent": true
+        },
+        {
+          "day": 2,
+          "text": "earn 50% of your",
+          "accent": false
+        },
+        {
+          "day": 20,
+          "text": "going out to watch",
+          "accent": true
+        },
+        {
+          "day": 21,
+          "text": "I got a new",
+          "accent": false
+        },
+        {
+          "day": 24,
+          "text": "i've hired maybe 3-4",
+          "accent": true
+        },
+        {
+          "day": 25,
+          "text": "I've been working with",
+          "accent": false
+        },
+        {
+          "day": 28,
+          "text": "should we launch some",
+          "accent": true
+        },
+        {
+          "day": 29,
+          "text": "we're hiring Lunar Strat…",
+          "accent": false
+        },
+        {
+          "day": 30,
+          "text": "we spoke with 1,000",
+          "accent": true
+        },
+        {
+          "day": 4,
+          "text": "proud of the Creator",
+          "accent": false
+        }
+      ],
+      "photos": [
+        {
+          "day": 19,
+          "path": "/photos/tennis.jpg",
+          "caption": "celebrating Swedish midsommar with my brother 🇸🇪"
+        },
+        {
+          "day": 7,
+          "path": "/photos/japan.jpg",
+          "caption": "we hosted the first Monad Blitz Hackathon yesterday in our o"
+        },
+        {
+          "day": 26,
+          "path": "/photos/kyoto.jpg",
+          "caption": "spending today in Copenhagen 🇩🇰 lock in!"
+        },
+        {
+          "day": 6,
+          "path": "/photos/lisbon.jpg",
+          "caption": "big day for us in Lisbon 🇵🇹 we’re kicking off our Hackathon"
+        },
+        {
+          "day": 13,
+          "path": "/photos/coast.jpg",
+          "caption": "gm let’s go after it today ⚡️"
+        },
+        {
+          "day": 1,
+          "path": "/photos/coffee.jpg",
+          "caption": "gm me and the team are about to release another article ✍️ L"
+        },
+        {
+          "day": 11,
+          "path": "/photos/gym.jpg",
+          "caption": "founders lose more then $1,000,000 every year just because t"
+        },
+        {
+          "day": 23,
+          "path": "/photos/travel.jpg",
+          "caption": "last day of the FLM cohort ⚡️ over the last 4 weeks we've be"
+        },
+        {
+          "day": 18,
+          "path": "/photos/city.jpg",
+          "caption": "excited for Prime recently did an interview with their found"
+        },
+        {
+          "day": 22,
+          "path": "/photos/laptop.jpg",
+          "caption": "a new Neobank report coming later today ✍️"
+        }
+      ]
+    },
+    {
+      "month_num": 7,
+      "name": "July",
+      "posts": 78,
+      "active_days": 29,
+      "media_days": 13,
+      "views": 214930,
+      "likes": 3803,
+      "is_viral": false,
+      "is_quiet": false,
+      "milestone": "as a founder I get it hire a growth marketeer that will do it all with A",
+      "top_post": {
+        "text": "as a founder I get it hire a growth marketeer that will do it all with AI one man show this is not how good marketing works, or ever will AI is coo...",
+        "views": 17846,
+        "likes": 146,
+        "day": 23
+      },
+      "snippets": [
+        {
+          "day": 1,
+          "text": "KOLs, creators, Influenc…",
+          "accent": true
+        },
+        {
+          "day": 10,
+          "text": "if you’re an agency",
+          "accent": false
+        },
+        {
+          "day": 11,
+          "text": "we're running all our",
+          "accent": true
+        },
+        {
+          "day": 13,
+          "text": "we spend around $10,000",
+          "accent": false
+        },
+        {
+          "day": 14,
+          "text": "the last few weeks",
+          "accent": true
+        },
+        {
+          "day": 15,
+          "text": "is ICO season making",
+          "accent": false
+        },
+        {
+          "day": 17,
+          "text": "excited for this one",
+          "accent": true
+        },
+        {
+          "day": 2,
+          "text": "what a Q2 launched",
+          "accent": false
+        },
+        {
+          "day": 20,
+          "text": "working on another banger",
+          "accent": true
+        },
+        {
+          "day": 21,
+          "text": "''your users got a",
+          "accent": false
+        },
+        {
+          "day": 23,
+          "text": "as a founder I",
+          "accent": true
+        },
+        {
+          "day": 24,
+          "text": "who right now got",
+          "accent": false
+        }
+      ],
+      "photos": [
+        {
+          "day": 12,
+          "path": "/photos/hands.jpg",
+          "caption": "gm watching the UFC at the beach, later home to prep for a p"
+        },
+        {
+          "day": 22,
+          "path": "/photos/studio.jpg",
+          "caption": "POV: you’re front row at Lunar Strategy x event in Lisbon 🇵🇹"
+        },
+        {
+          "day": 9,
+          "path": "/photos/meeting.jpg",
+          "caption": "gm let’s go after it today ⚡️"
+        },
+        {
+          "day": 26,
+          "path": "/photos/food.jpg",
+          "caption": "gm some French toast, workout, work prepping for the week bi"
+        },
+        {
+          "day": 19,
+          "path": "/photos/street.jpg",
+          "caption": "gm spending some time at the beach today, and prepping for t"
+        },
+        {
+          "day": 8,
+          "path": "/photos/train.jpg",
+          "caption": "launching another Founder Cohort with Shann coming soon...."
+        },
+        {
+          "day": 3,
+          "path": "/photos/garden.jpg",
+          "caption": "grvt bull case: strong early traction > launched 2025, hit $"
+        },
+        {
+          "day": 16,
+          "path": "/photos/night.jpg",
+          "caption": "Vault Founder Cohort proud to launch our next cohort togethe"
+        },
+        {
+          "day": 18,
+          "path": "/photos/market.jpg",
+          "caption": "been a crazy Q1-Q2 at Lunar Strategy even though it's been r"
+        }
+      ]
+    },
+    {
+      "month_num": 8,
+      "name": "August",
+      "posts": 102,
+      "active_days": 30,
+      "media_days": 17,
+      "views": 224592,
+      "likes": 4143,
+      "is_viral": false,
+      "is_quiet": false,
+      "milestone": "if I was a creator I would keep an eye out for this tab ''opportunities'",
+      "top_post": {
+        "text": "if I was a creator I would keep an eye out for this tab ''opportunities'' over the next weeks Creator Wire 👀",
+        "views": 15514,
+        "likes": 152,
+        "day": 31
+      },
+      "snippets": [
+        {
+          "day": 1,
+          "text": "this next cycle will",
+          "accent": true
+        },
+        {
+          "day": 11,
+          "text": "hot take: you’re better",
+          "accent": false
+        },
+        {
+          "day": 12,
+          "text": "next cycle will be",
+          "accent": true
+        },
+        {
+          "day": 13,
+          "text": "x.com/i/article/2086…",
+          "accent": false
+        },
+        {
+          "day": 14,
+          "text": "r2d2 is is one",
+          "accent": true
+        },
+        {
+          "day": 17,
+          "text": "big week ahead for",
+          "accent": false
+        },
+        {
+          "day": 18,
+          "text": "make marketing fun and",
+          "accent": true
+        },
+        {
+          "day": 19,
+          "text": "most common reasons why",
+          "accent": false
+        },
+        {
+          "day": 22,
+          "text": "I was out for",
+          "accent": true
+        },
+        {
+          "day": 23,
+          "text": "are you guys on",
+          "accent": false
+        },
+        {
+          "day": 24,
+          "text": "our team is filled",
+          "accent": true
+        },
+        {
+          "day": 25,
+          "text": "thank you all for",
+          "accent": false
+        }
+      ],
+      "photos": [
+        {
+          "day": 2,
+          "path": "/photos/notes.jpg",
+          "caption": "gm padel, abit of work and prep for the week ⚡️"
+        },
+        {
+          "day": 21,
+          "path": "/photos/desk.jpg",
+          "caption": "gm morning gym sesh with time to go after it today ⚡️"
+        },
+        {
+          "day": 8,
+          "path": "/photos/office.jpg",
+          "caption": "gm spending the day on the beach recharging abit then back h"
+        },
+        {
+          "day": 5,
+          "path": "/photos/tennis.jpg",
+          "caption": "this year I've spoken with 100's of founders every week I sp"
+        },
+        {
+          "day": 20,
+          "path": "/photos/japan.jpg",
+          "caption": "거북이 그룹이 한국에 온다 🇰🇷 Turtle Lunar Strategy"
+        },
+        {
+          "day": 6,
+          "path": "/photos/kyoto.jpg",
+          "caption": "we just kicked off our Founder Vault Cohort + 30 teams showe"
+        },
+        {
+          "day": 7,
+          "path": "/photos/lisbon.jpg",
+          "caption": "current state of RWAs: 2026 about to release another article"
+        },
+        {
+          "day": 15,
+          "path": "/photos/coast.jpg",
+          "caption": "robinhood chain has had a massive launch big shoutout to the"
+        },
+        {
+          "day": 10,
+          "path": "/photos/coffee.jpg",
+          "caption": "getting great feedback on our ''Vault Founder Cohort'' we've"
+        }
+      ]
+    },
+    {
+      "month_num": 9,
+      "name": "September",
+      "posts": 99,
+      "active_days": 28,
+      "media_days": 14,
+      "views": 187900,
+      "likes": 4593,
+      "is_viral": false,
+      "is_quiet": false,
+      "milestone": "We have been investing in our SEO for years we get around 30 leads per m",
+      "top_post": {
+        "text": "We have been investing in our SEO for years we get around 30 leads per month via our website alone SEO / AI SEO is one of the most underrated marke...",
+        "views": 8938,
+        "likes": 81,
+        "day": 8
+      },
+      "snippets": [
+        {
+          "day": 10,
+          "text": "every single chain right",
+          "accent": true
+        },
+        {
+          "day": 11,
+          "text": "just made some updates",
+          "accent": false
+        },
+        {
+          "day": 13,
+          "text": "just bought the new",
+          "accent": true
+        },
+        {
+          "day": 14,
+          "text": "👀 x.com/creator_wire/s…",
+          "accent": false
+        },
+        {
+          "day": 15,
+          "text": "we've invested over $20m",
+          "accent": true
+        },
+        {
+          "day": 17,
+          "text": "this is my go-to-marketing",
+          "accent": false
+        },
+        {
+          "day": 18,
+          "text": "POV: ur a creator",
+          "accent": true
+        },
+        {
+          "day": 2,
+          "text": "we approved some creators",
+          "accent": false
+        },
+        {
+          "day": 20,
+          "text": "been working with market…",
+          "accent": true
+        },
+        {
+          "day": 22,
+          "text": "this is incredibly bullish",
+          "accent": false
+        },
+        {
+          "day": 24,
+          "text": "these Creator Badges for",
+          "accent": true
+        },
+        {
+          "day": 25,
+          "text": "everyone is going all",
+          "accent": false
+        }
+      ],
+      "photos": [
+        {
+          "day": 1,
+          "path": "/photos/gym.jpg",
+          "caption": "gm morning padel with the team Lunar Strategy let’s go after"
+        },
+        {
+          "day": 12,
+          "path": "/photos/travel.jpg",
+          "caption": "performance optimized diet: 2 coffees 1 steak 3 oysters lock"
+        },
+        {
+          "day": 29,
+          "path": "/photos/city.jpg",
+          "caption": "just arrived in Korea 🇰🇷 2 hours of sleep fully locked in pr"
+        },
+        {
+          "day": 21,
+          "path": "/photos/laptop.jpg",
+          "caption": "gm big week ahead, ico season is starting again deal flow is"
+        },
+        {
+          "day": 9,
+          "path": "/photos/hands.jpg",
+          "caption": "went to Finland with my brothers over the weekend on a fishi"
+        },
+        {
+          "day": 8,
+          "path": "/photos/studio.jpg",
+          "caption": "We have been investing in our SEO for years we get around 30"
+        },
+        {
+          "day": 16,
+          "path": "/photos/meeting.jpg",
+          "caption": "how to send cold dms and get replies 2026 I wrote this X art"
+        },
+        {
+          "day": 28,
+          "path": "/photos/food.jpg",
+          "caption": "gm just at the airport to go to Korea 🇰🇷 for big week ahead,"
+        },
+        {
+          "day": 23,
+          "path": "/photos/street.jpg",
+          "caption": "I'll be going to Seoul on Monday 🇰🇷 see you at next week we'"
+        }
+      ]
+    },
+    {
+      "month_num": 10,
+      "name": "October",
+      "posts": 93,
+      "active_days": 29,
+      "media_days": 13,
+      "views": 133923,
+      "likes": 4001,
+      "is_viral": false,
+      "is_quiet": false,
+      "milestone": "recent win for a client: > 20,000 signup on their waitlist > 1,000 inves",
+      "top_post": {
+        "text": "recent win for a client: > 20,000 signup on their waitlist > 1,000 investors into project > around 4,000,000 impressions how did we achieve this? >...",
+        "views": 4819,
+        "likes": 82,
+        "day": 6
+      },
+      "snippets": [
+        {
+          "day": 10,
+          "text": "👀 x.com/nilatoken/stat…",
+          "accent": true
+        },
+        {
+          "day": 12,
+          "text": "our goal now with",
+          "accent": false
+        },
+        {
+          "day": 14,
+          "text": "What is this? 👀",
+          "accent": true
+        },
+        {
+          "day": 16,
+          "text": "we’ve been cooking extre…",
+          "accent": false
+        },
+        {
+          "day": 17,
+          "text": "I saw another agency’s",
+          "accent": true
+        },
+        {
+          "day": 18,
+          "text": "you have $150k budget",
+          "accent": false
+        },
+        {
+          "day": 19,
+          "text": "gm big week for",
+          "accent": true
+        },
+        {
+          "day": 20,
+          "text": "we get alot of",
+          "accent": false
+        },
+        {
+          "day": 21,
+          "text": "GRVT just bought back",
+          "accent": true
+        },
+        {
+          "day": 23,
+          "text": "very excited to have",
+          "accent": false
+        },
+        {
+          "day": 24,
+          "text": "ambassador and creator p…",
+          "accent": true
+        },
+        {
+          "day": 25,
+          "text": "over the last 48",
+          "accent": false
+        }
+      ],
+      "photos": [
+        {
+          "day": 27,
+          "path": "/photos/train.jpg",
+          "caption": "gm spending a few days in Japan with my girlfriend 🇯🇵 rechar"
+        },
+        {
+          "day": 2,
+          "path": "/photos/garden.jpg",
+          "caption": "Korea has been delivering what a week it’s been from our Liq"
+        },
+        {
+          "day": 11,
+          "path": "/photos/night.jpg",
+          "caption": "gm bbq with friends and recharging with the dogs this weeken"
+        },
+        {
+          "day": 15,
+          "path": "/photos/market.jpg",
+          "caption": "happy to be one of the hosts ⚡️ tomorrow we're doing our fir"
+        },
+        {
+          "day": 22,
+          "path": "/photos/notes.jpg",
+          "caption": "gm the great lock in is forever we’ve been cooking extremely"
+        },
+        {
+          "day": 31,
+          "path": "/photos/desk.jpg",
+          "caption": "whats your moat?"
+        },
+        {
+          "day": 7,
+          "path": "/photos/office.jpg",
+          "caption": "$100m marketing funnels these are the funnels and strategies"
+        },
+        {
+          "day": 1,
+          "path": "/photos/tennis.jpg",
+          "caption": "Korea has been delivering so far 🇰🇷 right now at the HSC’26"
+        }
+      ]
+    },
+    {
+      "month_num": 11,
+      "name": "November",
+      "posts": 102,
+      "active_days": 29,
+      "media_days": 14,
+      "views": 453059,
+      "likes": 9447,
+      "is_viral": true,
+      "is_quiet": false,
+      "milestone": "Introducing: an open-sourced tool for cracked marketeers, right now I've",
+      "top_post": {
+        "text": "Introducing: an open-sourced tool for cracked marketeers, right now I've launched the first module, which is the funnel builder. funnels for ventur...",
+        "views": 51772,
+        "likes": 401,
+        "day": 27
+      },
+      "snippets": [
+        {
+          "day": 1,
+          "text": "time to build our",
+          "accent": true
+        },
+        {
+          "day": 10,
+          "text": "X just introduced Native",
+          "accent": false
+        },
+        {
+          "day": 12,
+          "text": "very proud to be",
+          "accent": true
+        },
+        {
+          "day": 13,
+          "text": "what we're building with",
+          "accent": false
+        },
+        {
+          "day": 14,
+          "text": "those Creator Wire stats",
+          "accent": true
+        },
+        {
+          "day": 15,
+          "text": "big new X Algo",
+          "accent": false
+        },
+        {
+          "day": 17,
+          "text": "on Creator Wire we",
+          "accent": true
+        },
+        {
+          "day": 19,
+          "text": "to all Creator Wire",
+          "accent": false
+        },
+        {
+          "day": 20,
+          "text": "bad marketeer: - ships",
+          "accent": true
+        },
+        {
+          "day": 22,
+          "text": "big parts of growing",
+          "accent": false
+        },
+        {
+          "day": 23,
+          "text": "x.com/i/article/2124…",
+          "accent": true
+        },
+        {
+          "day": 24,
+          "text": "venice just doubled their",
+          "accent": false
+        }
+      ],
+      "photos": [
+        {
+          "day": 8,
+          "path": "/photos/japan.jpg",
+          "caption": "gm Japan was beautiful 🇯🇵 Now back in Portugal and back to t"
+        },
+        {
+          "day": 21,
+          "path": "/photos/kyoto.jpg",
+          "caption": "gm me and just went and bought Christmas tree each, my only"
+        },
+        {
+          "day": 29,
+          "path": "/photos/lisbon.jpg",
+          "caption": "gm just recorded another video, had some breakfast, time to"
+        },
+        {
+          "day": 16,
+          "path": "/photos/coast.jpg",
+          "caption": "gm spend this weekend working, recharging, celebrating a lit"
+        },
+        {
+          "day": 11,
+          "path": "/photos/coffee.jpg",
+          "caption": "join me and Shann live on Friday building marketing funnels"
+        },
+        {
+          "day": 2,
+          "path": "/photos/gym.jpg",
+          "caption": "gm sending my tweets from here this week"
+        },
+        {
+          "day": 25,
+          "path": "/photos/travel.jpg",
+          "caption": "employee marketing is the most underrated channel you got as"
+        },
+        {
+          "day": 7,
+          "path": "/photos/city.jpg",
+          "caption": "if you don't know what is yet I got you tldr: Elysium goes l"
+        },
+        {
+          "day": 5,
+          "path": "/photos/laptop.jpg",
+          "caption": "big quarter for Turtle Group Creator wire has been a crazy s"
+        },
+        {
+          "day": 9,
+          "path": "/photos/hands.jpg",
+          "caption": "mainnet went live today for , the first L2 for Hyperliquid,"
+        }
+      ]
+    },
+    {
+      "month_num": 12,
+      "name": "December",
+      "posts": 66,
+      "active_days": 19,
+      "media_days": 11,
+      "views": 447219,
+      "likes": 4543,
+      "is_viral": true,
+      "is_quiet": false,
+      "milestone": "you can now track all YC companies marketing from 2025 - 2026 and their ",
+      "top_post": {
+        "text": "you can now track all YC companies marketing from 2025 - 2026 and their X performance thank me later yctracker.marketing",
+        "views": 200770,
+        "likes": 563,
+        "day": 14
+      },
+      "snippets": [
+        {
+          "day": 10,
+          "text": "Introducing: you can now",
+          "accent": true
+        },
+        {
+          "day": 12,
+          "text": "the biggest topic we",
+          "accent": false
+        },
+        {
+          "day": 17,
+          "text": "join our cracked marketeer",
+          "accent": true
+        },
+        {
+          "day": 18,
+          "text": "one of the biggest",
+          "accent": false
+        },
+        {
+          "day": 19,
+          "text": "I analyzed 1,082 YC",
+          "accent": true
+        },
+        {
+          "day": 20,
+          "text": "very proud to be",
+          "accent": false
+        },
+        {
+          "day": 4,
+          "text": "We added $1m ARR",
+          "accent": true
+        },
+        {
+          "day": 5,
+          "text": "X is quickly becoming",
+          "accent": false
+        },
+        {
+          "day": 7,
+          "text": "Introducing: 2.0 new upd…",
+          "accent": true
+        },
+        {
+          "day": 9,
+          "text": "the 6 GTM channels",
+          "accent": false
+        }
+      ],
+      "photos": [
+        {
+          "day": 13,
+          "path": "/photos/studio.jpg",
+          "caption": "spend the weekend on the beach in Portugal 🇵🇹 now prepping a"
+        },
+        {
+          "day": 6,
+          "path": "/photos/meeting.jpg",
+          "caption": "gm spend the weekend in Madrid touching grass for my birthda"
+        },
+        {
+          "day": 2,
+          "path": "/photos/food.jpg",
+          "caption": "hot take: this is the worst content format on X this year"
+        },
+        {
+          "day": 16,
+          "path": "/photos/street.jpg",
+          "caption": "this is INSANE This format is smashing it right now. TLDR: -"
+        },
+        {
+          "day": 1,
+          "path": "/photos/train.jpg",
+          "caption": "stockholm (silicone valhalla) VS rest of europe very proud t"
+        },
+        {
+          "day": 11,
+          "path": "/photos/garden.jpg",
+          "caption": "Poker evening with Lunar & friends tonite at our HQ"
+        },
+        {
+          "day": 14,
+          "path": "/photos/night.jpg",
+          "caption": "track all YC combinator batches and their X performance yctr"
+        },
+        {
+          "day": 15,
+          "path": "/photos/market.jpg",
+          "caption": "I track 1,098 YC companies on X, went through 30 days of dat"
+        }
+      ]
+    }
+  ]
+}

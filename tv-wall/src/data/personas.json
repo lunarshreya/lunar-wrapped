@@ -1,0 +1,237 @@
+{
+  "classification_rules": {
+    "photo_density_cutoffs": {
+      "photo_dense_min": 0.55,
+      "hybrid_stickies_min": 0.18,
+      "type_only_below": 0.18
+    },
+    "relative_thresholds": {
+      "viral_month_multiplier": 1.8,
+      "quiet_month_ratio": 0.45,
+      "opinionated_month_reply_multiplier": 1.35,
+      "note": "Every threshold is computed relative to the user's own median month, so a 1,200-follower account gets the same narrative structure as a 100k account."
+    },
+    "ending_routing": {
+      "photo_heavy": "wrap-collage",
+      "builder_metrics": "receipt-ledger",
+      "warm_storyteller": "postcard-signoff",
+      "text_first": "typographic-poster"
+    },
+    "calendar_routing": {
+      "photo_dense": "photo_density >= 55%",
+      "hybrid_stickies": "photo_density 18% to 54% and avg_active_days >= 12",
+      "torn_paper_reveal": "photo_density 25% to 65% with 1 standout hero photo per month",
+      "type_only": "photo_density < 18% and avg_active_days >= 12",
+      "timeline_strip": "avg_active_days < 12 (sparse or selective posting rhythm)"
+    }
+  },
+  "personas": [
+    {
+      "id": "builder",
+      "name": "The Builder",
+      "subtitle": "Shipper, founder, product & growth operator",
+      "description": "Ships tools, launches products, shares metrics, screenshots, and candid founder life.",
+      "signals": {
+        "launch_mentions_min": 8,
+        "media_ratio_range": [
+          0.35,
+          0.85
+        ],
+        "avg_active_days_min": 18
+      },
+      "preferred_cover": "portrait-wireframe",
+      "preferred_calendar": "hybrid-stickies",
+      "recommended_palette": "indigo-white",
+      "cover_hooks": [
+        "how i lived this year",
+        "things i shipped in 2026",
+        "what i built when nobody looked",
+        "notes from a year of shipping"
+      ],
+      "monthly_modules": [
+        "meet_intro",
+        "narratives_backed",
+        "mantras_oneliners",
+        "viral_spike",
+        "travel_route",
+        "tribe_vouched",
+        "opinionated_month",
+        "brand_collabs",
+        "silent_supporters",
+        "reasons_follow",
+        "jigsaw_quote",
+        "letter_matrix"
+      ],
+      "preferred_ending": "wrap-collage"
+    },
+    {
+      "id": "writer",
+      "name": "The Writer",
+      "subtitle": "Thinker, essayist, sharp one-liner voice",
+      "description": "Text-first account with low photo volume, high bookmarks, threads, and quotable mantras.",
+      "signals": {
+        "media_ratio_max": 0.18,
+        "bookmark_to_like_min": 0.12
+      },
+      "preferred_cover": "editorial-type",
+      "preferred_calendar": "type-only",
+      "recommended_palette": "burgundy-cream",
+      "cover_hooks": [
+        "my year in takes",
+        "lines i kept coming back to",
+        "things i wrote out loud in 2026",
+        "a year of thinking in public"
+      ],
+      "monthly_modules": [
+        "meet_intro",
+        "mantras_oneliners",
+        "narratives_backed",
+        "opinionated_month",
+        "viral_spike",
+        "jigsaw_quote",
+        "tribe_vouched",
+        "silent_supporters",
+        "reasons_follow",
+        "offscreen_grass",
+        "brand_collabs",
+        "letter_matrix"
+      ],
+      "preferred_ending": "typographic-poster"
+    },
+    {
+      "id": "visual",
+      "name": "The Visual Storyteller",
+      "subtitle": "Traveler, photographer, aesthetic diarist",
+      "description": "High photo density, city hops, food, architecture, and visual diaries.",
+      "signals": {
+        "media_ratio_min": 0.62,
+        "travel_cities_min": 3
+      },
+      "preferred_cover": "photo-collage",
+      "preferred_calendar": "torn-paper-reveal",
+      "recommended_palette": "olive-paper",
+      "cover_hooks": [
+        "how i lived this year",
+        "places & frames from 2026",
+        "things i saw lately",
+        "a year in camera rolls"
+      ],
+      "monthly_modules": [
+        "meet_intro",
+        "travel_route",
+        "narratives_backed",
+        "viral_spike",
+        "mantras_oneliners",
+        "jigsaw_quote",
+        "offscreen_grass",
+        "tribe_vouched",
+        "silent_supporters",
+        "reasons_follow",
+        "brand_collabs",
+        "letter_matrix"
+      ],
+      "preferred_ending": "postcard-signoff"
+    },
+    {
+      "id": "connector",
+      "name": "The Connector",
+      "subtitle": "Community builder, reply-guy, curator",
+      "description": "High reply ratio, generous vouching, strong tribe, and recurring conversations.",
+      "signals": {
+        "reply_ratio_min": 0.45
+      },
+      "preferred_cover": "scrapbook-pinned",
+      "preferred_calendar": "hybrid-stickies",
+      "recommended_palette": "burgundy-cream",
+      "cover_hooks": [
+        "the people who made my 2026",
+        "notes from the timeline",
+        "conversations i kept in 2026",
+        "how we spent the year"
+      ],
+      "monthly_modules": [
+        "meet_intro",
+        "tribe_vouched",
+        "silent_supporters",
+        "opinionated_month",
+        "narratives_backed",
+        "viral_spike",
+        "mantras_oneliners",
+        "reasons_follow",
+        "brand_collabs",
+        "travel_route",
+        "jigsaw_quote",
+        "letter_matrix"
+      ],
+      "preferred_ending": "receipt-ledger"
+    },
+    {
+      "id": "quiet",
+      "name": "The Quiet Climber",
+      "subtitle": "Selective poster, high signal, off-screen life",
+      "description": "Posts selectively with quiet months, side quests, and a few standout viral posts.",
+      "signals": {
+        "avg_active_days_max": 12,
+        "quiet_months_min": 3
+      },
+      "preferred_cover": "split-spotlight",
+      "preferred_calendar": "timeline-strip",
+      "recommended_palette": "charcoal-stone",
+      "cover_hooks": [
+        "the year i touched grass",
+        "quiet months, loud moments",
+        "side quests & rare posts (2026)",
+        "selectively online in 2026"
+      ],
+      "monthly_modules": [
+        "meet_intro",
+        "offscreen_grass",
+        "mantras_oneliners",
+        "viral_spike",
+        "narratives_backed",
+        "jigsaw_quote",
+        "offscreen_grass",
+        "silent_supporters",
+        "tribe_vouched",
+        "reasons_follow",
+        "travel_route",
+        "letter_matrix"
+      ],
+      "preferred_ending": "postcard-signoff"
+    },
+    {
+      "id": "operator",
+      "name": "The Operator",
+      "subtitle": "Brand leader, strategist, speaker, partner",
+      "description": "Client wins, brand collabs, podcasts, speaking stages, and team milestones.",
+      "signals": {
+        "collab_mentions_min": 6,
+        "avg_active_days_min": 14
+      },
+      "preferred_cover": "archive-folder",
+      "preferred_calendar": "photo-dense",
+      "recommended_palette": "charcoal-stone",
+      "cover_hooks": [
+        "how we moved in 2026",
+        "campaigns, rooms & wins (2026)",
+        "things i've been building lately",
+        "a year of strategy & rooms"
+      ],
+      "monthly_modules": [
+        "meet_intro",
+        "brand_collabs",
+        "narratives_backed",
+        "viral_spike",
+        "travel_route",
+        "tribe_vouched",
+        "mantras_oneliners",
+        "opinionated_month",
+        "silent_supporters",
+        "reasons_follow",
+        "jigsaw_quote",
+        "letter_matrix"
+      ],
+      "preferred_ending": "receipt-ledger"
+    }
+  ]
+}

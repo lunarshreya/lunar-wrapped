@@ -1,0 +1,700 @@
+{
+  "is_example": true,
+  "example_label": "Example Profile",
+  "year": 2026,
+  "identity": {
+    "display_name": "Maya Rao",
+    "first_name": "Maya",
+    "role_line": "Brand Essayist & Culture Strategist",
+    "location": "Bengaluru & London",
+    "bio_short": "Example profile demonstrating how a text-first writer with minimal photos gets a crisp typographic cover and type-only calendar.",
+    "portrait_path": null,
+    "cover_photos": [],
+    "wireframe_tags": [
+      "412 posts",
+      "890K views",
+      "14.2K bookmarks",
+      "Example Profile"
+    ]
+  },
+  "totals": {
+    "posts": 412,
+    "views": 892400,
+    "likes": 24180,
+    "replies": 6840,
+    "bookmarks": 14210,
+    "active_days": 238,
+    "media_days": 14,
+    "photos_count": 16
+  },
+  "signals": {
+    "media_ratio": 0.059,
+    "reply_ratio": 0.22,
+    "avg_active_days_per_month": 19.8,
+    "max_viral_multiplier": 3.1,
+    "launch_mentions": 3,
+    "collab_mentions": 5,
+    "travel_cities_count": 2,
+    "quiet_months_count": 2
+  },
+  "highlights": {
+    "narratives": [
+      {
+        "title": "Taste as a compounding advantage",
+        "detail": "Why sharp editing and cultural references beat generic AI copy every time.",
+        "posts_count": 58
+      },
+      {
+        "title": "Small internet, deep rooms",
+        "detail": "Essays on niche communities replacing mass broadcast feeds.",
+        "posts_count": 41
+      },
+      {
+        "title": "Writing to think clearly",
+        "detail": "Short one-liners distilled from weekly reading notebooks.",
+        "posts_count": 37
+      }
+    ],
+    "mantras": [
+      "if a sentence sounds like a press release, delete it",
+      "taste is just pattern recognition plus patience",
+      "most brands have a voice problem, not a reach problem",
+      "write the plain version first",
+      "bookmarks are the quietest form of applause"
+    ],
+    "tribe": [
+      {
+        "name": "Sunday Essay Club",
+        "note": "Weekly feedback swaps on drafts before they hit the feed"
+      },
+      {
+        "name": "Design & Brand Editors",
+        "note": "Late-night debates on typography, packaging, and naming"
+      },
+      {
+        "name": "Indie Founders",
+        "note": "Positioning teardowns and launch copy reviews"
+      }
+    ],
+    "silent_supporters": [
+      {
+        "label": "14,210 bookmarks",
+        "detail": "A 59% bookmark-to-like ratio from readers saving lines for later"
+      },
+      {
+        "label": "DM readers",
+        "detail": "Creative directors who rarely like publicly but quote lines in decks"
+      },
+      {
+        "label": "Newsletter crossovers",
+        "detail": "Long-time readers who followed from essays back to X"
+      }
+    ],
+    "brands_collabs": [
+      {
+        "name": "Studio Kora (Example)",
+        "moment": "Spring brand positioning sprint & naming guide"
+      },
+      {
+        "name": "Design Notes Podcast (Example)",
+        "moment": "Guest episode on cultural taste in AI workflows"
+      }
+    ],
+    "travel_stops": [
+      {
+        "place": "Bengaluru",
+        "month": "January",
+        "note": "Filter coffee mornings and winter essays"
+      },
+      {
+        "place": "London",
+        "month": "September",
+        "note": "Bookshop runs and studio workshops"
+      }
+    ],
+    "reasons_to_follow": [
+      "Short, plain-English observations on brands and culture",
+      "Zero thread-bait formulas or engagement hooks",
+      "High bookmark density per post",
+      "Honest notes on writing and creative direction"
+    ],
+    "hot_takes": [
+      "Most rebrands fail because the product never changed",
+      "Adding ten adjectives to a tagline hides a weak idea",
+      "A single sharp paragraph beats a twelve-part thread"
+    ],
+    "signature_quote": "Good copy does not try to sound clever; it names the thing everyone already noticed.",
+    "offscreen_note": {
+      "month": "August",
+      "headline": "Offline reading month",
+      "detail": "Only 16 posts in August while finishing a print zine and taking two weeks off social feeds.",
+      "screen_time_label": "11 active days, 16 posts"
+    }
+  },
+  "matrix": {
+    "words": [
+      "TASTE",
+      "BRAND",
+      "COPY",
+      "CULTURE",
+      "WRITE",
+      "VOICE",
+      "PLAIN",
+      "NOTES",
+      "IDEAS",
+      "CRAFT"
+    ],
+    "numbers": [
+      "2026",
+      "412",
+      "892K",
+      "14.2K",
+      "238",
+      "59%"
+    ]
+  },
+  "months": [
+    {
+      "month_num": 1,
+      "name": "January",
+      "posts": 38,
+      "active_days": 22,
+      "media_days": 1,
+      "views": 62000,
+      "likes": 1700,
+      "is_viral": false,
+      "is_quiet": false,
+      "milestone": "Started the 2026 brand notebook series",
+      "top_post": {
+        "text": "if a sentence sounds like a press release, delete it and say what actually happened.",
+        "views": 18400,
+        "likes": 540,
+        "day": 9
+      },
+      "snippets": [
+        {
+          "day": 3,
+          "text": "back to notebooks and plain sentences",
+          "accent": true
+        },
+        {
+          "day": 7,
+          "text": "taste is mostly knowing what to leave out",
+          "accent": false
+        },
+        {
+          "day": 9,
+          "text": "delete any line that sounds like a press release",
+          "accent": true
+        },
+        {
+          "day": 14,
+          "text": "studying 1990s print ads for pacing",
+          "accent": false
+        },
+        {
+          "day": 19,
+          "text": "naming a product is half the strategy",
+          "accent": false
+        },
+        {
+          "day": 24,
+          "text": "good positioning feels obvious in hindsight",
+          "accent": true
+        },
+        {
+          "day": 28,
+          "text": "quiet January, sharp drafts",
+          "accent": false
+        }
+      ],
+      "photos": []
+    },
+    {
+      "month_num": 2,
+      "name": "February",
+      "posts": 34,
+      "active_days": 20,
+      "media_days": 1,
+      "views": 58000,
+      "likes": 1620,
+      "is_viral": false,
+      "is_quiet": false,
+      "milestone": "Published 5 packaging teardowns",
+      "top_post": {
+        "text": "most brands have a voice problem, not a distribution problem.",
+        "views": 21200,
+        "likes": 610,
+        "day": 16
+      },
+      "snippets": [
+        {
+          "day": 4,
+          "text": "packaging is a silent salesperson",
+          "accent": false
+        },
+        {
+          "day": 11,
+          "text": "why minimalist logos started blending together",
+          "accent": true
+        },
+        {
+          "day": 16,
+          "text": "voice problem vs distribution problem",
+          "accent": true
+        },
+        {
+          "day": 22,
+          "text": "reading print magazines beats scrolling feeds",
+          "accent": false
+        },
+        {
+          "day": 26,
+          "text": "short sentences travel further",
+          "accent": false
+        }
+      ],
+      "photos": []
+    },
+    {
+      "month_num": 3,
+      "name": "March",
+      "posts": 42,
+      "active_days": 24,
+      "media_days": 2,
+      "views": 79000,
+      "likes": 2200,
+      "is_viral": false,
+      "is_quiet": false,
+      "milestone": "Essay on small internet rooms",
+      "top_post": {
+        "text": "the best ideas in 2026 live in 40-person group chats, not viral threads.",
+        "views": 34500,
+        "likes": 980,
+        "day": 18
+      },
+      "snippets": [
+        {
+          "day": 2,
+          "text": "small rooms beat loud stages",
+          "accent": true
+        },
+        {
+          "day": 8,
+          "text": "curating links like a mixtape",
+          "accent": false
+        },
+        {
+          "day": 18,
+          "text": "40-person group chats are the new salons",
+          "accent": true
+        },
+        {
+          "day": 25,
+          "text": "specificity builds instant trust",
+          "accent": false
+        },
+        {
+          "day": 30,
+          "text": "wrapping Q1 with 114 posts",
+          "accent": false
+        }
+      ],
+      "photos": []
+    },
+    {
+      "month_num": 4,
+      "name": "April",
+      "posts": 36,
+      "active_days": 21,
+      "media_days": 1,
+      "views": 66000,
+      "likes": 1850,
+      "is_viral": false,
+      "is_quiet": false,
+      "milestone": "Brand voice checklist",
+      "top_post": {
+        "text": "write the plain version first. only add style if the idea already stands.",
+        "views": 24100,
+        "likes": 710,
+        "day": 12
+      },
+      "snippets": [
+        {
+          "day": 5,
+          "text": "plain version first, always",
+          "accent": true
+        },
+        {
+          "day": 12,
+          "text": "style cannot rescue a fuzzy thought",
+          "accent": true
+        },
+        {
+          "day": 19,
+          "text": "notes from three founder interviews",
+          "accent": false
+        },
+        {
+          "day": 27,
+          "text": "editing is 80% of writing",
+          "accent": false
+        }
+      ],
+      "photos": []
+    },
+    {
+      "month_num": 5,
+      "name": "May",
+      "posts": 45,
+      "active_days": 25,
+      "media_days": 2,
+      "views": 218000,
+      "likes": 5900,
+      "is_viral": true,
+      "is_quiet": false,
+      "milestone": "Breakout essay on AI-era brand taste",
+      "top_post": {
+        "text": "when everyone can generate 100 drafts in a minute, the person who knows which 99 to throw away wins.",
+        "views": 142000,
+        "likes": 3820,
+        "day": 14
+      },
+      "snippets": [
+        {
+          "day": 1,
+          "text": "opening the May brand notebook",
+          "accent": false
+        },
+        {
+          "day": 3,
+          "text": "drafting the taste essay",
+          "accent": true
+        },
+        {
+          "day": 6,
+          "text": "why generic copy feels hollow",
+          "accent": false
+        },
+        {
+          "day": 9,
+          "text": "editing down 2,000 words to 400",
+          "accent": true
+        },
+        {
+          "day": 12,
+          "text": "taste is knowing what to cut",
+          "accent": false
+        },
+        {
+          "day": 14,
+          "text": "knowing which 99 drafts to throw away",
+          "accent": true
+        },
+        {
+          "day": 15,
+          "text": "4,000 bookmarks overnight, wild",
+          "accent": true
+        },
+        {
+          "day": 18,
+          "text": "reading every thoughtful reply",
+          "accent": false
+        },
+        {
+          "day": 21,
+          "text": "curation is the new creation",
+          "accent": true
+        },
+        {
+          "day": 24,
+          "text": "Sunday Essay Club notes",
+          "accent": false
+        },
+        {
+          "day": 28,
+          "text": "grateful for quiet readers",
+          "accent": true
+        },
+        {
+          "day": 30,
+          "text": "wrapping May with 218K views",
+          "accent": false
+        }
+      ],
+      "photos": []
+    },
+    {
+      "month_num": 6,
+      "name": "June",
+      "posts": 31,
+      "active_days": 19,
+      "media_days": 1,
+      "views": 61000,
+      "likes": 1710,
+      "is_viral": false,
+      "is_quiet": false,
+      "milestone": "Mid-year reading list",
+      "top_post": {
+        "text": "three design books that changed how I think about white space.",
+        "views": 19800,
+        "likes": 520,
+        "day": 20
+      },
+      "snippets": [
+        {
+          "day": 6,
+          "text": "white space is a design decision",
+          "accent": true
+        },
+        {
+          "day": 13,
+          "text": "rereading old notebooks from 2023",
+          "accent": false
+        },
+        {
+          "day": 20,
+          "text": "three books on grid systems",
+          "accent": true
+        },
+        {
+          "day": 27,
+          "text": "slowing the cadence for summer",
+          "accent": false
+        }
+      ],
+      "photos": []
+    },
+    {
+      "month_num": 7,
+      "name": "July",
+      "posts": 29,
+      "active_days": 18,
+      "media_days": 1,
+      "views": 54000,
+      "likes": 1480,
+      "is_viral": false,
+      "is_quiet": false,
+      "milestone": "Podcast recording week",
+      "top_post": {
+        "text": "good interviews feel like a walk, not a checklist.",
+        "views": 16200,
+        "likes": 430,
+        "day": 15
+      },
+      "snippets": [
+        {
+          "day": 4,
+          "text": "recording Design Notes episode",
+          "accent": true
+        },
+        {
+          "day": 15,
+          "text": "interviews should feel like a walk",
+          "accent": true
+        },
+        {
+          "day": 23,
+          "text": "fewer slides, sharper stories",
+          "accent": false
+        }
+      ],
+      "photos": []
+    },
+    {
+      "month_num": 8,
+      "name": "August",
+      "posts": 16,
+      "active_days": 11,
+      "media_days": 0,
+      "views": 29000,
+      "likes": 820,
+      "is_viral": false,
+      "is_quiet": true,
+      "milestone": "Offline reading & print zine break",
+      "top_post": {
+        "text": "logging off for two weeks to finish a physical zine and read actual paper.",
+        "views": 12400,
+        "likes": 390,
+        "day": 8
+      },
+      "snippets": [
+        {
+          "day": 8,
+          "text": "two weeks offline with paper books",
+          "accent": true
+        },
+        {
+          "day": 24,
+          "text": "back with a finished 32-page zine",
+          "accent": true
+        }
+      ],
+      "photos": []
+    },
+    {
+      "month_num": 9,
+      "name": "September",
+      "posts": 39,
+      "active_days": 22,
+      "media_days": 2,
+      "views": 74000,
+      "likes": 2040,
+      "is_viral": false,
+      "is_quiet": false,
+      "milestone": "London bookshop & studio week",
+      "top_post": {
+        "text": "London independent magazine shops still beat every algorithm.",
+        "views": 26400,
+        "likes": 780,
+        "day": 17
+      },
+      "snippets": [
+        {
+          "day": 5,
+          "text": "landed in London, straight to Soho",
+          "accent": true
+        },
+        {
+          "day": 12,
+          "text": "studio workshop on brand rituals",
+          "accent": false
+        },
+        {
+          "day": 17,
+          "text": "print shops still beat algorithms",
+          "accent": true
+        },
+        {
+          "day": 26,
+          "text": "suitcase half full of zines",
+          "accent": false
+        }
+      ],
+      "photos": []
+    },
+    {
+      "month_num": 10,
+      "name": "October",
+      "posts": 37,
+      "active_days": 21,
+      "media_days": 1,
+      "views": 69000,
+      "likes": 1890,
+      "is_viral": false,
+      "is_quiet": false,
+      "milestone": "Launch copy teardown series",
+      "top_post": {
+        "text": "a great hero line answers what it is before trying to be poetic.",
+        "views": 22800,
+        "likes": 660,
+        "day": 10
+      },
+      "snippets": [
+        {
+          "day": 4,
+          "text": "hero line rule: clarity first",
+          "accent": true
+        },
+        {
+          "day": 10,
+          "text": "say what it is before being poetic",
+          "accent": true
+        },
+        {
+          "day": 18,
+          "text": "ten landing pages rewritten in 10 words",
+          "accent": false
+        },
+        {
+          "day": 29,
+          "text": "bookmarks keep climbing quietly",
+          "accent": false
+        }
+      ],
+      "photos": []
+    },
+    {
+      "month_num": 11,
+      "name": "November",
+      "posts": 35,
+      "active_days": 20,
+      "media_days": 1,
+      "views": 71000,
+      "likes": 1940,
+      "is_viral": false,
+      "is_quiet": false,
+      "milestone": "Year-end brand predictions",
+      "top_post": {
+        "text": "2027 belongs to brands that feel like a specific person made them.",
+        "views": 29100,
+        "likes": 840,
+        "day": 19
+      },
+      "snippets": [
+        {
+          "day": 6,
+          "text": "human texture will matter more next year",
+          "accent": true
+        },
+        {
+          "day": 14,
+          "text": "collecting favorite lines from 2026",
+          "accent": false
+        },
+        {
+          "day": 19,
+          "text": "brands made by a specific person win",
+          "accent": true
+        },
+        {
+          "day": 27,
+          "text": "editing the annual zine",
+          "accent": false
+        }
+      ],
+      "photos": []
+    },
+    {
+      "month_num": 12,
+      "name": "December",
+      "posts": 29,
+      "active_days": 15,
+      "media_days": 1,
+      "views": 51400,
+      "likes": 1030,
+      "is_viral": false,
+      "is_quiet": false,
+      "milestone": "2026 archive & word matrix",
+      "top_post": {
+        "text": "412 posts, 14,210 bookmarks, and a much clearer head than January.",
+        "views": 19200,
+        "likes": 590,
+        "day": 15
+      },
+      "snippets": [
+        {
+          "day": 4,
+          "text": "auditing what actually resonated this year",
+          "accent": false
+        },
+        {
+          "day": 11,
+          "text": "plain words aged best",
+          "accent": true
+        },
+        {
+          "day": 15,
+          "text": "412 posts and a clearer head",
+          "accent": true
+        },
+        {
+          "day": 19,
+          "text": "closing the 2026 notebook",
+          "accent": false
+        }
+      ],
+      "photos": []
+    }
+  ]
+}

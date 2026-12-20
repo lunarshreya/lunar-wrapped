@@ -1,0 +1,703 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wrapped-template-system.local/schema.json",
+  "title": "2026 Yearly Wrapped Magazine Profile",
+  "description": "Formal profile schema for generating a personalized 4:5 editorial Yearly Wrapped Magazine for any X profile without handles or watermarks.",
+  "type": "object",
+  "required": [
+    "identity",
+    "year",
+    "totals",
+    "signals",
+    "months",
+    "highlights",
+    "matrix"
+  ],
+  "properties": {
+    "is_example": {
+      "type": "boolean",
+      "description": "True when the profile uses sample/demo data rather than a real account archive."
+    },
+    "example_label": {
+      "type": "string",
+      "description": "Visible label when is_example is true, e.g. 'Example Profile'."
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 2020,
+      "maximum": 2035
+    },
+    "identity": {
+      "type": "object",
+      "required": [
+        "display_name",
+        "role_line",
+        "location",
+        "bio_short"
+      ],
+      "properties": {
+        "display_name": {
+          "type": "string",
+          "description": "Person's name only (never include @handle)."
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "role_line": {
+          "type": "string",
+          "description": "Short editorial descriptor, e.g. 'Founder & GTM strategist'."
+        },
+        "location": {
+          "type": "string"
+        },
+        "bio_short": {
+          "type": "string"
+        },
+        "portrait_path": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Local path to candid portrait photo, or null for text-only accounts."
+        },
+        "cover_photos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Up to 5 local photo paths for collage covers and closing wrap."
+        },
+        "wireframe_tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "4 to 6 short tags for the portrait-wireframe cover."
+        }
+      }
+    },
+    "totals": {
+      "type": "object",
+      "required": [
+        "posts",
+        "views",
+        "likes",
+        "replies",
+        "bookmarks",
+        "active_days",
+        "media_days"
+      ],
+      "properties": {
+        "posts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "views": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "likes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "replies": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "bookmarks": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "active_days": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 366
+        },
+        "media_days": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 366
+        },
+        "photos_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "signals": {
+      "type": "object",
+      "description": "Relative behavioral metrics used by the persona auto-classifier (computed relative to the user's own baseline).",
+      "required": [
+        "media_ratio",
+        "reply_ratio",
+        "avg_active_days_per_month",
+        "max_viral_multiplier"
+      ],
+      "properties": {
+        "media_ratio": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "reply_ratio": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "avg_active_days_per_month": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 31
+        },
+        "max_viral_multiplier": {
+          "type": "number",
+          "minimum": 0
+        },
+        "launch_mentions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "collab_mentions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "travel_cities_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "quiet_months_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "highlights": {
+      "type": "object",
+      "required": [
+        "narratives",
+        "mantras",
+        "tribe",
+        "silent_supporters",
+        "reasons_to_follow",
+        "signature_quote"
+      ],
+      "properties": {
+        "narratives": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "title",
+              "detail"
+            ],
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "detail": {
+                "type": "string"
+              },
+              "posts_count": {
+                "type": "integer"
+              }
+            }
+          }
+        },
+        "mantras": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tribe": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "note"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "Name only, never @handle."
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "silent_supporters": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "label",
+              "detail"
+            ],
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "detail": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "brands_collabs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "moment"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "moment": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "travel_stops": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "place",
+              "month"
+            ],
+            "properties": {
+              "place": {
+                "type": "string"
+              },
+              "month": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "reasons_to_follow": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "hot_takes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "signature_quote": {
+          "type": "string"
+        },
+        "offscreen_note": {
+          "type": "object",
+          "properties": {
+            "month": {
+              "type": "string"
+            },
+            "headline": {
+              "type": "string"
+            },
+            "detail": {
+              "type": "string"
+            },
+            "screen_time_label": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "matrix": {
+      "type": "object",
+      "description": "Top words and key numbers embedded into the filled 13x11 December alphabet and number matrix.",
+      "required": [
+        "words",
+        "numbers"
+      ],
+      "properties": {
+        "words": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 11
+          }
+        },
+        "numbers": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 7
+          }
+        }
+      }
+    },
+    "months": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": [
+          "month_num",
+          "name",
+          "posts",
+          "active_days",
+          "media_days",
+          "views",
+          "likes",
+          "top_post"
+        ],
+        "properties": {
+          "month_num": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 12
+          },
+          "name": {
+            "type": "string"
+          },
+          "posts": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "active_days": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 31
+          },
+          "media_days": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 31
+          },
+          "views": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "likes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "is_viral": {
+            "type": "boolean"
+          },
+          "is_quiet": {
+            "type": "boolean"
+          },
+          "milestone": {
+            "type": "string"
+          },
+          "top_post": {
+            "type": "object",
+            "required": [
+              "text"
+            ],
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "views": {
+                "type": "integer"
+              },
+              "likes": {
+                "type": "integer"
+              },
+              "day": {
+                "type": "integer"
+              }
+            }
+          },
+          "snippets": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "day",
+                "text"
+              ],
+              "properties": {
+                "day": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 31
+                },
+                "text": {
+                  "type": "string"
+                },
+                "accent": {
+                  "type": "boolean"
+                }
+              }
+            }
+          },
+          "photos": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "day",
+                "path"
+              ],
+              "properties": {
+                "day": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 31
+                },
+                "path": {
+                  "type": "string"
+                },
+                "caption": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "parameters": {
+      "type": "object",
+      "description": "Exhaustive 5-group parameter system controlling persona classification, voice, layout variants, and export behavior.",
+      "properties": {
+        "identity_and_voice": {
+          "type": "object",
+          "properties": {
+            "tone_style": {
+              "type": "string",
+              "enum": [
+                "lowercase_wry",
+                "punchy_founder",
+                "editorial",
+                "warm_casual"
+              ]
+            },
+            "energy_level": {
+              "type": "string",
+              "enum": [
+                "high_frequency",
+                "steady",
+                "calm_selective"
+              ]
+            },
+            "humor_index": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "signature_phrases": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "mantras": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "avatar_or_faceless": {
+              "type": "string",
+              "enum": [
+                "candid_portraits",
+                "avatar_only",
+                "faceless_anon"
+              ]
+            }
+          }
+        },
+        "content_and_media": {
+          "type": "object",
+          "properties": {
+            "photo_density": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "video_ratio": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "thread_ratio": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "original_vs_reply_ratio": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "avg_post_length": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "screenshot_vs_lifestyle_ratio": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          }
+        },
+        "activity_and_rhythm": {
+          "type": "object",
+          "properties": {
+            "posting_cadence": {
+              "type": "string",
+              "enum": [
+                "daily",
+                "weekday",
+                "bursty",
+                "seasonal"
+              ]
+            },
+            "peak_posting_hour": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 23
+            },
+            "longest_streak_days": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 366
+            },
+            "quiet_months": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "relative_viral_multiplier": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        },
+        "social_and_narrative": {
+          "type": "object",
+          "properties": {
+            "top_narratives": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "brands_and_projects": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "tribe_and_vouched_for": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "silent_supporters": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "opinion_density": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "travel_stops": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "top_words_and_numbers": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "visual_and_brand_shell": {
+          "type": "object",
+          "properties": {
+            "palette_id": {
+              "type": "string",
+              "enum": [
+                "indigo-white",
+                "burgundy-cream",
+                "charcoal-stone",
+                "olive-paper",
+                "terracotta-linen",
+                "plum-mist"
+              ]
+            },
+            "cover_variant": {
+              "type": "string",
+              "enum": [
+                "portrait-wireframe",
+                "editorial-type",
+                "archive-folder",
+                "photo-collage",
+                "split-spotlight",
+                "scrapbook-pinned"
+              ]
+            },
+            "calendar_variant": {
+              "type": "string",
+              "enum": [
+                "photo-dense",
+                "hybrid-stickies",
+                "type-only",
+                "torn-paper-reveal",
+                "timeline-strip"
+              ]
+            },
+            "ending_variant": {
+              "type": "string",
+              "enum": [
+                "wrap-collage",
+                "receipt-ledger",
+                "postcard-signoff",
+                "typographic-poster"
+              ]
+            },
+            "accent_density": {
+              "type": "string",
+              "enum": [
+                "minimal_clean",
+                "balanced",
+                "tactile_stickies"
+              ]
+            },
+            "export_mode": {
+              "type": "string",
+              "enum": [
+                "spread_pdf",
+                "portrait_pdf",
+                "feed_png_pack"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
