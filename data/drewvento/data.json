@@ -1,0 +1,871 @@
+{
+  "slug": "drewvento",
+  "handle": "DrewVento",
+  "category": "creator_analyst",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Drew Vento",
+    "first_name": "Drew",
+    "monogram": "DV",
+    "portrait": "media/2026-05/2026-05-15_2055325469705171019_0_photo.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "toshibet": "ToshiBet",
+    "grok": "Grok",
+    "bacardicapital": "Bacardi Capital",
+    "bajab2b": "Baja",
+    "paulswaney3": "Paul Swaney",
+    "carolinecapital": "Caroline Capital",
+    "nikitabier": "Nikita Bier",
+    "coldcallsniper": "Cold Call Sniper",
+    "justalexoki": "Alex",
+    "bangers": "Bangers",
+    "liquidtrading": "Liquid Trading",
+    "gte_xyz": "GTE"
+  },
+  "cover": {
+    "photo": "media/derived/cover_stone_tunnel_shift.jpg",
+    "photo_position": "40% 22%",
+    "headline_lines": [
+      "Deadpan",
+      "All Year"
+    ],
+    "callouts": [
+      "Degen, CPA",
+      "390 Pulled Posts",
+      "64.8M Pulled Views",
+      "1.3M Pulled Likes",
+      "8.8M Top Post",
+      "106 Million-View Hits"
+    ],
+    "edition_label": "DREW VENTO · 2026 WRAPPED"
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · MEET DREW VENTO · 50 PULLED POSTS",
+        "blurb": "He signs his timeline Degen, CPA, keeps a Simpsons character firing a ray gun as his avatar, and treats corporate life, dating apps, and internet money like one long deadpan audit. Across 390 pulled 2026 highlights, Drew turned throwaway one-liners into 64.8M views and 1.3M likes.",
+        "script_left": "former accountant",
+        "script_right": "deadpan all year",
+        "photo": "media/profile_pic.jpg",
+        "photo_position": "center 20%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-13_2010899377049780491_0_photo.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-01/2026-01-14_2011553375163466024_0_photo.png"
+        ],
+        "days": {
+          "12": {
+            "media": "",
+            "note": "Asked the timeline if he should get a puppy",
+            "sticky": true
+          },
+          "13": {
+            "media": "media/2026-01/2026-01-13_2010899377049780491_0_photo.jpg",
+            "caption": "Split the B?"
+          },
+          "14": {
+            "media": "media/2026-01/2026-01-14_2011553375163466024_0_photo.png",
+            "caption": "Simpsons mood"
+          },
+          "15": {
+            "media": "",
+            "note": "Pokemon cards net worth riff and barber visit",
+            "sticky": false
+          },
+          "30": {
+            "media": "media/2026-01/2026-01-30_2017297318295293982_0_photo.jpg",
+            "caption": "Treasure signs"
+          },
+          "31": {
+            "media": "",
+            "note": "Old coworker now leads Houlihan crypto desk",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "Four Running Jokes That Paid the Rent",
+        "sub": "From $10,240.13 in February creator payouts to a 128-account March Madness bracket",
+        "hero_num": "{views}",
+        "hero_label": "views across 390 pulled 2026 highlights",
+        "rows": [
+          {
+            "lead": "01",
+            "title": "The 9am HR calendar invite with no agenda",
+            "detail": "Office dread became his cleanest viral lane, peaking at 7.58M views in April."
+          },
+          {
+            "lead": "02",
+            "title": "Short kings, Hinge filters, and dating math",
+            "detail": "His Jan 13 Hinge height hack cleared 1.05M views and set the tone for the year."
+          },
+          {
+            "lead": "03",
+            "title": "Creator payout receipts on the open ledger",
+            "detail": "Shared $10,240.13 in Feb payouts and $29,539.87 by Aug, plus 247.8M 3-month views."
+          },
+          {
+            "lead": "04",
+            "title": "Twitter March Madness, seeded by followers",
+            "detail": "Opened a 128-person bracket on Feb 28 so his corner of X could vote head to head."
+          }
+        ],
+        "footer_rows": [
+          [
+            "FEBRUARY PULLED POSTS",
+            "{month_posts:02} originals and quotes"
+          ],
+          [
+            "FEBRUARY ENGAGEMENT",
+            "{month_views:02} views, {month_likes:02} likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-28_2027552403159986653_0_photo.jpg",
+          "media/2026-02/2026-02-27_2027176432657465382_0_photo.jpg",
+          "media/2026-02/2026-02-28_2027786927605260630_0_photo.jpg"
+        ],
+        "days": {
+          "26": {
+            "media": "",
+            "note": "577K views on spicy food and deadpan one-liners",
+            "sticky": true
+          },
+          "27": {
+            "media": "media/2026-02/2026-02-27_2027176432657465382_0_photo.jpg",
+            "caption": "Pyramid theory"
+          },
+          "28": {
+            "media": "media/derived/feb_28_payout_fit.jpg",
+            "caption": "$10.2K payouts"
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · 25 PULLED POSTS · 626.7K VIEWS",
+        "bot_label": "From scared to quote tweet to spring on the sidewalks of New York",
+        "photo1": "media/2026-03/2026-03-31_2039051784853876986_0_photo.jpg",
+        "tape1": "Spring in NYC, Mar 31",
+        "photo2": "media/derived/mar_photo2_indigo_texture.jpg",
+        "tape2": "Late March notes",
+        "notes": [
+          [
+            "MAR 28",
+            "Admitted he was once scared to quote tweet people because he did not want to be rude."
+          ],
+          [
+            "MAR 30",
+            "\"Gotta respect it, just doing it for the love of the game.\" (76.5K views)"
+          ],
+          [
+            "MAR 31",
+            "\"Fake af. Babe Ruth’s been dead for 90 years\" hit 355K views to close the month."
+          ]
+        ],
+        "title": "Spring on the Sidewalks"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-31_2039051784853876986_0_photo.jpg"
+        ],
+        "days": {
+          "28": {
+            "media": "",
+            "note": "Confessed he used to fear quote tweeting",
+            "sticky": true
+          },
+          "29": {
+            "media": "",
+            "note": "Pulled from the timeline despite her friends",
+            "sticky": false
+          },
+          "30": {
+            "media": "",
+            "note": "Just doing it for the love of the game",
+            "sticky": true
+          },
+          "31": {
+            "media": "media/2026-03/2026-03-31_2039051784853876986_0_photo.jpg",
+            "caption": "Spring in NYC"
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "One Fake 9am HR Invite Broke the Entire Feed",
+        "sub": "April was his loudest pulled month of 2026, turning corporate dread into 17.0M views",
+        "hero_num": "{month_views:04}",
+        "hero_label": "views across 50 pulled April posts",
+        "hits": [
+          {
+            "meta": "APR 29 · GOODFELLAS STILL",
+            "text": "\"HR put a meeting on my calendar for 9am with no agenda\"",
+            "stat": "7.6M views"
+          },
+          {
+            "meta": "APR 30 · WALL STREET SATIRE",
+            "text": "\"BREAKING: JP Morgan received 435,122 applications in the past hour.\"",
+            "stat": "3.6M views"
+          },
+          {
+            "meta": "APR 29 · FOLLOW-UP BIT",
+            "text": "\"I got three months severance\" (so real X News ran a layoff headline)",
+            "stat": "1.5M views"
+          }
+        ],
+        "mantra": {
+          "quote": "\"Isn’t weird there’s an entire world of people not on twitter? They must be so much more happy.\"",
+          "meta": "APR 10 · 7.4K VIEWS"
+        },
+        "footer_rows": [
+          [
+            "APRIL LIKES & BOOKMARKS",
+            "{month_likes:04} likes · {month_bookmarks:04} bookmarks"
+          ],
+          [
+            "RIDGE WALLET LETTER",
+            "One wallet every 12 years, 429.9K views"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-29_2049422245739520029_0_photo.jpg",
+          "media/2026-04/2026-04-30_2049909244791529731_0_photo.jpg",
+          "media/2026-04/2026-04-15_2044469851725382139_0_photo.jpg"
+        ],
+        "days": {
+          "8": {
+            "media": "media/derived/apr_08_hype_fit.jpg",
+            "caption": "HYPE flip"
+          },
+          "9": {
+            "media": "",
+            "note": "1.52M views and 54.5K likes on a quick zinger",
+            "sticky": true
+          },
+          "10": {
+            "media": "",
+            "note": "People not on X must be so much happier",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "note": "Found $386 waiting in an old referral wallet",
+            "sticky": true
+          },
+          "12": {
+            "media": "",
+            "note": "Late-night take on work and office bosses",
+            "sticky": false
+          },
+          "13": {
+            "media": "",
+            "note": "Deadpan debate over 65 cigarettes a day",
+            "sticky": true
+          },
+          "14": {
+            "media": "",
+            "note": "Subletting a Manhattan desk from 8:45 to 5:15",
+            "sticky": false
+          },
+          "15": {
+            "media": "media/derived/apr_15_nothing_fit.jpg",
+            "caption": "Nothing new"
+          },
+          "28": {
+            "media": "",
+            "note": "153.7K views on deadpan Ozempic banter",
+            "sticky": true
+          },
+          "29": {
+            "media": "media/2026-04/2026-04-29_2049422245739520029_0_photo.jpg",
+            "caption": "9am HR meeting"
+          },
+          "30": {
+            "media": "media/2026-04/2026-04-30_2049909244791529731_0_photo.jpg",
+            "caption": "Alpha dad"
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "MAY 2026 · 49 PULLED POSTS",
+        "top_right": "{month_views:05} VIEWS · {month_likes:05} LIKES",
+        "mid_caption": "Stone tunnel selfie, Truman Show memes, and Don Draper tax pitches",
+        "center_quote": "\"We make your tax rate your body fat percentage\"",
+        "photo": "media/2026-05/2026-05-15_2055325469705171019_0_photo.jpg",
+        "bot_label": "May 15: \"I got an idea\" (144.7K views) · May 31: 1.69M views on his tax pitch"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-15_2055325469705171019_0_photo.jpg",
+          "media/2026-05/2026-05-31_2061093513412939921_0_photo.jpg",
+          "media/2026-05/2026-05-31_2061097013077234085_0_photo.jpg"
+        ],
+        "days": {
+          "14": {
+            "media": "media/2026-05/2026-05-14_2054965591107047539_0_photo.jpg",
+            "caption": "Truman Show meme"
+          },
+          "15": {
+            "media": "media/2026-05/2026-05-15_2055325469705171019_0_photo.jpg",
+            "caption": "I got an idea"
+          },
+          "30": {
+            "media": "media/2026-05/2026-05-30_2060862570831945894_0_photo.jpg",
+            "caption": "Dating app screenshots"
+          },
+          "31": {
+            "media": "media/2026-05/2026-05-31_2061097013077234085_0_photo.jpg",
+            "caption": "1.7M tax bit"
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/derived/jun_left_cartoon_map_dark.jpg",
+        "headline1": "One Cartoon Map,",
+        "headline2": "8.77 Million Watching",
+        "widget_title": "JUNE 2026 · TOP PULLED POST",
+        "big_stat": "{month_views:06}",
+        "rows": [
+          [
+            "Top post (Jun 29)",
+            "8.77M views · 188.2K likes"
+          ],
+          [
+            "Top post bookmarks",
+            "7,639 saved"
+          ],
+          [
+            "June pulled total",
+            "{month_posts:06} posts · {month_likes:06} likes"
+          ],
+          [
+            "2013 CPA lore",
+            "Fake Craigslist ad to upgrade his resume"
+          ]
+        ],
+        "bottom_note": "\"They really think this is what’s happening\" swept views, likes, and bookmarks in one shot."
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-29_2071596762284871693_0_photo.jpg",
+          "media/2026-06/2026-06-30_2072038355663982811_0_photo.jpg",
+          "media/2026-06/2026-06-29_2071571891194597800_0_photo.jpg"
+        ],
+        "days": {
+          "28": {
+            "media": "",
+            "note": "626K views on zero-interest flirting",
+            "sticky": true
+          },
+          "29": {
+            "media": "media/2026-06/2026-06-29_2071596762284871693_0_photo.jpg",
+            "caption": "8.77M top post"
+          },
+          "30": {
+            "media": "media/2026-06/2026-06-30_2072038355663982811_0_photo.jpg",
+            "caption": "Concert night"
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "Four Years of Nomading Taught Him to Stay Put",
+        "sub": "Between 5M-view zingers, July showed the human behind the shitposter",
+        "hero_num": "{month_bookmarks:07}",
+        "hero_label": "bookmarks in July, highest month in the pull",
+        "rows": [
+          {
+            "lead": "01",
+            "title": "Done packing a suitcase every three months",
+            "detail": "Wrote on Jul 30 that life is far better when you stay in one place and build real roots."
+          },
+          {
+            "lead": "02",
+            "title": "In his 30s, getting his own hotel room",
+            "detail": "\"I’m not splitting a hotel bed with you to save $100, im getting my own room\" (76.7K views)."
+          },
+          {
+            "lead": "03",
+            "title": "Old CPA war stories from company books",
+            "detail": "Recalled auditing wild Miscellaneous Expenses back in his accounting days."
+          },
+          {
+            "lead": "04",
+            "title": "Friends arrived, steaks hit the table",
+            "detail": "Closed July with a real-life dinner photo and the simplest caption: \"Friends arrived.\""
+          }
+        ],
+        "footer_rows": [
+          [
+            "JULY PULLED VOLUME",
+            "{month_posts:07} posts · {month_views:07} views"
+          ],
+          [
+            "TOP JULY HIT",
+            "5.05M views on AI looks-match (Jul 15)"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-31_2083227196982726908_0_photo.jpg",
+          "media/2026-07/2026-07-15_2077416182013911114_0_photo.jpg",
+          "media/2026-07/2026-07-30_2082932402662383739_0_photo.jpg"
+        ],
+        "days": {
+          "14": {
+            "media": "",
+            "note": "CPA audit stories and Miscellaneous Expenses",
+            "sticky": true
+          },
+          "15": {
+            "media": "media/2026-07/2026-07-15_2077416182013911114_0_photo.jpg",
+            "caption": "30+ on twitter"
+          },
+          "29": {
+            "media": "",
+            "note": "Made peace with Google seeing DoorDash orders",
+            "sticky": false
+          },
+          "30": {
+            "media": "media/2026-07/2026-07-30_2082932402662383739_0_photo.jpg",
+            "caption": "I love stimulants"
+          },
+          "31": {
+            "media": "media/2026-07/2026-07-31_2083227196982726908_0_photo.jpg",
+            "caption": "Steak dinner"
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "On Pace for a Billion Views From a Keyboard",
+        "sub": "August opened the analytics tab and showed what deadpan consistency actually pays",
+        "hero_num": "247.8M",
+        "hero_label": "3-month impressions on his Aug 31 dashboard",
+        "rows": [
+          {
+            "lead": "AUG 28",
+            "title": "$29,539.87 in verified Revenue Sharing payouts",
+            "detail": "Posted the clean payout ledger alongside another $2,263.35 fortnightly check."
+          },
+          {
+            "lead": "AUG 28",
+            "title": "Sourdough bread shaped like the map of the USA",
+            "detail": "Proved even a loaf of bread on the counter turns into 22.2K views when framed right."
+          },
+          {
+            "lead": "AUG 29",
+            "title": "Four-year S&P 500 returns and hyper-inflation math",
+            "detail": "Listed 2023 to 2026 YTD returns in one punchy post that drew 372.5K views."
+          },
+          {
+            "lead": "AUG 31",
+            "title": "\"I’m on pace for 1B yearly impressions. Insane to me.\"",
+            "detail": "3-month dashboard also showed 4.6M likes, 268.8K bookmarks, and 178.6K profile visits."
+          }
+        ],
+        "footer_rows": [
+          [
+            "AUGUST PULLED TOTALS",
+            "{month_posts:08} posts · {month_views:08} views"
+          ],
+          [
+            "AUGUST LIKES & SAVES",
+            "{month_likes:08} likes · {month_bookmarks:08} bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-28_2093437957881655756_0_photo.jpg",
+          "media/2026-08/2026-08-28_2093360381079278035_0_photo.jpg",
+          "media/2026-08/2026-08-31_2094383309073915968_0_photo.jpg"
+        ],
+        "days": {
+          "28": {
+            "media": "media/2026-08/2026-08-28_2093360381079278035_0_photo.jpg",
+            "caption": "USA sourdough"
+          },
+          "29": {
+            "media": "media/derived/aug_29_athlete_fit.jpg",
+            "caption": "Athletes in DMs"
+          },
+          "30": {
+            "media": "",
+            "note": "6.08M views on late-August viral clip",
+            "sticky": true
+          },
+          "31": {
+            "media": "media/derived/aug_31_dashboard_fit.jpg",
+            "caption": "247.8M 3-mo"
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · 25 PULLED POSTS · 4.0M VIEWS",
+        "lines": [
+          "eight years later",
+          "never assume",
+          "the timeline",
+          "ever forgets"
+        ],
+        "detail_photo": "media/2026-09/2026-09-29_2104850585010794889_0_photo.jpg",
+        "main_photo": "media/2026-09/2026-09-28_2104596378894651766_0_photo.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-29_2104850585010794889_0_photo.jpg",
+          "media/2026-09/2026-09-28_2104596378894651766_1_photo.jpg",
+          "media/2026-09/2026-09-29_2104976244064628762_0_photo.jpg"
+        ],
+        "days": {
+          "27": {
+            "media": "",
+            "note": "8-year revenge story hit 142.3K views",
+            "sticky": true
+          },
+          "28": {
+            "media": "media/2026-09/2026-09-28_2104596378894651766_1_photo.jpg",
+            "caption": "Degrassi arc"
+          },
+          "29": {
+            "media": "media/2026-09/2026-09-29_2104850585010794889_0_photo.jpg",
+            "caption": "Birthday room"
+          },
+          "30": {
+            "media": "",
+            "note": "Closed September with 80.1K pulled likes",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/indigo_editorial_texture_bg.jpg",
+        "search_text": "LGA to JFK to DCA to CVG to MIA (2026)",
+        "stops": [
+          {
+            "num": "01",
+            "label": "laguardia, ny",
+            "photo": "media/derived/oct_stop_1_indigo_texture.jpg"
+          },
+          {
+            "num": "02",
+            "label": "jfk, new york",
+            "photo": "media/derived/oct_stop_2_indigo_texture.jpg"
+          },
+          {
+            "num": "03",
+            "label": "reagan, dc",
+            "photo": "media/derived/oct_stop_3_indigo_texture.jpg"
+          },
+          {
+            "num": "04",
+            "label": "miami, fl",
+            "photo": "media/derived/oct_stop_4_indigo_texture.jpg"
+          }
+        ],
+        "leg_labels": [
+          "5-airport gauntlet",
+          "CVG to MIA"
+        ],
+        "mantra_note": "Oct 28: \"Quit your job to focus on twitter. Go into debt if you have to.\""
+      },
+      "calendar": {
+        "heroes": [],
+        "days": {
+          "28": {
+            "media": "",
+            "note": "Quit your job to focus on twitter",
+            "sticky": true
+          },
+          "29": {
+            "media": "",
+            "note": "Prank calling Dave Ramsey for a horse loan",
+            "sticky": false
+          },
+          "30": {
+            "media": "",
+            "note": "Called it off over a cat allergy",
+            "sticky": true
+          },
+          "31": {
+            "media": "",
+            "note": "Halloween one-liner hit 87.9K likes",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/indigo_editorial_texture_bg.jpg",
+        "kicker": "NOVEMBER 2026 · 34 PULLED POSTS · 4.1M VIEWS",
+        "title_html": "reasons to follow (or unfollow) me",
+        "notes": [
+          "will turn a fake 9am HR invite into breaking news",
+          "still audits the internet like a rogue CPA",
+          "refuses to split a hotel bed in his thirties",
+          "documented five airports in one miserable trip",
+          "drops a million-view one-liner without warning",
+          "walks away from sponsors who try to edit him"
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-15_2122083787467284533_0_photo.jpg",
+          "media/2026-11/2026-11-30_2127191135873306736_0_photo.jpg",
+          "media/2026-11/2026-11-29_2127075937321906206_0_photo.jpg"
+        ],
+        "days": {
+          "14": {
+            "media": "",
+            "note": "532.5K views on three words: I am about to get sued",
+            "sticky": true
+          },
+          "15": {
+            "media": "media/2026-11/2026-11-15_2122083787467284533_0_photo.jpg",
+            "caption": "5 airports run"
+          },
+          "28": {
+            "media": "",
+            "note": "3.20M views backing a 60s husband vs Luka",
+            "sticky": false
+          },
+          "29": {
+            "media": "",
+            "note": "Personal growth after deleting a reply",
+            "sticky": true
+          },
+          "30": {
+            "media": "",
+            "note": "Mapped which posts go viral and which do not",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "2026 in Letters & Numbers",
+        "rows": [
+          "Q W 2 0 2 6 X M P R K V A",
+          "Z M T W I T T E R B L D K",
+          "P X C R Y P T O H 3 9 0 N",
+          "O K D E G E N W J Q P L R",
+          "S V H I N G E K 6 4 . 8 M",
+          "T B V I R A L Y P O X W Q",
+          "I R P H I L L Y M 1 . 3 M",
+          "N F C P A Z Q T W K B H D",
+          "G J M E M E X R L P 1 0 6",
+          "V D N Y C B H K W M T R Z",
+          "L W Q K F B Z R H V M P X"
+        ],
+        "highlights": [
+          {
+            "kind": "num",
+            "row": 0,
+            "col": 2,
+            "len": 4
+          },
+          {
+            "kind": "word",
+            "row": 1,
+            "col": 2,
+            "len": 7
+          },
+          {
+            "kind": "word",
+            "row": 2,
+            "col": 2,
+            "len": 6
+          },
+          {
+            "kind": "num",
+            "row": 2,
+            "col": 9,
+            "len": 3
+          },
+          {
+            "kind": "word",
+            "row": 3,
+            "col": 2,
+            "len": 5
+          },
+          {
+            "kind": "word",
+            "row": 4,
+            "col": 2,
+            "len": 5
+          },
+          {
+            "kind": "num",
+            "row": 4,
+            "col": 8,
+            "len": 5
+          },
+          {
+            "kind": "word",
+            "row": 5,
+            "col": 2,
+            "len": 5
+          },
+          {
+            "kind": "word",
+            "row": 6,
+            "col": 2,
+            "len": 6
+          },
+          {
+            "kind": "num",
+            "row": 6,
+            "col": 9,
+            "len": 4
+          },
+          {
+            "kind": "word",
+            "row": 7,
+            "col": 2,
+            "len": 3
+          },
+          {
+            "kind": "word",
+            "row": 8,
+            "col": 2,
+            "len": 4
+          },
+          {
+            "kind": "num",
+            "row": 8,
+            "col": 10,
+            "len": 3
+          },
+          {
+            "kind": "word",
+            "row": 9,
+            "col": 2,
+            "len": 3
+          }
+        ],
+        "vertical": {
+          "row": 2,
+          "col": 0,
+          "len": 7
+        },
+        "legend_words": "TWITTER · CRYPTO · DEGEN · HINGE · VIRAL · PHILLY · CPA · MEME · NYC · POSTING",
+        "legend_numbers": "2026 · 390 pulled posts · 64.8M views · 1.3M likes · 106 1M+ posts",
+        "strip_left": "Dec 18: 106 posts hit 1M+ views this year. Dec 20: walked away from a sponsor to keep his voice.",
+        "strip_right": "{month_posts:12} posts<br/>{month_views:12} views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-18_2134038324889501847_0_photo.jpg",
+          "media/2026-12/2026-12-18_2133716219966668992_0_photo.jpg",
+          "media/2026-12/2026-12-17_2133706497536426221_0_video.jpg"
+        ],
+        "days": {
+          "17": {
+            "media": "media/2026-12/2026-12-17_2133706497536426221_0_video.jpg",
+            "caption": "Astra 6.3"
+          },
+          "18": {
+            "media": "media/2026-12/2026-12-18_2134038324889501847_0_photo.jpg",
+            "caption": "Crypto bear market"
+          },
+          "19": {
+            "media": "media/2026-12/2026-12-19_2134152122228719628_0_photo.jpg",
+            "caption": "Adderall vapes"
+          },
+          "20": {
+            "media": "",
+            "note": "No sponsorship tells me what I can say",
+            "sticky": true
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "headline_html": "books closed on [[2026]]",
+    "subhead": "No sponsorship told him what to say. Back on the timeline in 2027.",
+    "photos": [
+      "media/2026-05/2026-05-15_2055325469705171019_0_photo.jpg",
+      "media/2026-06/2026-06-29_2071596762284871693_0_photo.jpg",
+      "media/2026-07/2026-07-31_2083227196982726908_0_photo.jpg",
+      "media/2026-11/2026-11-15_2122083787467284533_3_photo.jpg",
+      "media/2026-12/2026-12-18_2134038324889501847_0_photo.jpg"
+    ],
+    "stats": [
+      {
+        "value": "{posts}",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "{views}",
+        "label": "Pulled Views"
+      },
+      {
+        "value": "{likes}",
+        "label": "Pulled Likes"
+      },
+      {
+        "value": "{bookmarks}",
+        "label": "Pulled Bookmarks"
+      }
+    ],
+    "bottom_left": "Drew Vento · Pulled 2026 Highlights (Jan 12 to Dec 20)"
+  }
+}

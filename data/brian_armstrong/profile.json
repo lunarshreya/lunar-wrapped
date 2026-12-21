@@ -1,0 +1,55 @@
+{
+ "created_at": "2008-04-14T01:10:52.000Z",
+ "description": "CEO @Coinbase, building the future of finance for you and your agents. Creating more economic freedom. Co-founder @researchhub @newlimit. Not investment advice",
+ "entities": {
+  "description": {
+   "mentions": [
+    {
+     "end": 13,
+     "start": 4,
+     "username": "Coinbase"
+    },
+    {
+     "end": 126,
+     "start": 114,
+     "username": "researchhub"
+    },
+    {
+     "end": 136,
+     "start": 127,
+     "username": "newlimit"
+    }
+   ]
+  },
+  "url": {
+   "urls": [
+    {
+     "display_url": "coinbase.com",
+     "end": 23,
+     "expanded_url": "https://www.coinbase.com/",
+     "start": 0,
+     "url": "https://t.co/YxEWIGG8xf"
+    }
+   ]
+  }
+ },
+ "id": "14379660",
+ "location": "Earth",
+ "name": "Brian Armstrong",
+ "pinned_tweet_id": "2133670137190645882",
+ "profile_banner_url": "https://pbs.twimg.com/profile_banners/14379660/1739931003",
+ "profile_image_url": "https://pbs.twimg.com/profile_images/2078293582918934528/YZjOB_hV_normal.jpg",
+ "protected": false,
+ "public_metrics": {
+  "followers_count": 3929107,
+  "following_count": 846,
+  "like_count": 10696,
+  "listed_count": 17402,
+  "media_count": 610,
+  "tweet_count": 6110
+ },
+ "url": "https://t.co/YxEWIGG8xf",
+ "username": "brian_armstrong",
+ "verified": true,
+ "verified_type": "blue"
+}

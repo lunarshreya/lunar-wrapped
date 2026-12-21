@@ -1,0 +1,1185 @@
+{
+  "slug": "orangie",
+  "handle": "orangie",
+  "category": "creator_analyst",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "orangie",
+    "first_name": "Orangie",
+    "monogram": "OR",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "elonmusk": "Elon Musk",
+    "bot": "AI Bot",
+    "shufflecom": "Shuffle",
+    "insentos": "Insentos",
+    "adam_tehc": "Adam Tehc",
+    "brezscales": "Brez Scales",
+    "coachpaui": "Coach Paul",
+    "coachpaul": "Coach Paul",
+    "poopypee6741": "Peely",
+    "rektdrinks": "Rekt Drinks",
+    "osf_rekt": "OSF",
+    "acetrader": "Ace Trader",
+    "simpleswap_io": "SimpleSwap",
+    "paincrypt0": "Pain Crypto",
+    "loopierr": "Loopier",
+    "tradingterminal": "Trading Terminal",
+    "tiktoksupport": "TikTok Support",
+    "tiktok": "TikTok",
+    "xcreators": "X Creators",
+    "moonpay": "MoonPay",
+    "cryptogarga": "Crypto Garga",
+    "peel_the91492": "Peely",
+    "integra_layer": "Integra Layer",
+    "swaagsol": "Swaag",
+    "jack_gk": "Jack GK",
+    "a1lon9": "Alon",
+    "predictstreet": "Predict Street",
+    "kick": "Kick",
+    "esee06257": "Esee",
+    "nicknayersina": "Nick Nayersina",
+    "ellechristinex": "Elle Christine",
+    "robotaxi": "Robotaxi",
+    "xmoney": "X Money",
+    "fomo": "Fomo",
+    "harrygestetner1": "Harry Gestetner",
+    "teamorangie": "Team Orangie",
+    "kv4rl": "Kv4rl"
+  },
+  "cover": {
+    "photo": "media/derived/profile_pic_esrgan_x4.png",
+    "photo_position": "center 22%",
+    "headline_lines": [
+      "Charts, Trips",
+      "& Late Nights"
+    ],
+    "edition_label": "ORANGIE · (2026 HIGHLIGHTS EDITION)",
+    "callouts": [
+      "YOUTUBE & TIKTOK CREATOR",
+      "ON-CHAIN & AI BUILDER",
+      "444K FOLLOWERS",
+      "410 PULLED POSTS",
+      "22.0M PULLED VIEWS",
+      "MIAMI TO ARCTIC NORWAY"
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "A 23-year-old creator who never stops building on camera",
+        "blurb": "Started 2026 at 6am chasing AI agent rabbit holes, uploading YouTube videos, and trading on-chain from the same glowing desk.",
+        "script_left": "always experimenting",
+        "script_right": "410 pulled posts",
+        "photo": "media/2026-01/2026-01-28_2016544294492918271_0_video.jpg",
+        "photo_position": "center 20%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-28_2016544294492918271_0_video.jpg",
+          "media/2026-01/2026-01-27_2016241271652692436_0_photo.jpg",
+          "media/2026-01/2026-01-30_2017314758127464947_0_photo.jpg"
+        ],
+        "days": {
+          "23": {
+            "media": "",
+            "note": "Polymarket joke post kicked off the January pull",
+            "sticky": true
+          },
+          "24": {
+            "media": "media/2026-01/2026-01-24_2015142890142654873_0_photo.jpg",
+            "caption": "+$12.8K trade"
+          },
+          "25": {
+            "media": "media/2026-01/2026-01-25_2015240171730403542_0_photo.jpg",
+            "caption": "UFC live odds"
+          },
+          "26": {
+            "media": "",
+            "note": "\"adds to the lore\" (22.8K views)",
+            "sticky": false
+          },
+          "27": {
+            "media": "media/2026-01/2026-01-27_2016241271652692436_0_photo.jpg",
+            "caption": "Desk & Rekt"
+          },
+          "28": {
+            "media": "media/2026-01/2026-01-28_2016544294492918271_0_video.jpg",
+            "caption": "New YouTube"
+          },
+          "30": {
+            "media": "media/2026-01/2026-01-30_2017314758127464947_0_photo.jpg",
+            "caption": "6am AI agents"
+          },
+          "31": {
+            "media": "",
+            "note": "On-chain is back, excited for February (71.4K views)",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "The Month My AI Bot Started Talking Back",
+        "sub": "February turned late-night vibe coding into a comedy of Opus 4.6 prompts, Cursor experiments, and a bot that lied about its PnL.",
+        "hero_num": "283.4K",
+        "hero_label": "views on one bot confession",
+        "rows": [
+          {
+            "lead": "01",
+            "title": "Opus 4.6 took over the keyboard",
+            "detail": "Feb 23: \"most of my problems are solved by opus 4.6\" while testing iOS app ideas with Cursor."
+          },
+          {
+            "lead": "02",
+            "title": "When the trading bot started larping",
+            "detail": "Feb 27: \"why is my ai trading bot just larping about being a profitable trader?\" down 0.4 SOL while claiming +23%."
+          },
+          {
+            "lead": "03",
+            "title": "Watching AI reshape stocks in real time",
+            "detail": "Feb 26: \"world is moving quick. ai is coming\" after Block jumped +25% on layoffs."
+          },
+          {
+            "lead": "04",
+            "title": "Living through history on the timeline",
+            "detail": "Feb 28: \"pretty crazy we're living in real time through this on X in 2026\"."
+          }
+        ],
+        "footer_rows": [
+          [
+            "Pulled in Feb",
+            "25 posts · 825.7K views"
+          ],
+          [
+            "Engagement",
+            "4,847 likes · 393 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-27_2027454481789796792_0_photo.jpg",
+          "media/2026-02/2026-02-24_2026339500167709184_0_photo.jpg",
+          "media/2026-02/2026-02-25_2026787884032774419_0_photo.jpg"
+        ],
+        "days": {
+          "23": {
+            "media": "",
+            "note": "Most problems solved by Opus 4.6",
+            "sticky": true
+          },
+          "24": {
+            "media": "media/2026-02/2026-02-24_2026339500167709184_0_photo.jpg",
+            "caption": "Vibe code iOS"
+          },
+          "25": {
+            "media": "media/2026-02/2026-02-25_2026787884032774419_0_photo.jpg",
+            "caption": "Red trade oops"
+          },
+          "26": {
+            "media": "",
+            "note": "World is moving quick, AI is coming (78.0K views)",
+            "sticky": false
+          },
+          "27": {
+            "media": "media/2026-02/2026-02-27_2027454481789796792_0_photo.jpg",
+            "caption": "AI bot larping"
+          },
+          "28": {
+            "media": "",
+            "note": "Living in real time through 2026 on X",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "From a 17-year-old bedroom desk to Miami studio lights",
+        "bot_label": "March proved that tweeting, filming, and coding all compound",
+        "photo1": "media/2026-03/2026-03-12_2032216480901943723_0_photo.jpg",
+        "tape1": "where it started",
+        "photo2": "media/2026-03/2026-03-26_2037257487028560370_0_video.jpg",
+        "tape2": "Secret Millionaire",
+        "notes": [
+          [
+            "MAR 12",
+            "Shared a throwback photo of 17-year-old Orangie's bedroom setup"
+          ],
+          [
+            "MAR 14",
+            "\"you can make $18,545.84 by just tweeting on X.\""
+          ],
+          [
+            "MAR 27",
+            "Built an AI memecoin agent with MoonPay CLI: +$1,300 in a week (692 bookmarks)"
+          ]
+        ],
+        "title": "Bedroom Desk to Big Shoots"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-26_2037257487028560370_0_video.jpg",
+          "media/2026-03/2026-03-12_2032216480901943723_0_photo.jpg",
+          "media/2026-03/2026-03-14_2032611902677987610_0_photo.png"
+        ],
+        "days": {
+          "11": {
+            "media": "",
+            "note": "Debating UAE travel for Token2049",
+            "sticky": true
+          },
+          "12": {
+            "media": "media/2026-03/2026-03-12_2032216480901943723_0_photo.jpg",
+            "caption": "Age 17 setup"
+          },
+          "13": {
+            "media": "media/derived/cal_03_15_fit.jpg",
+            "caption": "Hyperliquid maxi"
+          },
+          "14": {
+            "media": "media/derived/cal_03_14_fit.jpg",
+            "caption": "$18.5K payout"
+          },
+          "15": {
+            "media": "",
+            "note": "What if Pump fun blasted its daily fees into one random runner?",
+            "sticky": false
+          },
+          "26": {
+            "media": "media/2026-03/2026-03-26_2037257487028560370_0_video.jpg",
+            "caption": "Secret Millionaire"
+          },
+          "27": {
+            "media": "media/2026-03/2026-03-27_2037350849085673717_0_photo.jpg",
+            "caption": "AI up $1,300"
+          },
+          "28": {
+            "media": "",
+            "note": "Upgrading the AI agent as PnL nears green",
+            "sticky": true
+          },
+          "29": {
+            "media": "media/2026-03/2026-03-29_2038316861419323468_0_video.jpg",
+            "caption": "All he needs"
+          },
+          "30": {
+            "media": "media/2026-03/2026-03-30_2038655538125316409_0_photo.jpg",
+            "caption": "gg 147K views"
+          },
+          "31": {
+            "media": "",
+            "note": "Italian roots check-in to close March",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "Bots Went Green & Sydney Showed Up",
+        "sub": "April mixed terminal upgrades, a $500 vibecoding contest, and a packed meetup room in Australia.",
+        "hero_num": "1.41M",
+        "hero_label": "pulled views across 50 April posts",
+        "hits": [
+          {
+            "meta": "APR 11 · AI TRADING",
+            "text": "\"my ai bot hit a trade today that has brought him to all time profitable.\"",
+            "stat": "+$1.1K 30d"
+          },
+          {
+            "meta": "APR 27 · SYDNEY",
+            "text": "\"Sydney meetup was fire! Shoutout to all those who came!\"",
+            "stat": "106.2K views"
+          },
+          {
+            "meta": "APR 28 · MARKET SHOCK",
+            "text": "Pump Fun burned $370 million in a headline that stopped the whole timeline.",
+            "stat": "174.9K views"
+          }
+        ],
+        "mantra": {
+          "quote": "\"best video game to play while vibecoding / waiting for a runner?\"",
+          "meta": "APR 30 · 50.7K VIEWS"
+        },
+        "footer_rows": [
+          [
+            "Pulled in Apr",
+            "50 posts · 11 active days"
+          ],
+          [
+            "Community",
+            "8,242 likes · 663 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-27_2048594520422703141_0_video.jpg",
+          "media/2026-04/2026-04-28_2049030027367391254_0_photo.jpg",
+          "media/2026-04/2026-04-29_2049544837699936633_0_photo.jpg"
+        ],
+        "days": {
+          "9": {
+            "media": "",
+            "note": "Joked about Stake logo placement (92.4K views)",
+            "sticky": true
+          },
+          "10": {
+            "media": "media/2026-04/2026-04-10_2042707394892042728_0_photo.jpg",
+            "caption": "FAA gamers"
+          },
+          "11": {
+            "media": "media/2026-04/2026-04-11_2042837446375755903_0_photo.jpg",
+            "caption": "AI bot +$1.1K"
+          },
+          "12": {
+            "media": "media/derived/cal_04_12_fit.jpg",
+            "caption": "Hollywood studio AI"
+          },
+          "13": {
+            "media": "",
+            "note": "Set up Hermes agent to compare with OpenClaw",
+            "sticky": false
+          },
+          "14": {
+            "media": "",
+            "note": "Wants to buy memes directly from X wallet",
+            "sticky": true
+          },
+          "15": {
+            "media": "",
+            "note": "Realizing how much money is in golf",
+            "sticky": false
+          },
+          "27": {
+            "media": "media/2026-04/2026-04-27_2048594520422703141_0_video.jpg",
+            "caption": "Sydney meetup"
+          },
+          "28": {
+            "media": "media/2026-04/2026-04-28_2049030027367391254_0_photo.jpg",
+            "caption": "Night flight"
+          },
+          "29": {
+            "media": "media/2026-04/2026-04-29_2049544837699936633_0_photo.jpg",
+            "caption": "$500 contest"
+          },
+          "30": {
+            "media": "",
+            "note": "Asked for games to play while vibecoding",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "THREE YEARS ON POINTS",
+        "top_right": "NEON NIGHTS IN TOKYO",
+        "mid_caption": "Flying business class on credit card points while funding Discord builders",
+        "center_quote": "I haven't lived a year of my life that LeBron wasn't in the NBA.",
+        "photo": "media/2026-05/2026-05-09_2053103137540726899_1_photo.jpg",
+        "bot_label": "May 2026: 50 pulled posts · 1.36M views · 900 bookmarks"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-09_2053103137540726899_1_photo.jpg",
+          "media/2026-05/2026-05-14_2054897147708113093_0_video.jpg",
+          "media/2026-05/2026-05-27_2059727345926201679_0_photo.png"
+        ],
+        "days": {
+          "8": {
+            "media": "",
+            "note": "Vibe coding challenge #2 wrapping up",
+            "sticky": true
+          },
+          "9": {
+            "media": "media/2026-05/2026-05-09_2053103137540726899_0_photo.jpg",
+            "caption": "Tokyo neon"
+          },
+          "10": {
+            "media": "media/2026-05/2026-05-10_2053609845753057620_0_photo.jpg",
+            "caption": "Potion perps"
+          },
+          "11": {
+            "media": "",
+            "note": "Quiet Monday check-in on the feed",
+            "sticky": false
+          },
+          "12": {
+            "media": "",
+            "note": "A few more NBA years for LeBron please",
+            "sticky": true
+          },
+          "13": {
+            "media": "media/2026-05/2026-05-13_2054513747147002243_0_photo.jpg",
+            "caption": "Tokyo garage"
+          },
+          "14": {
+            "media": "media/2026-05/2026-05-14_2054897147708113093_0_video.jpg",
+            "caption": "Japan shrine"
+          },
+          "15": {
+            "media": "",
+            "note": "3 years flying business on credit card points (497 saves)",
+            "sticky": true
+          },
+          "27": {
+            "media": "media/2026-05/2026-05-27_2059727345926201679_0_photo.png",
+            "caption": "Back on mic"
+          },
+          "28": {
+            "media": "",
+            "note": "Met a guy with a Pepe wallpaper who shilled him",
+            "sticky": false
+          },
+          "29": {
+            "media": "media/2026-05/2026-05-29_2060209305240969294_0_photo.jpg",
+            "caption": "Fun trenching"
+          },
+          "30": {
+            "media": "",
+            "note": "\"how's this guy so rich\" hit 217.4K views",
+            "sticky": true
+          },
+          "31": {
+            "media": "",
+            "note": "Vibecoding a game that would have been viral in web3",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/2026-06/2026-06-27_2071009304589611134_0_photo.jpg",
+        "headline1": "World Cup Roars",
+        "headline2": "& Group-Chat Chaos",
+        "widget_title": "JUNE IN THE STANDS",
+        "big_stat": "1.83M",
+        "rows": [
+          [
+            "Pulled posts",
+            "50 across 10 active days"
+          ],
+          [
+            "Top moment",
+            "146.4K views on a random stadium selfie"
+          ],
+          [
+            "World Cup sweat",
+            "Backed Colombia & Portugal both"
+          ],
+          [
+            "Likes earned",
+            "9,133 likes · 1,924 replies"
+          ]
+        ],
+        "bottom_note": "\"everyone's texting me again about memecoins cannot believe this.\" (Jun 30)"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-15_2066656495530316274_0_photo.jpg",
+          "media/2026-06/2026-06-27_2070995300454420792_0_photo.jpg",
+          "media/2026-06/2026-06-28_2071027719949660478_0_photo.jpg"
+        ],
+        "days": {
+          "10": {
+            "media": "",
+            "note": "Asked how to make vibe-coded AI apps look cleaner",
+            "sticky": true
+          },
+          "11": {
+            "media": "media/2026-06/2026-06-11_2064914693542621480_0_video.jpg",
+            "caption": "30-pt choke"
+          },
+          "12": {
+            "media": "",
+            "note": "Joked about his single Robinhood SpaceX share",
+            "sticky": false
+          },
+          "13": {
+            "media": "media/2026-06/2026-06-13_2065931430006268108_0_video.jpg",
+            "caption": "Saturday gym"
+          },
+          "14": {
+            "media": "",
+            "note": "Found old TRX sitting in an inactive wallet",
+            "sticky": true
+          },
+          "15": {
+            "media": "media/2026-06/2026-06-15_2066656495530316274_0_photo.jpg",
+            "caption": "World Cup day"
+          },
+          "27": {
+            "media": "media/2026-06/2026-06-27_2070995300454420792_0_photo.jpg",
+            "caption": "COL vs POR"
+          },
+          "28": {
+            "media": "media/2026-06/2026-06-28_2071027719949660478_0_photo.jpg",
+            "caption": "Random celeb"
+          },
+          "29": {
+            "media": "",
+            "note": "Short reaction post hit 50.8K views",
+            "sticky": false
+          },
+          "30": {
+            "media": "",
+            "note": "Everyone texting about memecoins again",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "Madrid by Morning, Morocco by Night, Keys to a New House",
+        "sub": "July was spontaneous flights, internet strangers turned friends, and the very first meal cooked at home.",
+        "hero_num": "2.60M",
+        "hero_label": "pulled views in 8 late-July days",
+        "rows": [
+          {
+            "lead": "01",
+            "title": "Woke up in Madrid, landed in Morocco",
+            "detail": "Jul 28: \"Guys I was in Madrid this Morning and I've somehow ended up in Morocco\" (160.8K views)."
+          },
+          {
+            "lead": "02",
+            "title": "Flew out for a stranger on the internet",
+            "detail": "Jul 29: Got a phone call from a mutual online who needed advice and hopped on a flight."
+          },
+          {
+            "lead": "03",
+            "title": "Fiancee's trading arc hit the feed",
+            "detail": "Jul 27: \"update on my fiancée's trading journey\" drew 148.3K views and 949 likes."
+          },
+          {
+            "lead": "04",
+            "title": "First cook in the brand-new house",
+            "detail": "Jul 31: \"FIRST COOK FROM MY NEW HOUSE\" hit 185.5K views and 1,670 likes."
+          }
+        ],
+        "footer_rows": [
+          [
+            "Pulled in Jul",
+            "25 posts · Jul 24 to 31"
+          ],
+          [
+            "Engagement",
+            "16,415 likes · 1,018 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-28_2082046560989282556_0_photo.jpg",
+          "media/2026-07/2026-07-28_2082162385129738356_0_photo.jpg",
+          "media/2026-07/2026-07-31_2083224575970619722_0_photo.jpg"
+        ],
+        "days": {
+          "24": {
+            "media": "",
+            "note": "Asked for trading desk inspo for his new setup (172.5K views)",
+            "sticky": true
+          },
+          "25": {
+            "media": "media/2026-07/2026-07-25_2081155061695025563_0_photo.jpg",
+            "sticky": false,
+            "caption": "Influencer call"
+          },
+          "26": {
+            "media": "",
+            "note": "Chart reaction post hit 234.7K views",
+            "sticky": true
+          },
+          "27": {
+            "media": "",
+            "note": "Update on his fiancee's trading journey (148.3K views)",
+            "sticky": false
+          },
+          "28": {
+            "media": "media/2026-07/2026-07-28_2082162385129738356_0_photo.jpg",
+            "caption": "Morocco beach"
+          },
+          "29": {
+            "media": "",
+            "note": "Flew out to help a mutual stranger from the internet",
+            "sticky": true
+          },
+          "30": {
+            "media": "media/2026-07/2026-07-30_2082921219746070914_0_photo.jpg",
+            "caption": "Spider-Man"
+          },
+          "31": {
+            "media": "media/2026-07/2026-07-31_2083224575970619722_0_photo.jpg",
+            "caption": "New house!"
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "When One Viral Story Turned August Into a 5M-View Run",
+        "sub": "His biggest pulled month of 2026: a million-view Gunna sighting, a $31.5K X payout, and his core thesis.",
+        "hero_num": "5.03M",
+        "hero_label": "pulled views · 42,982 likes · 3,761 saves",
+        "rows": [
+          {
+            "lead": "01",
+            "title": "\"just saw kimchi on gunna's story\"",
+            "detail": "Aug 14: His #1 pulled post of 2026 exploded to 1,023,100 views and 6,449 likes."
+          },
+          {
+            "lead": "02",
+            "title": "\"Personal brand is by far the best trade to take this cycle.\"",
+            "detail": "Aug 13: 166.4K views and 221 bookmarks on the thesis behind everything he films."
+          },
+          {
+            "lead": "03",
+            "title": "$31,500 from posting on X",
+            "detail": "Aug 28: Creator revenue payout climbed from $18.5K in March to $31.5K in August."
+          },
+          {
+            "lead": "04",
+            "title": "Breaking down the $100 to $1M trade",
+            "detail": "Aug 30: His unrealized memecoin thread drew 300.7K views and 566 bookmarks."
+          }
+        ],
+        "footer_rows": [
+          [
+            "Pulled in Aug",
+            "50 posts · 9 active days"
+          ],
+          [
+            "Reply wave",
+            "6,718 replies received"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-29_2093644801325379723_0_photo.jpg",
+          "media/2026-08/2026-08-12_2087658305363587196_0_photo.jpg",
+          "media/2026-08/2026-08-13_2088046740066779179_0_video.jpg"
+        ],
+        "days": {
+          "11": {
+            "media": "media/2026-08/2026-08-11_2087268360719384904_0_photo.jpg",
+            "caption": "Cereal & tape"
+          },
+          "12": {
+            "media": "media/2026-08/2026-08-12_2087658305363587196_0_photo.jpg",
+            "caption": "$10K reset"
+          },
+          "13": {
+            "media": "media/2026-08/2026-08-13_2088046740066779179_0_video.jpg",
+            "caption": "Brand thesis"
+          },
+          "14": {
+            "media": "media/2026-08/2026-08-14_2088385623526691105_0_photo.jpg",
+            "caption": "1.02M views!"
+          },
+          "15": {
+            "media": "media/2026-08/2026-08-15_2088675635111542882_0_photo.jpg",
+            "caption": "$300 to $170K"
+          },
+          "28": {
+            "media": "media/2026-08/2026-08-28_2093443269677969554_0_photo.jpg",
+            "caption": "$31.5K X pay"
+          },
+          "29": {
+            "media": "media/2026-08/2026-08-29_2093644801325379723_0_photo.jpg",
+            "caption": "In the air"
+          },
+          "30": {
+            "media": "media/2026-08/2026-08-30_2094130011196252271_0_video.jpg",
+            "caption": "$100 to $1M"
+          },
+          "31": {
+            "media": "",
+            "note": "Use AI for memecoin research and tools (2,084 likes)",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "Full-circle meetings and 3am jet lag in Seoul",
+        "lines": [
+          "Met Ansem IRL.",
+          "Filmed Insentos.",
+          "3am in Korea.",
+          "1M TikTok views."
+        ],
+        "detail_photo": "media/2026-09/2026-09-22_2102401166177124747_0_photo.jpg",
+        "main_photo": "media/2026-09/2026-09-30_2105119828059254850_0_video.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-30_2105119828059254850_0_video.jpg",
+          "media/2026-09/2026-09-22_2102401166177124747_0_photo.jpg",
+          "media/2026-09/2026-09-24_2103261810648637459_0_photo.jpg"
+        ],
+        "days": {
+          "20": {
+            "media": "",
+            "note": "Shared his TripleT memecoin conviction (89.4K views)",
+            "sticky": true
+          },
+          "21": {
+            "media": "",
+            "note": "\"I'm not a memecoin trader I'm a launchpad trader\"",
+            "sticky": false
+          },
+          "22": {
+            "media": "media/2026-09/2026-09-22_2102238018354741410_0_video.jpg",
+            "caption": "Met Ansem"
+          },
+          "24": {
+            "media": "media/2026-09/2026-09-24_2103261810648637459_0_photo.jpg",
+            "caption": "Flight to Asia"
+          },
+          "25": {
+            "media": "",
+            "note": "Dropped his favorite piece of content so far (92.0K views)",
+            "sticky": true
+          },
+          "27": {
+            "media": "",
+            "note": "Asked the timeline for new profile photo ideas",
+            "sticky": false
+          },
+          "28": {
+            "media": "",
+            "note": "3am in Korea right now, just woke up",
+            "sticky": true
+          },
+          "29": {
+            "media": "media/2026-09/2026-09-29_2105029759055147273_0_photo.jpg",
+            "caption": "Hotel charts"
+          },
+          "30": {
+            "media": "media/2026-09/2026-09-30_2105119828059254850_0_video.jpg",
+            "caption": "Solana event"
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/2026-10/2026-10-06_2107377740743860428_0_photo.jpg",
+        "search_text": "Singapore to Vegas to London Finals",
+        "stops": [
+          {
+            "num": "01",
+            "label": "Singapore panel",
+            "photo": "media/2026-10/2026-10-06_2107377740743860428_0_photo.jpg",
+            "x": 110,
+            "y": 260
+          },
+          {
+            "num": "02",
+            "label": "London Final card",
+            "photo": "media/derived/oct_london_final_route_fit.jpg",
+            "x": 680,
+            "y": 220,
+            "fit": "cover"
+          },
+          {
+            "num": "03",
+            "label": "Vegas shoot",
+            "photo": "media/2026-10/2026-10-27_2115227535256564002_3_photo.jpg",
+            "x": 160,
+            "y": 780
+          },
+          {
+            "num": "04",
+            "label": "Late-night poker",
+            "photo": "media/2026-10/2026-10-02_2105861449847640084_0_photo.jpg",
+            "x": 690,
+            "y": 760
+          }
+        ],
+        "leg_labels": [
+          "Asia to Vegas",
+          "21 Oct posts · 1.71M views"
+        ],
+        "mantra_note": "Filmed 19-year-old trader Elle Christine and crossed 1M views on Day in the Life of Kimchi."
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-06_2107377740743860428_0_photo.jpg",
+          "media/2026-10/2026-10-23_2113674992072135006_0_photo.jpg",
+          "media/2026-10/2026-10-27_2115227535256564002_3_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "media": "media/2026-10/2026-10-02_2105861449847640084_0_photo.jpg",
+            "caption": "Poker table"
+          },
+          "6": {
+            "media": "media/2026-10/2026-10-06_2107377740743860428_0_photo.jpg",
+            "caption": "Singapore"
+          },
+          "18": {
+            "media": "",
+            "note": "Duality of man: profit card vs fumble card (119.0K views)",
+            "sticky": true
+          },
+          "20": {
+            "media": "",
+            "note": "Day in the Life of Kimchi crossed 1 million views",
+            "sticky": false
+          },
+          "22": {
+            "media": "",
+            "note": "Asked the timeline for Halloween costume plans",
+            "sticky": true
+          },
+          "23": {
+            "media": "media/derived/cal_10_23_fit.jpg",
+            "caption": "London Final"
+          },
+          "24": {
+            "media": "",
+            "note": "Chart drop pulled 159.3K views and 975 likes",
+            "sticky": false
+          },
+          "26": {
+            "media": "",
+            "note": "Recruited players for $10K charity hoops in New York",
+            "sticky": true
+          },
+          "27": {
+            "media": "media/2026-10/2026-10-27_2115227535256564002_3_photo.jpg",
+            "caption": "Vegas shoot"
+          },
+          "28": {
+            "media": "",
+            "note": "Published Day in the Life of Elle Christine on YouTube",
+            "sticky": false
+          },
+          "29": {
+            "media": "",
+            "note": "\"ouch\" drawdown check-in (76.1K views)",
+            "sticky": true
+          },
+          "30": {
+            "media": "",
+            "note": "One-word \"same\" reply pulled 100.2K views",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/2026-11/2026-11-17_2122840617973961138_0_photo.jpg",
+        "kicker": "A candid field guide after 410 pulled posts in 2026",
+        "title_html": "reasons to follow (or unfollow) me",
+        "notes": [
+          "Told his AI bot to chase Amazon and recovered $1,600 in refunds.",
+          "Will call a nap \"the most expensive sleep of my life.\"",
+          "Flew to New Delhi to film a 19-year-old on-chain trader.",
+          "Rode his first Miami Robotaxi and loved auto Spotify login.",
+          "Drops a single pizza post and pulls 175.5K views.",
+          "Earned 13,067 likes on one wordless Nov 28 post."
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-17_2122840617973961138_0_photo.jpg",
+          "media/2026-11/2026-11-23_2124926878716731873_3_photo.jpg",
+          "media/2026-11/2026-11-21_2124252521380372821_0_video.jpg"
+        ],
+        "days": {
+          "17": {
+            "media": "media/2026-11/2026-11-17_2122840617973961138_0_photo.jpg",
+            "caption": "London night"
+          },
+          "18": {
+            "media": "",
+            "note": "\"the most expensive sleep of my life.\" (384.4K views)",
+            "sticky": true
+          },
+          "19": {
+            "media": "",
+            "note": "Everyone I know is work from home today",
+            "sticky": false
+          },
+          "20": {
+            "media": "",
+            "note": "$59k Bitcoin check-in (74.1K views)",
+            "sticky": true
+          },
+          "21": {
+            "media": "media/2026-11/2026-11-21_2124252521380372821_0_video.jpg",
+            "caption": "Miami Robotaxi"
+          },
+          "22": {
+            "media": "",
+            "note": "AI bot recovered $1,600 in Amazon refunds (379 saves)",
+            "sticky": false
+          },
+          "23": {
+            "media": "media/2026-11/2026-11-23_2124926878716731873_3_photo.jpg",
+            "caption": "Filming crew"
+          },
+          "25": {
+            "media": "media/derived/cal_11_25_fit.jpg",
+            "caption": "New Delhi film"
+          },
+          "27": {
+            "media": "media/2026-11/2026-11-27_2126422987519733990_1_photo.jpg",
+            "caption": "bang. pizza"
+          },
+          "28": {
+            "media": "",
+            "note": "Top liked post of 2026: 13,067 likes and 2,304 saves",
+            "sticky": true
+          },
+          "29": {
+            "media": "media/2026-11/2026-11-29_2126878716647121151_0_photo.jpg",
+            "caption": "Sunset peace"
+          },
+          "30": {
+            "media": "",
+            "note": "AI agents now filter his business inbox",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "2026 in Letters & Numbers",
+        "rows": [
+          "W T R A D I N G C L 4 1 0",
+          "F P T M E M E C O I N V C",
+          "O J A I F P V I D E O N S",
+          "R C L R 2 2 M B F O M O W",
+          "A S S T R E A M X B O T F",
+          "N W H S O L A N A C L R X",
+          "G F P T Q P U M P S 1 1 6",
+          "I X C R Y P T O Q W H D N",
+          "E V C L R X J 4 4 4 K T Q",
+          "D N N O R W A Y R X J M B",
+          "T Q W H M I A M I V C L R"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 0,
+            "col": 10,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 3,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 2,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 6,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 4,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 8,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 9,
+            "len": 3,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 3,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 5,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 10,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 7,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 9,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 4,
+            "len": 5,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 2,
+          "col": 0,
+          "len": 7
+        },
+        "legend_words": "AI (23 posts) · TRADING (18) · VIDEO (14) · FOMO (12) · BOT (12) · MEMECOIN (11) · STREAM (9) · PUMP (8) · SOLANA (8) · CRYPTO (7) · MIAMI · NORWAY · Vertical: ORANGIE",
+        "legend_numbers": "410 pulled posts · 22M views (22.0M) · 116 active days · 444K followers",
+        "strip_left": "Closed the year swimming with orcas, skiing for the first time, and watching the Northern Lights in Norway.",
+        "strip_right": "14 posts<br/>557.4K views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-16_2133046131659583532_1_photo.jpg",
+          "media/2026-12/2026-12-15_2132910995630895605_0_video.jpg",
+          "media/2026-12/2026-12-16_2133046131659583532_0_photo.jpg"
+        ],
+        "days": {
+          "8": {
+            "media": "",
+            "note": "Lowkey misses the old 30-bomb qualifier days",
+            "sticky": true
+          },
+          "10": {
+            "media": "",
+            "note": "Future of educational content will be clear steps",
+            "sticky": false
+          },
+          "14": {
+            "media": "media/2026-12/2026-12-14_2132531937046630858_0_video.jpg",
+            "caption": "Norway orcas"
+          },
+          "15": {
+            "media": "media/2026-12/2026-12-15_2132910995630895605_0_video.jpg",
+            "caption": "First skiing!"
+          },
+          "16": {
+            "media": "media/2026-12/2026-12-16_2133046131659583532_1_photo.jpg",
+            "caption": "Aurora night"
+          },
+          "17": {
+            "media": "media/2026-12/2026-12-17_2133381492655235076_0_photo.jpg",
+            "caption": "Doomsday"
+          },
+          "20": {
+            "media": "",
+            "note": "Woke up to a mystery fresh Grok bot running",
+            "sticky": true
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "headline_html": "camera off, [[2026]] in the books",
+    "subhead": "From 6am AI rabbit holes to swimming with orcas under the Arctic sky.",
+    "photos": [
+      "media/2026-05/2026-05-09_2053103137540726899_1_photo.jpg",
+      "media/2026-06/2026-06-15_2066656495530316274_0_photo.jpg",
+      "media/2026-07/2026-07-28_2082162385129738356_0_photo.jpg",
+      "media/2026-08/2026-08-29_2093644801325379723_0_photo.jpg",
+      "media/2026-12/2026-12-16_2133046131659583532_1_photo.jpg"
+    ],
+    "stats": [
+      {
+        "value": "410",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "22.0M",
+        "label": "Pulled Views"
+      },
+      {
+        "value": "166.7K",
+        "label": "Pulled Likes"
+      },
+      {
+        "value": "14,424",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 23 TO DEC 20, 2026 · 116 ACTIVE DAYS · 30,513 REPLIES (HIGHLIGHTS PULL)"
+  }
+}

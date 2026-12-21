@@ -1,0 +1,61 @@
+{
+ "created_at": "2011-07-20T14:43:36.000Z",
+ "description": "Entrepreneur, investor, and lifelong learner.\n\nDaily writing: https://t.co/tpCu2xhIBx\nWebsite: https://t.co/aof319cnW2\nMy second book: https://t.co/2W94vXav7i",
+ "entities": {
+  "description": {
+   "urls": [
+    {
+     "display_url": "pompletter.com",
+     "end": 85,
+     "expanded_url": "http://pompletter.com",
+     "start": 62,
+     "url": "https://t.co/tpCu2xhIBx"
+    },
+    {
+     "display_url": "anthonypompliano.com",
+     "end": 118,
+     "expanded_url": "http://anthonypompliano.com",
+     "start": 95,
+     "url": "https://t.co/aof319cnW2"
+    },
+    {
+     "display_url": "pompbook.com",
+     "end": 158,
+     "expanded_url": "http://pompbook.com",
+     "start": 135,
+     "url": "https://t.co/2W94vXav7i"
+    }
+   ]
+  },
+  "url": {
+   "urls": [
+    {
+     "display_url": "pompletter.com",
+     "end": 23,
+     "expanded_url": "https://www.pompletter.com",
+     "start": 0,
+     "url": "https://t.co/sjlzB1kN9f"
+    }
+   ]
+  }
+ },
+ "id": "339061487",
+ "location": "New York City",
+ "name": "Anthony Pompliano 🌪",
+ "pinned_tweet_id": "797846518288044032",
+ "profile_banner_url": "https://pbs.twimg.com/profile_banners/339061487/1656866742",
+ "profile_image_url": "https://pbs.twimg.com/profile_images/1547787118243561478/PxWzJo1H_normal.jpg",
+ "protected": false,
+ "public_metrics": {
+  "followers_count": 2450142,
+  "following_count": 8426,
+  "like_count": 327110,
+  "listed_count": 20018,
+  "media_count": 8320,
+  "tweet_count": 88757
+ },
+ "url": "https://t.co/sjlzB1kN9f",
+ "username": "APompliano",
+ "verified": true,
+ "verified_type": "blue"
+}

@@ -1,0 +1,1182 @@
+{
+  "slug": "zeneca",
+  "handle": "Zeneca",
+  "category": "creator_analyst",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Zeneca",
+    "first_name": "Zeneca",
+    "monogram": "ZN",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "0xSammy": "0xSammy",
+    "CryptoConANZ": "CryptoCon ANZ",
+    "EthenaPay": "Ethena Pay",
+    "FD_XYZ": "FD",
+    "IXSFinance": "IXS Finance",
+    "Legendaryy": "Legendaryy",
+    "Ondo": "Ondo",
+    "OndoPerps": "Ondo Perps",
+    "SwyftxGlobal": "Swyftx",
+    "TheGodPull": "The God Pull",
+    "VeniceAI": "Venice AI",
+    "bankrbot": "Bankr",
+    "beausecurity": "Beau Security",
+    "betty_nft": "Betty",
+    "hey_jija": "Jija",
+    "jack_gk": "JackGK",
+    "lphaCentauriKid": "lphaCentauriKid",
+    "moonberg": "Moonberg",
+    "onrefinance": "OnRe",
+    "papertrade_xyz": "Papertrade",
+    "resaang": "Resaang",
+    "R3ACHNTWRK": "R3ACH NTWRK"
+  },
+  "cover": {
+    "photo": "media/derived/cover_taipei_fullbleed.jpg",
+    "photo_position": "center center",
+    "headline_lines": [
+      "Locked In,",
+      "Then Logged Off"
+    ],
+    "callouts": [
+      "WRITER, NEWSLETTER AND AI CURATOR",
+      "CO-CREATED THE STOA OF AI",
+      "VIBE CODED YOSHI AND A PREDICTION MODEL",
+      "SUNSET ZENACADEMY AFTER 5+ YEARS",
+      "6.32M VIEWS",
+      "410 POSTS · 47.4K LIKES"
+    ],
+    "edition_label": "Zeneca · (2026 HIGHLIGHTS)"
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · 50 POSTS · 839.6K VIEWS",
+        "blurb": "OPENED 2026 BY TRYING TO POST LIKE ELON, QUOTING WOW AT EVERYTHING, THEN WROTE ABOUT ERC-8004 AND AI AGENTS. HIS WAY TOO MANY TOKENS TAKE ON ALT SEASON DREW 179,164 VIEWS, AND ON JAN 29 HE ASKED WHO WANTED TO MAKE 2026 A YEAR TO TAKE THINGS MORE SLOWLY. BY JAN 31 A MAC MINI SAT WAITING AT HOME, READY FOR OPENCLAW.",
+        "script_left": "meet",
+        "script_right": "Zeneca",
+        "photo": "media/profile_pic.jpg",
+        "photo_position": "center 40%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-28_2016430553944494548_0_photo.jpg"
+        ],
+        "days": {
+          "12": {
+            "note": "Opened the year quoting “wow” like Elon"
+          },
+          "13": {
+            "note": "gm, are we back fam? 309 likes"
+          },
+          "14": {
+            "note": "Crypto gaming will eventually be the default"
+          },
+          "15": {
+            "note": "Alt season take: way too many tokens"
+          },
+          "26": {
+            "note": "Vibe coded an esports betting model in an hour",
+            "media": ""
+          },
+          "27": {
+            "note": "Newsletter on decentralized robotics, six projects",
+            "media": ""
+          },
+          "28": {
+            "note": "Compared the Taipei 101 climb with El Capitan",
+            "media": "media/2026-01/2026-01-28_2016430553944494548_0_photo.jpg",
+            "caption": "Taipei 101"
+          },
+          "29": {
+            "note": "Asked who wants a slower, calmer 2026",
+            "sticky": true
+          },
+          "30": {
+            "note": "Imagined humans plugged into the matrix"
+          },
+          "31": {
+            "note": "Mac mini arrived, ready for OpenClaw",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "the month he made a bot his co-founder",
+        "sub": "february was all Yoshi, vibe coding, and late nights building things he had wanted for years",
+        "hero_num": "50",
+        "hero_label": "posts in february · 693.6K views · 6,076 likes",
+        "rows": [
+          {
+            "lead": "Feb 9",
+            "title": "Meeting Yoshi, his openclaw bot",
+            "detail": "Called it soooo smart and sooooo dumb, and said hard work had never had higher leverage"
+          },
+          {
+            "lead": "Feb 10 · 383 bookmarks",
+            "title": "“This is vibe coding alpha”",
+            "detail": "Shared the post that summed up his whole spring, and it became one of his most saved of 2026"
+          },
+          {
+            "lead": "Feb 15",
+            "title": "A 12 hour coding day on vacation",
+            "detail": "Spent an unplanned free day building the esports prediction model he had wanted for 10+ years"
+          },
+          {
+            "lead": "Feb 27",
+            "title": "Yoshi becomes a co-founder",
+            "detail": "Announced a new company with his bot: a website, an X account, a first product, maybe a wallet for Yoshi"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Feb 11 favourite quote",
+            "“Be so good they can’t ignore you”, seven short simple words"
+          ],
+          [
+            "Feb 25 book news",
+            "Yoshi drafted chapters of his old personal brand book overnight"
+          ],
+          [
+            "February activity",
+            "{month_active_days:02} active days · 6,076 likes · 981 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-27_2027481804039721323_0_photo.jpg",
+          "media/2026-02/2026-02-11_2021688394401628304_0_photo.jpg",
+          "media/2026-02/2026-02-24_2026251085003022629_0_photo.jpg"
+        ],
+        "days": {
+          "9": {
+            "note": "Yoshi is soooo smart and sooooo dumb"
+          },
+          "10": {
+            "note": "This is vibe coding alpha, 383 bookmarks",
+            "sticky": true
+          },
+          "11": {
+            "note": "Be so good they can’t ignore you",
+            "media": "media/2026-02/2026-02-11_2021688394401628304_0_photo.jpg",
+            "caption": "Steve Martin"
+          },
+          "12": {
+            "note": "Pushed back on taxing unrealized gains"
+          },
+          "13": {
+            "note": "Satirized the openclaw ARR posts"
+          },
+          "14": {
+            "note": "Most people will wish they took AI seriously"
+          },
+          "15": {
+            "note": "Coded his prediction model 12 hours straight"
+          },
+          "22": {
+            "note": "Less than 0.01% of the world uses openclaw"
+          },
+          "23": {
+            "note": "Started building his own portfolio tracker"
+          },
+          "24": {
+            "note": "Built a portfolio tracker in about an hour",
+            "media": "media/derived/feb24_portfolio_fit.jpg",
+            "caption": "Portfolio app"
+          },
+          "25": {
+            "note": "Yoshi drafted his old book overnight",
+            "media": "media/derived/feb25_yoshi_drafts_fit.jpg",
+            "caption": "Yoshi drafts"
+          },
+          "26": {
+            "note": "Yoshi deleted a whole codebase, oops",
+            "media": "media/derived/feb26_oops_deleted_fit.jpg",
+            "caption": "Oops, deleted"
+          },
+          "27": {
+            "note": "Announced Yoshi as his new co-founder",
+            "media": "media/derived/feb27_half_human_fit.jpg",
+            "caption": "Half human"
+          },
+          "28": {
+            "note": "Yoshi helps him write a book",
+            "media": "media/derived/feb28_word_count_fit.jpg",
+            "caption": "17,900 words"
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · HIS BIGGEST MONTH BY VIEWS",
+        "bot_label": "50 POSTS · 844.9K VIEWS",
+        "photo1": "media/2026-03/2026-03-12_2031915083777872052_0_photo.jpg",
+        "tape1": "5 YEARS",
+        "photo2": "media/2026-03/2026-03-13_2032254310936166419_0_animated_gif.jpg",
+        "tape2": "GAMER",
+        "notes": [
+          [
+            "MAR 11",
+            "PUBLISHED HOW TO VIBE CODE A PREDICTION MODEL, SAVED 405 TIMES"
+          ],
+          [
+            "MAR 12",
+            "MARKED FIVE YEARS ON X WITH A QUILLED NUMBER FIVE, AND WROTE DEALING WITH AI ANXIETY AND FOMO"
+          ],
+          [
+            "MAR 23",
+            "THERE'S A MILLION DOLLARS SITTING INSIDE YOUR $200 CLAUDE MAX SUBSCRIPTION DREW 60,437 VIEWS"
+          ]
+        ],
+        "title": "five years on, and a bot co-founder"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-12_2031915083777872052_0_photo.jpg",
+          "media/2026-03/2026-03-12_2032038303873351790_0_photo.jpg",
+          "media/2026-03/2026-03-30_2038603061879591129_0_photo.jpg"
+        ],
+        "days": {
+          "11": {
+            "note": "Another day, another ATH for the model",
+            "media": "media/derived/mar11_model_ath_fit.jpg",
+            "caption": "Model ATH"
+          },
+          "12": {
+            "note": "Five years on X, marked with a quilled 5",
+            "media": "media/2026-03/2026-03-12_2031915083777872052_0_photo.jpg",
+            "caption": "Five years"
+          },
+          "13": {
+            "note": "Asked followers to reply with a video game GIF",
+            "media": "media/2026-03/2026-03-13_2032254310936166419_0_animated_gif.jpg",
+            "caption": "Retro Mario"
+          },
+          "14": {
+            "note": "Best day yet: 3/3 on the biggest bets, all underdogs",
+            "media": "media/derived/mar14_underdogs_fit.jpg",
+            "caption": "3/3 underdogs"
+          },
+          "15": {
+            "note": "Asked if readers could spot AI writing"
+          },
+          "21": {
+            "note": "App of the day: Palette Pirate"
+          },
+          "22": {
+            "note": "App of the day: a board game picker"
+          },
+          "23": {
+            "note": "A million dollars inside a Claude subscription"
+          },
+          "24": {
+            "note": "Vibecoded a subscription saving app"
+          },
+          "26": {
+            "note": "Just ask Claude, the new just google it"
+          },
+          "28": {
+            "note": "Opus 4.6 answer: AGI is further away",
+            "media": "media/derived/mar28_agi_fit.jpg",
+            "caption": "AGI, not yet"
+          },
+          "29": {
+            "note": "Built a playable RPG in hours"
+          },
+          "30": {
+            "note": "395 bets in, still profitable",
+            "media": "media/2026-03/2026-03-30_2038603061879591129_0_photo.jpg",
+            "caption": "395 bets"
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "when the vercel hack hit, he posted the fix",
+        "sub": "april starts on apr 19, and its biggest post was a safety guide",
+        "hero_num": "197,271",
+        "hero_label": "views on his most viewed post of 2026, apr 19",
+        "hits": [
+          {
+            "meta": "Apr 19 · Security",
+            "text": "“how to check if you were compromised by the vercel hack”",
+            "stat": "197,271 views · 379 likes · 677 bookmarks"
+          },
+          {
+            "meta": "Apr 19 · Mindset",
+            "text": "“2026 is going to be the year everyone and everything gets hacked”",
+            "stat": "44,620 views · 193 likes"
+          },
+          {
+            "meta": "Apr 27 · The cost of AI",
+            "text": "“One of the big risks of using AI is starting to rely on it too much”",
+            "stat": "19,282 views · 182 likes"
+          }
+        ],
+        "mantra": {
+          "quote": "“you don't rely on the internet, you don't send your data to anyone, you own the entire stack”",
+          "meta": "Zeneca · Apr 20, 2026 · on running local models"
+        },
+        "footer_rows": [
+          [
+            "Apr 20 community",
+            "Launched The Stoa of AI with two friends, first course: Getting Started with AI"
+          ],
+          [
+            "Apr 22 newsletter",
+            "All About LLMs: the complete guide to running local models"
+          ],
+          [
+            "April activity",
+            "{month_active_days:04} active days · 1,963 likes · 914 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-20_2046364579307884756_0_photo.jpg",
+          "media/2026-04/2026-04-28_2049097830137245943_0_photo.jpg",
+          "media/2026-04/2026-04-22_2046833393732874512_0_photo.png"
+        ],
+        "days": {
+          "19": {
+            "note": "How to check if the vercel hack hit you",
+            "sticky": true
+          },
+          "20": {
+            "note": "Stoa of AI opens its first AI course",
+            "media": "media/derived/apr20_stoa_fit.jpg",
+            "caption": "Stoa of AI"
+          },
+          "21": {
+            "note": "Every day a new tool, never slowing down"
+          },
+          "22": {
+            "note": "Newsletter guide to running local LLMs",
+            "media": "media/derived/apr22_local_llms_fit.jpg",
+            "caption": "Local LLMs"
+          },
+          "23": {
+            "note": "Tech Frontier: who switches agents for good",
+            "media": ""
+          },
+          "24": {
+            "note": "Praised a creator killing it on Instagram"
+          },
+          "27": {
+            "note": "Warned about relying on AI too much",
+            "media": ""
+          },
+          "28": {
+            "note": "Invited people into The Stoa of AI",
+            "media": "media/derived/apr28_stoa_classes_fit.jpg",
+            "caption": "Stoa classes"
+          },
+          "29": {
+            "note": "AI leaves you understanding less"
+          },
+          "30": {
+            "note": "Live on X with the Tech Frontier show",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "MAY 2026 · 50 POSTS · 628.8K VIEWS",
+        "top_right": "17 ACTIVE DAYS · 4,357 LIKES",
+        "mid_caption": "may split between agent rules, privacy coins and a sudden love of trading cards",
+        "center_quote": "“Collecting Pokemon cards reminds me soooo much of collecting NFTs in 2021/2022”",
+        "photo": "media/2026-05/2026-05-28_2059932464877838734_0_photo.jpg",
+        "bot_label": "May 25 · 34,771 views · he plans to buy the inevitable TCG dip"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-28_2059932464877838734_0_photo.jpg",
+          "media/2026-05/2026-05-10_2053336305267044410_0_photo.jpg",
+          "media/2026-05/2026-05-23_2058320865633485007_0_photo.jpg"
+        ],
+        "days": {
+          "5": {
+            "note": "A nice win on VVV and DIEM"
+          },
+          "6": {
+            "note": "AI will keep improving into knowledge jobs"
+          },
+          "7": {
+            "note": "Checked the yoshizenco repo valuation",
+            "media": "media/derived/may07_umia_fit.jpg",
+            "caption": "Umia score"
+          },
+          "8": {
+            "note": "The gamblification of everything continues"
+          },
+          "10": {
+            "note": "Stoa of AI gives away a Mac mini",
+            "media": "media/2026-05/2026-05-10_2053336305267044410_0_photo.jpg",
+            "caption": "Mac mini"
+          },
+          "11": {
+            "note": "Quite the run for VVV, AI plus privacy",
+            "media": "media/derived/may11_vvv_fit.jpg",
+            "caption": "VVV run"
+          },
+          "12": {
+            "note": "Updated his Venice AI ecosystem notes"
+          },
+          "13": {
+            "note": "Claude helps recover 5 BTC lost a decade"
+          },
+          "14": {
+            "note": "Proud to call Australia home",
+            "media": ""
+          },
+          "15": {
+            "note": "Is this the future of trading? Euphoria gamifies it",
+            "media": "media/derived/may15_euphoria_fit.jpg",
+            "caption": "Euphoria"
+          },
+          "23": {
+            "note": "Announced a prediction model deep dive",
+            "media": "media/derived/may23_deep_dive_fit.jpg",
+            "caption": "Deep dive"
+          },
+          "25": {
+            "note": "Pokemon cards feel like NFTs in 2021",
+            "sticky": true
+          },
+          "26": {
+            "note": "Shared alpha on privacy, AI and neobanking"
+          },
+          "27": {
+            "note": "Prediction model went 5-1, netting $5k"
+          },
+          "28": {
+            "note": "Tech Frontier returns with another AI week",
+            "media": "media/derived/may28_tech_frontier_fit.jpg",
+            "caption": "Tech Frontier"
+          },
+          "29": {
+            "note": "Asked about onchain exposure to TCG mania"
+          },
+          "31": {
+            "note": "TCG meta in full swing",
+            "media": "media/derived/may31_tcg_meta_fit.jpg",
+            "caption": "TCG meta"
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/derived/indigo_editorial_bg.jpg",
+        "headline1": "He logged off to heal",
+        "headline2": "june was the month Zeneca admitted his brain was fried",
+        "widget_title": "JUNE 2026 · THE DOPAMINE RESET",
+        "big_stat": "10 days",
+        "rows": [
+          [
+            "Jun 9 · brain fried post",
+            "37,197 views"
+          ],
+          [
+            "Jun 18 · Dopamineholic essay",
+            "X Article"
+          ],
+          [
+            "Jun 30 · dopamine-light",
+            "16,865 views"
+          ],
+          [
+            "Jun 30 · Crypto Card Finder",
+            "launched in beta"
+          ]
+        ],
+        "bottom_note": "25 posts · 316.1K views · 16 active days · 2,113 likes"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-30_2072073179498262637_0_photo.jpg",
+          "media/2026-06/2026-06-03_2062269125989437481_0_photo.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "Prediction model up about 10 units",
+            "media": "media/derived/jun03_track_record_fit.jpg",
+            "caption": "Track record"
+          },
+          "4": {
+            "note": "Hell of a weird market atm",
+            "media": ""
+          },
+          "6": {
+            "note": "Better results when he followed his rules"
+          },
+          "9": {
+            "note": "My brain has been completely fried lately",
+            "sticky": true
+          },
+          "10": {
+            "note": "Seems we’re all feeling dopamine addiction"
+          },
+          "12": {
+            "note": "Tried Ondo Perps for onchain stocks",
+            "media": "media/derived/jun12_ondo_fit.jpg",
+            "caption": "Ondo Perps"
+          },
+          "13": {
+            "note": "Local models matter more and more"
+          },
+          "14": {
+            "note": "Asked for favourite TCG tokens"
+          },
+          "16": {
+            "note": "Newsletter deep dive on the Prism ecosystem"
+          },
+          "17": {
+            "note": "TCG, v4 hooks and neobanking narratives"
+          },
+          "18": {
+            "note": "Wrote “My Name is Zeneca, and I am a Dopamineholic”",
+            "sticky": true
+          },
+          "22": {
+            "note": "Set reminders for an upcoming chat"
+          },
+          "23": {
+            "note": "What 72 hours without dopamine did"
+          },
+          "24": {
+            "note": "Previewed a convo with favourite people"
+          },
+          "25": {
+            "note": "Space with Australia’s best and brightest"
+          },
+          "30": {
+            "note": "Launched Crypto Card Finder in beta",
+            "media": "media/2026-06/2026-06-30_2072073179498262637_0_photo.jpg",
+            "caption": "Card finder"
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the people and moments that kept him human",
+        "sub": "july was grayscale phones, a Brisbane panel, and a love letter to the NFT era",
+        "hero_num": "616",
+        "hero_label": "likes on jul 14: “Hello friends, hope you’re well”",
+        "rows": [
+          {
+            "lead": "Jul 18 · Brisbane",
+            "title": "A Swyftx VIP panel, in real life",
+            "detail": "Spoke on a panel, then talked with customers and the local crypto community: connecting with real humans is always the alpha"
+          },
+          {
+            "lead": "Jul 19 · ZenAcademy",
+            "title": "A giveaway with Betty and The God Pull",
+            "detail": "Thanked Betty for mint spots for ZenAcademy and The 333 Club"
+          },
+          {
+            "lead": "Jul 20 · Respect",
+            "title": "Support the good ones",
+            "detail": "Called Betty one of the few 2021 founders who kept building with their community front of mind"
+          },
+          {
+            "lead": "Jul 22 · 573 likes",
+            "title": "NFTs were the most fun era of crypto",
+            "detail": "Said they brought the most joy and the most diverse, interesting people"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Jul 15 comfort quote",
+            "“If you have a garden and a library, you have everything you need”, Cicero"
+          ],
+          [
+            "Jul 17 screen time",
+            "Cut screen time by 80% and AI terminal time by 90% over a month"
+          ],
+          [
+            "July activity",
+            "{month_active_days:07} active days · 3,494 likes · 1,140 replies"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-18_2078419450693632195_0_photo.jpg",
+          "media/2026-07/2026-07-22_2079838063522701758_0_photo.jpg"
+        ],
+        "days": {
+          "10": {
+            "note": "Happier since dropping games and YouTube"
+          },
+          "11": {
+            "note": "Keeping his phone on grayscale mode"
+          },
+          "12": {
+            "note": "A good time to accumulate and pay attention"
+          },
+          "14": {
+            "note": "Hello friends, hope you’re well, 616 likes",
+            "sticky": true
+          },
+          "15": {
+            "note": "Cicero: a garden and a library is enough"
+          },
+          "16": {
+            "note": "Logged off, came back, prices were up"
+          },
+          "17": {
+            "note": "Cut screen time 80%, brain healed"
+          },
+          "18": {
+            "note": "Panel night at the Swyftx VIP event",
+            "media": "media/2026-07/2026-07-18_2078419450693632195_0_photo.jpg",
+            "caption": "Brisbane"
+          },
+          "19": {
+            "note": "Very little cannot be made better by a walk"
+          },
+          "20": {
+            "note": "Betty kept building with community in mind"
+          },
+          "21": {
+            "note": "A banger of a night with Swyftx VIPs"
+          },
+          "22": {
+            "note": "Turns out I'm a Signal Shaper",
+            "media": "media/derived/jul22_signal_shaper_fit.jpg",
+            "caption": "Signal Shaper"
+          },
+          "23": {
+            "note": "Lifestyle creep ruins successful risk takers"
+          },
+          "28": {
+            "note": "Good airdrops arrive late in bear markets"
+          },
+          "30": {
+            "note": "Keep a trading journal to trade better"
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "the quietest month, and the most honest",
+        "sub": "august held only 9 posts, while he learned what balance actually costs",
+        "hero_num": "9",
+        "hero_label": "posts in august · 178.2K views · 1,379 likes",
+        "rows": [
+          {
+            "lead": "Aug 4 · 48,536 views",
+            "title": "Almost two months at 90% less screen time",
+            "detail": "“I'm close to the happiest I've ever been”, yet he could not find the motivation to sit at his computer"
+          },
+          {
+            "lead": "Aug 5",
+            "title": "Reading as rest",
+            "detail": "Agreed that reading is one of the best ways to spend your time"
+          },
+          {
+            "lead": "Aug 17",
+            "title": "A quiet question about AI",
+            "detail": "Wondered if any sufficiently advanced AI is indistinguishable from human"
+          },
+          {
+            "lead": "Aug 27",
+            "title": "A purple on purple Argonaut",
+            "detail": "Claimed his first Argonaut and thanked the artist behind it"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Aug 11",
+            "Happy to see the PRISM ecosystem revived after its v1 exploit"
+          ],
+          [
+            "Aug 19",
+            "Asked the timeline a simple question: Are we back?"
+          ],
+          [
+            "August activity",
+            "{month_active_days:08} active days · 513 replies · 137 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-27_2092964569501352437_0_photo.png"
+        ],
+        "days": {
+          "4": {
+            "note": "Cut screen time 90%, nearly happiest ever",
+            "sticky": true
+          },
+          "5": {
+            "note": "Reading is one of the best ways to spend time"
+          },
+          "11": {
+            "note": "PRISM revived after its v1 exploit"
+          },
+          "17": {
+            "note": "Is advanced AI indistinguishable from human?"
+          },
+          "19": {
+            "note": "Are we back?"
+          },
+          "27": {
+            "note": "First Argonaut claimed, purple on purple",
+            "media": "media/2026-08/2026-08-27_2092964569501352437_0_photo.png",
+            "caption": "Argonaut"
+          },
+          "29": {
+            "note": "Shared a free SMSF crypto webinar"
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · 40 POSTS · 778.0K VIEWS",
+        "lines": [
+          "feels good",
+          "to be back,",
+          "I missed",
+          "y’all"
+        ],
+        "detail_photo": "media/2026-09/2026-09-30_2105238448898744398_0_photo.jpg",
+        "main_photo": "media/2026-09/2026-09-28_2104461846082421200_0_photo.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-30_2105238448898744398_0_photo.jpg",
+          "media/2026-09/2026-09-28_2104444941628006763_0_photo.jpg",
+          "media/2026-09/2026-09-28_2104461846082421200_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Getting rich and staying rich differ"
+          },
+          "2": {
+            "note": "NFTs finding a home again"
+          },
+          "11": {
+            "note": "Back to regularly scheduled programming",
+            "sticky": true
+          },
+          "12": {
+            "note": "Praised how Japan rates its restaurants"
+          },
+          "13": {
+            "note": "Asked the timeline to shill new coins"
+          },
+          "14": {
+            "note": "Bought bags and joked he is a top signal"
+          },
+          "15": {
+            "note": "I did warn y’all"
+          },
+          "25": {
+            "note": "Conviction plays in privacy and AI paid off",
+            "media": ""
+          },
+          "26": {
+            "note": "Asked who uses a crypto card daily",
+            "media": "media/derived/sep26_crypto_cards_fit.jpg",
+            "caption": "Crypto cards"
+          },
+          "27": {
+            "note": "Started vibecoding with AI again"
+          },
+          "28": {
+            "note": "Shared the 9 games that shaped him",
+            "media": "media/2026-09/2026-09-28_2104444941628006763_0_photo.jpg",
+            "caption": "My 9 games"
+          },
+          "29": {
+            "note": "Stay away from leverage, be comfy in spot"
+          },
+          "30": {
+            "note": "Took the CT IQ quiz, missed the first two",
+            "media": "media/2026-09/2026-09-30_2105238448898744398_0_photo.jpg",
+            "caption": "CT IQ quiz"
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/indigo_editorial_bg.jpg",
+        "search_text": "october 2026: papertrade, cards, buybacks and HYPE",
+        "stops": [
+          {
+            "num": "01",
+            "label": "oct 10: papertrade",
+            "photo": "media/2026-10/2026-10-10_2108964342964297974_0_photo.jpg"
+          },
+          {
+            "num": "02",
+            "label": "oct 14: buybacks",
+            "photo": "media/2026-10/2026-10-14_2110470296608366900_0_photo.jpg"
+          },
+          {
+            "num": "03",
+            "label": "oct 15: PENGU bridge",
+            "photo": "media/2026-10/2026-10-15_2110605949870420386_0_photo.png"
+          },
+          {
+            "num": "04",
+            "label": "oct 30: life as we know it",
+            "photo": "media/derived/oct30_letter_route_fit.jpg"
+          }
+        ],
+        "leg_labels": [
+          "50 posts",
+          "757.0K views"
+        ],
+        "mantra_note": "Oct 29: “and all i see is people willing to sell me the future of finance for pennies on the dollar”"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-30_2115962845464797554_0_photo.png",
+          "media/2026-10/2026-10-10_2108964342964297974_0_photo.jpg",
+          "media/2026-10/2026-10-15_2110605949870420386_0_photo.png"
+        ],
+        "days": {
+          "10": {
+            "note": "Papertrade launch day with the degenerates",
+            "media": "media/2026-10/2026-10-10_2108964342964297974_0_photo.jpg",
+            "caption": "Papertrade"
+          },
+          "11": {
+            "note": "Make fewer bets, make better bets"
+          },
+          "12": {
+            "note": "Experimenting with onchain options",
+            "media": "media/derived/oct12_xrp_options_fit.jpg",
+            "caption": "XRP options"
+          },
+          "13": {
+            "note": "Looking good for BAT, a brave new world",
+            "media": "media/derived/oct13_bat_chart_fit.jpg",
+            "caption": "BAT chart"
+          },
+          "14": {
+            "note": "Buyback coins beat BTC more often",
+            "media": "media/derived/oct14_buybacks_fit.jpg",
+            "caption": "Buybacks"
+          },
+          "15": {
+            "note": "How do I get my PENGU off abstract?",
+            "media": "media/2026-10/2026-10-15_2110605949870420386_0_photo.png",
+            "caption": "PENGU bridge",
+            "sticky": true
+          },
+          "28": {
+            "note": "His portfolio tracker lives on a mac mini"
+          },
+          "29": {
+            "note": "Papertrade queue stuck, closes taking 10+ minutes",
+            "media": "media/derived/oct29_paper_queue_fit.jpg",
+            "caption": "Paper queue"
+          },
+          "30": {
+            "note": "Welcome to the class of 2026, nobody new entered",
+            "media": "media/2026-10/2026-10-30_2115962845464797554_0_photo.png",
+            "caption": "First time?"
+          },
+          "31": {
+            "note": "Saw the HYPE dip as a good buy"
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/indigo_editorial_bg.jpg",
+        "kicker": "NOVEMBER 2026 · 24 POSTS · 375.8K VIEWS · 3,639 LIKES",
+        "title_html": "reasons to follow (or unfollow) me",
+        "notes": [
+          "sunset ZenAcademy after 5+ years because his heart simply isn't in it",
+          "held 1000+ hours of 1:1 calls with 333 club members",
+          "posts “The internet was once a library and they turned it into a store” and just writes Damn",
+          "believes narrative follows price, and neither market lasts forever",
+          "thinks writing like a human matters more as everyone outsources it to AI",
+          "flies to Sydney for two panels and keeps the vibes high, market be damned"
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-21_2124069586287128885_0_animated_gif.jpg"
+        ],
+        "days": {
+          "11": {
+            "note": "The internet was once a library"
+          },
+          "12": {
+            "note": "Crypto warped how hard money should be"
+          },
+          "13": {
+            "note": "Everyone blames AI, even when it isn’t",
+            "media": ""
+          },
+          "14": {
+            "note": "Narrative follows price"
+          },
+          "15": {
+            "note": "Bear and bull markets both feel endless"
+          },
+          "17": {
+            "note": "Every feed refresh feels like the world ends"
+          },
+          "18": {
+            "note": "Shared a buffered S&P 500 token idea"
+          },
+          "19": {
+            "note": "Value in writing like a human"
+          },
+          "20": {
+            "note": "We all live in our own worlds"
+          },
+          "21": {
+            "note": "gm how we all feeling today",
+            "media": "media/derived/nov21_flesh_wound_fit.jpg",
+            "caption": "Flesh wound"
+          },
+          "24": {
+            "note": "Shared the best thing he ever read online"
+          },
+          "25": {
+            "note": "Criticized Australia’s 5% deposit scheme"
+          },
+          "26": {
+            "note": "Sunset ZenAcademy and The 333 Club",
+            "media": "",
+            "sticky": true
+          },
+          "27": {
+            "note": "Two panels at CryptoCon in Sydney",
+            "media": "media/derived/nov27_sydney_panel_fit.jpg",
+            "caption": "Sydney panel"
+          },
+          "28": {
+            "note": "Banger"
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "his 2026 in words and numbers",
+        "rows": [
+          "Q K 2 0 2 6 M R T V P X N",
+          "W D A I A G E N T S K Z R",
+          "Z X Y O S H I Q 4 1 0 B J",
+          "E N C R Y P T O V H C T D",
+          "N R B R A I N 6 . 3 2 M F",
+          "E T O P E N C L A W K P F",
+          "C V C L A U D E Z Q M R T",
+          "A T D O P A M I N E X H S",
+          "K M 4 7 . 4 K P N D V W B",
+          "J R W 7 4 9 3 X T Q L M P",
+          "C F M A R K E T Z H V R X"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "len": 2,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 4,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 8,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 7,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 9,
+            "col": 3,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 2,
+          "col": 0,
+          "len": 6
+        },
+        "legend_words": "AI (158) · CRYPTO (56) · OPENCLAW (18) · CLAUDE (17) · BRAIN (16) · YOSHI (15) · DOPAMINE (13) · MARKET (28) · AGENTS (14) · ZENECA",
+        "legend_numbers": "2026 · 410 POSTS · 6.32M VIEWS · 47.4K LIKES · 7,493 BOOKMARKS",
+        "strip_left": "Dec 10: started playing MtG again, sifting through physical cards as a calm break from screens.",
+        "strip_right": "{month_posts:12} posts<br/>{month_views:12} views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-05_2129094607762006291_0_video.jpg",
+          "media/2026-12/2026-12-07_2130032837109985751_0_photo.png"
+        ],
+        "days": {
+          "3": {
+            "note": "Another banger"
+          },
+          "5": {
+            "note": "Ripped TCG packs on OpenSea",
+            "media": "media/2026-12/2026-12-05_2129094607762006291_0_video.jpg",
+            "caption": "Pack rip"
+          },
+          "7": {
+            "note": "Earned OpenAI private market notes",
+            "media": "media/2026-12/2026-12-07_2130032837109985751_0_photo.png",
+            "caption": "$544.24"
+          },
+          "9": {
+            "note": "The app and real life feel far apart"
+          },
+          "10": {
+            "note": "Mezzanine's second vault went live",
+            "media": "media/derived/dec10_mezz_vault_fit.jpg",
+            "caption": "Mezz vault"
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "headline_html": "less scrolling, [[more living]]",
+    "subhead": "410 posts from Jan 1 to Dec 20, 2026: a year of vibe coding with Yoshi, a dopamine reset, and a grateful goodbye to ZenAcademy.",
+    "photos": [
+      "media/2026-05/2026-05-28_2059932464877838734_0_photo.jpg",
+      "media/2026-01/2026-01-28_2016430553944494548_0_photo.jpg",
+      "media/2026-07/2026-07-18_2078419450693632195_0_photo.jpg",
+      "media/2026-03/2026-03-12_2031915083777872052_0_photo.jpg",
+      "media/2026-09/2026-09-28_2104444941628006763_0_photo.jpg"
+    ],
+    "stats": [
+      {
+        "value": "410",
+        "label": "Posts"
+      },
+      {
+        "value": "6.32M",
+        "label": "Views"
+      },
+      {
+        "value": "47.4K",
+        "label": "Likes"
+      },
+      {
+        "value": "7,493",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "Zeneca · Jan 1 to Dec 20, 2026 · 145 active days"
+  }
+}

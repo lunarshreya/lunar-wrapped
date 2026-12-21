@@ -1,0 +1,1165 @@
+{
+ "slug": "blknoiz06",
+ "handle": "blknoiz06",
+ "category": "creator_analyst",
+ "palette_id": "soft-indigo",
+ "year": 2026,
+ "as_of": "2026-12-20",
+ "identity": {
+  "display_name": "Ansem",
+  "first_name": "Ansem",
+  "monogram": "AN",
+  "portrait": "media/derived/sep26_face_sq.jpg"
+ },
+ "archive": {
+  "posts_file": "posts_2026.json",
+  "media_paths_file": "media_paths.json",
+  "pull_mode": "highlights"
+ },
+ "mention_names": {
+  "0xgilbert": "Gilbert",
+  "bankrbot": "Bankr",
+  "banks": "Banks",
+  "bitgo": "BitGo",
+  "bot": "Bot",
+  "brian_armstrong": "Brian Armstrong",
+  "bullpenfi": "Bullpen",
+  "cryptozephira": "Crypto Zephira",
+  "degentradinglsd": "Degen Trading",
+  "icobeast": "IcoBeast",
+  "insomniacxbt": "Insomniac",
+  "jtx_trade": "JTX",
+  "kaiz_294": "Kaiz",
+  "lucanetz": "Luca Netz",
+  "marketbubble": "Market Bubble",
+  "nestusd": "Nest",
+  "nevergoon": "Nevergoon",
+  "notthreadguy": "Threadguy",
+  "playkintara": "Kintara",
+  "polymarket": "Polymarket",
+  "prosperitytime_": "Prosperity Time",
+  "robinhoodapp": "Robinhood",
+  "solana": "Solana",
+  "tradermayne": "Trader Mayne",
+  "tradexyz": "trade.xyz",
+  "venturecoinist": "Venture Coinist",
+  "x": "X",
+  "xcreators": "X Creators",
+  "xmoney": "X Money",
+  "youngjazzeth": "Young Jazz"
+ },
+ "cover": {
+  "photo": "media/derived/sep26_cover_sharp.jpg",
+  "photo_position": "center 30%",
+  "headline_lines": [
+   "Believe In",
+   "The Bull"
+  ],
+  "callouts": [
+   "TRADER AND BULLPOSTER",
+   "HOST OF MARKET BUBBLE",
+   "SOLANA, HYPERLIQUID AND MEMECOINS",
+   "THE $ANSEM COMMUNITY",
+   "BELIEVE IN SOMETHING, HORNS UP",
+   "{posts} HIGHLIGHT POSTS · {views} VIEWS"
+  ]
+ },
+ "months": [
+  {
+   "month": 1,
+   "layout": "meet",
+   "left": {
+    "kicker": "JANUARY 2026 · {month_posts:01} HIGHLIGHT POSTS",
+    "blurb": "JANUARY OPENED WITH A CALL TO BUY BITCOIN AT RESISTANCE, A $300 TO $1.5M MEMECOIN STORY ON SOLANA, AND A TEN YEAR CRYPTO SUPERCYCLE THESIS. EVEN ON THE ROUGH DAYS, HIS ANSWER WAS SIMPLE: LOCK IN.",
+    "script_left": "meet",
+    "script_right": "Ansem",
+    "photo": "media/2026-01/2026-01-30_2017320891403698352_0_photo.jpg",
+    "photo_position": "center 10%"
+   },
+   "calendar": {
+    "heroes": [
+     "media/2026-01/2026-01-30_2017320891403698352_0_photo.jpg",
+     "media/2026-01/2026-01-31_2017532278985920746_0_photo.jpg",
+     "media/2026-01/2026-01-30_2017315869387354615_0_photo.jpg"
+    ],
+    "days": {
+     "12": {
+      "media": "",
+      "note": "the timeline opened loud in january",
+      "sticky": false
+     },
+     "13": {
+      "media": "",
+      "note": "buy bitcoin at resistance, bros",
+      "sticky": true
+     },
+     "14": {
+      "media": "",
+      "note": "$300 into $1.5M trading memecoins",
+      "sticky": false
+     },
+     "15": {
+      "media": "",
+      "note": "buying some bitcoin here",
+      "sticky": true
+     },
+     "29": {
+      "media": "",
+      "note": "the ten year crypto supercycle",
+      "sticky": false
+     },
+     "30": {
+      "media": "media/2026-01/2026-01-30_2017320891403698352_0_photo.jpg",
+      "caption": "hope",
+      "note": "",
+      "sticky": false
+     },
+     "31": {
+      "media": "media/derived/pad_01_31.jpg",
+      "caption": "rate outta 10",
+      "note": "",
+      "sticky": false
+     }
+    }
+   }
+  },
+  {
+   "month": 2,
+   "layout": "narratives",
+   "left": {
+    "title": "asking what AI leaves for humans",
+    "sub": "february: AI jobs, creator payouts, and lock in fn",
+    "hero_num": "{month_posts:02}",
+    "hero_label": "february highlight posts · {month_views:02} views · {month_likes:02} likes",
+    "rows": [
+     {
+      "lead": "Feb 7",
+      "title": "Which Jobs Survive AI",
+      "detail": "Asked which industries and professions AI will leave mostly untouched"
+     },
+     {
+      "lead": "Feb 12",
+      "title": "The Opposite of Goldilocks",
+      "detail": "AI good enough to displace jobs, not yet enough for 10x improvements"
+     },
+     {
+      "lead": "Feb 14",
+      "title": "Paid to Tweet",
+      "detail": "\"getting like $100k/y from tweeting p cool\""
+     },
+     {
+      "lead": "Feb 26",
+      "title": "Crypto Rebuilds With Talent",
+      "detail": "Displaced engineers could lift innovation in crypto"
+     }
+    ],
+    "footer_rows": [
+     [
+      "Feb 28",
+      "\"what does everyone have planned for this fine saturday\" (361,617 views)"
+     ],
+     [
+      "Feb 27",
+      "\"lock in fn\""
+     ],
+     [
+      "Active days",
+      "{month_active_days:02} of 28 · {month_bookmarks:02} bookmarks"
+     ]
+    ]
+   },
+   "calendar": {
+    "heroes": [
+     "media/2026-02/2026-02-09_2020957169290768397_0_photo.png",
+     "media/derived/sep26_face_portrait.jpg",
+     "media/2026-07/2026-07-14_2077045110009745907_0_photo.jpg"
+    ],
+    "days": {
+     "7": {
+      "media": "",
+      "note": "which jobs will AI leave to humans",
+      "sticky": false
+     },
+     "8": {
+      "media": "",
+      "note": "a pullback before AI speeds up",
+      "sticky": true
+     },
+     "9": {
+      "media": "media/derived/pad_02_9.jpg",
+      "caption": "roblox chart",
+      "note": "",
+      "sticky": false
+     },
+     "10": {
+      "media": "",
+      "note": "Bankr, a launchpad for AI agents",
+      "sticky": false
+     },
+     "11": {
+      "media": "",
+      "note": "back the projects with real demand",
+      "sticky": true
+     },
+     "12": {
+      "media": "",
+      "note": "the opposite of a goldilocks period",
+      "sticky": false
+     },
+     "14": {
+      "media": "",
+      "note": "jestermaxxing is a really good word",
+      "sticky": true
+     },
+     "15": {
+      "media": "",
+      "note": "a one word reply: dawg",
+      "sticky": false
+     },
+     "20": {
+      "media": "",
+      "note": "how AI is explained matters too",
+      "sticky": true
+     },
+     "21": {
+      "media": "",
+      "note": "what yall on this weekend",
+      "sticky": false
+     },
+     "22": {
+      "media": "",
+      "note": "Baby Keem mentioned Solana in a song",
+      "sticky": true
+     },
+     "24": {
+      "media": "",
+      "note": "imagine getting sick ever",
+      "sticky": false
+     },
+     "25": {
+      "media": "",
+      "note": "sold near the top, then sat on hands",
+      "sticky": true
+     },
+     "26": {
+      "media": "",
+      "note": "AI job losses could rebuild crypto",
+      "sticky": false
+     },
+     "27": {
+      "media": "",
+      "note": "lock in fn",
+      "sticky": true
+     },
+     "28": {
+      "media": "",
+      "note": "plans for this fine saturday",
+      "sticky": false
+     }
+    }
+   }
+  },
+  {
+   "month": 3,
+   "layout": "scrapbook",
+   "left": {
+    "top_label": "MARCH 2026",
+    "bot_label": "{month_posts:03} HIGHLIGHT POSTS · {month_views:03} VIEWS",
+    "photo1": "media/2026-03/2026-03-08_2030557847721799799_0_photo.jpg",
+    "tape1": "GM HOMIES",
+    "photo2": "media/2026-03/2026-03-15_2033274798768566403_0_photo.jpg",
+    "tape2": "COZY PROPHET",
+    "notes": [
+     [
+      "MAR 11",
+      "CRYPTO TWITTER CHECK IN (319,129 VIEWS)"
+     ],
+     [
+      "MAR 22",
+      "YOU CAN ACTUALLY JUST LEAVE (31,295 LIKES)"
+     ],
+     [
+      "MAR 24",
+      "AFTER A 5X, SIT ON YOUR HANDS AND WAIT"
+     ]
+    ],
+    "title": "march: you can actually just leave"
+   },
+   "calendar": {
+    "heroes": [
+     "media/2026-03/2026-03-08_2030557847721799799_0_photo.jpg",
+     "media/2026-03/2026-03-10_2031233630714909136_0_photo.jpg",
+     "media/2026-03/2026-03-15_2033274798768566403_0_photo.jpg"
+    ],
+    "days": {
+     "8": {
+      "media": "media/derived/pad_03_8.jpg",
+      "caption": "gm homies",
+      "note": "",
+      "sticky": false
+     },
+     "9": {
+      "media": "",
+      "note": "the weather today was amazing",
+      "sticky": false
+     },
+     "10": {
+      "media": "media/derived/pad_03_10.jpg",
+      "caption": "rate it",
+      "note": "",
+      "sticky": false
+     },
+     "11": {
+      "media": "",
+      "note": "crypto twitter check in",
+      "sticky": true
+     },
+     "12": {
+      "media": "",
+      "note": "if you wait to buy hype",
+      "sticky": false
+     },
+     "13": {
+      "media": "",
+      "note": "where to find fried catfish in LA",
+      "sticky": true
+     },
+     "14": {
+      "media": "",
+      "note": "do any of you use those whoop things",
+      "sticky": false
+     },
+     "15": {
+      "media": "media/derived/pad_03_15.jpg",
+      "caption": "cozy prophet",
+      "note": "",
+      "sticky": false
+     },
+     "22": {
+      "media": "",
+      "note": "you can actually just leave",
+      "sticky": true
+     },
+     "24": {
+      "media": "",
+      "note": "after a 5x, just sit on your hands",
+      "sticky": false
+     },
+     "25": {
+      "media": "",
+      "note": "who wins a 1v1 in basketball",
+      "sticky": true
+     },
+     "27": {
+      "media": "",
+      "note": "possibly the greatest skit of all time",
+      "sticky": false
+     },
+     "28": {
+      "media": "",
+      "note": "a short laugh: lol",
+      "sticky": false
+     },
+     "29": {
+      "media": "media/derived/pad_03_29.jpg",
+      "caption": "his jab",
+      "note": "",
+      "sticky": false
+     },
+     "30": {
+      "media": "",
+      "note": "why are cities in japan so clean",
+      "sticky": true
+     }
+    }
+   }
+  },
+  {
+   "month": 4,
+   "layout": "stat_hits",
+   "left": {
+    "title": "april, the month the bubble got a name",
+    "sub": "serenity on a tear, ambition as the moat, and Market Bubble episode one",
+    "hero_num": "{month_views:04}",
+    "hero_label": "views across {month_posts:04} highlight posts · {month_likes:04} likes",
+    "hits": [
+     {
+      "meta": "Top April Post · Apr 29",
+      "text": "\"we are living through the greatest market bubble in human history\"",
+      "stat": "3,948,725 views · 9,467 likes · 775 bookmarks"
+     },
+     {
+      "meta": "Most Bookmarked · Apr 24",
+      "text": "\"this serenity dude has been on a tear\"",
+      "stat": "748,198 views · 2,417 likes · 1,377 bookmarks"
+     }
+    ],
+    "mantra": {
+     "quote": "\"LLMs commoditized intelligence, the only real moat is ambition & hard work\"",
+     "meta": "Ansem · Apr 26"
+    },
+    "footer_rows": [
+     [
+      "Apr 30",
+      "Market Bubble: EP 1, presented by Polymarket"
+     ],
+     [
+      "Apr 28",
+      "\"last chance to sell eth over $2200\""
+     ],
+     [
+      "Active days",
+      "{month_active_days:04} of 30 · {month_bookmarks:04} bookmarks"
+     ]
+    ]
+   },
+   "calendar": {
+    "heroes": [
+     "media/2026-04/2026-04-29_2049565613513658482_0_video.jpg",
+     "media/2026-04/2026-04-11_2042764326826639756_0_photo.jpg",
+     "media/2026-04/2026-04-29_2049606222278463681_0_photo.png"
+    ],
+    "days": {
+     "8": {
+      "media": "",
+      "note": "shout out to citrini analyst number 3",
+      "sticky": false
+     },
+     "9": {
+      "media": "",
+      "note": "a short laugh: loll",
+      "sticky": true
+     },
+     "10": {
+      "media": "",
+      "note": "learn to draw some circles",
+      "sticky": false
+     },
+     "11": {
+      "media": "media/derived/pad_04_11.jpg",
+      "caption": "20 yr walker",
+      "note": "",
+      "sticky": false
+     },
+     "12": {
+      "media": "",
+      "note": "why are airports so cold",
+      "sticky": true
+     },
+     "14": {
+      "media": "",
+      "note": "CT got the better entry this time",
+      "sticky": false
+     },
+     "15": {
+      "media": "",
+      "note": "one word said it all: wow",
+      "sticky": true
+     },
+     "23": {
+      "media": "",
+      "note": "tail the government trades",
+      "sticky": false
+     },
+     "24": {
+      "media": "",
+      "note": "this serenity dude has been on a tear",
+      "sticky": true
+     },
+     "26": {
+      "media": "",
+      "note": "the only real moat is ambition",
+      "sticky": false
+     },
+     "27": {
+      "media": "",
+      "note": "big week, he said",
+      "sticky": true
+     },
+     "28": {
+      "media": "",
+      "note": "last chance to sell eth over $2200",
+      "sticky": false
+     },
+     "29": {
+      "media": "media/derived/pad_04_29.jpg",
+      "caption": "market bubble",
+      "note": "",
+      "sticky": false
+     },
+     "30": {
+      "media": "",
+      "note": "Market Bubble episode one premieres",
+      "sticky": true
+     }
+    }
+   }
+  },
+  {
+   "month": 5,
+   "layout": "puzzle",
+   "left": {
+    "top_left": "may 2026 · {month_posts:05} highlight posts",
+    "top_right": "{month_views:05} views · {month_bookmarks:05} bookmarks",
+    "mid_caption": "May 15: ZEC and HYPE called $100B assets (411,263 views).",
+    "center_quote": "$ZEC & $HYPE are both $100B assets, i do not have time to convince you if you disagree",
+    "photo": "media/2026-05/2026-05-15_2055126922770715090_0_photo.jpg",
+    "bot_label": "Kobe and Shaq in Lakers gold, from his may 15 post"
+   },
+   "calendar": {
+    "heroes": [
+     "media/2026-05/2026-05-15_2055126922770715090_0_photo.jpg",
+     "media/2026-05/2026-05-13_2054621693289582823_0_photo.jpg",
+     "media/2026-05/2026-05-30_2060783024069902786_0_photo.jpg"
+    ],
+    "days": {
+     "13": {
+      "media": "media/derived/pad_05_13.jpg",
+      "caption": "stocks ath",
+      "note": "",
+      "sticky": false
+     },
+     "14": {
+      "media": "",
+      "note": "price discovery on crypto rails",
+      "sticky": true
+     },
+     "15": {
+      "media": "media/derived/pad_05_15.jpg",
+      "caption": "kobe and shaq",
+      "note": "",
+      "sticky": false
+     },
+     "29": {
+      "media": "media/derived/pad_05_29.jpg",
+      "caption": "hype aths",
+      "note": "",
+      "sticky": false
+     },
+     "30": {
+      "media": "media/derived/pad_05_30.jpg",
+      "caption": "blackberry",
+      "note": "",
+      "sticky": false
+     },
+     "31": {
+      "media": "media/derived/pad_05_31.jpg",
+      "caption": "tyler durden",
+      "note": "",
+      "sticky": false
+     }
+    }
+   }
+  },
+  {
+   "month": 6,
+   "layout": "offscreen",
+   "left": {
+    "bg_photo": "media/2026-06/2026-06-14_2066287821791301824_0_photo.jpg",
+    "headline1": "june, when crypto got loud again",
+    "headline2": "bought some solana, backed jito, and promised to make crypto cool",
+    "widget_title": "JUNE VIEWS · BIGGEST MONTH IN THE PULL",
+    "big_stat": "{month_views:06} views",
+    "rows": [
+     [
+      "Jun 14",
+      "\"coins gonna rip this week\" (299,073 views)"
+     ],
+     [
+      "Jun 15",
+      "\"bought some solana\" (709,033 views)"
+     ],
+     [
+      "Jun 30",
+      "\"we are going to make crypto cool to normies this time around\""
+     ],
+     [
+      "Pulled June",
+      "{month_posts:06} highlight posts · {month_likes:06} likes"
+     ]
+    ],
+    "bottom_note": "Jun 14 banner: it is a full time job believing in yourself",
+    "kicker": "JUNE 2026 · {month_posts:06} HIGHLIGHT POSTS · {month_views:06} VIEWS"
+   },
+   "calendar": {
+    "heroes": [
+     "media/2026-06/2026-06-14_2066287821791301824_0_photo.jpg",
+     "media/2026-06/2026-06-15_2066521848280449285_0_photo.jpg",
+     "media/2026-06/2026-06-30_2072057634618765555_0_photo.png"
+    ],
+    "days": {
+     "14": {
+      "media": "media/derived/pad_06_14.jpg",
+      "caption": "full time job",
+      "note": "",
+      "sticky": false
+     },
+     "15": {
+      "media": "media/derived/pad_06_15.jpg",
+      "caption": "jto buy zone",
+      "note": "",
+      "sticky": false
+     },
+     "29": {
+      "media": "",
+      "note": "he called it a vibe shift",
+      "sticky": true
+     },
+     "30": {
+      "media": "media/derived/pad_06_30.jpg",
+      "caption": "oi analysis",
+      "note": "",
+      "sticky": false
+     }
+    }
+   }
+  },
+  {
+   "month": 7,
+   "layout": "tribe",
+   "left": {
+    "title": "the bulls he kept calling together",
+    "sub": "the black bull, the $ANSEM community, and a million followers",
+    "hero_num": "{month_views:07}",
+    "hero_label": "july views · {month_posts:07} highlight posts · {month_likes:07} likes",
+    "rows": [
+     {
+      "lead": "Jul 14",
+      "title": "The Black Bull",
+      "detail": "\"haven't been this excited about crypto in awhile\""
+     },
+     {
+      "lead": "Jul 15",
+      "title": "Good Morning Bulls",
+      "detail": "\"who's riding w/ us bros\""
+     },
+     {
+      "lead": "Jul 15",
+      "title": "$ANSEM Community",
+      "detail": "Patek raffle tickets to be burned, about $1M removed if sold out"
+     },
+     {
+      "lead": "Jul 31",
+      "title": "Cold Storage",
+      "detail": "Moved funds to cold storage with BitGo"
+     }
+    ],
+    "footer_rows": [
+     [
+      "Jul 15",
+      "5k followers in 2020, 100k in 2023, 1M now"
+     ],
+     [
+      "Jul 31",
+      "\"you only need 3-4 high conviction trades a year\""
+     ],
+     [
+      "Active days",
+      "{month_active_days:07} of 31"
+     ]
+    ]
+   },
+   "calendar": {
+    "heroes": [
+     "media/2026-07/2026-07-14_2077045110009745907_0_photo.jpg",
+     "media/2026-07/2026-07-15_2077337551367438441_0_photo.jpg",
+     "media/2026-07/2026-07-15_2077195419797299533_0_photo.jpg"
+    ],
+    "days": {
+     "14": {
+      "media": "media/derived/pad_07_14.jpg",
+      "caption": "the black bull",
+      "note": "",
+      "sticky": false
+     },
+     "15": {
+      "media": "media/derived/pad_07_15.jpg",
+      "caption": "quants in 2026",
+      "note": "",
+      "sticky": false
+     },
+     "31": {
+      "media": "media/derived/pad_07_31.jpg",
+      "caption": "cold storage",
+      "note": "",
+      "sticky": false
+     }
+    }
+   }
+  },
+  {
+   "month": 8,
+   "layout": "build_log",
+   "left": {
+    "title": "august, he accepted the role of resident bullposter",
+    "sub": "{month_active_days:08} active days in the pulled august posts",
+    "hero_num": "{month_posts:08}",
+    "hero_label": "highlight posts · {month_views:08} views · {month_likes:08} likes",
+    "rows": [
+     {
+      "lead": "Aug 14",
+      "title": "Quit His Job to Tweet",
+      "detail": "\"quit my job to tweet full time 5 years ago & now they've started paying me for it\""
+     },
+     {
+      "lead": "Aug 15",
+      "title": "Time to Dream Again",
+      "detail": "\"we are at the beginning of a megatrend\""
+     },
+     {
+      "lead": "Aug 30",
+      "title": "Creator Rewards",
+      "detail": "Over $2M in creator rewards off pump since CTO'ing $ANSEM"
+     },
+     {
+      "lead": "Aug 31",
+      "title": "Bitcoin by Christmas",
+      "detail": "\"bitcoin new all time highs by christmas, who says no\""
+     }
+    ],
+    "footer_rows": [
+     [
+      "Aug 31",
+      "\"i see i am going to have to accept the role as our resident bullposter here again\""
+     ],
+     [
+      "Aug 30",
+      "\"bid early & bid heavy\""
+     ],
+     [
+      "Bookmarks",
+      "{month_bookmarks:08}"
+     ]
+    ]
+   },
+   "calendar": {
+    "heroes": [
+     "media/2026-08/2026-08-30_2094144564982345973_0_photo.jpg",
+     "media/2026-08/2026-08-31_2094506021737627739_0_photo.jpg",
+     "media/2026-08/2026-08-31_2094510752631525855_0_photo.jpg"
+    ],
+    "days": {
+     "14": {
+      "media": "media/derived/pad_08_14.jpg",
+      "caption": "last cycle",
+      "note": "",
+      "sticky": false
+     },
+     "15": {
+      "media": "media/derived/pad_08_15.jpg",
+      "caption": "dream again",
+      "note": "",
+      "sticky": false
+     },
+     "30": {
+      "media": "media/2026-08/2026-08-30_2094144564982345973_0_photo.jpg",
+      "caption": "bid early",
+      "note": "",
+      "sticky": false
+     },
+     "31": {
+      "media": "media/derived/pad_08_31.jpg",
+      "caption": "by christmas",
+      "note": "",
+      "sticky": false
+     }
+    }
+   }
+  },
+  {
+   "month": 9,
+   "layout": "stagger",
+   "left": {
+    "lines": [
+     "i will win",
+     "because",
+     "i am",
+     "insane."
+    ],
+    "detail_photo": "media/derived/sep27_face_sq.jpg",
+    "main_photo": "media/derived/sep26_land_sharp.jpg",
+    "kicker": "SEPTEMBER 2026 · {month_posts:09} HIGHLIGHT POSTS · {month_views:09} VIEWS"
+   },
+   "calendar": {
+    "heroes": [
+     "media/derived/sep26_face_sq.jpg",
+     "media/derived/sep27_face_sq.jpg",
+     "media/derived/oct30_white_land.jpg"
+    ],
+    "days": {
+     "11": {
+      "media": "",
+      "note": "trading live in Singapore",
+      "sticky": false
+     },
+     "12": {
+      "media": "",
+      "note": "i will win because i am insane",
+      "sticky": true
+     },
+     "13": {
+      "media": "",
+      "note": "this is a bullpost",
+      "sticky": false
+     },
+     "14": {
+      "media": "",
+      "note": "the bull is coming",
+      "sticky": true
+     },
+     "15": {
+      "media": "",
+      "note": "the road to 10,000xs",
+      "sticky": false
+     },
+     "26": {
+      "media": "media/derived/pad_09_26.jpg",
+      "caption": "on stream",
+      "note": "",
+      "sticky": false
+     },
+     "27": {
+      "media": "media/derived/pad_09_27.jpg",
+      "caption": "nfts return",
+      "note": "",
+      "sticky": false
+     },
+     "28": {
+      "media": "",
+      "note": "time to start paying attention",
+      "sticky": true
+     },
+     "29": {
+      "media": "",
+      "note": "alarms set",
+      "sticky": false
+     },
+     "30": {
+      "media": "",
+      "note": "alt season, he called it",
+      "sticky": true
+     }
+    }
+   }
+  },
+  {
+   "month": 10,
+   "layout": "route",
+   "left": {
+    "bg_photo": "media/derived/indigo_gradient_bg.jpg",
+    "search_text": "october: market bubble live with mayne",
+    "stops": [
+     {
+      "num": "01",
+      "label": "oct 29 · live with mayne",
+      "photo": "media/derived/route_oct29_live.jpg",
+      "position": "center"
+     },
+     {
+      "num": "02",
+      "label": "oct 30 · live on polymarket us",
+      "photo": "media/derived/route_oct30_phone.jpg",
+      "position": "center"
+     },
+     {
+      "num": "03",
+      "label": "oct 31 · ansem and mayne go charting",
+      "photo": "media/derived/route_oct31_ansem.jpg",
+      "position": "center"
+     },
+     {
+      "num": "04",
+      "label": "oct 31 · ethereum 1h chart",
+      "photo": "media/derived/route_oct31_chart.jpg",
+      "position": "center"
+     }
+    ],
+    "leg_labels": [
+     "live on stream",
+     "go charting"
+    ],
+    "mantra_note": "Oct 30: \"you move too fast when trying to make money and move too slow when trying to keep it\"",
+    "search_query": "october: market bubble live with mayne"
+   },
+   "calendar": {
+    "heroes": [
+     "media/derived/oct30_white_sq.jpg",
+     "media/derived/oct30_couch_sq.jpg",
+     "media/2026-10/2026-10-30_2116201298102042686_0_photo.jpg"
+    ],
+    "days": {
+     "29": {
+      "media": "",
+      "note": "a bad day in the markets",
+      "sticky": false
+     },
+     "30": {
+      "media": "media/derived/pad_10_30.jpg",
+      "caption": "white hoodie",
+      "note": "",
+      "sticky": false
+     },
+     "31": {
+      "media": "media/derived/pad_10_31.jpg",
+      "caption": "risk and time",
+      "note": "",
+      "sticky": false
+     }
+    }
+   }
+  },
+  {
+   "month": 11,
+   "layout": "reasons",
+   "left": {
+    "bg_photo": "media/derived/indigo_gradient_bg.jpg",
+    "kicker": "NOVEMBER 2026 · {month_posts:11} HIGHLIGHT POSTS · {month_likes:11} LIKES · {month_bookmarks:11} BOOKMARKS",
+    "title_html": "why the bulls kept riding with him",
+    "notes": [
+     "said never doom bros, even on red days",
+     "closed shorts on nov 15 and called it's time",
+     "warned followers after his pump wallet was hacked",
+     "spent nov 25 with legal, devs and law enforcement",
+     "believes changing your mind at the right time is the job",
+     "still showed up for the birds: go birds"
+    ]
+   },
+   "calendar": {
+    "heroes": [
+     "media/2026-11/2026-11-15_2121925527246139854_0_photo.jpg",
+     "media/2026-11/2026-11-15_2121948297845686312_0_photo.jpg",
+     "media/2026-11/2026-11-15_2121931459783201053_0_photo.png"
+    ],
+    "days": {
+     "14": {
+      "media": "",
+      "note": "how has it not bounced yet",
+      "sticky": false
+     },
+     "15": {
+      "media": "media/derived/pad_11_15.jpg",
+      "caption": "ni hao bulls",
+      "note": "",
+      "sticky": false
+     },
+     "23": {
+      "media": "media/2026-11/2026-11-23_2124698767656116514_0_photo.jpg",
+      "caption": "weak bitcoin",
+      "note": "",
+      "sticky": false
+     },
+     "24": {
+      "media": "",
+      "note": "pump wallet is hacked",
+      "sticky": true
+     },
+     "25": {
+      "media": "",
+      "note": "legal, devs and law enforcement",
+      "sticky": false
+     },
+     "27": {
+      "media": "",
+      "note": "go birds, still cheering",
+      "sticky": true
+     }
+    }
+   }
+  },
+  {
+   "month": 12,
+   "layout": "matrix",
+   "left": {
+    "rows": [
+     "Q C R Y P T O K 5 4 9 W M",
+     "A O N C H A I N V B N P L",
+     "N S O L A N A 8 5 . 3 2 M",
+     "S B I T C O I N W Q P K Z",
+     "E B E L I E V E Q W P K Z",
+     "M H Y P E R L I Q U I D W",
+     "X P E R P S K 6 4 4 . 6 K",
+     "W A N S E M V B N P L Q R",
+     "K B U L L Q W P X Z M N V",
+     "Q B R O S K V 3 5 . 8 K W",
+     "W H Y P E K P Q W X Z M N"
+    ],
+    "highlights": [
+     {
+      "row": 0,
+      "col": 1,
+      "len": 6,
+      "kind": "word"
+     },
+     {
+      "row": 0,
+      "col": 8,
+      "len": 3,
+      "kind": "num"
+     },
+     {
+      "row": 1,
+      "col": 1,
+      "len": 7,
+      "kind": "word"
+     },
+     {
+      "row": 2,
+      "col": 1,
+      "len": 6,
+      "kind": "word"
+     },
+     {
+      "row": 2,
+      "col": 7,
+      "len": 6,
+      "kind": "num"
+     },
+     {
+      "row": 3,
+      "col": 1,
+      "len": 7,
+      "kind": "word"
+     },
+     {
+      "row": 4,
+      "col": 1,
+      "len": 7,
+      "kind": "word"
+     },
+     {
+      "row": 5,
+      "col": 1,
+      "len": 11,
+      "kind": "word"
+     },
+     {
+      "row": 6,
+      "col": 1,
+      "len": 5,
+      "kind": "word"
+     },
+     {
+      "row": 6,
+      "col": 7,
+      "len": 6,
+      "kind": "num"
+     },
+     {
+      "row": 7,
+      "col": 1,
+      "len": 5,
+      "kind": "word"
+     },
+     {
+      "row": 8,
+      "col": 1,
+      "len": 4,
+      "kind": "word"
+     },
+     {
+      "row": 9,
+      "col": 1,
+      "len": 4,
+      "kind": "word"
+     },
+     {
+      "row": 9,
+      "col": 7,
+      "len": 5,
+      "kind": "num"
+     },
+     {
+      "row": 10,
+      "col": 1,
+      "len": 4,
+      "kind": "word"
+     }
+    ],
+    "vertical": {
+     "row": 1,
+     "col": 0,
+     "len": 5
+    },
+    "legend_words": "CRYPTO (56) · BULL (32) · HYPE (31) · ONCHAIN (29) · SOLANA (24) · BELIEVE (20) · BITCOIN (18) · HYPERLIQUID (18) · ANSEM (16) · BROS (13) · PERPS (10)",
+    "legend_numbers": "{posts} highlight posts · {views} views · {likes} likes · 1,435,582 followers · 2026",
+    "strip_left": "December: the four horsemen (Dec 15) · champions adjust (Dec 17)",
+    "strip_right": "{month_posts:12} posts<br/>{month_views:12} views",
+    "title": "words Ansem traded by"
+   },
+   "calendar": {
+    "heroes": [
+     "media/derived/dec16_tape_b.jpg",
+     "media/2026-12/2026-12-15_2132920258964971637_0_photo.jpg",
+     "media/2026-12/2026-12-18_2134008128064602437_0_photo.jpg"
+    ],
+    "days": {
+     "15": {
+      "media": "media/derived/pad_12_15.jpg",
+      "caption": "four horsemen",
+      "note": "",
+      "sticky": false
+     },
+     "16": {
+      "media": "media/derived/pad_12_16.jpg",
+      "caption": "crypto tape",
+      "note": "",
+      "sticky": false
+     },
+     "17": {
+      "media": "",
+      "note": "champions adjust",
+      "sticky": true
+     },
+     "18": {
+      "media": "media/derived/pad_12_18.jpg",
+      "caption": "s-tier list",
+      "note": "",
+      "sticky": false
+     },
+     "20": {
+      "media": "",
+      "note": "best take ive seen on this",
+      "sticky": false
+     }
+    }
+   }
+  }
+ ],
+ "closing": {
+  "photos": [
+   "media/derived/sep26_face_sq.jpg",
+   "media/derived/apr29_backyard_sq.jpg",
+   "media/2026-07/2026-07-14_2077045110009745907_0_photo.jpg",
+   "media/derived/oct30_white_sq.jpg",
+   "media/derived/dec16_tape_b.jpg"
+  ],
+  "photo_positions": [
+   "center 20%",
+   "center",
+   "center",
+   "center 20%",
+   "center 20%"
+  ],
+  "subhead": "The road had pullbacks, but the horns stayed up. Onward into 2027.",
+  "stats": [
+   {
+    "value": "{posts}",
+    "label": "Highlight Posts"
+   },
+   {
+    "value": "{views}",
+    "label": "Views"
+   },
+   {
+    "value": "{likes}",
+    "label": "Likes"
+   },
+   {
+    "value": "{bookmarks}",
+    "label": "Bookmarks"
+   }
+  ],
+  "bottom_left": "JAN 12 TO DEC 20, 2026 · {active_days} ACTIVE DAYS · {replies} REPLIES · HIGHLIGHTS PULL",
+  "headline_html": "horns up, and [[believe]]"
+ }
+}

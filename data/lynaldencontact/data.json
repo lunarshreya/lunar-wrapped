@@ -1,0 +1,1602 @@
+{
+  "slug": "lynaldencontact",
+  "handle": "LynAldenContact",
+  "category": "creator_analyst",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Lyn Alden",
+    "first_name": "Lyn",
+    "monogram": "LA",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "egodeathcapital": "Ego Death Capital",
+    "Swan": "Swan",
+    "LukeGromen": "Luke Gromen",
+    "PeterMcCormack": "Peter McCormack",
+    "rcwhalen": "R. Christopher Whalen",
+    "ErikSTownsend": "Erik Townsend",
+    "carlabitcoin": "Carla",
+    "WalkerAmerica": "Walker",
+    "MebFaber": "Meb Faber",
+    "derekmross": "Derek Ross"
+  },
+  "cover": {
+    "photo": "media/derived/cover_lyn_esrgan_x4.png",
+    "photo_position": "center 30%",
+    "headline_lines": [
+      "Nothing Stops",
+      "This Train"
+    ],
+    "callouts": [
+      "AUTHOR OF BROKEN MONEY",
+      "THE STOLGUARD INCIDENT, HER SCI FI NOVEL",
+      "MACRO, FISCAL DOMINANCE AND BITCOIN",
+      "GP, EGO DEATH CAPITAL",
+      "1.14M FOLLOWERS",
+      "394 PULLED POSTS · 60.9M VIEWS"
+    ],
+    "edition_label": "Lyn Alden · (2026 Pulled Highlights)"
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · {month_posts:01} PULLED POSTS · {month_views:01} VIEWS",
+        "blurb": "JANUARY OPENED WITH THE TRAIN ALREADY ROLLING. NOTHING STOPS THIS TRAIN, SHE WROTE, WHILE THE DOLLAR SLIPPED, MOVIE CRAFT BENT TO DISTRACTED VIEWERS, AND SHE SHARED THE 30 MINUTE VIDEO VERSION OF BROKEN MONEY.",
+        "script_left": "meet",
+        "script_right": "Lyn",
+        "photo": "media/derived/cover_lyn_esrgan_x4.png",
+        "photo_position": "center 30%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-24_2015211815110619539_0_photo.jpg",
+          "media/2026-01/2026-01-27_2016268930591928614_0_photo.jpg",
+          "media/2026-01/2026-01-14_2011543903988814249_0_photo.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "Heck of a morning to sleep in.",
+            "media": "",
+            "sticky": true
+          },
+          "7": {
+            "note": "Nothing stops this train, again",
+            "media": ""
+          },
+          "8": {
+            "note": "Network effects last longer than we think",
+            "media": ""
+          },
+          "11": {
+            "note": "Tracking protesters to police protest",
+            "media": "media/derived/cal_01_11_fit.jpg",
+            "caption": "Protest meme",
+            "position": "center center"
+          },
+          "12": {
+            "note": "Whoa.",
+            "media": ""
+          },
+          "14": {
+            "note": "Everything else, or Epstein files?",
+            "media": "media/derived/cal_01_14_fit.jpg",
+            "caption": "Meme check",
+            "position": "center center"
+          },
+          "17": {
+            "note": "Movie craft bent to viewer distraction",
+            "media": "media/derived/cal_01_17_fit.jpg",
+            "caption": "Banking ETF",
+            "position": "center center"
+          },
+          "18": {
+            "note": "Pre-AI video: a golden age of evidence",
+            "media": "media/derived/cal_01_18_fit.jpg",
+            "caption": "Hype cycle",
+            "position": "center center"
+          },
+          "20": {
+            "note": "Dollar, stocks and bonds all fell",
+            "media": "media/derived/cal_01_20_fit.jpg",
+            "caption": "Sure, Jan",
+            "position": "center center"
+          },
+          "21": {
+            "note": "Chinese auto exports keep surging",
+            "media": "media/derived/cal_01_21_fit.jpg",
+            "caption": "Tap the sign",
+            "position": "center center"
+          },
+          "22": {
+            "note": "Luke Gromen's gold to oil ratio call",
+            "media": "",
+            "sticky": true
+          },
+          "24": {
+            "note": "Hamilton on stage, fed up with silver",
+            "media": "media/derived/cal_01_24_fit.jpg",
+            "caption": "Hamilton",
+            "position": "center center"
+          },
+          "25": {
+            "note": "DOGE never left a blip on spending",
+            "media": ""
+          },
+          "26": {
+            "note": "The 30 minute video version of Broken Money",
+            "media": ""
+          },
+          "27": {
+            "note": "The dollar breaks down, still in range",
+            "media": "media/derived/cal_01_27_fit.jpg",
+            "caption": "Silver chart",
+            "position": "center center"
+          },
+          "28": {
+            "note": "Mood before a fresh newsletter",
+            "media": ""
+          },
+          "29": {
+            "note": "Dreams about ordinary grocery runs",
+            "media": ""
+          },
+          "30": {
+            "note": "Well then.",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "february asked who still tells the truth",
+        "sub": "tariffs, AI safeguards, Korea's RAM, and a culture that cannot live on lies",
+        "hero_num": "{month_views:02}",
+        "hero_label": "february views across {month_posts:02} pulled posts · {month_likes:02} likes · {month_bookmarks:02} bookmarks",
+        "rows": [
+          {
+            "lead": "888.8K views",
+            "title": "AI safeguards, stated for context",
+            "detail": "Feb 24: no fully autonomous weapons, no mass surveillance of US citizens"
+          },
+          {
+            "lead": "350.6K views",
+            "title": "Remember the Fort Knox audit talk?",
+            "detail": "Feb 23: a dry question about last year's gold reserve promises"
+          },
+          {
+            "lead": "317.7K views",
+            "title": "Everyone on X became an Iran expert",
+            "detail": "Feb 28: a wry jab at the timeline's overnight expertise"
+          },
+          {
+            "lead": "261.4K views",
+            "title": "It's Korea's turn, thanks to RAM",
+            "detail": "Feb 13: three companies make nearly all the world's RAM"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Feb 13",
+            "A culture cannot long persist on falsities"
+          ],
+          [
+            "Feb 20",
+            "Supreme Court strikes down emergency tariff powers"
+          ],
+          [
+            "Active days",
+            "{month_active_days:02} of 28 · {month_likes:02} likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-13_2022107417946075284_0_photo.png",
+          "media/2026-02/2026-02-26_2027033196257255669_0_photo.png",
+          "media/2026-02/2026-02-17_2023769756063383629_0_photo.png"
+        ],
+        "days": {
+          "13": {
+            "note": "It's Korea's turn, thanks to RAM",
+            "media": "media/derived/cal_02_13_fit.jpg",
+            "caption": "Bridgerton",
+            "position": "center center"
+          },
+          "15": {
+            "note": "A reaction meme, posted without words",
+            "media": ""
+          },
+          "17": {
+            "note": "Truth as principal currency again",
+            "media": "media/derived/cal_02_17_fit.jpg",
+            "caption": "Matrix meme",
+            "position": "center center"
+          },
+          "20": {
+            "note": "Supreme Court strikes down tariff powers",
+            "media": "media/derived/cal_02_20_fit.jpg",
+            "caption": "GDP by quarter",
+            "position": "center center"
+          },
+          "21": {
+            "note": "Real.",
+            "media": ""
+          },
+          "22": {
+            "note": "A reaction meme, posted without words",
+            "media": ""
+          },
+          "23": {
+            "note": "Remember the Fort Knox gold audit talk?",
+            "media": "media/derived/cal_02_23_fit.jpg",
+            "caption": "AI car wash test",
+            "position": "center center"
+          },
+          "24": {
+            "note": "AI safeguards, laid out for context",
+            "media": "",
+            "sticky": true
+          },
+          "25": {
+            "note": "Same thing for social media.",
+            "media": "media/derived/cal_02_25_fit.jpg",
+            "caption": "Sci fi still",
+            "position": "center center"
+          },
+          "26": {
+            "note": "AI capex value may skip the megacaps",
+            "media": "media/derived/cal_02_26_fit.jpg",
+            "caption": "Nvidia earnings",
+            "position": "center center"
+          },
+          "27": {
+            "note": "Shared a passage from the statement",
+            "media": "media/derived/cal_02_27_fit.jpg",
+            "caption": "From the statement",
+            "position": "center center"
+          },
+          "28": {
+            "note": "Everyone on X is now an Iran expert",
+            "media": "media/derived/cal_02_28_fit.jpg",
+            "caption": "Why not?",
+            "position": "center center"
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · THE MONTH HER SCI FI NOVEL REACHED READERS",
+        "bot_label": "{month_posts:03} PULLED POSTS · {month_views:03} VIEWS · {month_likes:03} LIKES",
+        "photo1": "media/2026-03/2026-03-13_2032450478370377985_0_photo.png",
+        "tape1": "launch day",
+        "photo2": "media/2026-03/2026-03-27_2037542246136844682_0_photo.jpg",
+        "tape2": "nuclear chart",
+        "notes": [
+          [
+            "MAR 13",
+            "MY NEW SCI FI THRILLER, THE STOLGUARD INCIDENT, IS NOW AVAILABLE! 876.6K VIEWS"
+          ],
+          [
+            "MAR 14",
+            "TOP NEW RELEASE IN CYBERPUNK AND TECHNOTHRILLER"
+          ],
+          [
+            "MAR 27",
+            "STILL CAN'T BELIEVE THEY DID THIS. 912.9K VIEWS ON THE GERMAN NUCLEAR CHART"
+          ]
+        ],
+        "title": "her sci fi novel reached readers"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-13_2032450478370377985_0_photo.png",
+          "media/2026-03/2026-03-14_2032779755661996170_1_photo.jpg",
+          "media/2026-03/2026-03-29_2038201086884856005_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Check AI videos before sharing them",
+            "media": "media/derived/cal_03_01_fit.jpg",
+            "caption": "Greco-maxing",
+            "position": "center center"
+          },
+          "3": {
+            "note": "Grok hallucinates too, so double check",
+            "media": ""
+          },
+          "4": {
+            "note": "CEO burger videos, less appetizing",
+            "media": ""
+          },
+          "5": {
+            "note": "Shipping works, and nobody remembers",
+            "media": ""
+          },
+          "6": {
+            "note": "The strategic reserve, refilled or not",
+            "media": ""
+          },
+          "7": {
+            "note": "This is my oil quant.",
+            "media": "media/derived/cal_03_07_fit.jpg",
+            "caption": "Shipping meme",
+            "position": "center center"
+          },
+          "10": {
+            "note": "Toucans exist, so cheer up",
+            "media": "media/derived/cal_03_10_fit.jpg",
+            "caption": "Phone meme",
+            "position": "center center"
+          },
+          "13": {
+            "note": "The Stolguard Incident is out now",
+            "media": "media/derived/cal_03_13_fit.jpg",
+            "caption": "Book launch",
+            "position": "center center"
+          },
+          "14": {
+            "note": "Top new release in cyberpunk",
+            "media": "media/derived/cal_03_14_fit.jpg",
+            "caption": "#1 cyberpunk",
+            "position": "center center"
+          },
+          "15": {
+            "note": "Creativity has to be felt, not forced",
+            "media": ""
+          },
+          "20": {
+            "note": "$200 billion is $1,500 per household",
+            "media": ""
+          },
+          "22": {
+            "note": "March newsletter on the gradual print",
+            "media": "media/derived/cal_03_22_fit.jpg",
+            "caption": "Brent crude",
+            "position": "center center"
+          },
+          "24": {
+            "note": "Energy shortages hit the poorest hardest",
+            "media": ""
+          },
+          "25": {
+            "note": "Never turned on monetization here",
+            "media": "",
+            "sticky": true
+          },
+          "26": {
+            "note": "Why nothing stops this train",
+            "media": ""
+          },
+          "27": {
+            "note": "Still can't believe they did this.",
+            "media": "media/derived/cal_03_27_fit.jpg",
+            "caption": "Nuclear chart",
+            "position": "center center"
+          },
+          "29": {
+            "note": "Philly and South Jersey pizza, defended",
+            "media": "media/derived/cal_03_29_fit.jpg",
+            "caption": "Private credit",
+            "position": "center center"
+          },
+          "30": {
+            "note": "When will she be chill about energy?",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "april was the month her calm voice carried furthest",
+        "sub": "{month_posts:04} pulled posts · {month_likes:04} likes · {month_bookmarks:04} bookmarks, her biggest pulled month",
+        "hero_num": "{month_views:04}",
+        "hero_label": "april views, the most of any pulled month in 2026",
+        "hits": [
+          {
+            "meta": "Apr 16 · Top pulled post",
+            "text": "\"Brutal headline.\"",
+            "stat": "1,371,443 views · 44,635 likes"
+          },
+          {
+            "meta": "Apr 13 · Respect for readers",
+            "text": "Those who challenge their audience actually respect it",
+            "stat": "132,599 views · 3,251 likes"
+          },
+          {
+            "meta": "Apr 23 · Energy reserves",
+            "text": "Japan holds more strategic petroleum reserves than all of Europe",
+            "stat": "257,653 views · 2,943 likes"
+          }
+        ],
+        "mantra": {
+          "quote": "\"Nothing stops this train.\"",
+          "meta": "APR 27, 2026"
+        },
+        "footer_rows": [
+          [
+            "Apr 15",
+            "PBD podcast on markets, energy and the economy"
+          ],
+          [
+            "Apr 21",
+            "US bank unrealized losses of $300B, put in context"
+          ],
+          [
+            "Active days",
+            "{month_active_days:04} of 30 · {month_bookmarks:04} bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-08_2041992427586678922_0_photo.jpg",
+          "media/2026-04/2026-04-12_2043379855585063035_0_photo.png",
+          "media/2026-04/2026-04-06_2041221086398820429_0_photo.png"
+        ],
+        "days": {
+          "6": {
+            "note": "Berkshire's cash is 44% of its value",
+            "media": "media/derived/cal_04_06_fit.jpg",
+            "caption": "Berkshire cash",
+            "position": "center center"
+          },
+          "7": {
+            "note": "Someone should write a book about this.",
+            "media": ""
+          },
+          "8": {
+            "note": "A short prologue opens Stolguard",
+            "media": "media/derived/cal_04_08_fit.jpg",
+            "caption": "Prologue page",
+            "position": "center center"
+          },
+          "9": {
+            "note": "Tbill rollovers get too much airtime",
+            "media": ""
+          },
+          "10": {
+            "note": "Only 116,000 Americans extract oil and gas",
+            "media": "media/derived/cal_04_10_fit.jpg",
+            "caption": "Oil jobs",
+            "position": "center center"
+          },
+          "11": {
+            "note": "Tariffs and goods inflation, per the Fed",
+            "media": "media/derived/cal_04_11_fit.jpg",
+            "caption": "Tariffs chart",
+            "position": "center center"
+          },
+          "12": {
+            "note": "Who is blocking the strait, the meme",
+            "media": "media/derived/cal_04_12_fit.jpg",
+            "caption": "Spider-Man",
+            "position": "center center"
+          },
+          "13": {
+            "note": "Those who challenge readers respect them",
+            "media": "media/derived/cal_04_13_fit.jpg",
+            "caption": "STRC preferred",
+            "position": "center center"
+          },
+          "15": {
+            "note": "PBD podcast on markets and energy",
+            "media": ""
+          },
+          "16": {
+            "note": "Brutal headline.",
+            "media": "media/derived/cal_04_16_fit.jpg",
+            "caption": "Merica meme",
+            "position": "center center"
+          },
+          "18": {
+            "note": "R. Christopher Whalen, a favorite on banks",
+            "media": ""
+          },
+          "19": {
+            "note": "A reaction meme, posted without words",
+            "media": ""
+          },
+          "20": {
+            "note": "UAE swap lines look preemptive",
+            "media": ""
+          },
+          "21": {
+            "note": "Bank unrealized losses, put in context",
+            "media": "media/derived/cal_04_21_fit.jpg",
+            "caption": "FICO at 95x",
+            "position": "center center"
+          },
+          "23": {
+            "note": "Japan holds more oil reserves than Europe",
+            "media": "media/derived/cal_04_23_fit.jpg",
+            "caption": "Oil reserves",
+            "position": "center center"
+          },
+          "24": {
+            "note": "Should've let them merge.",
+            "media": ""
+          },
+          "25": {
+            "note": "Rate hikes raised federal interest costs",
+            "media": ""
+          },
+          "27": {
+            "note": "Nothing stops this train.",
+            "media": "",
+            "sticky": true
+          },
+          "29": {
+            "note": "Bessent's resting face, worth studying",
+            "media": "media/derived/cal_04_29_fit.jpg",
+            "caption": "Resting face",
+            "position": "center center"
+          },
+          "30": {
+            "note": "The BOJ reminds yen bears of its firepower",
+            "media": "media/derived/cal_04_30_fit.jpg",
+            "caption": "Yen chart",
+            "position": "center center"
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "may 2026 · {month_posts:05} pulled posts · {month_views:05} views",
+        "top_right": "{month_likes:05} likes · {month_active_days:05} active days",
+        "mid_caption": "a novel that found new voices, in Italian and in audio",
+        "center_quote": "The Stolguard Incident is divided into 2 parts. But really it's two halves.",
+        "photo": "media/2026-05/2026-05-20_2057075933668905338_0_photo.jpg",
+        "bot_label": "Broken Money in Italian, the Stolguard audiobook, and a Bitcoin Magazine longform"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-20_2057075933668905338_0_photo.jpg",
+          "media/2026-05/2026-05-07_2052426440612692232_0_photo.jpg",
+          "media/2026-05/2026-05-22_2057880296725328312_0_photo.png"
+        ],
+        "days": {
+          "7": {
+            "note": "Azula inspired Fallon in Stolguard",
+            "media": "media/derived/cal_05_07_fit.jpg",
+            "caption": "Azula inspo",
+            "position": "center center"
+          },
+          "8": {
+            "note": "Broken Money is out in Italian now",
+            "media": "media/derived/cal_05_08_fit.jpg",
+            "caption": "Debasement",
+            "position": "center center"
+          },
+          "10": {
+            "note": "Impersonator scam emails, please ignore",
+            "media": ""
+          },
+          "11": {
+            "note": "A reaction meme, posted without words",
+            "media": "media/derived/cal_05_11_fit.jpg",
+            "caption": "KYC everyone",
+            "position": "center center"
+          },
+          "12": {
+            "note": "Five years of above target inflation",
+            "media": "media/derived/cal_05_12_fit.jpg",
+            "caption": "Inflation",
+            "position": "center center"
+          },
+          "13": {
+            "note": "Mortgages outweigh every other debt",
+            "media": ""
+          },
+          "16": {
+            "note": "A reaction meme, posted without words",
+            "media": ""
+          },
+          "17": {
+            "note": "The push for this grows from many places",
+            "media": ""
+          },
+          "18": {
+            "note": "Amazon's summary of her sci fi novel",
+            "media": "media/derived/cal_05_18_fit.jpg",
+            "caption": "Book summary",
+            "position": "center center"
+          },
+          "20": {
+            "note": "The Stolguard audiobook arrives",
+            "media": "media/derived/cal_05_20_fit.jpg",
+            "caption": "Audiobook",
+            "position": "center center"
+          },
+          "22": {
+            "note": "Homelander really was an S-tier meme source.",
+            "media": "media/derived/cal_05_22_fit.jpg",
+            "caption": "Sentiment",
+            "position": "center center"
+          },
+          "23": {
+            "note": "Audiobook link working again",
+            "media": ""
+          },
+          "28": {
+            "note": "Bitcoin Magazine print piece is online",
+            "media": "media/derived/cal_05_28_fit.jpg",
+            "caption": "Two halves",
+            "position": "center center"
+          },
+          "29": {
+            "note": "Founder wealth is rarely cash in a bank",
+            "media": ""
+          },
+          "30": {
+            "note": "There is no long term plan here",
+            "media": ""
+          },
+          "31": {
+            "note": "Let Americans decide which causes to back",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/2026-06/2026-06-14_2065969032872824888_0_photo.jpg",
+        "headline1": "gold, beaches, a million followers",
+        "headline2": "what june held between the charts and the coast",
+        "widget_title": "FOUR JUNE MOMENTS FROM THE PULLED POSTS",
+        "big_stat": "{month_views:06} views",
+        "rows": [
+          [
+            "Jun 14 · Egypt",
+            "Egyptian beaches beat the Jersey coast she grew up near"
+          ],
+          [
+            "Jun 15 · Gold",
+            "US GDP in ounces of gold: 551.8K views, 912 bookmarks"
+          ],
+          [
+            "Jun 22 · Milestone",
+            "Here's what I learned from reaching a million followers."
+          ],
+          [
+            "Jun 25 · Podcast",
+            "Back on Macro Voices with Erik Townsend"
+          ]
+        ],
+        "bottom_note": "{month_active_days:06} active days · {month_likes:06} likes · {month_bookmarks:06} bookmarks"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-14_2065969032872824888_0_photo.jpg",
+          "media/2026-06/2026-06-15_2066516585473360097_0_photo.png",
+          "media/2026-06/2026-06-20_2068340800505749766_0_photo.jpg"
+        ],
+        "days": {
+          "12": {
+            "note": "Reserve drawdown rate hits a record",
+            "media": ""
+          },
+          "13": {
+            "note": "A reaction meme, posted without words",
+            "media": "media/derived/cal_06_13_fit.jpg",
+            "caption": "KYC everyone",
+            "position": "center center"
+          },
+          "14": {
+            "note": "Egyptian beaches beat the Jersey coast",
+            "media": "media/derived/cal_06_14_fit.jpg",
+            "caption": "Egypt coast",
+            "position": "center center"
+          },
+          "15": {
+            "note": "US GDP denominated in ounces of gold",
+            "media": "media/derived/cal_06_15_fit.jpg",
+            "caption": "GDP in gold",
+            "position": "center center"
+          },
+          "16": {
+            "note": "Parents, not government, should decide",
+            "media": ""
+          },
+          "17": {
+            "note": "The new Fed chair's hawkish first presser",
+            "media": "media/derived/cal_06_17_fit.jpg",
+            "caption": "Gold chart",
+            "position": "center center"
+          },
+          "18": {
+            "note": "The Iranian AI rap battles peaked in April",
+            "media": ""
+          },
+          "20": {
+            "note": "The Most Interesting Man has a plan",
+            "media": "media/derived/cal_06_20_fit.jpg",
+            "caption": "Office meme",
+            "position": "center center"
+          },
+          "21": {
+            "note": "Pay per engagement encourages hype",
+            "media": ""
+          },
+          "22": {
+            "note": "What a million followers taught her",
+            "media": "",
+            "sticky": true
+          },
+          "23": {
+            "note": "They're right, but still it's funny.",
+            "media": "media/derived/cal_06_23_fit.jpg",
+            "caption": "Office meme",
+            "position": "center center"
+          },
+          "25": {
+            "note": "Back on Macro Voices with Erik Townsend",
+            "media": ""
+          },
+          "26": {
+            "note": "One of my favorite doctors is Ahmad Ammous.",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the builders and stories she stood beside",
+        "sub": "permanent capital, patient ownership, and a novel that keeps resurfacing",
+        "hero_num": "{month_views:07}",
+        "hero_label": "july views across {month_posts:07} pulled posts · {month_likes:07} likes",
+        "rows": [
+          {
+            "lead": "Jul 15",
+            "title": "Orange Juice, buy and hold",
+            "detail": "A company built to buy and hold businesses, backed by a bitcoin treasury"
+          },
+          {
+            "lead": "Jul 15",
+            "title": "Keep their vibes intact",
+            "detail": "Own the businesses, keep what made them work, back them with a solid balance sheet"
+          },
+          {
+            "lead": "Jul 20",
+            "title": "Permanent capital over flipping",
+            "detail": "Founders selling can choose owners who keep the business close to its roots"
+          },
+          {
+            "lead": "Jul 25",
+            "title": "Here's my current macro view.",
+            "detail": "A video update that drew 514.9K views and 6,468 likes"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Jul 5",
+            "DOGE dismantled, because nothing stops this train"
+          ],
+          [
+            "Jul 15",
+            "Her father in law's office, appreciated"
+          ],
+          [
+            "Active days",
+            "{month_active_days:07} of 31 · {month_bookmarks:07} bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-15_2077290565700382870_0_photo.jpg",
+          "media/2026-07/2026-07-25_2080988994863559109_0_video.jpg",
+          "media/2026-07/2026-07-29_2082565206564127092_0_photo.jpg"
+        ],
+        "days": {
+          "5": {
+            "note": "DOGE ends, nothing stops this train",
+            "media": ""
+          },
+          "7": {
+            "note": "CGI is actually good now, she realized",
+            "media": "media/derived/cal_07_07_fit.jpg",
+            "caption": "Match meme",
+            "position": "center center"
+          },
+          "11": {
+            "note": "A reaction meme, posted without words",
+            "media": "media/derived/cal_07_11_fit.jpg",
+            "caption": "Cat author",
+            "position": "center center"
+          },
+          "15": {
+            "note": "Orange Juice buys and holds businesses",
+            "media": "media/derived/cal_07_15_fit.jpg",
+            "caption": "His office",
+            "position": "center center"
+          },
+          "17": {
+            "note": "Still true btw.",
+            "media": ""
+          },
+          "19": {
+            "note": "Weekend vibes.",
+            "media": "media/derived/cal_07_19_fit.jpg",
+            "caption": "Weekend card game",
+            "position": "center center"
+          },
+          "20": {
+            "note": "AIs as the defense against AI attackers",
+            "media": "media/derived/cal_07_20_fit.jpg",
+            "caption": "AI defense",
+            "position": "center center"
+          },
+          "22": {
+            "note": "Audiobook duet narration, praised",
+            "media": "media/derived/cal_07_22_fit.jpg",
+            "caption": "War budget meme",
+            "position": "center center"
+          },
+          "25": {
+            "note": "Here's my current macro view.",
+            "media": "media/derived/cal_07_25_fit.jpg",
+            "caption": "Macro view",
+            "position": "center center"
+          },
+          "26": {
+            "note": "The whole morning lost to email",
+            "media": ""
+          },
+          "27": {
+            "note": "Real world's crazy, so she writes her own",
+            "media": ""
+          },
+          "29": {
+            "note": "Bond bulls just stare at Warsh now",
+            "media": "media/derived/cal_07_29_fit.jpg",
+            "caption": "Bond bulls",
+            "position": "center center"
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "she kept separating signal from noise",
+        "sub": "four macro posts to mostly ignore, and a quiet sunset over the Nile",
+        "hero_num": "{month_views:08}",
+        "hero_label": "august views across {month_posts:08} pulled posts · {month_bookmarks:08} bookmarks",
+        "rows": [
+          {
+            "lead": "Aug 5",
+            "title": "Four macro posts you can mostly ignore",
+            "detail": "Fed injections, Treasury buybacks, refinancing walls and bank losses, put in context"
+          },
+          {
+            "lead": "Aug 15",
+            "title": "Chapter 13 of Broken Money, free to read",
+            "detail": "483.5K views and 1,841 bookmarks, her third most bookmarked pulled post"
+          },
+          {
+            "lead": "Aug 19",
+            "title": "Bessent equals Yellen on buybacks",
+            "detail": "Everyone who comes into power blinks once they meet the fiscal train"
+          },
+          {
+            "lead": "Aug 20",
+            "title": "The yield curve is not even steep",
+            "detail": "Long bonds are not paying enough extra yield to entice buyers"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Aug 13",
+            "Sunset over the Nile delta, shared in four photos"
+          ],
+          [
+            "Aug 21",
+            "Her least prepared interview got her the job"
+          ],
+          [
+            "Active days",
+            "{month_active_days:08} of 31 · {month_likes:08} likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-13_2087941812753195275_2_photo.jpg",
+          "media/2026-08/2026-08-13_2087941812753195275_0_photo.jpg",
+          "media/2026-08/2026-08-20_2090357604509716842_0_photo.png"
+        ],
+        "days": {
+          "5": {
+            "note": "Four macro posts you can mostly ignore",
+            "media": "",
+            "sticky": true
+          },
+          "6": {
+            "note": "Rate hikes barely touch deficit inflation",
+            "media": ""
+          },
+          "8": {
+            "note": "A Breaking Bad meme, posted without words",
+            "media": ""
+          },
+          "9": {
+            "note": "Your attention is a valuable resource.",
+            "media": ""
+          },
+          "13": {
+            "note": "Sunset over the Nile delta",
+            "media": "media/derived/cal_08_13_fit.jpg",
+            "caption": "Nile sunset",
+            "position": "center center"
+          },
+          "14": {
+            "note": "Surveillance, then a breach, in Stolguard",
+            "media": ""
+          },
+          "15": {
+            "note": "Read chapter 13 of Broken Money, free",
+            "media": "",
+            "sticky": true
+          },
+          "16": {
+            "note": "A chart and a reaction gif",
+            "media": "media/derived/cal_08_16_fit.jpg",
+            "caption": "Quote screenshot",
+            "position": "center center"
+          },
+          "18": {
+            "note": "One must imagine Sisyphus happy.",
+            "media": "media/derived/cal_08_18_fit.jpg",
+            "caption": "Stolguard like",
+            "position": "center center"
+          },
+          "19": {
+            "note": "Bessent equals Yellen on buybacks",
+            "media": ""
+          },
+          "20": {
+            "note": "The yield curve isn't even steep",
+            "media": "media/derived/cal_08_20_fit.jpg",
+            "caption": "Yield curve",
+            "position": "center center"
+          },
+          "21": {
+            "note": "Her least prepared interview got the job",
+            "media": ""
+          },
+          "25": {
+            "note": "Bessent gives yields the Streisand effect",
+            "media": ""
+          },
+          "27": {
+            "note": "STRC back up to $98, near par",
+            "media": ""
+          },
+          "29": {
+            "note": "Warsh wants signals, Bessent acts",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · {month_posts:09} PULLED POSTS · {month_views:09} VIEWS",
+        "lines": [
+          "back from",
+          "Egypt,",
+          "writing new",
+          "sci fi."
+        ],
+        "detail_photo": "media/2026-09/2026-09-13_2099241612006047981_2_photo.jpg",
+        "main_photo": "media/2026-09/2026-09-10_2098077343549890967_1_photo.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-10_2098077343549890967_0_photo.jpg",
+          "media/2026-09/2026-09-13_2099241612006047981_1_photo.jpg",
+          "media/2026-09/2026-09-24_2103254606885068840_0_video.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Don't buy Clorox at 30x earnings",
+            "media": "media/derived/cal_09_01_fit.jpg",
+            "caption": "30x Clorox",
+            "position": "center center"
+          },
+          "5": {
+            "note": "Mistborn meets The Boys, a fair summary",
+            "media": "media/derived/cal_09_05_fit.jpg",
+            "caption": "Podcast meme",
+            "position": "center center"
+          },
+          "8": {
+            "note": "An early reader of The Awesome Portfolio",
+            "media": ""
+          },
+          "9": {
+            "note": "Orange Juice is hiring for social media",
+            "media": "media/derived/cal_09_09_fit.jpg",
+            "caption": "Spider-Man pointing",
+            "position": "center center"
+          },
+          "10": {
+            "note": "The Grand Egyptian Museum",
+            "media": "media/derived/cal_09_10_fit.jpg",
+            "caption": "GEM pyramid",
+            "position": "center center"
+          },
+          "11": {
+            "note": "A sad emoji for America",
+            "media": ""
+          },
+          "13": {
+            "note": "Street cats say hi in Egypt",
+            "media": "media/derived/cal_09_13_fit.jpg",
+            "caption": "Street cats",
+            "position": "center center"
+          },
+          "15": {
+            "note": "A reaction meme, posted without words",
+            "media": ""
+          },
+          "16": {
+            "note": "Back in America, ready to lock back in",
+            "media": ""
+          },
+          "18": {
+            "note": "People still care about 25 basis points",
+            "media": "",
+            "sticky": true
+          },
+          "22": {
+            "note": "Howard Marks memo on fiscal inflation",
+            "media": ""
+          },
+          "23": {
+            "note": "Writing another sci fi novel to stay sane",
+            "media": "",
+            "sticky": true
+          },
+          "24": {
+            "note": "Cute animated posters for Stolguard",
+            "media": "media/derived/cal_09_24_fit.jpg",
+            "caption": "Stolguard art",
+            "position": "center center"
+          },
+          "25": {
+            "note": "Car handles used to be perfect",
+            "media": ""
+          },
+          "26": {
+            "note": "Posting less, writing more sci fi",
+            "media": ""
+          },
+          "28": {
+            "note": "Alright, here are my 9 games.",
+            "media": "media/derived/cal_09_28_fit.jpg",
+            "caption": "My 9 games",
+            "position": "center center"
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/oct_indigo_editorial_bg.jpg",
+        "search_text": "october, when she chose signal over quantity",
+        "stops": [
+          {
+            "num": "01",
+            "label": "the flat yield curve",
+            "photo": "media/2026-10/2026-10-01_2105481171752649000_0_photo.png"
+          },
+          {
+            "num": "02",
+            "label": "Meb Faber's book",
+            "photo": "media/2026-10/2026-10-11_2109338212955283616_0_photo.jpg"
+          },
+          {
+            "num": "03",
+            "label": "Stolguard audiobook",
+            "photo": "media/2026-10/2026-10-23_2113427934484549751_0_photo.jpg"
+          },
+          {
+            "num": "04",
+            "label": "be like Picard",
+            "photo": "media/2026-10/2026-10-31_2116343619900596611_0_photo.jpg"
+          }
+        ],
+        "leg_labels": [
+          "Oct 1 to Oct 11",
+          "Oct 23 to Oct 31"
+        ],
+        "mantra_note": "Oct 1: I try to emphasize signal."
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-11_2109338212955283616_1_photo.jpg",
+          "media/2026-10/2026-10-23_2113427934484549751_0_photo.jpg",
+          "media/2026-10/2026-10-01_2105481171752649000_0_photo.png"
+        ],
+        "days": {
+          "1": {
+            "note": "Nobody is losing the end of the curve",
+            "media": "media/derived/cal_10_01_fit.jpg",
+            "caption": "Yield curve",
+            "position": "center center"
+          },
+          "3": {
+            "note": "Fiscal dominance, in a single chart",
+            "media": ""
+          },
+          "6": {
+            "note": "Bond yields mixed with Pokemon",
+            "media": ""
+          },
+          "7": {
+            "note": "Explained three and a half years earlier",
+            "media": ""
+          },
+          "9": {
+            "note": "Voldemort was never cool",
+            "media": ""
+          },
+          "11": {
+            "note": "Meb Faber's chart and history book",
+            "media": "media/derived/cal_10_11_fit.jpg",
+            "caption": "Meb's book",
+            "position": "center center"
+          },
+          "12": {
+            "note": "Structural bond bear, maybe turning neutral",
+            "media": "media/derived/cal_10_12_fit.jpg",
+            "caption": "Meme still",
+            "position": "center center"
+          },
+          "13": {
+            "note": "Fiscal dominance, and hikes won't fix it",
+            "media": "media/derived/cal_10_13_fit.jpg",
+            "caption": "Fed chair",
+            "position": "center center"
+          },
+          "14": {
+            "note": "Globally yes. Locally no.",
+            "media": ""
+          },
+          "15": {
+            "note": "The feed is all Avatar and Korra now",
+            "media": ""
+          },
+          "19": {
+            "note": "Careful borders and local cultures matter",
+            "media": ""
+          },
+          "20": {
+            "note": "Not great.",
+            "media": "media/derived/cal_10_20_fit.jpg",
+            "caption": "Labor share",
+            "position": "center center"
+          },
+          "21": {
+            "note": "Home prices keep chopping sideways",
+            "media": "media/derived/cal_10_21_fit.jpg",
+            "caption": "Home prices",
+            "position": "center center"
+          },
+          "22": {
+            "note": "One must imagine Sisyphus happy.",
+            "media": ""
+          },
+          "23": {
+            "note": "The audio version stays the top rated",
+            "media": "media/derived/cal_10_23_fit.jpg",
+            "caption": "Audiobook",
+            "position": "center center"
+          },
+          "24": {
+            "note": "Goku's voice actor is 90 years old",
+            "media": ""
+          },
+          "26": {
+            "note": "Value investors watch Brazil's sell off",
+            "media": ""
+          },
+          "27": {
+            "note": "A reaction image, no caption",
+            "media": ""
+          },
+          "28": {
+            "note": "When a protagonist kills to win",
+            "media": ""
+          },
+          "29": {
+            "note": "Higher rates don't fix every inflation",
+            "media": ""
+          },
+          "30": {
+            "note": "NYC interview with Natalie",
+            "media": ""
+          },
+          "31": {
+            "note": "Be like Jean Luc Picard, not Anakin",
+            "media": "media/derived/cal_10_31_fit.jpg",
+            "caption": "Picard",
+            "position": "center center"
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/nov_indigo_editorial_bg.jpg",
+        "kicker": "NOVEMBER 2026 · {month_posts:11} PULLED POSTS · {month_views:11} VIEWS · {month_bookmarks:11} BOOKMARKS",
+        "title_html": "reasons to follow (or unfollow) lyn",
+        "notes": [
+          "she says bitcoin is dead right now, then asks to check back in 2 to 3 years",
+          "she never turned on pay per engagement, because it rewards sensationalism",
+          "she calls bonds mediocre, and means it as the new winner",
+          "she hates flying, so she does fewer conferences",
+          "she wrote a sci fi novel and is already writing another",
+          "she explains why banks lever reserves instead of lending them"
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-23_2125011976065622390_0_photo.png",
+          "media/2026-11/2026-11-08_2119557882114916662_0_photo.png",
+          "media/2026-11/2026-11-17_2122831059226362149_0_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "note": "Bonds went from awful to mediocre",
+            "media": "media/derived/cal_11_02_fit.jpg",
+            "caption": "Bonds mediocre",
+            "position": "center center"
+          },
+          "3": {
+            "note": "More Aragon, less Anakin.",
+            "media": ""
+          },
+          "5": {
+            "note": "Nasdaq dips, value investors dip less",
+            "media": "media/derived/cal_11_05_fit.jpg",
+            "caption": "Picard meme",
+            "position": "center center"
+          },
+          "8": {
+            "note": "Single man risk in a mega cap",
+            "media": "media/derived/cal_11_08_fit.jpg",
+            "caption": "Apple chart",
+            "position": "center center"
+          },
+          "9": {
+            "note": "This is a key interview to watch",
+            "media": "",
+            "sticky": true
+          },
+          "10": {
+            "note": "Based egalitarianism, fairly applied",
+            "media": ""
+          },
+          "13": {
+            "note": "Every flight halted, nationwide.",
+            "media": ""
+          },
+          "14": {
+            "note": "She hates flying, so fewer conferences",
+            "media": ""
+          },
+          "15": {
+            "note": "It's been a crazy year. I mean week.",
+            "media": ""
+          },
+          "16": {
+            "note": "Banks lever reserves, they don't lend them",
+            "media": "",
+            "sticky": true
+          },
+          "17": {
+            "note": "Make bitcoin fun again.",
+            "media": "media/derived/cal_11_17_fit.jpg",
+            "caption": "Magic cards",
+            "position": "center center"
+          },
+          "18": {
+            "note": "OJ recruits face to face for talent",
+            "media": ""
+          },
+          "20": {
+            "note": "Bonds flat while stocks, gold, bitcoin fell",
+            "media": "media/derived/cal_11_20_fit.jpg",
+            "caption": "GTA 6 meme",
+            "position": "center center"
+          },
+          "21": {
+            "note": "Bitcoin is dead right now. It fell 56%.",
+            "media": "",
+            "sticky": true
+          },
+          "22": {
+            "note": "Grok's suggested prompts on her feed",
+            "media": ""
+          },
+          "23": {
+            "note": "Bitcoin bottomed versus gold as war began",
+            "media": "media/derived/cal_11_23_fit.jpg",
+            "caption": "BTC vs gold",
+            "position": "center center"
+          },
+          "24": {
+            "note": "We live in a simulation.",
+            "media": ""
+          },
+          "25": {
+            "note": "Bitcoin and gold charts, side by side",
+            "media": "media/derived/cal_11_25_fit.jpg",
+            "caption": "BTC/gold",
+            "position": "center center"
+          },
+          "26": {
+            "note": "Random insane skills should be treasured",
+            "media": ""
+          },
+          "27": {
+            "note": "Studying public speaking from Costanza",
+            "media": ""
+          },
+          "29": {
+            "note": "Almost all crypto is a scam by now",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "the words that defined her 2026",
+        "rows": [
+          "F K 2 0 2 6 M R T V P X N",
+          "I S T O L G U A R D K Z R",
+          "S X B I T C O I N Q 3 9 4",
+          "C P F I S C A L V H C T D",
+          "A N B O N D S X 6 0 . 9 M",
+          "L R I N F L A T I O N K F",
+          "T V E G Y P T Z Q W H J B",
+          "R Q G O L D R X H S M P Q",
+          "A M 7 2 3 . 3 K P N D V W",
+          "I R W 5 5 . 9 K X T Q L M",
+          "N F H M A C R O Z N K V X"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 9,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 10,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 8,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "len": 9,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "len": 6,
+            "kind": "num"
+          },
+          {
+            "row": 9,
+            "col": 3,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 3,
+            "len": 5,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 0,
+          "col": 0,
+          "len": 11
+        },
+        "legend_words": "Counts are pulled posts mentioning each word: STOLGUARD 14 · TRAIN 14 · BITCOIN 13 · INFLATION 13 · FISCAL 12 · MACRO 10 · GOLD 9 · EGYPT 5",
+        "legend_numbers": "394 PULLED POSTS · 60.9M VIEWS · 723.3K LIKES · 55.9K BOOKMARKS · 2026",
+        "strip_left": "December closed with the pinned newsletter, the gradual print returning, and a reminder not to outsource your thinking to AI.",
+        "strip_right": "{month_posts:12} pulled posts<br/>3.1M views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-01_2127875241326309675_0_photo.png",
+          "media/2026-12/2026-12-13_2132221107587461135_0_photo.png",
+          "media/2026-12/2026-12-19_2134333766357168260_0_photo.png"
+        ],
+        "days": {
+          "1": {
+            "note": "Social Security trust depletes fast",
+            "media": "media/derived/cal_12_01_fit.jpg",
+            "caption": "Trust fund",
+            "position": "center center"
+          },
+          "2": {
+            "note": "Overnight repos, in and out again",
+            "media": ""
+          },
+          "3": {
+            "note": "Her final bearish crypto piece, a year on",
+            "media": ""
+          },
+          "4": {
+            "note": "Repo facility usage near zero today",
+            "media": ""
+          },
+          "5": {
+            "note": "A super intelligence breaks cryptography",
+            "media": "media/derived/cal_12_05_fit.jpg",
+            "caption": "Stolguard",
+            "position": "center center"
+          },
+          "9": {
+            "note": "Dead Internet Theory, fed by AI content",
+            "media": "media/derived/cal_12_09_fit.jpg",
+            "caption": "Not great, Bob",
+            "position": "center center"
+          },
+          "11": {
+            "note": "The gradual print is back.",
+            "media": "media/derived/cal_12_11_fit.jpg",
+            "caption": "Crack spreads",
+            "position": "center center"
+          },
+          "13": {
+            "note": "December newsletter, and it is pinned",
+            "media": "media/derived/cal_12_13_fit.jpg",
+            "caption": "Fed balance",
+            "position": "center center"
+          },
+          "18": {
+            "note": "Don't outsource your thinking to AI",
+            "media": ""
+          },
+          "19": {
+            "note": "Podcasts using AI pics of their guests",
+            "media": "media/derived/cal_12_19_fit.jpg",
+            "caption": "Caterpillar",
+            "position": "center center"
+          },
+          "20": {
+            "note": "Finales are really hard.",
+            "media": ""
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "headline_html": "the train kept [[rolling]]",
+    "subhead": "394 pulled posts from Jan 3 to Dec 20, 2026: calm fiscal math, a first sci fi novel, and Egypt in between.",
+    "photos": [
+      "media/derived/cover_lyn_esrgan_x4.png",
+      "media/2026-03/2026-03-13_2032450478370377985_0_photo.png",
+      "media/2026-09/2026-09-10_2098077343549890967_1_photo.jpg",
+      "media/2026-08/2026-08-13_2087941812753195275_2_photo.jpg",
+      "media/2026-06/2026-06-15_2066516585473360097_0_photo.png"
+    ],
+    "stats": [
+      {
+        "value": "394",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "60.9M",
+        "label": "Pulled Views"
+      },
+      {
+        "value": "723.3K",
+        "label": "Likes"
+      },
+      {
+        "value": "55.9K",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "Lyn Alden · Jan 3 to Dec 20, 2026 · 194 active days",
+    "photo_fits": [
+      "cover",
+      "cover",
+      "cover",
+      "cover",
+      "contain"
+    ]
+  }
+}

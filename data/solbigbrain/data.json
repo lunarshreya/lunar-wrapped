@@ -1,0 +1,695 @@
+{
+  "slug": "solbigbrain",
+  "handle": "SOLBigBrain",
+  "category": "creator_analyst",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "S◎L Big Brain",
+    "first_name": "SBB",
+    "monogram": "SBB",
+    "portrait": "media/derived/profile_pic_pixel_x5.png"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "BigBrainVC": "BigBrainVC",
+    "0xZergs": "Zergs",
+    "Claynosaurz": "Claynosaurz",
+    "vidor_solflare": "Vidor of Solflare",
+    "ThePumponomics": "ThePumponomics",
+    "mert": "mert",
+    "krakenfx": "Kraken",
+    "galaxyhq": "Galaxy",
+    "solBOOGLE": "solBOOGLE",
+    "SolanaMBS": "SolanaMBS",
+    "MonkeDAO": "MonkeDAO",
+    "AzraGames": "Azra Games"
+  },
+  "cover": {
+    "photo": "media/derived/profile_pic_pixel_x5.png",
+    "photo_position": "center 40%",
+    "headline_lines": [
+      "Buy Fear,",
+      "Sell Euphoria"
+    ],
+    "edition_label": "S◎L BIG BRAIN · 2026 WRAPPED",
+    "callouts": [
+      "SOLANA INVESTOR · BIGBRAINVC",
+      "ADVISOR TO AZRA GAMES",
+      "307.8K FOLLOWERS · SINCE 2021",
+      "24 PULLED POSTS · 1.65M VIEWS",
+      "18.2K LIKES · 2.2K BOOKMARKS",
+      "TOP POST NOV 4 · 293.0K VIEWS"
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · 5 PULLED POSTS · 212.0K VIEWS",
+        "blurb": "HE OPENED 2026 BY ADMITTING HE HAD BEEN QUIET, THEN BOUGHT DISCOUNTED ZEC WHILE OTHERS WERE FEARFUL. JANUARY BROUGHT A SCAMMER WARNING, A LESSON ON SOFT CAPS, A RED LIGHT BED FOR THE OFFICE, AND AN EARLY BET ON ZERGS.",
+        "script_left": "meet",
+        "script_right": "SBB",
+        "photo": "media/derived/profile_pic_pixel_x5.png",
+        "photo_position": "center 30%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/cal_01_22_fit.jpg"
+        ],
+        "days": {
+          "8": {
+            "note": "Quiet, but still bullish, buying discounted ZEC"
+          },
+          "11": {
+            "media": null,
+            "note": "Warned about a LinkedIn scammer posing as his fund"
+          },
+          "21": {
+            "note": "NEVER ape into a soft cap with no hard cap"
+          },
+          "22": {
+            "media": "media/derived/cal_01_22_fit.jpg",
+            "caption": "Health is wealth"
+          },
+          "27": {
+            "note": "Proud early backer of Zergs and team"
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "the convictions he kept quiet",
+        "sub": "February had 0 pulled original or quote posts, so we read the beliefs he carried all year",
+        "hero_num": "24",
+        "hero_label": "pulled original and quote posts in 2026 · 1.65M views · 18.2K likes",
+        "rows": [
+          {
+            "lead": "ZEC",
+            "title": "Buying fear when the price dips and nothing has changed",
+            "detail": "On Jan 8 he thanked the market for discounted ZEC; on Aug 28 he called it his second largest position behind SOL"
+          },
+          {
+            "lead": "SOL",
+            "title": "A Solana bull through a brutal drawdown",
+            "detail": "Disinflation vote in August, NFT excitement in September, and a December plea to just survive"
+          },
+          {
+            "lead": "Safety",
+            "title": "Warning newer investors before they get hurt",
+            "detail": "A LinkedIn impersonator in January, and a hard cap lesson that drew 67.5K views"
+          },
+          {
+            "lead": "Giving back",
+            "title": "Win, and help win",
+            "detail": "In November he built a tool to find money left in old protocols, then reached out manually to help the homies"
+          }
+        ],
+        "footer_rows": [
+          [
+            "February main feed",
+            "0 pulled original or quote posts (replies excluded)"
+          ],
+          [
+            "Year pulled totals",
+            "24 posts across 16 active days · 2.2K bookmarks"
+          ],
+          [
+            "Followers",
+            "307.8K followers on his public profile"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": []
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · 0 PULLED POSTS",
+        "bot_label": "JANUARY LESSONS, KEPT IN THE SCRAPBOOK",
+        "photo1": "media/derived/mar_indigo_dots_bg.jpg",
+        "tape1": "QUIET ON MAIN",
+        "photo2": "media/derived/mar_indigo_chevron_bg.jpg",
+        "tape2": "STILL BUYING FEAR",
+        "notes": [
+          [
+            "JAN 08",
+            "BOUGHT DISCOUNTED ZEC WHILE PEOPLE WERE FEARFUL AND NOTHING FUNDAMENTAL HAD CHANGED"
+          ],
+          [
+            "JAN 21",
+            "LESSON FOR NEWER INVESTORS: NEVER APE INTO A SOFT CAP WITH NO HARD CAP (67.5K VIEWS)"
+          ],
+          [
+            "JAN 22",
+            "ADDED A RED LIGHT AND PEMF BED TO THE OFFICE FOR THE WHOLE TEAM"
+          ],
+          [
+            "QUIET",
+            "NO ORIGINAL OR QUOTE POSTS WERE PULLED FOR MARCH"
+          ]
+        ],
+        "title": "quiet march scrapbook"
+      },
+      "calendar": {
+        "heroes": []
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "lessons from a quiet spring",
+        "sub": "April had 0 pulled original or quote posts, so we revisit the warnings he posted in January",
+        "hero_num": "0",
+        "hero_label": "pulled original or quote posts in April · replies and reposts excluded",
+        "hits": [
+          {
+            "meta": "JAN 21 · 67.5K VIEWS",
+            "text": "\"NEVER ape into something that lists only a soft cap and not a hard cap.\"",
+            "stat": "317 likes · 42 bookmarks · a lesson for newer folks investing"
+          },
+          {
+            "meta": "JAN 11 · 21.2K VIEWS",
+            "text": "He warned that a scammer on LinkedIn was claiming to be with BigBrainVC and was not. \"Scammers getting more creative. Be safe out there.\"",
+            "stat": "260 likes · 75 replies"
+          },
+          {
+            "meta": "JAN 08 · 33.9K VIEWS",
+            "text": "\"I've been quiet, but when I see some good FUD and price action move down while people are fearful but nothing fundamentally has changed, I stay bullish and buy more.\"",
+            "stat": "587 likes · 105 replies"
+          }
+        ],
+        "footer_rows": [
+          [
+            "April main feed",
+            "0 pulled original or quote posts"
+          ],
+          [
+            "January pulled total",
+            "5 posts · 212.0K views · 2,068 likes"
+          ],
+          [
+            "Next pulled post",
+            "July 3 · Is the bear market over yet??"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": []
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "MAY 2026 · 0 PULLED POSTS",
+        "top_right": "ONE JANUARY LINE, STILL TRUE",
+        "photo": "media/derived/may_indigo_editorial_bg.jpg",
+        "mid_caption": "May had 0 pulled original or quote posts, so the missing piece is a line he posted on January 22.",
+        "bot_label": "JAN 22 · 42.3K VIEWS · 573 LIKES · 210 REPLIES",
+        "center_quote": "\"Health is wealth.\""
+      },
+      "calendar": {
+        "heroes": []
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/derived/jun_indigo_editorial_bg.jpg",
+        "headline1": "quiet on main,",
+        "headline2": "still buying the fear",
+        "widget_title": "JUNE 2026 · OFF THE MAIN FEED",
+        "big_stat": "0",
+        "rows": [
+          [
+            "Pulled original or quote posts in June",
+            "0"
+          ],
+          [
+            "Quiet pulled stretch",
+            "February to June"
+          ],
+          [
+            "Followers still watching",
+            "307.8K"
+          ],
+          [
+            "The return, July 3",
+            "144.8K views"
+          ]
+        ],
+        "bottom_note": "Five months with no pulled original or quote posts, then one July question: is the bear market over yet??"
+      },
+      "calendar": {
+        "heroes": []
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the people he came back for",
+        "sub": "July 3 he asked if the bear market was over, then spent the day crediting builders and holders",
+        "hero_num": "532.1K",
+        "hero_label": "July views across 8 pulled posts · 5,469 likes · the biggest pulled month by views",
+        "rows": [
+          {
+            "lead": "Jul 3",
+            "title": "Claynosaurz, one of his favorite NFT collections",
+            "detail": "\"There’s finally some hope I get some return on the millions I spent on NFTs.\""
+          },
+          {
+            "lead": "Jul 3",
+            "title": "Vidor and the work behind Solflare",
+            "detail": "He came away really impressed after a few chats, saying switching wallets is a pain but stuff like this makes a difference"
+          },
+          {
+            "lead": "Jul 3",
+            "title": "ThePumponomics, a newer account worth a follow",
+            "detail": "He praised the transparency and honesty in how those trades and positions are reached (78 bookmarks)"
+          },
+          {
+            "lead": "Jul 3",
+            "title": "BigBrainVC updated its website",
+            "detail": "He announced the updated BigBrainVC website, with new investments from the past 6 to 12 months listed (62 bookmarks)"
+          }
+        ],
+        "footer_rows": [
+          [
+            "July 3",
+            "6 pulled posts in one day · 144.8K views on the return post"
+          ],
+          [
+            "July 4 and 8",
+            "Vibing on the 4th, then withdrawing from CEXs over KYC questions"
+          ],
+          [
+            "July pulled total",
+            "3 active days · 214 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/cal_07_08_fit.jpg",
+          "media/derived/cal_07_04_fit.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "Is the bear market over yet?? Ready to post"
+          },
+          "4": {
+            "media": "media/derived/cal_07_04_fit.jpg",
+            "caption": "4th of July vibes"
+          },
+          "8": {
+            "media": "media/derived/cal_07_08_fit.jpg",
+            "caption": "CEX fatigue"
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "august, one loud friday",
+        "sub": "On August 28 the double disinflation proposal passed and his ZEC conviction went on record",
+        "hero_num": "234.1K",
+        "hero_label": "August views across 2 pulled posts on Aug 28 · 2,583 likes · 146 bookmarks",
+        "hits": [
+          {
+            "meta": "AUG 28 · 58.7K VIEWS",
+            "text": "\"SGP-0002 Double Disinflation proposal JUST PASSED\", with thanks to mert, Kraken and Galaxy for pushing it over the line.",
+            "stat": "1,433 likes · 101 replies"
+          },
+          {
+            "meta": "AUG 28 · 175.4K VIEWS",
+            "text": "\"ZEC is my second largest position behind SOL & I am still actively accumulating on dips under $800 (Picked up ~$600K more this morning).\"",
+            "stat": "1,150 likes · 120 bookmarks · his second most viewed pulled post"
+          }
+        ],
+        "mantra": {
+          "quote": "\"I held & bought more.\"",
+          "meta": "AUGUST 28 · ZEC CONVICTION · 175.4K VIEWS"
+        },
+        "footer_rows": [
+          [
+            "August main feed",
+            "2 pulled posts on 1 active day"
+          ],
+          [
+            "August engagement",
+            "2,583 likes · 214 replies"
+          ],
+          [
+            "Held through",
+            "A dip to the low $200s after he started accumulating"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [],
+        "days": {
+          "28": {
+            "note": "Disinflation passed, ZEC conviction on record"
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · 2 PULLED POSTS · 155.8K VIEWS",
+        "lines": [
+          "Stop making",
+          "excuses why you",
+          "can't do",
+          "something."
+        ],
+        "detail_photo": "media/derived/sep_detail_indigo_bg.jpg",
+        "main_photo": "media/derived/sep_main_indigo_bg.jpg"
+      },
+      "calendar": {
+        "heroes": [],
+        "days": {
+          "3": {
+            "note": "STOP making excuses why you can't do something"
+          },
+          "16": {
+            "note": "NFT excitement is coming back on Solana"
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/oct_indigo_editorial_bg.jpg",
+        "search_text": "SBB's 2026 Arc, Four Stops",
+        "stops": [
+          {
+            "num": "01",
+            "label": "Jan 8 · Buying Discounted ZEC",
+            "photo": "media/derived/oct_stop01_indigo.jpg"
+          },
+          {
+            "num": "02",
+            "label": "Jul 3 · Back to Posting",
+            "photo": "media/derived/oct_stop02_indigo.jpg"
+          },
+          {
+            "num": "03",
+            "label": "Aug 28 · ZEC Conviction",
+            "photo": "media/derived/oct_stop03_indigo.jpg"
+          },
+          {
+            "num": "04",
+            "label": "Dec 5 · Just Survive",
+            "photo": "media/derived/oct_stop04_indigo.jpg"
+          }
+        ],
+        "mantra_note": "October had 1 pulled post, on Oct 6: \"This looks like something I would actually watch. So good.\" These four stops carry the year."
+      },
+      "calendar": {
+        "heroes": [],
+        "days": {
+          "6": {
+            "note": "This looks like something I would actually watch"
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/nov_indigo_editorial_bg.jpg",
+        "kicker": "NOVEMBER 2026 · 4 PULLED POSTS · 357.6K VIEWS",
+        "title_html": "reasons to follow (or unfollow) sbb",
+        "notes": [
+          "He went quiet for months, then asked on July 3 if the bear market was over yet.",
+          "He built a tool to find money people left in old protocols, and 1,253 people bookmarked it.",
+          "He will tell you to never ape into a soft cap with no hard cap.",
+          "He keeps buying ZEC on dips and says he has rarely been this convicted.",
+          "He reaches out manually to help the homies, because winning means helping others win.",
+          "He put a red light bed in the office and asked the team what to buy next."
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/cal_11_05_fit.jpg"
+        ],
+        "days": {
+          "4": {
+            "note": "A tool to find money left in old protocols"
+          },
+          "5": {
+            "media": "media/derived/cal_11_05_fit.jpg",
+            "caption": "Win, help win"
+          },
+          "18": {
+            "note": "Grab your ticket now for next year"
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "2026 in Letters & Numbers",
+        "rows": [
+          "Q 2 0 2 6 B I G B R A I N",
+          "X Z E C K W S O L 2 4 P Q",
+          "S F E A R W 1 . 6 5 M K V",
+          "O S U R V I V E 1 8 . 2 K",
+          "L B U Y K F E A R 2 . 2 K",
+          "A W I N H E L P W I N Q V",
+          "N H E A L T H K 2 9 3 K Q",
+          "A B R E A K P O I N T W V",
+          "K N F T S Q 3 0 7 . 8 K M",
+          "P D R A W D O W N X 1 6 Q",
+          "V E U P H O R I A K S O L"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 1,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 0,
+            "col": 5,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 3,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 6,
+            "len": 3,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 9,
+            "len": 2,
+            "kind": "num"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 6,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 8,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "len": 3,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 5,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 9,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "len": 3,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 4,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 8,
+            "len": 3,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 8,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "len": 10,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 6,
+            "len": 6,
+            "kind": "num"
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 10,
+            "len": 2,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 1,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 10,
+            "len": 3,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 2,
+          "col": 0,
+          "len": 6
+        },
+        "legend_words": "BIGBRAIN · ZEC · SOL · FEAR · SURVIVE · BUY · WIN · HELP · HEALTH · BREAKPOINT · NFTS · DRAWDOWN · EUPHORIA · SOLANA",
+        "legend_numbers": "24 pulled posts · 16 active days · 1.65M views · 18.2K likes · 2.2K bookmarks · 293.0K top post · 307.8K followers · 2026",
+        "strip_left": "December highlight: on Dec 5 he wrote \"Just survive. It will get better.\" and drew 1,968 likes, then followed it with \"Buy fear. Sell euphoria.\"",
+        "strip_right": "2 posts<br/>120.0K views"
+      },
+      "calendar": {
+        "heroes": [],
+        "days": {
+          "5": {
+            "note": "Just survive. Buy fear, sell euphoria."
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "headline_html": "still here, still [[buying fear]]",
+    "subhead": "Twenty-four pulled posts, five quiet months, and one promise that it will get better.",
+    "photos": [
+      "media/derived/profile_pic_pixel_x5.png",
+      "media/derived/closing_jul08_cex_fit.jpg",
+      "media/derived/closing_nov05_telegram_fit.jpg",
+      "media/2026-01/2026-01-22_2014386598503145977_0_photo.jpg",
+      "media/derived/closing_jul04_music_fit.jpg"
+    ],
+    "stats": [
+      {
+        "value": "24",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "1.65M",
+        "label": "Views"
+      },
+      {
+        "value": "18.2K",
+        "label": "Likes"
+      },
+      {
+        "value": "2.2K",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 8 TO DEC 5, 2026 · 16 ACTIVE DAYS · 2,842 REPLIES · HIGHLIGHTS PULL",
+    "photo_fits": [
+      "cover",
+      "cover",
+      "cover",
+      "cover",
+      "contain"
+    ]
+  }
+}

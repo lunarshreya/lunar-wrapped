@@ -1,0 +1,44 @@
+{
+ "created_at": "2017-03-21T21:47:58.000Z",
+ "description": "Crypto Investor since 2013.\nSPX6900 = biggest Crypto Movement of all time.\nPast @Princeton",
+ "entities": {
+  "description": {
+   "mentions": [
+    {
+     "end": 90,
+     "start": 80,
+     "username": "Princeton"
+    }
+   ]
+  },
+  "url": {
+   "urls": [
+    {
+     "display_url": "youtube.com/@MustStopMurad",
+     "end": 23,
+     "expanded_url": "https://www.youtube.com/@MustStopMurad",
+     "start": 0,
+     "url": "https://t.co/75KT2LsyJI"
+    }
+   ]
+  }
+ },
+ "id": "844304603336232960",
+ "location": "𝗟𝗔𝗧𝗘 𝗖𝗔𝗣𝗜𝗧𝗔𝗟𝗜𝗦𝗠",
+ "name": "Murad 💹🧲",
+ "pinned_post_id": "2111161113794732298",
+ "profile_banner_url": "https://pbs.twimg.com/profile_banners/844304603336232960/1788879862",
+ "profile_image_url": "https://pbs.twimg.com/profile_images/2084373240508510208/BCXFWGNA_normal.jpg",
+ "protected": false,
+ "public_metrics": {
+  "followers_count": 721887,
+  "following_count": 8378,
+  "like_count": 66390,
+  "listed_count": 8794,
+  "media_count": 2839,
+  "post_count": 19871
+ },
+ "url": "https://t.co/75KT2LsyJI",
+ "username": "MustStopMurad",
+ "verified": false
+}

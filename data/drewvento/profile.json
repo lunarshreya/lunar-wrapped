@@ -1,0 +1,34 @@
+{
+  "created_at": "2023-07-24T13:03:15.000Z",
+  "description": "Professional Shit Poster",
+  "entities": {
+    "url": {
+      "urls": [
+        {
+          "display_url": "linktr.ee/drewvento",
+          "end": 23,
+          "expanded_url": "http://linktr.ee/drewvento",
+          "start": 0,
+          "url": "https://t.co/RuIgQkwkSA"
+        }
+      ]
+    }
+  },
+  "id": "1683462828374761474",
+  "name": "Degen, CPA",
+  "pinned_post_id": "2132662964293603440",
+  "profile_banner_url": "https://pbs.twimg.com/profile_banners/1683462828374761474/1796689950",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/2127843467854266368/AhV0m_Gx_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+    "followers_count": 46172,
+    "following_count": 2402,
+    "like_count": 251590,
+    "listed_count": 201,
+    "media_count": 3068,
+    "post_count": 43140
+  },
+  "url": "https://t.co/RuIgQkwkSA",
+  "username": "DrewVento",
+  "verified": false
+}

@@ -1,0 +1,850 @@
+{
+  "slug": "karimatiyeh",
+  "handle": "karimatiyeh",
+  "category": "founder_exec",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Karim Atiyeh",
+    "first_name": "Karim",
+    "monogram": "KA",
+    "portrait": "media/derived/karim_portrait_esrgan_x4.png"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "tryramp": "Ramp",
+    "ramplabs": "Ramp Labs",
+    "davidsenra": "David Senra",
+    "lux_capital": "Lux Capital",
+    "eightsleep": "Eight Sleep",
+    "m_franceschetti": "Matteo Franceschetti",
+    "waitbutwhy": "Wait But Why",
+    "anthropic": "Anthropic",
+    "rampglass": "Ramp Glass",
+    "ramprouter": "Ramp Router",
+    "inspect": "Inspect",
+    "juno": "Juno",
+    "pragmatic_eng": "The Pragmatic Engineer",
+    "rahulgs": "Rahul",
+    "raulgs": "Rahul",
+    "hamiddadkhah3": "Hamid",
+    "diegozaks": "Diego",
+    "bcherny": "Boris Cherny",
+    "shevchenkoaalex": "Alex",
+    "alextaubman": "Alex Taubman",
+    "rick_gerson": "Rick Gerson",
+    "ferdidabitz": "Ferdi",
+    "zoink": "Dylan Field",
+    "guptark22": "Rishabh",
+    "austospumanto": "Ramp engineering",
+    "subawse": "the team",
+    "llmh": "LLMH",
+    "ramp": "Ramp",
+    "yoursite": "yoursite"
+  },
+  "cover": {
+    "photo": "media/derived/karim_portrait_esrgan_x4.png",
+    "photo_position": "center 18%",
+    "headline_lines": [
+      "Open Laptop,",
+      "Ship Prototype"
+    ],
+    "callouts": [
+      "CO-FOUNDER & CO-CEO, RAMP",
+      "PROTOTYPES OVER ROADMAPS",
+      "100K BUSINESSES ON RAMP",
+      "75% PRS BY INSPECT",
+      "49 POSTS · 2.03M VIEWS",
+      "SPEED COMPOUNDS EVERY MONTH"
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · 6 PULLED POSTS · 220.2K VIEWS",
+        "blurb": "STARTED THE YEAR BY KILLING MANUAL BUDGET SPREADSHEETS, GIVING EVERY INSPECT AGENT ITS OWN VM, AND HIRING TEAM A BUILDERS. WHEN KARIM SEES A SLOW WORKFLOW, HE DOES NOT WAIT FOR A ROADMAP. HE OPENS HIS LAPTOP AND SHIPS.",
+        "script_left": "meet",
+        "script_right": "Karim",
+        "photo": "media/derived/karim_portrait_esrgan_x4.png",
+        "photo_position": "center 18%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-25_2015532236959858943_0_video.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-03/2026-03-22_2035509510538715427_0_photo.jpg"
+        ],
+        "days": {
+          "7": {
+            "note": "Cheering Lux Capital and Rishabh",
+            "sticky": false
+          },
+          "12": {
+            "note": "Inspect agents get their own VM",
+            "sticky": true
+          },
+          "22": {
+            "note": "Presented by Ramp · 121.3K views",
+            "sticky": false
+          },
+          "25": {
+            "media": "media/derived/jan25_budgets_fit.jpg",
+            "caption": "Ramp Budgets"
+          },
+          "30": {
+            "note": "Hiring Team A builders at Ramp",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "four bets he kept coming back to",
+        "sub": "the builder instincts that shaped all 49 pulled posts in 2026",
+        "hero_num": "84.4K",
+        "hero_label": "february views · 4 pulled posts · 587 likes",
+        "rows": [
+          {
+            "lead": "11 posts",
+            "title": "AI Spend, Routing & Guardrails",
+            "detail": "Turning an internal cost-saving hack into Router and Token Spend Management"
+          },
+          {
+            "lead": "4 posts",
+            "title": "Tools Built In-House, Opened to All",
+            "detail": "Inspect, Glass, Canvas and PorTAL moving from Ramp Labs to every team"
+          },
+          {
+            "lead": "3 posts",
+            "title": "Building Across the Atlantic",
+            "detail": "Acquiring Billhop in March and launching Ramp in the UK by September"
+          },
+          {
+            "lead": "4 posts",
+            "title": "High-Slope Builders & Co-Leadership",
+            "detail": "Formalizing Co-CEO with Eric after 12 years and elevating Rahul and Hamid"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Feb top post",
+            "Silicon Valley clip (28,559 views)"
+          ],
+          [
+            "Feb sharpest line",
+            "\"We have AGI. But GitHub can't stay up.\""
+          ],
+          [
+            "Active days",
+            "4 active days · 68 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-21_2025181417500541141_0_video.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-01/2026-01-25_2015532236959858943_0_video.jpg"
+        ],
+        "days": {
+          "9": {
+            "media": "media/derived/feb09_superbowl_fit.jpg",
+            "caption": "Super Bowl selfie"
+          },
+          "12": {
+            "media": "media/derived/feb12_chart_fit.jpg",
+            "caption": "Reality vs AI"
+          },
+          "21": {
+            "media": "media/derived/feb21_sv_fit.jpg",
+            "caption": "Silicon Valley"
+          },
+          "24": {
+            "note": "We have AGI. GitHub cannot stay up.",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · SHIPPING & STORYTELLING",
+        "bot_label": "9 PULLED POSTS · 356.8K VIEWS",
+        "photo1": "media/2026-03/2026-03-22_2035509510538715427_0_photo.jpg",
+        "tape1": "BACKYARD SERIES A",
+        "photo2": "media/2026-03/2026-03-16_2033537770665181630_0_photo.png",
+        "tape2": "WELCOME, JUNO",
+        "notes": [
+          [
+            "MAR 14",
+            "GREW UP IN LEBANON, FAMILY IN FRANCE & SWITZERLAND: ANNOUNCED RAMP'S UK & EU EXPANSION VIA BILLHOP"
+          ],
+          [
+            "MAR 22",
+            "MY KIDS LAUNCHED THEIR LEMONADE STAND ON RAMP: $5K ARR AFTER DAY ONE, RAISING A SERIES A"
+          ],
+          [
+            "MAR 31",
+            "MET JOHN FIVE MINUTES IN AND TOLD HIM TO BUILD AT RAMP FIRST: NOW RAMP IS A CROSBY CUSTOMER (117.4K VIEWS)"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-22_2035509510538715427_0_photo.jpg",
+          "media/2026-03/2026-03-16_2033537770665181630_0_photo.png",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "4": {
+            "note": "Thanking Eight Sleep for better sleep",
+            "sticky": false
+          },
+          "11": {
+            "note": "One curl command to test Ramp",
+            "sticky": true
+          },
+          "14": {
+            "media": "media/derived/mar14_europe_fit.jpg",
+            "caption": "Expanding to Europe"
+          },
+          "16": {
+            "media": "media/derived/mar16_juno_fit.jpg",
+            "caption": "Welcome Juno"
+          },
+          "22": {
+            "media": "media/derived/mar22_lemonade_fit.jpg",
+            "caption": "$5K ARR stand"
+          },
+          "23": {
+            "note": "Ramp Labs team shipping on fire",
+            "sticky": false
+          },
+          "29": {
+            "note": "Calling Rick Gerson a legend",
+            "sticky": true
+          },
+          "31": {
+            "note": "Meeting John, now Crosby's customer",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "when the CFO's AI reckoning arrived",
+        "sub": "april turned untracked token bills from a guess into a product",
+        "hero_num": "4x",
+        "hero_label": "yoy AI spend growth in Ramp data · 3 april posts · 61.3K views",
+        "hits": [
+          {
+            "meta": "Apr 9 · Ramp AI Spend Intelligence",
+            "text": "\"The same force driving your growth is your least-governed cost.\"",
+            "stat": "34,259 views · 118 likes · 29 bookmarks"
+          },
+          {
+            "meta": "Apr 7 · The CFO's Reckoning",
+            "text": "\"Everyone's debating whether to tokenmaxx or not. Nobody's asking the more basic question: do you even know what you're spending?\"",
+            "stat": "18,187 views · 100 likes · 23 bookmarks"
+          }
+        ],
+        "mantra": {
+          "quote": "\"The gap between the people building AI and the people whose work it's supposed to serve is the whole ballgame.\"",
+          "meta": "Karim Atiyeh · Apr 22 · 55 likes · 21 bookmarks"
+        },
+        "footer_rows": [
+          [
+            "April reach",
+            "3 pulled posts · 61,320 views"
+          ],
+          [
+            "Engagement",
+            "273 likes · 73 bookmarks"
+          ],
+          [
+            "Product thesis",
+            "Connect token usage, invoices, and card spend"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-09_2042326092695159167_0_photo.jpg",
+          "media/2026-01/2026-01-25_2015532236959858943_0_video.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "7": {
+            "note": "AI spend up 4x YoY in Ramp data",
+            "sticky": true
+          },
+          "9": {
+            "media": "media/derived/apr09_chart_fit.jpg",
+            "caption": "13x AI spend"
+          },
+          "22": {
+            "note": "Closing the gap between AI and work",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/derived/may_indigo_editorial_bg.jpg",
+        "headline1": "may, heads down",
+        "headline2": "one post all month, right before the summer sprint",
+        "widget_title": "QUIETEST MONTH OF HIS 2026 FEED",
+        "big_stat": "1 post",
+        "rows": [
+          [
+            "Only pulled post",
+            "May 20 · Keep pushing"
+          ],
+          [
+            "Reach that month",
+            "6,652 views · 34 likes"
+          ],
+          [
+            "Shipped two weeks later",
+            "Ramp Stack for CPAs (Jun 3)"
+          ],
+          [
+            "Shipped five weeks later",
+            "$44B & Co-CEO with Eric"
+          ]
+        ],
+        "bottom_note": "the quietest stretch on X sat right before the biggest June"
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-03/2026-03-22_2035509510538715427_0_photo.jpg",
+          "media/2026-04/2026-04-09_2042326092695159167_0_photo.jpg"
+        ],
+        "days": {
+          "20": {
+            "note": "Keep pushing · quiet sprint month",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "june 2026 · 4 pulled posts",
+        "top_right": "191.9K views · 756 likes",
+        "mid_caption": "Eric and I have worked as a team for the past 12 years.",
+        "center_quote": "Speed compounds.",
+        "photo": "media/derived/jun_burgundy_editorial_bg.jpg",
+        "bot_label": "from his jun 25 co-ceo note"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-15_2099860952862621985_0_photo.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-10/2026-10-15_2110725272022770028_0_photo.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "Ramp Stack launches for CPAs",
+            "sticky": true
+          },
+          "4": {
+            "note": "70,000+ businesses and $44B",
+            "sticky": false
+          },
+          "25": {
+            "note": "Co-CEO with Eric after 12 years",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the builders he handed the keys to",
+        "sub": "four teammates Karim publicly vouched for across his 2026 feed",
+        "hero_num": "134.7K",
+        "hero_label": "july views · 4 pulled posts · 169 bookmarks",
+        "rows": [
+          {
+            "lead": "12 years",
+            "title": "Eric Glyman · Co-CEO",
+            "detail": "Worked as a team for 12 years before making Co-CEO formal in June"
+          },
+          {
+            "lead": "New CTO",
+            "title": "Rahul · Judges the Slope",
+            "detail": "Spots the bet worth making early and builds for where models are heading"
+          },
+          {
+            "lead": "Head of Eng",
+            "title": "Hamid · Never Slows Down",
+            "detail": "Cares about what customers achieved and treats slowing down as a challenge"
+          },
+          {
+            "lead": "Our Yoda",
+            "title": "Diego · Resting HR of 12",
+            "detail": "Cool, calm, collected, and wise while Ramp moves at hyperspeed"
+          }
+        ],
+        "footer_rows": [
+          [
+            "July pinned post",
+            "AI routing open to 70,000 customers (75.0K views)"
+          ],
+          [
+            "Also in July",
+            "PorTAL portable fine-tunes & Token Spend live"
+          ],
+          [
+            "Active days",
+            "4 active days · 573 likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-07_2085775372105503093_0_video.jpg",
+          "media/2026-11/2026-11-25_2125384871295975889_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "PorTAL turns fine-tunes portable",
+            "sticky": true
+          },
+          "16": {
+            "note": "Token Spend Management goes live",
+            "sticky": false
+          },
+          "20": {
+            "note": "Pinned: AI routing open to all",
+            "sticky": true
+          },
+          "21": {
+            "note": "Cheering Ferdi and Augustus team",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "four weeks when internal tools went public",
+        "sub": "august turned Ramp's own AI harness into software anyone can run",
+        "hero_num": "215.1K",
+        "hero_label": "august views · 4 pulled posts · 265 bookmarks",
+        "rows": [
+          {
+            "lead": "Aug 7",
+            "title": "Judging AI models by the slope",
+            "detail": "131,562 views · 155 bookmarks: building for where models land in 3 to 6 months"
+          },
+          {
+            "lead": "Aug 10",
+            "title": "Contrarians thrive at Ramp Labs",
+            "detail": "High-agency builders chasing projects everyone else calls impossible"
+          },
+          {
+            "lead": "Aug 19",
+            "title": "Ramp Router in two lines of code",
+            "detail": "41,828 views: picking the right model each week so teams do not have to"
+          },
+          {
+            "lead": "Aug 26",
+            "title": "Inspect hits 1M+ sessions at Ramp",
+            "detail": "75% of merged PRs at Ramp now come from their homegrown background agent"
+          }
+        ],
+        "footer_rows": [
+          [
+            "August reach",
+            "215,058 views · 759 likes"
+          ],
+          [
+            "Bookmarks",
+            "265 bookmarks across 4 posts"
+          ],
+          [
+            "Core rule",
+            "If we need a better tool, we build it"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-07_2085775372105503093_0_video.jpg",
+          "media/2026-04/2026-04-09_2042326092695159167_0_photo.jpg",
+          "media/2026-12/2026-12-01_2127815729374491102_0_photo.png"
+        ],
+        "days": {
+          "7": {
+            "media": "media/derived/aug07_slope_fit.jpg",
+            "caption": "Judge slope"
+          },
+          "10": {
+            "note": "Contrarians thrive at Ramp Labs",
+            "sticky": false
+          },
+          "19": {
+            "note": "Ramp Router in two lines of code",
+            "sticky": true
+          },
+          "26": {
+            "note": "Inspect hits 1M+ sessions, 75% PRs",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · 3 PULLED POSTS · 104.4K VIEWS · 965 LIKES",
+        "lines": [
+          "sorry",
+          "we are",
+          "late,",
+          "london."
+        ],
+        "main_photo": "media/derived/sep15b_apology_bot_fit.jpg",
+        "detail_photo": "media/derived/sep10_billpay_inset_fit.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-15_2099860952862621985_0_photo.jpg",
+          "media/2026-09/2026-09-10_2098103388969791938_0_video.jpg",
+          "media/2026-09/2026-09-15_2099860952862621985_1_photo.jpg"
+        ],
+        "days": {
+          "10": {
+            "media": "media/derived/sep10_billpay_fit.jpg",
+            "caption": "Bill Pay show"
+          },
+          "15": {
+            "media": "media/derived/sep15b_apology_fit.jpg",
+            "caption": "Live in UK"
+          },
+          "29": {
+            "note": "Cheering high-agency LLMH crew",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/oct_indigo_editorial_bg.jpg",
+        "search_text": "from internal hack to $78B platform",
+        "stops": [
+          {
+            "num": "01",
+            "label": "oct 13 · glass opens",
+            "photo": "media/derived/oct13_glass_route_fit.jpg",
+            "fit": "cover"
+          },
+          {
+            "num": "02",
+            "label": "oct 15 · $60B letter",
+            "photo": "media/derived/oct15_letter_route_fit.jpg",
+            "fit": "cover"
+          }
+        ],
+        "leg_labels": [],
+        "mantra_note": "Oct 13: \"We built Glass so one person's better way of working could help the whole company.\""
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-15_2110725272022770028_0_photo.jpg",
+          "media/2026-10/2026-10-13_2110012155101876457_0_photo.jpg",
+          "media/2026-09/2026-09-15_2099860952862621985_0_photo.jpg"
+        ],
+        "days": {
+          "13": {
+            "media": "media/derived/oct13_glass_fit.jpg",
+            "caption": "Glass opens"
+          },
+          "15": {
+            "media": "media/derived/oct15_letter_fit.jpg",
+            "caption": "$60B letter"
+          },
+          "27": {
+            "note": "Top link post · 354.8K views",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/nov_indigo_editorial_bg.jpg",
+        "kicker": "NOVEMBER 2026 · 4 PULLED POSTS · 44.4K VIEWS · 637 LIKES",
+        "notes": [
+          "opens his laptop and ships a prototype whenever someone says roadmap",
+          "judges every AI model by the slope, never just today's demo",
+          "prefers a real argument in a meeting over polite silence",
+          "turns internal cost-saving hacks into products for 100k teams",
+          "lets his kids run a backyard lemonade stand on Ramp",
+          "wants Europe's builders moving at the exact same speed as the US"
+        ],
+        "title": "reasons to follow (or unfollow) karim"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-25_2125384871295975889_0_photo.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-10/2026-10-15_2110725272022770028_0_photo.jpg"
+        ],
+        "days": {
+          "3": {
+            "media": "",
+            "note": "Ramp was never just a card company",
+            "sticky": true
+          },
+          "4": {
+            "note": "Labs trains compressed KV caches",
+            "sticky": false
+          },
+          "25": {
+            "media": "media/derived/nov25_diego_fit.jpg",
+            "caption": "Diego energy"
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "the words that built his year",
+        "rows": [
+          "Q W 2 0 2 6 X M R A M P K",
+          "Z T E A M B L D W O R K P",
+          "T X M O D E L S H 4 9 Q V",
+          "U S P E N D K 2 . 0 3 M J",
+          "R I N S P E C T Q A I Z W",
+          "T V T O K E N Y P O X W Q",
+          "L S P E E D G L A S S K V",
+          "E B U I L D J 1 0 . 2 K M",
+          "W E U R O P E Q Z 7 8 B P",
+          "K F I N A N C E H 2 4 6 2",
+          "P R O U T E R S T A C K X"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 0,
+            "col": 8,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 8,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 9,
+            "len": 2,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 7,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 9,
+            "len": 2,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 6,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 7,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 9,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 9,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 7,
+            "len": 5,
+            "kind": "word"
+          }
+        ],
+        "legend_words": "RAMP (33) · AI (18) · TEAM (16) · WORK (14) · SPEND (11) · MODELS (8) · TOKEN (7) · INSPECT (5) · SPEED (5) · BUILD (5) · GLASS (4) · EUROPE (4) · FINANCE (3) · STACK (3) · ROUTER (2)",
+        "legend_numbers": "2026 · 49 pulled posts · 2.03M views · 10.2K likes · 2,462 bookmarks · $78B Dec valuation",
+        "strip_left": "Raised $3B at $78B in December, opening Glass, Inspect and Router to 100k+ businesses",
+        "strip_right": "4 Dec posts<br/>168.5K views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-01_2127815729374491102_0_photo.png",
+          "media/profile_pic.jpg",
+          "media/2026-10/2026-10-15_2110725272022770028_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "media/derived/dec01_orgchart_fit.jpg",
+            "caption": "Org chart"
+          },
+          "8": {
+            "media": "",
+            "note": "Canvas turns feedback into prototypes",
+            "sticky": true
+          },
+          "16": {
+            "note": "Raised $3B at $78B + Senra pod",
+            "sticky": false
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "photos": [
+      "media/derived/karim_portrait_esrgan_x4.png",
+      "media/derived/sep15b_apology_closing_fit.jpg",
+      "media/2026-03/2026-03-22_2035509510538715427_0_photo.jpg",
+      "media/2026-08/2026-08-07_2085775372105503093_0_video.jpg",
+      "media/2026-10/2026-10-15_2110725272022770028_0_photo.jpg"
+    ],
+    "headline_html": "speed [[compounds]]",
+    "subhead": "49 pulled posts from Jan 7 to Dec 16, from a backyard lemonade stand to $78B.",
+    "stats": [
+      {
+        "value": "49",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "2.03M",
+        "label": "Total Views"
+      },
+      {
+        "value": "10,228",
+        "label": "Total Likes"
+      },
+      {
+        "value": "2,462",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "Karim Atiyeh · 44 active days · Jan 7 to Dec 16, 2026"
+  }
+}

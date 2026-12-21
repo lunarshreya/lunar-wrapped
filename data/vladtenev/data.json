@@ -1,0 +1,1483 @@
+{
+  "slug": "vladtenev",
+  "handle": "vladtenev",
+  "category": "founder_exec",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Vlad Tenev",
+    "first_name": "Vlad",
+    "monogram": "VT",
+    "portrait": "media/2026-09/2026-09-21_2102073619207930190_0_photo.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "TrumpAccounts": "Trump Accounts",
+    "HarmonicMath": "Harmonic",
+    "RobinhoodApp": "Robinhood",
+    "altcap": "Brad Gerstner",
+    "USTreasury": "US Treasury",
+    "BNYglobal": "BNY",
+    "ndstudio": "National Design Studio",
+    "elonmusk": "Elon Musk",
+    "MollySOShea": "Molly O'Shea",
+    "BankingGOP": "Senate Banking GOP",
+    "SenateBanking": "Senate Banking",
+    "23XIRacing": "23XI Racing",
+    "SenatorTimScott": "Senator Tim Scott",
+    "CNBC": "CNBC",
+    "greg16676935420": "Greg",
+    "NYSE": "NYSE",
+    "Jason": "Jason Calacanis",
+    "LAUNCH": "LAUNCH",
+    "jgebbia": "Joe Gebbia",
+    "OpenAI": "OpenAI",
+    "sama": "Sam Altman",
+    "shivverma": "Shiv Verma",
+    "sherwood_news": "Sherwood News",
+    "RickRubin": "Rick Rubin",
+    "tetranow": "Tetra",
+    "CoreyHeim_": "Corey Heim",
+    "dangallagher": "Dan Gallagher",
+    "StanfordRock": "Stanford Rock Center",
+    "arbitrum": "Arbitrum",
+    "X": "X",
+    "Futurenvesting": "Future Investing",
+    "andrewrsorkin": "Andrew Ross Sorkin",
+    "BeckyQuick": "Becky Quick",
+    "SquawkCNBC": "Squawk Box",
+    "POTUS": "POTUS",
+    "ChairmanSelig": "Chairman Selig",
+    "SECPaulSAtkins": "SEC Chair Paul Atkins",
+    "tylerskendall": "Tyler Kendall",
+    "BloombergTV": "Bloomberg TV",
+    "OG_com": "OG",
+    "cryptocom": "Crypto.com",
+    "Tesla": "Tesla",
+    "HarvardBiz": "Harvard Business Review",
+    "davidsenra": "David Senra",
+    "Stanford": "Stanford",
+    "SpaceX": "SpaceX",
+    "TRowePrice_DA": "T. Rowe Price",
+    "WSJ": "WSJ",
+    "NotTomBrown": "Tom Brown",
+    "_vltn": "Valentin",
+    "Gwynne_Shotwell": "Gwynne Shotwell"
+  },
+  "cover": {
+    "photo": "media/2026-09/2026-09-24_2103225146068897994_0_photo.jpg",
+    "photo_position": "center 18%",
+    "headline_lines": [
+      "Make Everyone",
+      "An Owner"
+    ],
+    "callouts": [
+      "CEO & CO-FOUNDER, ROBINHOOD",
+      "CO-FOUNDER, HARMONIC MATH",
+      "ROBINHOOD CHAIN & TOKENS",
+      "PRIVATE MARKETS FOR ALL",
+      "295 PULLED POSTS · 178 DAYS",
+      "70.8M VIEWS · 463.9K LIKES"
+    ],
+    "edition_label": "VLAD TENEV · 2026 EDITION"
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · 43 PULLED POSTS · 4.5M VIEWS",
+        "blurb": "HE OPENED THE YEAR AT FULL THROTTLE: ARGUING THAT AI COMPANIES MUST PRIORITIZE RETAIL INVESTORS, SKETCHING PREDICTION MARKETS BEYOND SPORTS, AND PUSHING FOR CRYPTO CLARITY IN WASHINGTON. FORTY-THREE POSTS IN NINETEEN DAYS, SETTING THE TONE FOR EVERYTHING THAT FOLLOWED.",
+        "script_left": "meet",
+        "script_right": "Vlad",
+        "photo": "media/derived/jan16_polaroid_fit.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-29_2016958191871885377_0_photo.jpg",
+          "media/2026-01/2026-01-12_2010825179300069648_0_video.jpg",
+          "media/2026-01/2026-01-29_2016963751719600320_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Now this is how we wrap the year.",
+            "media": ""
+          },
+          "7": {
+            "note": "AI companies need to prioritize retail.",
+            "media": ""
+          },
+          "9": {
+            "note": "We are past the event horizon.",
+            "media": ""
+          },
+          "10": {
+            "note": "Reflected on evolution and Aristotle.",
+            "media": ""
+          },
+          "12": {
+            "note": "Prediction markets go far beyond sports.",
+            "media": "media/derived/jan12_fit.jpg",
+            "caption": "Molly O'Shea"
+          },
+          "13": {
+            "note": "Cheered on early January momentum.",
+            "media": ""
+          },
+          "14": {
+            "note": "Exploring the frontiers of understanding.",
+            "media": ""
+          },
+          "15": {
+            "note": "Innovation leaves new things worth doing.",
+            "media": ""
+          },
+          "16": {
+            "note": "Threw it all the way back to 2016.",
+            "media": ""
+          },
+          "18": {
+            "note": "Pushed the feed to ask harder questions.",
+            "media": ""
+          },
+          "22": {
+            "note": "Collected a wave of community ideas.",
+            "media": ""
+          },
+          "23": {
+            "note": "Shipped fresh tools for options traders.",
+            "media": ""
+          },
+          "25": {
+            "note": "Celebrated another builder milestone.",
+            "media": ""
+          },
+          "26": {
+            "note": "The Great Wealth Transfer is a trust event.",
+            "media": ""
+          },
+          "27": {
+            "note": "Robin Neon headed to Daytona with 23XI.",
+            "media": ""
+          },
+          "28": {
+            "note": "733K views critiquing AI risk narratives.",
+            "media": "",
+            "sticky": true
+          },
+          "29": {
+            "note": "Met Senator Tim Scott on crypto Clarity.",
+            "media": "media/2026-01/2026-01-29_2016958191871885377_0_photo.jpg",
+            "caption": "Washington DC"
+          },
+          "30": {
+            "note": "Talked early ownership on CNBC.",
+            "media": ""
+          },
+          "31": {
+            "note": "Harmonic team is cooking on math AI.",
+            "media": ""
+          }
+        },
+        "offline_notes": {
+          "4": "quiet sunday before the sprint",
+          "20": "heads down building"
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "four bets he refused to let go",
+        "sub": "the convictions that echoed through every single month of his 2026 feed",
+        "hero_num": "25",
+        "hero_label": "february pulled posts · 2.7M views · 19.8K likes",
+        "rows": [
+          {
+            "lead": "67 posts",
+            "title": "Robinhood Chain & Onchain Ownership",
+            "detail": "Testnet to 100M txns, Stock Tokens, and 120+ countries trading onchain"
+          },
+          {
+            "lead": "20 posts",
+            "title": "Private Markets Without the Velvet Rope",
+            "detail": "Robinhood Ventures RVI & RVII opening Stripe, OpenAI, and Databricks to all"
+          },
+          {
+            "lead": "18 posts",
+            "title": "AI That Proves, Trades, and Builds",
+            "detail": "Harmonic's Aristotle solving Erdos problems and 100K+ agentic trading accounts"
+          },
+          {
+            "lead": "17 posts",
+            "title": "Raising a Generation of Shareholders",
+            "detail": "Trump Accounts, 50K+ custodial kids, and early ownership as real education"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Feb breakthrough",
+            "Robinhood Ventures launch (693.8K views, 1,280 saves)"
+          ],
+          [
+            "Chain week one",
+            "4M testnet transactions in its first seven days"
+          ],
+          [
+            "Active rhythm",
+            "{month_active_days:02} of 28 days · 2,228 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-23_2026028297822588941_0_video.jpg",
+          "media/2026-02/2026-02-12_2022040725937102909_0_photo.jpg",
+          "media/2026-02/2026-02-06_2019871947094651215_0_video.jpg"
+        ],
+        "days": {
+          "6": {
+            "note": "People fear AI when they own no upside.",
+            "media": "media/2026-02/2026-02-06_2019871947094651215_0_video.jpg",
+            "caption": "AI upside"
+          },
+          "7": {
+            "note": "Team kept cooking into the weekend.",
+            "media": ""
+          },
+          "9": {
+            "note": "The Great Wealth Transfer is present tense.",
+            "media": ""
+          },
+          "10": {
+            "note": "Teased what was coming next: see you soon.",
+            "media": ""
+          },
+          "11": {
+            "note": "Robinhood Chain testnet went live.",
+            "media": "",
+            "sticky": true
+          },
+          "12": {
+            "note": "Shorts for our shorties.",
+            "media": "media/2026-02/2026-02-12_2022040725937102909_0_photo.jpg",
+            "caption": "Shorties"
+          },
+          "13": {
+            "note": "Celebrated his birthday on the timeline.",
+            "media": ""
+          },
+          "17": {
+            "note": "Shared a quiet mid-month signal boost.",
+            "media": ""
+          },
+          "19": {
+            "note": "4M transactions in Chain testnet week one.",
+            "media": "",
+            "sticky": true
+          },
+          "20": {
+            "note": "Talked RVI with Brad Gerstner.",
+            "media": ""
+          },
+          "21": {
+            "note": "Kept the reply energy crisp: Yes.",
+            "media": ""
+          },
+          "23": {
+            "note": "Introduced Robinhood Ventures for everyone.",
+            "media": "media/2026-02/2026-02-23_2026028297822588941_0_video.jpg",
+            "caption": "Ventures"
+          },
+          "24": {
+            "note": "The future should not be gated behind minimums.",
+            "media": ""
+          },
+          "25": {
+            "note": "Backed Stripe, Databricks, Ramp, and Oura.",
+            "media": ""
+          },
+          "27": {
+            "note": "Opening private markets felt like unfinished work.",
+            "media": ""
+          },
+          "28": {
+            "note": "Foundational AI is built in private markets.",
+            "media": ""
+          }
+        },
+        "offline_notes": {
+          "15": "birthday weekend offline"
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · FROM THE NYSE BELL TO AUTONOMOUS MATH",
+        "bot_label": "25 PULLED POSTS · 2.3M VIEWS · 15.8K LIKES",
+        "photo1": "media/2026-03/2026-03-25_2036915091120284091_0_video.jpg",
+        "tape1": "LEAN TEAMS, HIGH OWNERSHIP",
+        "photo2": "media/2026-03/2026-03-27_2037321515528835517_0_video.jpg",
+        "tape2": "CLARITY IS A FEATURE",
+        "notes": [
+          [
+            "MAR 10",
+            "ROBINHOOD BANKING CROSSED $1B IN DEPOSITS, THEN HIT $1.5B THREE WEEKS LATER"
+          ],
+          [
+            "MAR 11",
+            "TAKE FLIGHT KEYNOTE CROSSED 60M VIEWS ON X, MOST WATCHED IN COMPANY HISTORY"
+          ],
+          [
+            "MAR 17",
+            "INTRODUCED ARISTOTLE, THE WORLD'S FIRST FREE AUTONOMOUS MATHEMATICIAN"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-25_2036915091120284091_0_video.jpg",
+          "media/2026-03/2026-03-27_2037321515528835517_0_video.jpg",
+          "media/2026-02/2026-02-23_2026028297822588941_0_video.jpg"
+        ],
+        "days": {
+          "9": {
+            "note": "Rang the Opening Bell at the NYSE for RVI.",
+            "media": "",
+            "sticky": true
+          },
+          "10": {
+            "note": "Robinhood Banking crossed $1B in deposits.",
+            "media": ""
+          },
+          "11": {
+            "note": "Take Flight keynote passed 60M views on X.",
+            "media": "",
+            "sticky": true
+          },
+          "12": {
+            "note": "Opened the floor for a Take Flight AMA.",
+            "media": ""
+          },
+          "13": {
+            "note": "Wrapped a live Q&A on everything shipped.",
+            "media": ""
+          },
+          "17": {
+            "note": "Meet Aristotle, the autonomous mathematician.",
+            "media": "",
+            "sticky": true
+          },
+          "18": {
+            "note": "The team is locked in on the wealth transfer.",
+            "media": ""
+          },
+          "20": {
+            "note": "We must unleash the yield, safely.",
+            "media": ""
+          },
+          "21": {
+            "note": "Scaling Aristotle servers as usage surged.",
+            "media": ""
+          },
+          "23": {
+            "note": "Laid out two futures for AI discovery.",
+            "media": ""
+          },
+          "25": {
+            "note": "Lean teams and high ownership build to last.",
+            "media": "media/2026-03/2026-03-25_2036915091120284091_0_video.jpg",
+            "caption": "Lean teams"
+          },
+          "27": {
+            "note": "Clarity is a feature, on LAUNCH.",
+            "media": "media/2026-03/2026-03-27_2037321515528835517_0_video.jpg",
+            "caption": "LAUNCH talk"
+          },
+          "31": {
+            "note": "Banking hit $1.5B from nearly 100K customers.",
+            "media": "",
+            "sticky": true
+          }
+        },
+        "offline_notes": {
+          "15": "between keynote & math launch",
+          "29": "sunday reset"
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "chalkboards, proofs, and first principles",
+        "sub": "the spring month where pure mathematics met multi-generational finance",
+        "hero_num": "60+ yrs",
+        "hero_label": "how long an Erdos problem stayed open until Aristotle solved and verified it",
+        "hits": [
+          {
+            "meta": "Apr 7 · Harmonic Math",
+            "text": "\"A previously unsolved Erdos problem, open for over 60 years, now solved and formally verified. It's a beautiful thing.\"",
+            "stat": "39.2K views · 283 likes · formal verification in action"
+          },
+          {
+            "meta": "Apr 10 · Most Bookmarked in April",
+            "text": "\"The most important financial infrastructure of the next decade may look less like a bank branch and more like a developer platform.\"",
+            "stat": "271.6K views · 1,653 likes · 157 bookmarks"
+          }
+        ],
+        "mantra": {
+          "quote": "\"Math appealed to me early because it rewarded clear thinking. Code did too. You could sit with a hard problem, strip away the noise, and work toward something real.\"",
+          "meta": "Vlad Tenev · Apr 21 · 1,237 likes · 224 bookmarks"
+        },
+        "footer_rows": [
+          [
+            "Apr 19 to 20",
+            "Breakthrough Prize tuxedos, then geometry with Rick Rubin"
+          ],
+          [
+            "Apr 23 ship",
+            "Live earnings calls built directly into the Robinhood app"
+          ],
+          [
+            "Active rhythm",
+            "{month_active_days:04} of 30 days · 16,618 likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-20_2046301753273151996_0_photo.jpg",
+          "media/2026-04/2026-04-19_2045965514686730330_0_photo.jpg",
+          "media/2026-03/2026-03-25_2036915091120284091_0_video.jpg"
+        ],
+        "days": {
+          "5": {
+            "note": "Spotlighted Aristotle's latest math leaps.",
+            "media": ""
+          },
+          "6": {
+            "note": "Robinhood is ready to build with US Treasury.",
+            "media": ""
+          },
+          "7": {
+            "note": "Aristotle solved a 60-year-old Erdos problem.",
+            "media": "",
+            "sticky": true
+          },
+          "8": {
+            "note": "Kept pushing to unleash the yield.",
+            "media": ""
+          },
+          "10": {
+            "note": "Next-decade finance looks like a dev platform.",
+            "media": ""
+          },
+          "16": {
+            "note": "Private companies love demand, resist ownership.",
+            "media": ""
+          },
+          "17": {
+            "note": "Investors just want to back great businesses.",
+            "media": ""
+          },
+          "18": {
+            "note": "Dropped a quiet teaser on the timeline.",
+            "media": ""
+          },
+          "19": {
+            "note": "Tuxedos with Joe Gebbia and Brad Gerstner.",
+            "media": "media/2026-04/2026-04-19_2045965514686730330_0_photo.jpg",
+            "caption": "Breakthrough",
+            "fit": "contain"
+          },
+          "20": {
+            "note": "First principles tend to be symmetric.",
+            "media": "media/2026-04/2026-04-20_2046301753273151996_0_photo.jpg",
+            "caption": "Rick Rubin"
+          },
+          "21": {
+            "note": "Math and code reward clear thinking.",
+            "media": "",
+            "sticky": true
+          },
+          "22": {
+            "note": "Bringing everyday investors access to OpenAI.",
+            "media": ""
+          },
+          "23": {
+            "note": "Shipped live earnings calls inside the app.",
+            "media": ""
+          },
+          "24": {
+            "note": "Build for retail at institutional standards.",
+            "media": ""
+          },
+          "27": {
+            "note": "The machine is now discovering new math.",
+            "media": "",
+            "sticky": true
+          },
+          "28": {
+            "note": "Previewed upcoming spring conversations.",
+            "media": ""
+          }
+        },
+        "offline_notes": {
+          "12": "quiet spring sunday"
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "may 2026 · 25 pulled posts",
+        "top_right": "2.9M views · 1,969 bookmarks",
+        "mid_caption": "in 1776 it was political participation. in 2026 it is financial participation.",
+        "center_quote": "agent, meet markets.",
+        "photo": "media/derived/may_puzzle_may28_land.jpg",
+        "bot_label": "rvi hit $1B, agentic trading launched, and trump accounts hit #1 in finance"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-28_2060011381072773619_0_video.jpg",
+          "media/2026-04/2026-04-20_2046301753273151996_0_photo.jpg",
+          "media/2026-02/2026-02-23_2026028297822588941_0_video.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Rolled out fresh upgrades to Legend.",
+            "media": ""
+          },
+          "3": {
+            "note": "Aristotle is now inventing new math ideas.",
+            "media": ""
+          },
+          "4": {
+            "note": "Everyday investors deserve a stake in AGI.",
+            "media": ""
+          },
+          "6": {
+            "note": "Early dividends went live for customers.",
+            "media": ""
+          },
+          "7": {
+            "note": "Real momentum to get CLARITY across the line.",
+            "media": ""
+          },
+          "8": {
+            "note": "RVI crossed $1B in market cap.",
+            "media": "",
+            "sticky": true
+          },
+          "12": {
+            "note": "Why match a broken standard when you can fix it.",
+            "media": ""
+          },
+          "14": {
+            "note": "Sherwood News launched EntryPoint for traders.",
+            "media": ""
+          },
+          "15": {
+            "note": "Five years since IPO Access changed retail.",
+            "media": ""
+          },
+          "17": {
+            "note": "Solving unsolved math is even more fun now.",
+            "media": ""
+          },
+          "18": {
+            "note": "Backed another fast-shipping builder update.",
+            "media": ""
+          },
+          "20": {
+            "note": "Democratize AI for all.",
+            "media": ""
+          },
+          "23": {
+            "note": "1776 was political; 2026 is financial.",
+            "media": "",
+            "sticky": true
+          },
+          "26": {
+            "note": "Made my coffee run. Tell your friends hi.",
+            "media": ""
+          },
+          "27": {
+            "note": "Agent, meet markets. 911K views in a day.",
+            "media": "",
+            "sticky": true
+          },
+          "28": {
+            "note": "Official Trump Accounts app opened for download.",
+            "media": "media/derived/may28_fit.jpg",
+            "caption": "Treasury app"
+          },
+          "29": {
+            "note": "Hit #1 in finance and #4 overall on day one.",
+            "media": "media/derived/may29_fit.jpg",
+            "sticky": true,
+            "caption": "#1 in Finance"
+          }
+        },
+        "offline_notes": {
+          "10": "mother's day offline"
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "log",
+      "left": {
+        "tone": "paper",
+        "title": "the month three old walls fell",
+        "sub": "from killing the $25K PDT rule to underwriting and the biggest IPO ever",
+        "hero_num": "855K",
+        "hero_label": "robinhood customers who requested shares in the $SPCX IPO on june 17",
+        "rows": [
+          {
+            "lead": "Jun 5",
+            "title": "The $25K PDT rule is finally gone",
+            "detail": "Built for every trader who ever got flagged or forced to park $25K just to participate"
+          },
+          {
+            "lead": "Jun 9",
+            "title": "Robinhood Securities approved as underwriter",
+            "detail": "Retail moved from an IPO afterthought to the center of how companies go public"
+          },
+          {
+            "lead": "Jun 18",
+            "title": "50,000 agentic trading accounts in weeks",
+            "detail": "Plus 50K+ children with funded custodial accounts just three months after launch"
+          },
+          {
+            "lead": "Jun 26",
+            "title": "Robinhood Banking crossed $3B in deposits",
+            "detail": "200K+ funded customers trusting a new financial stack with their money"
+          }
+        ],
+        "footer_rows": [
+          [
+            "June conviction",
+            "\"A future owned by the few is fragile. Make everyone an owner.\""
+          ],
+          [
+            "Active rhythm",
+            "{month_active_days:06} of 30 days · 2.6M views · 15,621 likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-29_2016963751719600320_0_photo.jpg",
+          "media/2026-02/2026-02-23_2026028297822588941_0_video.jpg",
+          "media/2026-04/2026-04-19_2045965514686730330_0_photo.jpg"
+        ],
+        "days": {
+          "5": {
+            "note": "The $25K PDT rule is finally gone.",
+            "media": "",
+            "sticky": true
+          },
+          "6": {
+            "note": "Vibe coding, meet vibe trading.",
+            "media": ""
+          },
+          "9": {
+            "note": "Robinhood Securities approved as underwriter.",
+            "media": "",
+            "sticky": true
+          },
+          "12": {
+            "note": "The agentic trading stack keeps getting stronger.",
+            "media": ""
+          },
+          "13": {
+            "note": "A future owned by the few is fragile.",
+            "media": ""
+          },
+          "14": {
+            "note": "Make everyone an owner.",
+            "media": ""
+          },
+          "15": {
+            "note": "We need a society of owners, not consumers.",
+            "media": ""
+          },
+          "17": {
+            "note": "855,424 customers requested $SPCX IPO shares.",
+            "media": "",
+            "sticky": true
+          },
+          "18": {
+            "note": "50K agentic accounts and 50K custodial kids.",
+            "media": "media/derived/jun18_fit.jpg",
+            "caption": "Custodial 50K+"
+          },
+          "19": {
+            "note": "Shipped new World Cup group stage contracts.",
+            "media": ""
+          },
+          "22": {
+            "note": "Cut World Cup contract fees 50% for Gold.",
+            "media": ""
+          },
+          "23": {
+            "note": "See you at the Farm.",
+            "media": ""
+          },
+          "25": {
+            "note": "Brought everyday investors access to Canva.",
+            "media": ""
+          },
+          "26": {
+            "note": "Banking crossed $3B from 200K+ customers.",
+            "media": "media/derived/jun26_fit.jpg",
+            "sticky": true,
+            "caption": "$3B+ deposits"
+          },
+          "29": {
+            "note": "Trump Accounts live for families from day one.",
+            "media": ""
+          }
+        },
+        "offline_notes": {
+          "21": "summer solstice offline"
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "build_log",
+      "left": {
+        "title": "100 million txns and a walk on the 401",
+        "sub": "his second-biggest month of 2026 had mainnet speed, a hacked account, and a broken car",
+        "hero_num": "16.1M",
+        "hero_label": "july pulled views across 22 posts · 69.8K likes · 3,109 bookmarks",
+        "rows": [
+          {
+            "lead": "Jul 13",
+            "title": "Robinhood Chain mainnet went live",
+            "detail": "Fastest EVM chain to hit 100M transactions just twelve days later on July 25"
+          },
+          {
+            "lead": "Jul 24",
+            "title": "\"I'm back.\" after an X account compromise",
+            "detail": "Shared a blunt July 28 postmortem after a social-engineering bypass of support"
+          },
+          {
+            "lead": "Jul 30",
+            "title": "Speaking Bulgarian at the consulate in New York",
+            "detail": "\"You never realize how much you miss speaking your first language until you go a long time without it.\""
+          },
+          {
+            "lead": "Jul 31",
+            "title": "Car broke down on Highway 401 in Toronto",
+            "detail": "Walked the shoulder to his podcast during earnings week as agentic accounts hit 100K+"
+          }
+        ],
+        "footer_rows": [
+          [
+            "July breakout",
+            "\"Why not both?\" (3.15M views, 8,845 likes)"
+          ],
+          [
+            "Active rhythm",
+            "{month_active_days:07} of 31 days · 19,349 replies received"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-31_2083280424487309801_0_photo.jpg",
+          "media/2026-09/2026-09-21_2102073619207930190_0_photo.jpg",
+          "media/2026-02/2026-02-06_2019871947094651215_0_video.jpg"
+        ],
+        "days": {
+          "10": {
+            "note": "874K views from a single set of eyes.",
+            "media": ""
+          },
+          "11": {
+            "note": "Praised the right energy for a seed investor.",
+            "media": ""
+          },
+          "13": {
+            "note": "Robinhood Chain mainnet went live.",
+            "media": "",
+            "sticky": true
+          },
+          "15": {
+            "note": "Invited builders to embed stock tokens and RWA.",
+            "media": ""
+          },
+          "16": {
+            "note": "Making real-world assets always available.",
+            "media": ""
+          },
+          "17": {
+            "note": "Why not both? 3.15M views; Earn hit $100M.",
+            "media": "media/derived/jul17_fit.jpg",
+            "sticky": true,
+            "caption": "Memes / RWAs"
+          },
+          "18": {
+            "note": "Countdown: only four days left.",
+            "media": ""
+          },
+          "20": {
+            "note": "Casual summer flex: nbd.",
+            "media": ""
+          },
+          "21": {
+            "note": "Your agent can trade now.",
+            "media": "",
+            "sticky": true
+          },
+          "24": {
+            "note": "I'm back. Cleared the air after account hack.",
+            "media": "",
+            "sticky": true
+          },
+          "25": {
+            "note": "Fastest EVM chain to 100M txns; welcomed Phantom.",
+            "media": ""
+          },
+          "26": {
+            "note": "AI meets mathematics.",
+            "media": ""
+          },
+          "28": {
+            "note": "Published full hack postmortem; teased RVII.",
+            "media": ""
+          },
+          "30": {
+            "note": "Spoke Bulgarian at the New York consulate.",
+            "media": ""
+          },
+          "31": {
+            "note": "Walked Toronto's 401; 100K+ agentic accounts.",
+            "media": "media/2026-07/2026-07-31_2083280424487309801_0_photo.jpg",
+            "caption": "Toronto 401"
+          }
+        },
+        "offline_notes": {
+          "4": "fourth of july offline"
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/2026-08/2026-08-11_2087206566131089578_0_photo.jpg",
+        "headline1": "beyond the horizon",
+        "headline2": "the month ideas turned into destinations",
+        "widget_title": "AUGUST 2026 · GLOBAL & ONCHAIN",
+        "big_stat": "8.2M views",
+        "rows": [
+          [
+            "Aug 14 · Global",
+            "120+ countries onchain & RVII opens on NYSE"
+          ],
+          [
+            "Aug 18 · Most saved",
+            "\"America must continue to lead.\" (1,610 saves)"
+          ],
+          [
+            "Aug 21 · Washington",
+            "Two days with builders and policymakers"
+          ],
+          [
+            "Aug 31 · Trust",
+            "Robinhood Banking crossed $4B in assets"
+          ]
+        ],
+        "bottom_note": "22 pulled posts · 51,985 likes · 3,468 bookmarks"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-11_2087206566131089578_0_photo.jpg",
+          "media/2026-08/2026-08-18_2089560544189788242_0_photo.jpg",
+          "media/2026-01/2026-01-29_2016958191871885377_0_photo.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "Meeting founders building what comes next.",
+            "media": ""
+          },
+          "4": {
+            "note": "Explained why they built Ventures Fund II.",
+            "media": ""
+          },
+          "6": {
+            "note": "Every world-changing company starts small.",
+            "media": ""
+          },
+          "10": {
+            "note": "Dividend Tracker shipped; talked with Sequoia.",
+            "media": ""
+          },
+          "11": {
+            "note": "An idea is becoming a destination.",
+            "media": "media/2026-08/2026-08-11_2087206566131089578_0_photo.jpg",
+            "caption": "The horizon"
+          },
+          "14": {
+            "note": "120+ countries onchain; RVII opened on NYSE.",
+            "media": "",
+            "sticky": true
+          },
+          "18": {
+            "note": "America must continue to lead. 1.74M views.",
+            "media": "media/2026-08/2026-08-18_2089560544189788242_0_photo.jpg",
+            "caption": "The future"
+          },
+          "20": {
+            "note": "Broad ownership makes a free, stable society.",
+            "media": "",
+            "sticky": true
+          },
+          "21": {
+            "note": "Two days in Washington DC on next-gen markets.",
+            "media": ""
+          },
+          "24": {
+            "note": "Talked broader American ownership on Bloomberg.",
+            "media": ""
+          },
+          "26": {
+            "note": "This is what global ownership looks like.",
+            "media": ""
+          },
+          "28": {
+            "note": "Building Trump Accounts for philanthropic giving.",
+            "media": ""
+          },
+          "31": {
+            "note": "Banking hit $4B; teased a social launch.",
+            "media": "",
+            "sticky": true
+          }
+        },
+        "offline_notes": {
+          "16": "mid-august breather"
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · 17.4M VIEWS · HIS BIGGEST MONTH OF THE YEAR",
+        "lines": [
+          "tokenization",
+          "is coming",
+          "to america",
+          "an odyssey"
+        ],
+        "detail_photo": "media/2026-09/2026-09-28_2104647750700962050_0_photo.jpg",
+        "main_photo": "media/2026-09/2026-09-18_2101058815928267075_0_photo.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-21_2102073619207930190_0_photo.jpg",
+          "media/2026-09/2026-09-24_2103225146068897994_0_photo.jpg",
+          "media/2026-09/2026-09-28_2104647750700962050_0_photo.jpg"
+        ],
+        "days": {
+          "7": {
+            "note": "Markets closed for Labor Day; Chain stayed open.",
+            "media": "",
+            "sticky": true
+          },
+          "8": {
+            "note": "Live long and prosper on the timeline.",
+            "media": ""
+          },
+          "9": {
+            "note": "Prediction market partnerships; Goldman stage.",
+            "media": ""
+          },
+          "11": {
+            "note": "Asked if firms should veto stock tokenization.",
+            "media": ""
+          },
+          "14": {
+            "note": "In-kind redemption and voting for Stock Tokens.",
+            "media": "",
+            "sticky": true
+          },
+          "16": {
+            "note": "Teased a long-awaited product event.",
+            "media": ""
+          },
+          "17": {
+            "note": "Tokenization is coming to America. 1.52M views.",
+            "media": "",
+            "sticky": true
+          },
+          "18": {
+            "note": "We're going somewhere new. Crusoe joins RVI.",
+            "media": "media/2026-09/2026-09-18_2101058815928267075_0_photo.jpg",
+            "caption": "New chapter"
+          },
+          "21": {
+            "note": "Fresh DRIP at the token-engine chalkboard.",
+            "media": "media/2026-09/2026-09-21_2102073619207930190_0_photo.jpg",
+            "caption": "Fresh DRIP"
+          },
+          "23": {
+            "note": "The course is set; Indiana kids got $250 each.",
+            "media": ""
+          },
+          "24": {
+            "note": "Pack light for HOOD Summit.",
+            "media": "media/2026-09/2026-09-24_2103225146068897994_0_photo.jpg",
+            "caption": "HOOD Summit"
+          },
+          "25": {
+            "note": "Shipped fresh updates to agentic trading tools.",
+            "media": ""
+          },
+          "28": {
+            "note": "An odyssey is written. 3.68M views (#1 post).",
+            "media": "media/2026-09/2026-09-28_2104647750700962050_0_photo.jpg",
+            "caption": "Mission Log"
+          },
+          "29": {
+            "note": "SEC cleared Tesla's retail voting program.",
+            "media": ""
+          },
+          "30": {
+            "note": "Brought America its first true perps.",
+            "media": "",
+            "sticky": true
+          }
+        },
+        "offline_notes": {
+          "13": "quiet before summit week"
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/oct_indigo_editorial_bg.jpg",
+        "search_text": "four stops that carried his 2026 story",
+        "stops": [
+          {
+            "num": "01",
+            "label": "Washington DC",
+            "photo": "media/2026-01/2026-01-29_2016963751719600320_0_photo.jpg"
+          },
+          {
+            "num": "02",
+            "label": "Course set",
+            "photo": "media/2026-09/2026-09-23_2102835140494061865_0_photo.jpg"
+          },
+          {
+            "num": "03",
+            "label": "Banking $1B",
+            "photo": "media/2026-03/2026-03-10_2031503194384413175_0_photo.jpg",
+            "fit": "contain"
+          },
+          {
+            "num": "04",
+            "label": "Earnings live",
+            "photo": "media/2026-04/2026-04-23_2047461630578160039_0_photo.jpg",
+            "fit": "contain"
+          }
+        ],
+        "leg_labels": [
+          "policy & 100M txns",
+          "engines of creation"
+        ],
+        "mantra_note": "\"Ownership is the most practical form of optimism I know.\" · Oct 6, 2026"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-13_2110083466985713911_0_video.jpg",
+          "media/2026-09/2026-09-24_2103225146068897994_0_photo.jpg",
+          "media/2026-09/2026-09-23_2102835140494061865_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "HOOD Summit '26: 60M+ kids in Trump Accounts.",
+            "media": "",
+            "sticky": true
+          },
+          "6": {
+            "note": "Ownership is the most practical optimism.",
+            "media": "",
+            "sticky": true
+          },
+          "8": {
+            "note": "Offered 3% on transfers from Webull.",
+            "media": ""
+          },
+          "9": {
+            "note": "100 days of Chain; bet on early-career talent.",
+            "media": ""
+          },
+          "12": {
+            "note": "Joked about AI researchers smoking; hosted AMA.",
+            "media": ""
+          },
+          "13": {
+            "note": "Robinhood Social went live for everyone.",
+            "media": "media/2026-10/2026-10-13_2110083466985713911_0_video.jpg",
+            "caption": "Social live",
+            "fit": "contain"
+          },
+          "14": {
+            "note": "$100B milestone.",
+            "media": "",
+            "sticky": true
+          },
+          "16": {
+            "note": "Wrote in HBR on rebuilding Robinhood publicly.",
+            "media": ""
+          },
+          "19": {
+            "note": "Giving every child a stake makes the dream real.",
+            "media": ""
+          },
+          "20": {
+            "note": "Nobody is born knowing what a dividend is.",
+            "media": "",
+            "sticky": true
+          },
+          "23": {
+            "note": "Expanded global investing approvals.",
+            "media": ""
+          },
+          "26": {
+            "note": "Quiet tease ahead of late-October news.",
+            "media": ""
+          },
+          "27": {
+            "note": "All software and hardware will be verified.",
+            "media": ""
+          },
+          "30": {
+            "note": "Called it early: the end of debugging.",
+            "media": ""
+          }
+        },
+        "offline_notes": {
+          "18": "sunday recharge"
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/nov_indigo_editorial_bg.jpg",
+        "kicker": "NOVEMBER 2026 · 25 PULLED POSTS · 50.5K LIKES",
+        "title_html": "reasons to follow (or unfollow) me",
+        "notes": [
+          "posts \"The trenches are calling and I must go\" and pulls 11.9K likes",
+          "spends a Sunday doing geometry proofs on a chalkboard with Rick Rubin",
+          "writes his own code, runs his own agents, and still does math for fun",
+          "wore Robinhood shorts in February just to write \"Shorts for our shorties\"",
+          "walked down Highway 401 in Toronto after his car died on earnings week",
+          "wants every kid to learn the word shareholder by actually being one"
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-29_2127084640385339613_0_photo.jpg",
+          "media/2026-11/2026-11-12_2120693236947882048_0_photo.jpg",
+          "media/2026-11/2026-11-23_2124960889388540179_0_video.jpg"
+        ],
+        "days": {
+          "5": {
+            "note": "The trenches are calling and I must go. 11.9K likes.",
+            "media": "",
+            "sticky": true
+          },
+          "9": {
+            "note": "AI is letting everyone put trading ideas to work.",
+            "media": ""
+          },
+          "10": {
+            "note": "Opened Anthropic IPO Access to everyday investors.",
+            "media": "",
+            "sticky": true
+          },
+          "11": {
+            "note": "Thanked David Senra; honored his parents.",
+            "media": ""
+          },
+          "12": {
+            "note": "Down in the trenches of Stanford University.",
+            "media": "media/2026-11/2026-11-12_2120693236947882048_0_photo.jpg",
+            "caption": "Stanford",
+            "fit": "contain"
+          },
+          "17": {
+            "note": "Aristotle meets Rust.",
+            "media": ""
+          },
+          "18": {
+            "note": "Brought Nasdaq IPO price discovery into the app.",
+            "media": ""
+          },
+          "19": {
+            "note": "Anthropic Stock Token live on day one.",
+            "media": "",
+            "sticky": true
+          },
+          "20": {
+            "note": "Find me on Robinhood Social.",
+            "media": ""
+          },
+          "23": {
+            "note": "Let people decide what they want to trade.",
+            "media": "media/2026-11/2026-11-23_2124960889388540179_0_video.jpg",
+            "caption": "On stage"
+          },
+          "24": {
+            "note": "Community is capital.",
+            "media": "",
+            "sticky": true
+          },
+          "27": {
+            "note": "Thanked Elon Musk for SpaceX shares for kids.",
+            "media": ""
+          },
+          "29": {
+            "note": "Visited his high school plaque: Keep grinding.",
+            "media": "media/2026-11/2026-11-29_2127084640385339613_0_photo.jpg",
+            "caption": "Keep grinding",
+            "fit": "contain"
+          },
+          "30": {
+            "note": "First active ETF Stock Token with T. Rowe Price.",
+            "media": ""
+          }
+        },
+        "offline_notes": {
+          "26": "thanksgiving offline"
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "2026, spelled in his own words",
+        "rows": [
+          "A N R O B I N H O O D N A",
+          "V J W J M A R K E T S J W",
+          "L E I N V E S T O R S E S",
+          "A A 2 9 5 A C H A I N A N",
+          "D W J V E N T U R E S W J",
+          "T S 7 0 . 8 M S A I E S E",
+          "E N A O W N E R S H I P A",
+          "N J P R I V A T E J 1 7 8",
+          "E E S A R I S T O T L E S",
+          "V A R E T A I L N A N A N",
+          "J W J W 4 6 3 . 9 K J W J"
+        ],
+        "highlights": [
+          {
+            "kind": "word",
+            "row": 0,
+            "col": 2,
+            "len": 9
+          },
+          {
+            "kind": "word",
+            "row": 1,
+            "col": 4,
+            "len": 7
+          },
+          {
+            "kind": "word",
+            "row": 2,
+            "col": 2,
+            "len": 9
+          },
+          {
+            "kind": "num",
+            "row": 3,
+            "col": 2,
+            "len": 3
+          },
+          {
+            "kind": "word",
+            "row": 3,
+            "col": 6,
+            "len": 5
+          },
+          {
+            "kind": "word",
+            "row": 4,
+            "col": 3,
+            "len": 8
+          },
+          {
+            "kind": "num",
+            "row": 5,
+            "col": 2,
+            "len": 5
+          },
+          {
+            "kind": "word",
+            "row": 5,
+            "col": 8,
+            "len": 2
+          },
+          {
+            "kind": "word",
+            "row": 6,
+            "col": 3,
+            "len": 9
+          },
+          {
+            "kind": "word",
+            "row": 7,
+            "col": 2,
+            "len": 7
+          },
+          {
+            "kind": "num",
+            "row": 7,
+            "col": 10,
+            "len": 3
+          },
+          {
+            "kind": "word",
+            "row": 8,
+            "col": 3,
+            "len": 9
+          },
+          {
+            "kind": "word",
+            "row": 9,
+            "col": 2,
+            "len": 6
+          },
+          {
+            "kind": "num",
+            "row": 10,
+            "col": 4,
+            "len": 6
+          }
+        ],
+        "vertical": {
+          "row": 1,
+          "col": 0,
+          "len": 9
+        },
+        "legend_words": "ROBINHOOD (76) · MARKETS (24) · INVESTORS (24) · VENTURES (22) · AI (22) · PRIVATE (18) · OWNERSHIP (17) · RETAIL (17) · CHAIN (14) · ARISTOTLE (14)",
+        "legend_numbers": "295 pulled posts · 70.8M views · 463.9K likes · 178 active days",
+        "strip_left": "Ended the year writing code, running his own agents, and closing with one wish: more kids learning the word shareholder by being one.",
+        "strip_right": "12 pulled posts<br/>2.9M views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-12_2131645291522904350_0_video.jpg",
+          "media/2026-09/2026-09-21_2102073619207930190_0_photo.jpg",
+          "media/2026-11/2026-11-29_2127084640385339613_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "WSJ op-ed: accredited investor rules need an update.",
+            "media": "",
+            "sticky": true
+          },
+          "2": {
+            "note": "Writing code, running his own agents, having fun.",
+            "media": ""
+          },
+          "4": {
+            "note": "Some of us do math for fun. Keep inviting us.",
+            "media": ""
+          },
+          "7": {
+            "note": "Ownership is the best financial education there is.",
+            "media": "",
+            "sticky": true
+          },
+          "9": {
+            "note": "Perps are here.",
+            "media": ""
+          },
+          "11": {
+            "note": "Nearly 20M kids pledged an Anthropic stake.",
+            "media": ""
+          },
+          "12": {
+            "note": "First weekend trade done; 24/7 trading next.",
+            "media": "media/2026-12/2026-12-12_2131645291522904350_0_video.jpg",
+            "caption": "Weekend trade"
+          },
+          "14": {
+            "note": "Thanked Gwynne Shotwell for 2M SpaceX shares.",
+            "media": ""
+          },
+          "16": {
+            "note": "Asked the community what to build in 2027.",
+            "media": ""
+          },
+          "17": {
+            "note": "Took the community's 2027 ideas back to the team.",
+            "media": ""
+          },
+          "19": {
+            "note": "Let more kids learn shareholder by being one.",
+            "media": "",
+            "sticky": true
+          }
+        },
+        "offline_notes": {
+          "6": "quiet december sunday"
+        }
+      }
+    }
+  ],
+  "closing": {
+    "photos": [
+      "media/2026-09/2026-09-21_2102073619207930190_0_photo.jpg",
+      "media/2026-04/2026-04-20_2046301753273151996_0_photo.jpg",
+      "media/2026-02/2026-02-12_2022040725937102909_0_photo.jpg",
+      "media/2026-02/2026-02-23_2026028297822588941_0_video.jpg",
+      "media/2026-12/2026-12-12_2131645291522904350_0_video.jpg"
+    ],
+    "headline_html": "an odyssey, [[just begun]]",
+    "subhead": "From Erdos proofs to 24/7 markets, Vlad spent 2026 turning everyday people into owners.",
+    "stats": [
+      {
+        "value": "295",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "70.8M",
+        "label": "Pulled Views"
+      },
+      {
+        "value": "463.9K",
+        "label": "Pulled Likes"
+      },
+      {
+        "value": "178",
+        "label": "Active Days"
+      }
+    ],
+    "bottom_left": "295 pulled originals & quotes · Jan 1 to Dec 20, 2026"
+  }
+}

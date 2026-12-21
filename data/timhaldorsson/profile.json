@@ -1,0 +1,50 @@
+{
+ "created_at": "2015-03-07T22:06:48.000Z",
+ "description": "cmo @turtledotxyz | building within tech growth and revenue since 2019 | founder of @LunarStrategy |",
+ "entities": {
+  "description": {
+   "mentions": [
+    {
+     "end": 17,
+     "start": 4,
+     "username": "turtledotxyz"
+    },
+    {
+     "end": 98,
+     "start": 84,
+     "username": "LunarStrategy"
+    }
+   ]
+  },
+  "url": {
+   "urls": [
+    {
+     "display_url": "t.me/lunarstrategy",
+     "end": 23,
+     "expanded_url": "https://t.me/lunarstrategy",
+     "start": 0,
+     "url": "https://t.co/RjmoTd7nOe"
+    }
+   ]
+  }
+ },
+ "id": "3078211361",
+ "location": "Lisbon, Portugal",
+ "name": "Tim Haldorsson",
+ "pinned_tweet_id": "2099802248129720324",
+ "profile_banner_url": "https://pbs.twimg.com/profile_banners/3078211361/1790089170",
+ "profile_image_url": "https://pbs.twimg.com/profile_images/2025517047107510272/UlP5Jfrv_normal.jpg",
+ "protected": false,
+ "public_metrics": {
+  "followers_count": 33276,
+  "following_count": 14262,
+  "like_count": 150007,
+  "listed_count": 1420,
+  "media_count": 6263,
+  "tweet_count": 39200
+ },
+ "url": "https://t.co/RjmoTd7nOe",
+ "username": "TimHaldorsson",
+ "verified": true,
+ "verified_type": "blue"
+}

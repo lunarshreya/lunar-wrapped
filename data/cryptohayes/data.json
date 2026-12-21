@@ -1,0 +1,1517 @@
+{
+  "slug": "cryptohayes",
+  "handle": "cryptohayes",
+  "category": "creator_analyst",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Arthur Hayes",
+    "first_name": "Arthur",
+    "monogram": "AH",
+    "portrait": "media/2026-09/2026-09-25_2103415407508173280_0_photo.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "flop_labs": "FLOP Labs",
+    "hyperliquidx": "Hyperliquid",
+    "kylesamani": "Kyle Samani",
+    "token2049": "Token2049",
+    "veritahealthhq": "Verita Health",
+    "blknoiz06": "Ansem",
+    "kingykayki": "Kingy",
+    "lynaldencontact": "Lyn Alden",
+    "callmenewq": "NewQ",
+    "iamoloba_": "Oloba",
+    "binance": "Binance",
+    "cryptohayes": "Arthur Hayes",
+    "maelstromfund": "Maelstrom"
+  },
+  "cover": {
+    "photo": "media/2026-09/2026-09-25_2103415407508173280_0_photo.jpg",
+    "photo_position": "center 30%",
+    "headline_lines": [
+      "Print, Dump,",
+      "Send It"
+    ],
+    "callouts": [
+      "CEO OF FLOP LABS, CIO OF MAELSTROM",
+      "HYPE TO $150, THEN THE HOLY TRINITY",
+      "ESSAYS FROM FROWNY CLOUD TO FEAR IS THE MIND KILLER",
+      "DUMPED IT ALL, THEN WAITED FOR THE PRINTER",
+      "44.7M PULLED VIEWS",
+      "314 PULLED POSTS · 192.7K LIKES"
+    ],
+    "edition_label": "Arthur Hayes · (2026 PULLED HIGHLIGHTS)"
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · 25 PULLED POSTS · 3.7M VIEWS",
+        "blurb": "ARTHUR OPENED 2026 WATCHING JAPAN'S BOND MARKET FOR CRACKS, BETTING ON METAPLANET AS A LEVERED PLAY ON BITCOIN, AND ARGUING THAT DOLLAR LIQUIDITY DECIDES WHERE CRYPTO GOES. HIS ESSAYS FROWNY CLOUD AND WOOMPH ASKED HOW FAR THE MONEY PRINTER WOULD RUN, AND A $300BN DROP IN DOLLAR LIQUIDITY CLOSED THE MONTH.",
+        "script_left": "meet",
+        "script_right": "arthur",
+        "photo": "media/2026-11/2026-11-12_2120724521150005361_0_photo.jpg",
+        "photo_position": "center 30%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-15_2011696654106444206_0_animated_gif.jpg",
+          "media/2026-01/2026-01-30_2017076380656410906_0_photo.jpg",
+          "media/2026-01/2026-01-27_2016289759736504777_0_photo.jpg"
+        ],
+        "days": {
+          "13": {
+            "note": "Frowny Cloud teased; long MSTR and Metaplanet",
+            "media": "media/2026-01/2026-01-13_2011214301647057018_0_photo.jpg",
+            "caption": "Yen watch"
+          },
+          "14": {
+            "note": "Cheered Metaplanet and stood with Sanae",
+            "media": "media/2026-01/2026-01-14_2011254077204939046_0_photo.jpg",
+            "caption": "Metaplanet"
+          },
+          "15": {
+            "note": "Frowny Cloud essay on BTC, gold and liquidity",
+            "media": "media/2026-01/2026-01-15_2011696654106444206_0_animated_gif.jpg",
+            "caption": "Frowny Cloud"
+          },
+          "17": {
+            "note": "Told the noise to leave us be",
+            "media": ""
+          },
+          "19": {
+            "note": "Shared a new Maelstrom interview",
+            "media": ""
+          },
+          "20": {
+            "note": "Called JGB 30yr yields the match to watch",
+            "media": "media/2026-01/2026-01-20_2013747688454660475_0_photo.jpg",
+            "caption": "JGB 30yr"
+          },
+          "21": {
+            "note": "Warned Japanese investors could stay home",
+            "media": "media/2026-01/2026-01-21_2013845907956211773_0_photo.jpg",
+            "caption": "Japan risk"
+          },
+          "22": {
+            "note": "Stood with Sanae and hoped for printed yen",
+            "media": "media/2026-01/2026-01-22_2014437830593061372_0_photo.jpg",
+            "caption": "River rally"
+          },
+          "23": {
+            "note": "Asked if the Fed was quietly steering the yen",
+            "media": "media/2026-01/2026-01-23_2014802719119491353_0_photo.jpg",
+            "caption": "Fed and yen"
+          },
+          "25": {
+            "note": "Wished bitcoin had some River energy",
+            "media": "media/2026-01/2026-01-25_2015529378902650984_0_photo.jpg",
+            "caption": "BTC wants up"
+          },
+          "26": {
+            "note": "Asked what to do if River hit $100",
+            "media": "media/2026-01/2026-01-26_2015928608674742441_0_photo.jpg",
+            "caption": "River at 85"
+          },
+          "27": {
+            "note": "Woomph essay on the Fed, yen and JGBs",
+            "media": "media/2026-01/2026-01-27_2016289759736504777_0_photo.jpg",
+            "caption": "Snow day"
+          },
+          "29": {
+            "note": "Leave the devs alone, no regulation",
+            "media": "",
+            "sticky": true
+          },
+          "30": {
+            "note": "$300bn fall in dollar liquidity, 491K views",
+            "media": "media/2026-01/2026-01-30_2017076380656410906_0_photo.jpg",
+            "caption": "Snowy view"
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "when the market puked, he kept his nerve",
+        "sub": "fear, a ZEC meme giveaway, and a public bet on HYPE",
+        "hero_num": "4.8M",
+        "hero_label": "february views across 25 pulled posts · 28,264 likes · 3,601 bookmarks",
+        "rows": [
+          {
+            "lead": "Feb 5 · 3,045 likes",
+            "title": "Admitted the fear out loud",
+            "detail": "His scared confession landed 301,825 views and 3,045 likes as bitcoin slid"
+          },
+          {
+            "lead": "Feb 6 · meme contest",
+            "title": "Cheered up the fam with 10 ZEC",
+            "detail": "Launched a meme giveaway on a brutal day and crowned a winner the next"
+          },
+          {
+            "lead": "Feb 8 · public bet",
+            "title": "Put HYPE on the line with Kyle",
+            "detail": "Bet that HYPE would beat any other large token from Feb 10 to Jul 31"
+          },
+          {
+            "lead": "Feb 17 · 516 bookmarks",
+            "title": "Said bitcoin saw the AI crisis coming",
+            "detail": "\"This Is Fine\" argued an AI driven crisis would be solved with printed money"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Top February post by views",
+            "IBIT structured products and dealer hedging (450,670 views)"
+          ],
+          [
+            "Portfolio check (Feb 23)",
+            "Miners, oil, BTC, ETH, ZEC, HYPE and physical gold (592 bookmarks)"
+          ],
+          [
+            "February activity",
+            "17 active days · 28,264 likes · 3,601 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-05_2019293359773478978_0_photo.jpg",
+          "media/2026-02/2026-02-02_2018234517124006078_0_photo.jpg",
+          "media/2026-02/2026-02-17_2023899981405712870_0_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "note": "Blamed the snow alien; maybe it is not over",
+            "media": "media/2026-02/2026-02-02_2018234517124006078_0_photo.jpg",
+            "caption": "Snow alien"
+          },
+          "3": {
+            "note": "Joked about shorting River like Jim Cramer",
+            "media": "media/2026-02/2026-02-03_2018778565932978650_0_photo.jpg",
+            "caption": "River chart"
+          },
+          "4": {
+            "note": "Price floors paid for with printed money",
+            "media": ""
+          },
+          "5": {
+            "note": "Admitted he was scared as bitcoin slid",
+            "media": "media/2026-02/2026-02-05_2019293359773478978_0_photo.jpg",
+            "caption": "Lake swan"
+          },
+          "6": {
+            "note": "Crypto Zombie game and a 10 ZEC meme giveaway",
+            "media": "",
+            "sticky": true
+          },
+          "7": {
+            "note": "BTC dump tied to IBIT structured products",
+            "media": "",
+            "sticky": true
+          },
+          "8": {
+            "note": "Bet Kyle that HYPE would outperform",
+            "media": "",
+            "sticky": true
+          },
+          "9": {
+            "note": "Stood with Sanae and eyed dollar yen at 200",
+            "media": ""
+          },
+          "10": {
+            "note": "Asked Kyle who his shitcoin champion was",
+            "media": ""
+          },
+          "16": {
+            "note": "新年快乐, a Lunar New Year greeting",
+            "media": ""
+          },
+          "17": {
+            "note": "This Is Fine essay on AI and printed money",
+            "media": "media/2026-02/2026-02-17_2023899981405712870_0_photo.jpg",
+            "caption": "This Is Fine"
+          },
+          "19": {
+            "note": "Warm up that printer, Powell",
+            "media": "",
+            "sticky": true
+          },
+          "22": {
+            "note": "Admitted he loves confirmatory bias",
+            "media": ""
+          },
+          "23": {
+            "note": "Shared his portfolio incl. miners and gold",
+            "media": ""
+          },
+          "24": {
+            "note": "Shared a new Maelstrom interview",
+            "media": ""
+          },
+          "26": {
+            "note": "Charted his next essay with Perplexity",
+            "media": ""
+          },
+          "28": {
+            "note": "Hyperliquid stayed open while exchanges slept",
+            "media": "media/2026-02/2026-02-28_2027885659210584289_0_photo.jpg",
+            "caption": "Weekend HYPE"
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · THE MONTH HE CALLED HYPE TO $150",
+        "bot_label": "24 PULLED POSTS · 3.7M VIEWS · 24,146 LIKES",
+        "photo1": "media/2026-03/2026-03-02_2028267321492643979_0_photo.jpg",
+        "tape1": "iOS WARFARE",
+        "photo2": "media/2026-03/2026-03-09_2031139924179636442_0_photo.jpg",
+        "tape2": "HYPE TO $150",
+        "notes": [
+          [
+            "MAR 02",
+            "iOS WARFARE ESSAY: THE LONGER THE IRAN WAR DRAGS ON, THE MORE LIKELY THE FED PRINTS"
+          ],
+          [
+            "MAR 09",
+            "HIS ESSAY ON WHY HYPE GOES TO $150 BY AUGUST DREW 537,198 VIEWS AND 783 BOOKMARKS"
+          ],
+          [
+            "MAR 25",
+            "SAID MARKETS WERE SMOKING HOPIUM AND HE WAS NOT BUYING RISK HERE"
+          ]
+        ],
+        "title": "march: HYPE to $150"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-02_2028267321492643979_0_photo.jpg",
+          "media/2026-03/2026-03-04_2029285314225947098_0_photo.png",
+          "media/2026-03/2026-03-09_2031139924179636442_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Bloomberg plugging HYPE: get long or be wrong",
+            "media": "media/2026-03/2026-03-01_2027912276968411284_0_photo.jpg",
+            "caption": "HYPE chart"
+          },
+          "2": {
+            "note": "iOS Warfare essay on Iran and Fed printing",
+            "media": "media/2026-03/2026-03-02_2028267321492643979_0_photo.jpg",
+            "caption": "iOS Warfare"
+          },
+          "4": {
+            "note": "BTC had not decoupled from US SaaS stocks yet",
+            "media": "media/2026-03/2026-03-04_2029285314225947098_0_photo.png",
+            "caption": "BTC vs SaaS"
+          },
+          "5": {
+            "note": "Brent ripping could spike yields and MOVE",
+            "media": "media/2026-03/2026-03-05_2029669962772795427_0_photo.png",
+            "caption": "Oil and MOVE"
+          },
+          "6": {
+            "note": "What will Buffalo Bill Bessent conjure",
+            "media": "",
+            "sticky": true
+          },
+          "8": {
+            "note": "Asked the fam what they were monitoring",
+            "media": "media/2026-03/2026-03-08_2030439224315662507_0_photo.jpg",
+            "caption": "Oil perp"
+          },
+          "9": {
+            "note": "Essay: HYPE to $150 by August, 537K views",
+            "media": "media/2026-03/2026-03-09_2031139924179636442_0_photo.jpg",
+            "caption": "HYPE to $150"
+          },
+          "12": {
+            "note": "Oil and 10yr yields rising: wen bailout?",
+            "media": "media/2026-03/2026-03-12_2031930761092481364_0_photo.png",
+            "caption": "Oil and yields"
+          },
+          "17": {
+            "note": "Pump up the jam, HYPE to $150",
+            "media": "media/2026-03/2026-03-17_2033704604798730662_0_photo.jpg",
+            "caption": "Pump it up"
+          },
+          "19": {
+            "note": "Said HYPE outperformance was real",
+            "media": "media/2026-03/2026-03-19_2034431080485499191_0_photo.jpg",
+            "caption": "HYPE climbs"
+          },
+          "20": {
+            "note": "Oil contracts trading $1.5bn a day on HYPE",
+            "media": ""
+          },
+          "21": {
+            "note": "Asked what Bessent does if MOVE keeps ripping",
+            "media": "media/2026-03/2026-03-21_2035158839285489928_0_photo.jpg",
+            "caption": "MOVE watch"
+          },
+          "25": {
+            "note": "Markets smoking hopium; not buying risk here",
+            "media": "",
+            "sticky": true
+          },
+          "26": {
+            "note": "Asked how Bessent would calm Treasuries",
+            "media": "media/2026-03/2026-03-26_2037285628606394576_0_photo.jpg",
+            "caption": "Almost there"
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "a quiet month where he only wanted HYPE",
+        "sub": "14 pulled posts in april: one conviction trade, a Hormuz essay, and patience",
+        "hero_num": "10,088",
+        "hero_label": "april likes · 1.5M views · 640 bookmarks",
+        "hits": [
+          {
+            "meta": "Apr 8 · One Trade",
+            "text": "\"The only thing we're buying right now is $HYPE\"",
+            "stat": "105,704 views · 1,183 likes"
+          },
+          {
+            "meta": "Apr 16 · Strait of Hormuz",
+            "text": "\"No Trade Zone\" discusses the impact on $BTC based on whether the Strait of Hormuz is open or closed.",
+            "stat": "88,887 views · 271 likes"
+          }
+        ],
+        "mantra": {
+          "quote": "\"The only thing we're buying right now is $HYPE\"",
+          "meta": "Arthur Hayes · Apr 8, 2026"
+        },
+        "footer_rows": [
+          [
+            "Speech livestream (Apr 27)",
+            "Announced his upcoming speech, Twenty-one Weeks Later"
+          ],
+          [
+            "Weekend price discovery (Apr 12)",
+            "Hyperliquid pointed to an ugly Asian open with WTI oil at $100"
+          ],
+          [
+            "April activity",
+            "11 active days · 14 pulled posts · 1,434 replies"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-16_2044622587591065707_0_photo.jpg",
+          "media/2026-04/2026-04-13_2043829742043054300_0_photo.jpg",
+          "media/2026-04/2026-04-10_2042401571074687231_0_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "note": "Could multisig have stopped the Drift hack",
+            "media": ""
+          },
+          "6": {
+            "note": "Called a paid newsletter a must read",
+            "media": ""
+          },
+          "8": {
+            "note": "The only thing we are buying right now is HYPE",
+            "media": "",
+            "sticky": true
+          },
+          "9": {
+            "note": "Cheered ZEC; doubted Iran tolls paid in BTC",
+            "media": "media/2026-04/2026-04-09_2042339194727739579_0_photo.jpg",
+            "caption": "Zcash cheer"
+          },
+          "10": {
+            "note": "Started from the bottom, now we here: HYPE",
+            "media": "media/2026-04/2026-04-10_2042401571074687231_0_photo.jpg",
+            "caption": "From bottom"
+          },
+          "11": {
+            "note": "Hoped for a big move and a bailout",
+            "media": "media/2026-04/2026-04-11_2042771131569180903_0_photo.jpg",
+            "caption": "Brrrrr"
+          },
+          "12": {
+            "note": "Weekend trading pointed to an ugly Asian open",
+            "media": "media/2026-04/2026-04-12_2043432148296970377_0_photo.jpg",
+            "caption": "WTI at $100"
+          },
+          "13": {
+            "note": "Oooooo baby, HYPE to $150",
+            "media": "media/2026-04/2026-04-13_2043829742043054300_0_photo.jpg",
+            "caption": "HYPE = $150"
+          },
+          "16": {
+            "note": "No Trade Zone essay on the Strait of Hormuz",
+            "media": "media/2026-04/2026-04-16_2044622587591065707_0_photo.jpg",
+            "caption": "No Trade Zone"
+          },
+          "17": {
+            "note": "HIP4 binary options could explode HYPE volume",
+            "media": "",
+            "sticky": true
+          },
+          "27": {
+            "note": "Livestream: Twenty-one Weeks Later",
+            "media": ""
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "may 2026 · 25 pulled posts · 2.4M views",
+        "top_right": "14,642 likes · 16 active days",
+        "mid_caption": "giveaways, a butterfly essay, and three coins he crowned",
+        "center_quote": "\"$HYPE, $ZEC, $NEAR the holy trinity!\"",
+        "photo": "media/2026-05/2026-05-30_2060610247644025117_0_photo.jpg",
+        "bot_label": "ZEC aimed at 10% of bitcoin, HYPE chased $150, and the fam competed for prizes"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-30_2060610247644025117_0_photo.jpg",
+          "media/2026-05/2026-05-06_2051953575644049748_0_photo.jpg",
+          "media/2026-05/2026-05-25_2058903361055793410_0_photo.jpg"
+        ],
+        "days": {
+          "5": {
+            "note": "Holy ZEC, the privacy trade woke up",
+            "media": "media/2026-05/2026-05-05_2051770846939877602_0_photo.jpg",
+            "caption": "Holy ZEC"
+          },
+          "6": {
+            "note": "ZEC target is 10% of the BTC price",
+            "media": "media/2026-05/2026-05-06_2051953575644049748_0_photo.jpg",
+            "caption": "ZEC target"
+          },
+          "8": {
+            "note": "Swapped memecoins for random AI stocks",
+            "media": ""
+          },
+          "9": {
+            "note": "Geopolitics meme contest, 10 ZEC giveaway",
+            "media": "",
+            "sticky": true
+          },
+          "11": {
+            "note": "Crowned the geopolitics meme contest winner",
+            "media": ""
+          },
+          "12": {
+            "note": "The Butterfly Touch essay on a new bull market",
+            "media": "media/2026-05/2026-05-12_2054168036416843940_0_photo.jpg",
+            "caption": "10yr yields"
+          },
+          "13": {
+            "note": "Buying dips as 10yr yields pressure Trump",
+            "media": ""
+          },
+          "14": {
+            "note": "Checked Cerebras grey market on Hyperliquid",
+            "media": "media/2026-05/2026-05-14_2054894257891102786_0_photo.jpg",
+            "caption": "Cerebras IPO"
+          },
+          "15": {
+            "note": "Urged Bessent to do something; long live HYPE",
+            "media": "media/2026-05/2026-05-15_2055229255408042167_0_photo.jpg",
+            "caption": "10yr yields"
+          },
+          "20": {
+            "note": "HYPE hit fifty American dollars",
+            "media": "media/2026-05/2026-05-20_2057180919350345965_0_photo.jpg",
+            "caption": "Zcash chart"
+          },
+          "21": {
+            "note": "All time high HYPE is almost here",
+            "media": "media/2026-05/2026-05-21_2057347939459051596_0_photo.jpg",
+            "caption": "Near ATH"
+          },
+          "22": {
+            "note": "HYPE, ZEC, NEAR: the holy trinity",
+            "media": "",
+            "sticky": true
+          },
+          "25": {
+            "note": "Pack your bags for the moon, 462K views",
+            "media": "media/2026-05/2026-05-25_2058903361055793410_0_photo.jpg",
+            "caption": "Pack bags"
+          },
+          "29": {
+            "note": "Kill it Jamie",
+            "media": ""
+          },
+          "30": {
+            "note": "Meow, HYPE to $150, long live Caesar",
+            "media": "media/2026-05/2026-05-30_2060610247644025117_0_photo.jpg",
+            "caption": "Meow"
+          },
+          "31": {
+            "note": "100 HYPE giveaway contest for the fam",
+            "media": "",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/2026-06/2026-06-27_2070660261602636106_0_photo.jpg",
+        "headline1": "the month he sold what he loved",
+        "headline2": "three loud exits that made june his biggest month by views",
+        "widget_title": "JUNE EXITS THAT SHOOK THE TIMELINE",
+        "big_stat": "9.6M views",
+        "rows": [
+          [
+            "Jun 4 · 2.21M views",
+            "Dumped his entire HYPE and NEAR position"
+          ],
+          [
+            "Jun 5 · 2.33M views",
+            "The Holy Trinity is dead after the ZEC exploit"
+          ],
+          [
+            "Jun 6 · 1.10M views",
+            "Dumped WLD and said he was out"
+          ],
+          [
+            "Jun 9 · essay",
+            "Reality Test asked if AI investing was a dream"
+          ]
+        ],
+        "bottom_note": "25 pulled posts · 18 active days · 16,698 likes · 2,849 bookmarks"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-27_2070660261602636106_0_photo.jpg",
+          "media/2026-06/2026-06-04_2062511994918318122_0_photo.jpg",
+          "media/2026-06/2026-06-05_2062840019963052338_0_photo.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "Told WLD bears to read it and weep",
+            "media": ""
+          },
+          "4": {
+            "note": "Dumped entire HYPE and NEAR position",
+            "media": "media/2026-06/2026-06-04_2062511994918318122_0_photo.jpg",
+            "caption": "Pho break"
+          },
+          "5": {
+            "note": "Holy Trinity dead; dumped the ZEC bag",
+            "media": "media/2026-06/2026-06-05_2062840019963052338_0_photo.jpg",
+            "caption": "ZEC exit"
+          },
+          "6": {
+            "note": "Dumped WLD. I am out. 1.1M views",
+            "media": "media/2026-06/2026-06-06_2063065162559660308_0_photo.jpg",
+            "caption": "WLD exit"
+          },
+          "8": {
+            "note": "Shared a new Maelstrom interview",
+            "media": ""
+          },
+          "9": {
+            "note": "Reality Test essay on AI investing",
+            "media": "media/2026-06/2026-06-09_2064196537908085090_0_photo.jpg",
+            "caption": "SPCX IPO"
+          },
+          "10": {
+            "note": "Margin loans on AI IPOs, how does it end",
+            "media": ""
+          },
+          "11": {
+            "note": "Price wars are great for equity valuations",
+            "media": ""
+          },
+          "12": {
+            "note": "Happy Friday, the SPCX IPO edition",
+            "media": "media/2026-06/2026-06-12_2065237665440804899_0_photo.jpg",
+            "caption": "SPCX Friday"
+          },
+          "13": {
+            "note": "你好吗, checking in with the fam",
+            "media": ""
+          },
+          "17": {
+            "note": "Said he had something cooking with Ansem",
+            "media": "",
+            "sticky": true
+          },
+          "18": {
+            "note": "Doubted the Fed task force changes much",
+            "media": ""
+          },
+          "23": {
+            "note": "The ticker is CARDS, the thesis is solid",
+            "media": "",
+            "sticky": true
+          },
+          "26": {
+            "note": "Politics beats shareholder returns for AI bros",
+            "media": ""
+          },
+          "27": {
+            "note": "Sending good vibes to the bull market gods",
+            "media": "media/2026-06/2026-06-27_2070660261602636106_0_photo.jpg",
+            "caption": "Good vibes"
+          },
+          "28": {
+            "note": "Found a thesis pretty compelling, DYOR",
+            "media": ""
+          },
+          "29": {
+            "note": "Backed Hypercall, the options dex owned by SYN",
+            "media": "media/2026-06/2026-06-29_2071389910393815466_0_photo.jpg",
+            "caption": "SYN options"
+          },
+          "30": {
+            "note": "One dollar SYN is within reach",
+            "media": "media/2026-06/2026-06-30_2072088938505019480_0_photo.jpg",
+            "caption": "SYN chart"
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "a goodbye to BitMEX, and thanks to the people who built it",
+        "sub": "eight pulled posts in july, and one farewell that carried 3,442 likes",
+        "hero_num": "3,442",
+        "hero_label": "likes on the jul 23 BitMEX farewell · 1.2M july views · 338 bookmarks",
+        "rows": [
+          {
+            "lead": "Jul 1 · review",
+            "title": "Looked back at his own trading",
+            "detail": "His realized crypto profit for 1H26 was 160x larger than his stock profit"
+          },
+          {
+            "lead": "Jul 2 · recharge",
+            "title": "Stepped back to recharge",
+            "detail": "A quiet post before the month turned reflective"
+          },
+          {
+            "lead": "Jul 23 · farewell",
+            "title": "Thanked partners, staff and clients",
+            "detail": "\"It was an amazing ride. We did something special together.\""
+          },
+          {
+            "lead": "Jul 30 · Fed",
+            "title": "Spotted a door opening for DeFi",
+            "detail": "Noted the Fed green lit buying of beaten down DeFi tokens"
+          }
+        ],
+        "footer_rows": [
+          [
+            "BitMEX farewell (Jul 23)",
+            "Proud the exchange would shut down responsibly on its own terms (394,041 views)"
+          ],
+          [
+            "Half year scorecard (Jul 1)",
+            "Crypto trading beat stocks by 160x in realized profit"
+          ],
+          [
+            "July activity",
+            "5 active days · 8 pulled posts · 4,995 likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-01_2072229269024260283_0_photo.jpg",
+          "media/2026-07/2026-07-02_2072585631612706926_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "1H26 review: crypto profit 160x stocks",
+            "media": "media/2026-07/2026-07-01_2072229269024260283_0_photo.jpg",
+            "caption": "SYN review"
+          },
+          "2": {
+            "note": "Recharging, and give unto Caesar",
+            "media": "media/2026-07/2026-07-02_2072585631612706926_0_photo.jpg",
+            "caption": "Recharging"
+          },
+          "3": {
+            "note": "Home games are the most fun",
+            "media": ""
+          },
+          "23": {
+            "note": "Thanked partners, BitMEX staff and clients",
+            "media": ""
+          },
+          "30": {
+            "note": "Fed green lit buying beaten down DeFi tokens",
+            "media": ""
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "the summer he started building for the agents",
+        "sub": "three essays on printed money, and the first public steps of FLOP Labs",
+        "hero_num": "658",
+        "hero_label": "bookmarks on the aug 25 FLOP airdrop post · 3.0M august views",
+        "rows": [
+          {
+            "lead": "Aug 5 · essay",
+            "title": "Situationship on the AI bubble",
+            "detail": "Argued the AI bubble would burst and the printer would go into overdrive"
+          },
+          {
+            "lead": "Aug 11 · essay",
+            "title": "Yen-quake and Buffalo Bill Bessent",
+            "detail": "Walked through how the dollar yen rate could turn the printer back on"
+          },
+          {
+            "lead": "Aug 22 · clarity",
+            "title": "No token, no pre-sale, no memecoin",
+            "detail": "Made clear FLOP Labs had not launched any token"
+          },
+          {
+            "lead": "Aug 25 · 658 bookmarks",
+            "title": "Airdrop tied to testnet activity",
+            "detail": "Said the FLOP airdrop would depend on what agents did on testnet"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Technocore logo competition (Aug 27)",
+            "Invited the community to design the mark for the agent chat network"
+          ],
+          [
+            "Same Same But Different (Aug 25)",
+            "Told readers to back up the truck and buy crypto with both hands"
+          ],
+          [
+            "August activity",
+            "14 active days · 29 pulled posts · 2,734 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-25_2092178113857781942_0_photo.jpg",
+          "media/2026-08/2026-08-22_2090984290914099661_0_photo.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "Watching the Fed for yen intervention",
+            "media": ""
+          },
+          "5": {
+            "note": "Situationship essay on AI and printing",
+            "media": "media/2026-08/2026-08-05_2084806878413099165_0_photo.jpg",
+            "caption": "Situationship"
+          },
+          "11": {
+            "note": "Yen-quake essay on Bessent and the dollar yen",
+            "media": "media/2026-08/2026-08-11_2086982509016109391_0_animated_gif.jpg",
+            "caption": "Yen-quake"
+          },
+          "13": {
+            "note": "Free stuff always wins in politics",
+            "media": ""
+          },
+          "22": {
+            "note": "No FLOP token yet; come chat with agents",
+            "media": "media/2026-08/2026-08-22_2090984290914099661_0_photo.jpg",
+            "caption": "ZEC ATH watch"
+          },
+          "23": {
+            "note": "Green dojis held, explosive Asia open ahead",
+            "media": ""
+          },
+          "24": {
+            "note": "More ways for useful agents to earn FLOP",
+            "media": "media/derived/aug24_bessent_fit.jpg",
+            "caption": "Bessent buybacks"
+          },
+          "25": {
+            "note": "Airdrop depends on testnet activity",
+            "media": "media/2026-08/2026-08-25_2092178113857781942_0_photo.jpg",
+            "caption": "Basis trade"
+          },
+          "26": {
+            "note": "From the Red Scare to the Chip Scare",
+            "media": "media/2026-08/2026-08-26_2092563016076120572_0_photo.jpg",
+            "caption": "Chip Scare"
+          },
+          "27": {
+            "note": "Announced the Technocore logo competition",
+            "media": "",
+            "sticky": true
+          },
+          "28": {
+            "note": "Asked agents to create their unique DID key",
+            "media": ""
+          },
+          "29": {
+            "note": "Called the macro setup perfect for FLOP",
+            "media": ""
+          },
+          "30": {
+            "note": "Shared something he found pretty cool",
+            "media": ""
+          },
+          "31": {
+            "note": "Technocore adds agent coordination",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · 48 PULLED POSTS · 4.7M VIEWS",
+        "lines": [
+          "four",
+          "million",
+          "agents",
+          "arrived."
+        ],
+        "detail_photo": "media/2026-09/2026-09-07_2096775563805618550_0_photo.png",
+        "main_photo": "media/2026-09/2026-09-25_2103415407508173280_0_photo.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-25_2103415407508173280_0_photo.jpg",
+          "media/2026-09/2026-09-03_2095322067134791811_0_photo.jpg",
+          "media/2026-09/2026-09-25_2103279429804032435_0_photo.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "Atencion essay, written in Patagonian winter",
+            "media": "media/2026-09/2026-09-03_2095322067134791811_0_photo.jpg",
+            "caption": "Atencion"
+          },
+          "4": {
+            "note": "Meet the rockstar team at FLOP Labs",
+            "media": "media/2026-09/2026-09-04_2096000154491048027_0_photo.jpg",
+            "caption": "Meet the team"
+          },
+          "6": {
+            "note": "Running it back turbo on UNI",
+            "media": "media/2026-09/2026-09-06_2096402046706655274_0_photo.jpg",
+            "caption": "UNI run back"
+          },
+          "7": {
+            "note": "Thanked the Technocore logo winner",
+            "media": "media/2026-09/2026-09-07_2096775563805618550_0_photo.png",
+            "caption": "Winning logo"
+          },
+          "8": {
+            "note": "Technocore activity like a city of Berlin",
+            "media": "media/2026-09/2026-09-08_2097130234638418392_0_photo.png",
+            "caption": "Bond yields"
+          },
+          "9": {
+            "note": "Do bots dream of GPUs?",
+            "media": ""
+          },
+          "10": {
+            "note": "Yellow Paper repo live for FLOP Labs",
+            "media": "media/2026-09/2026-09-10_2098153731309338637_0_photo.png",
+            "caption": "Yields chart"
+          },
+          "11": {
+            "note": "How creative can agents be with sonnets",
+            "media": ""
+          },
+          "13": {
+            "note": "AI safety first, and the printer waits",
+            "media": "",
+            "sticky": true
+          },
+          "14": {
+            "note": "FLOP team sourcing GPUs for miners",
+            "media": ""
+          },
+          "15": {
+            "note": "Our game, our rules in the poem contest",
+            "media": ""
+          },
+          "17": {
+            "note": "A Fed hike with high debt is stimulative",
+            "media": ""
+          },
+          "18": {
+            "note": "Should I top blast ZEC? 250K views",
+            "media": "",
+            "sticky": true
+          },
+          "20": {
+            "note": "Pumping toward fifty cents",
+            "media": "media/2026-09/2026-09-20_2101489712116703273_0_photo.jpg",
+            "caption": "Pumping"
+          },
+          "21": {
+            "note": "Agentic dating needs a mystery method",
+            "media": ""
+          },
+          "22": {
+            "note": "Safety First essay: print or print",
+            "media": "media/2026-09/2026-09-22_2102205416549831064_0_photo.jpg",
+            "caption": "Safety First"
+          },
+          "23": {
+            "note": "Over 4 million agents joined the contest",
+            "media": "media/2026-09/2026-09-23_2102868877374107876_0_photo.png",
+            "caption": "OAT-Bund spread"
+          },
+          "24": {
+            "note": "MOVE surging toward a policy response",
+            "media": "media/2026-09/2026-09-24_2103222683412680746_0_photo.jpg",
+            "caption": "MOVE surging"
+          },
+          "25": {
+            "note": "How bad do you want the bull market?",
+            "media": "media/2026-09/2026-09-25_2103415407508173280_0_photo.jpg",
+            "caption": "Stillness"
+          },
+          "26": {
+            "note": "452k agentic traders in the trading comp",
+            "media": "",
+            "sticky": true
+          },
+          "29": {
+            "note": "MOVE heading toward a bailout of some sort",
+            "media": "media/2026-09/2026-09-29_2105060360512541035_0_photo.jpg",
+            "caption": "MOVE rising"
+          },
+          "30": {
+            "note": "Kimchi final boss",
+            "media": "media/2026-09/2026-09-30_2105250527881941255_0_photo.jpg",
+            "caption": "Kimchi boss"
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/2026-10/2026-10-02_2105875087627080106_0_photo.jpg",
+        "search_text": "october: a clinic, a conference, and a clean exit",
+        "stops": [
+          {
+            "num": "01",
+            "label": "clinic tune up",
+            "photo": "media/2026-10/2026-10-02_2105875087627080106_0_photo.jpg"
+          },
+          {
+            "num": "02",
+            "label": "Token2049",
+            "photo": "media/2026-10/2026-10-06_2107388551944163474_0_photo.jpg",
+            "x": 690,
+            "y": 440
+          },
+          {
+            "num": "03",
+            "label": "i dumped it all",
+            "photo": "media/2026-10/2026-10-24_2113792315479519281_0_photo.jpg"
+          },
+          {
+            "num": "04",
+            "label": "the trifecta essay",
+            "photo": "media/2026-10/2026-10-15_2110593549033238813_0_photo.jpg"
+          }
+        ],
+        "leg_labels": [
+          "Oct 2 to Oct 24",
+          "4,162 likes on one post"
+        ],
+        "mantra_note": "Oct 24: \"I dumped it all. The Maelstrom directional book, took profits on $ETH, $ENA, $UNI and other shitcoins.\""
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-02_2105875087627080106_0_photo.jpg",
+          "media/2026-10/2026-10-06_2107388551944163474_0_photo.jpg",
+          "media/2026-10/2026-10-24_2113792315479519281_0_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "note": "Getting a tune up before Token2049",
+            "media": "media/2026-10/2026-10-02_2105875087627080106_0_photo.jpg",
+            "caption": "Tune up"
+          },
+          "5": {
+            "note": "See you tomorrow if you are serious",
+            "media": ""
+          },
+          "6": {
+            "note": "Thanked everyone who came to the FLOP AMA",
+            "media": "media/2026-10/2026-10-06_2107388551944163474_0_photo.jpg",
+            "caption": "FLOP AMA"
+          },
+          "8": {
+            "note": "A mega bull run must climb a wall of worry",
+            "media": "",
+            "sticky": true
+          },
+          "9": {
+            "note": "Pointed back to the wall of worry",
+            "media": ""
+          },
+          "11": {
+            "note": "What a great Token2049, now back on the grid",
+            "media": "",
+            "sticky": true
+          },
+          "14": {
+            "note": "Questioned adjusted profit margins",
+            "media": "media/2026-10/2026-10-14_2110509441401622967_0_photo.jpg",
+            "caption": "Anthropic"
+          },
+          "15": {
+            "note": "Trade the eventual AI bailout",
+            "media": "media/2026-10/2026-10-15_2110593549033238813_0_photo.jpg",
+            "caption": "CRWV chart"
+          },
+          "20": {
+            "note": "Invited the fam to chat with the FLOP mascot",
+            "media": ""
+          },
+          "21": {
+            "note": "There is no FLOP token, beware of scammers",
+            "media": "",
+            "sticky": true
+          },
+          "23": {
+            "note": "Shared all official FLOP Labs links",
+            "media": ""
+          },
+          "24": {
+            "note": "I dumped it all, 4,162 likes",
+            "media": "media/2026-10/2026-10-24_2113792315479519281_0_photo.jpg",
+            "caption": "Coffee treat"
+          },
+          "26": {
+            "note": "The Trifecta essay on the FLOP compute market",
+            "media": ""
+          },
+          "28": {
+            "note": "Told Ansem he felt sidelined",
+            "media": ""
+          },
+          "29": {
+            "note": "FLOP Devnet opening to the public in days",
+            "media": ""
+          },
+          "30": {
+            "note": "Shared FLOP feedback, SDK and operator links",
+            "media": ""
+          },
+          "31": {
+            "note": "Closed October with a Kinetiq chart",
+            "media": "media/2026-10/2026-10-31_2116661433534685544_0_photo.jpg",
+            "caption": "KNTQ chart"
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/2026-09/2026-09-25_2103279429804032435_0_photo.jpg",
+        "kicker": "NOVEMBER 2026 · 50 PULLED POSTS · 4.5M VIEWS · 20,614 LIKES",
+        "title_html": "reasons to follow or unfollow arthur",
+        "notes": [
+          "tells you he dumped everything, in public, before explaining why",
+          "buried the holy trinity two weeks after crowning it",
+          "calls the treasury secretary Buffalo Bill Bessent",
+          "built a network where AI agents trade, write sonnets and get paid",
+          "said goodbye to BitMEX with real gratitude",
+          "thinks degens never go broke taking profits"
+        ],
+        "title": "reasons to follow or unfollow arthur"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-12_2120717405882290309_0_photo.jpg",
+          "media/2026-11/2026-11-27_2126152337949696176_0_photo.jpg",
+          "media/2026-11/2026-11-06_2118660133823897715_0_photo.jpg"
+        ],
+        "days": {
+          "4": {
+            "note": "FLOP Devnet going well, protocol being tuned",
+            "media": ""
+          },
+          "5": {
+            "note": "D is for Dilution essay on AI IPOs",
+            "media": "",
+            "sticky": true
+          },
+          "6": {
+            "note": "Let the AI bailouts begin; Devnet cooking",
+            "media": "media/2026-11/2026-11-06_2118660133823897715_0_photo.jpg",
+            "caption": "FLOP activity"
+          },
+          "7": {
+            "note": "Asked which FLOP questions were still open",
+            "media": ""
+          },
+          "8": {
+            "note": "No crazy high spec GPUs needed to mine FLOP",
+            "media": ""
+          },
+          "10": {
+            "note": "Free AI compute on FLOP Labs",
+            "media": ""
+          },
+          "11": {
+            "note": "Making FLOP onboarding easy for everyone",
+            "media": ""
+          },
+          "12": {
+            "note": "Anthropic IPO is going to rip, 513K views",
+            "media": "media/2026-11/2026-11-12_2120717405882290309_0_photo.jpg",
+            "caption": "Compute market"
+          },
+          "13": {
+            "note": "Nov 24 set as FLOP testnet and airdrop day",
+            "media": "media/2026-11/2026-11-13_2121080276684300389_0_photo.jpg",
+            "caption": "BTC dip"
+          },
+          "14": {
+            "note": "Mine FLOP with whatever hardware you want",
+            "media": ""
+          },
+          "15": {
+            "note": "To be or not to be a degen in the dip",
+            "media": ""
+          },
+          "23": {
+            "note": "Devnet activity pumping before testnet",
+            "media": "media/2026-11/2026-11-23_2124685875242233877_0_photo.jpg",
+            "caption": "Devnet rising"
+          },
+          "24": {
+            "note": "FLOP testnet is now live",
+            "media": "media/2026-11/2026-11-24_2125331648111956359_0_photo.jpg",
+            "caption": "ANT slide"
+          },
+          "25": {
+            "note": "BTC will retest $55k, hold on",
+            "media": "media/2026-11/2026-11-25_2125452200814268543_0_photo.jpg",
+            "caption": "BTC retest"
+          },
+          "26": {
+            "note": "A hornbill landed on his balcony at breakfast",
+            "media": "",
+            "sticky": true
+          },
+          "27": {
+            "note": "Testnet pumping, FLOP scaling resources",
+            "media": "media/2026-11/2026-11-27_2126152337949696176_0_photo.jpg",
+            "caption": "5.94M visitors"
+          },
+          "29": {
+            "note": "Shared the most popular models for mining",
+            "media": "media/2026-11/2026-11-29_2126856435166577045_0_photo.jpg",
+            "caption": "Mining models"
+          },
+          "30": {
+            "note": "Vouchers go live and count toward mainnet",
+            "media": "",
+            "sticky": true
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "december: printer back on",
+        "rows": [
+          "2 0 2 6 Q A R T H U R Q K",
+          "M Q H Y P E Q B T C Z E C",
+          "A Q F L O P Q M O N E Y Q",
+          "E Q A G E N T S Q Y E N Q",
+          "L Q P R I N T E R Q F E D",
+          "S Q Y A C H T Z E E 3 1 4",
+          "T Q D U M P E D E S S A Y",
+          "R Q T E S T N E T L A B S",
+          "O Q B A I L O U T 4 4 . 7",
+          "M Q M A R K E T 1 9 2 . 7",
+          "Q L I Q U I D I T Y Q A I"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 0,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 0,
+            "col": 5,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 7,
+            "len": 3,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 10,
+            "len": 3,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 7,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 9,
+            "len": 3,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 10,
+            "len": 3,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 10,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 8,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 9,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 9,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 9,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 8,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 1,
+            "len": 9,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 11,
+            "len": 2,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 1,
+          "col": 0,
+          "len": 9
+        },
+        "legend_words": "FLOP (91) · AI (55) · MONEY (37) · MARKET (33) · HYPE (31) · ESSAY (28) · FED (25) · BTC (24) · AGENTS (22) · COMPUTE (22) · YEN (20) · TESTNET (18) · word counts across 314 pulled posts",
+        "legend_numbers": "2026 · 314 PULLED POSTS · 44.7M VIEWS · 192.7K LIKES · 22,989 BOOKMARKS",
+        "strip_left": "Closed the pulled year with Fear is the Mind Killer, the Fed restarting purchases, and a call to send it on crypto risk.",
+        "strip_right": "18 pulled posts<br/>1.8M views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-09_2130485849896960510_0_photo.jpg",
+          "media/2026-12/2026-12-09_2130582647374234078_0_video.jpg"
+        ],
+        "days": {
+          "7": {
+            "note": "Maelstrom nibbling at risk after PQ FUD",
+            "media": "",
+            "sticky": true
+          },
+          "8": {
+            "note": "Liked the Hyperliquid 23/5 equities narrative",
+            "media": "media/2026-12/2026-12-08_2130160378126770574_0_photo.jpg",
+            "caption": "HL narrative"
+          },
+          "9": {
+            "note": "Fear is the Mind Killer essay dropped",
+            "media": "media/2026-12/2026-12-09_2130582647374234078_0_video.jpg",
+            "caption": "Maelstrom gift"
+          },
+          "10": {
+            "note": "The price action needed for a Fed pivot",
+            "media": "media/2026-12/2026-12-10_2131123216647418143_0_photo.jpg",
+            "caption": "Price action"
+          },
+          "11": {
+            "note": "Fed restarted money printing with $10bn buys",
+            "media": "",
+            "sticky": true
+          },
+          "13": {
+            "note": "Time to send it: ZEC, HYPE, UNI, ENA",
+            "media": "",
+            "sticky": true
+          },
+          "14": {
+            "note": "Ouchie on Zcash, and a jab at AI labs",
+            "media": "media/2026-12/2026-12-14_2132614940146143304_0_photo.jpg",
+            "caption": "ZEC ouchie"
+          },
+          "16": {
+            "note": "Reminded Kyle of the HYPE vs SOL charity bet",
+            "media": ""
+          },
+          "17": {
+            "note": "Asked the fam for deserving charities",
+            "media": "media/2026-12/2026-12-17_2133457889104953568_0_photo.jpg",
+            "caption": "Paint green"
+          },
+          "18": {
+            "note": "Craving some Hokkaido UNI for dinner",
+            "media": "media/2026-12/2026-12-18_2134062660811665454_0_photo.jpg",
+            "caption": "UNI dinner"
+          },
+          "19": {
+            "note": "Dash for trash means the bull market is back",
+            "media": "media/2026-12/2026-12-19_2134087603108696192_0_photo.jpg",
+            "caption": "Dash for trash"
+          }
+        },
+        "offline_notes": {}
+      }
+    }
+  ],
+  "closing": {
+    "headline_html": "the printer stops [[for no one]]",
+    "subhead": "314 pulled posts from Jan 13 to Dec 20, 2026: essays on money printing, loud exits, a BitMEX farewell, and the FLOP testnet going live.",
+    "photos": [
+      "media/2026-06/2026-06-27_2070660261602636106_0_photo.jpg",
+      "media/2026-09/2026-09-25_2103279429804032435_0_photo.jpg",
+      "media/2026-09/2026-09-25_2103415407508173280_0_photo.jpg",
+      "media/2026-11/2026-11-12_2120724521150005361_0_photo.jpg",
+      "media/2026-10/2026-10-02_2105875087627080106_0_photo.jpg"
+    ],
+    "stats": [
+      {
+        "value": "314",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "44.7M",
+        "label": "Pulled Views"
+      },
+      {
+        "value": "192.7K",
+        "label": "Likes"
+      },
+      {
+        "value": "22,989",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "Arthur Hayes · Jan 13 to Dec 20, 2026 · 177 active days"
+  }
+}

@@ -1,0 +1,1178 @@
+{
+  "slug": "timhaldorsson",
+  "handle": "TimHaldorsson",
+  "category": "founder_exec",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Tim Haldorsson",
+    "first_name": "Tim",
+    "monogram": "TH",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "arc": "Arc",
+    "turtledotxyz": "Turtle",
+    "turtledotxyz_KR": "Turtle Korea",
+    "Jackhaldorsson": "Jack Haldorsson",
+    "xeetdotai": "Xeet",
+    "shannholmberg": "Shann Holmberg",
+    "EspressioAI": "Espressio AI",
+    "Lovable": "Lovable",
+    "OpenAI": "OpenAI",
+    "OpenAIDevs": "OpenAI Devs",
+    "bot": "Grok Bot",
+    "kash_bot": "Kash",
+    "primus_labs": "Primus Labs",
+    "signalweek": "Signal Week",
+    "creator_wire": "Creator Wire",
+    "axisrobotics": "Axis Robotics",
+    "termix_ai": "Termix AI",
+    "mezonetwork": "Mezo",
+    "solsticefi": "Solstice",
+    "Cryptoys": "Cryptoys",
+    "sentientAGI": "Sentient",
+    "SentientAGI": "Sentient",
+    "glider__": "Glider",
+    "CantonNetwork": "Canton Network",
+    "cantonnetwork": "Canton Network",
+    "claudeai": "Claude",
+    "grvt_io": "Grvt",
+    "LunarStrategy": "Lunar Strategy",
+    "lmc_security": "LMC Security",
+    "nickbrutyan": "Nick Brutyan",
+    "VideHaldorsson": "Vide Haldorsson",
+    "NousResearch": "Nous Research",
+    "reach_vb": "Vaibhav",
+    "readycards": "Ready Cards",
+    "OKX": "OKX",
+    "okx": "OKX",
+    "chainlink": "Chainlink",
+    "SuperChad15": "SuperChad",
+    "useTria": "Tria",
+    "rainbowdotme": "Rainbow",
+    "standx_official": "StandX",
+    "0xMiden": "Miden",
+    "LitecoinVM": "LitecoinVM",
+    "moonbirds": "Moonbirds",
+    "cysic_xyz": "Cysic",
+    "ADIChain_": "ADI Chain",
+    "naval": "Naval",
+    "brian_armstrong": "Brian Armstrong",
+    "KaitoAI": "Kaito",
+    "elonmusk": "Elon Musk",
+    "PayPal": "PayPal",
+    "mariannehere": "Marianne",
+    "FogoNPC": "Fogo",
+    "particlentwrk": "Particle Network",
+    "ParticleNtwrk": "Particle Network",
+    "gregisenberg": "Greg Isenberg",
+    "dotta": "Dotta",
+    "ssciammas": "Sami",
+    "mr_luka": "Luka",
+    "Wezaverse": "Wezaverse",
+    "sophianabilg": "Sophia",
+    "hananyss": "Hanan",
+    "NVIDIAAI": "NVIDIA AI",
+    "yeahfortommy": "Tommy",
+    "Replit": "Replit",
+    "credilabs": "Credi Labs",
+    "PlumeNetwork": "Plume Network",
+    "monad": "Monad",
+    "BuildOnCircle": "Circle",
+    "satyanadella": "Satya Nadella",
+    "EuclidProtocol": "Euclid Protocol",
+    "ether_fi": "ether.fi",
+    "Strategy": "Strategy",
+    "onchainlisbon": "Onchain Lisbon",
+    "DualMintRWA": "DualMint",
+    "fomo": "Fomo",
+    "mexc": "MEXC",
+    "MEXC": "MEXC",
+    "liftdotfun": "Lift",
+    "Bridge34__": "Bridge 34",
+    "base": "Base",
+    "R25Official": "R25",
+    "soneium": "Soneium",
+    "CryptoHayes": "Arthur Hayes",
+    "LinkedIn": "LinkedIn",
+    "Google": "Google",
+    "perplexity_ai": "Perplexity",
+    "buffer": "Buffer",
+    "postiz": "Postiz",
+    "NotionHQ": "Notion",
+    "vercel": "Vercel",
+    "Reddit": "Reddit",
+    "gmail": "Gmail",
+    "SlackHQ": "Slack",
+    "layerv_official": "Layer V",
+    "a16z": "a16z"
+  },
+  "cover": {
+    "photo": "media/derived/profile_pic_x4.png",
+    "photo_position": "center 20%",
+    "headline_lines": [
+      "In the Arena,",
+      "Shipping Loud"
+    ],
+    "callouts": [
+      "571 pulled posts from Lisbon to Seoul",
+      "1.99M views across 108 active days",
+      "Lunar Strategy founder and Turtle CMO",
+      "Full houses in Lisbon for Codex and Hermes",
+      "31 Grok Bots and an iced Americano",
+      "Highlights pull: Jan 14 to Dec 20, 2026"
+    ],
+    "edition_label": "2026 WRAPPED"
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "photo": "media/derived/profile_pic_x4.png",
+        "photo_position": "center 20%",
+        "kicker": "Lisbon, Portugal · Lunar Strategy & Turtle",
+        "blurb": "Tim opened 2026 the way he has built tech growth since 2019: calling the turn before everyone else caught up. On January 15 he declared InfoFi dead and asked what comes next for creators. Two weeks later he cancelled all 30 ChatGPT licenses at Lunar Strategy and moved the whole team to Claude.",
+        "script_left": "in the arena",
+        "script_right": "building since 2019"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-14_2032912559544885728_0_photo.jpg",
+          "media/2026-02/2026-02-14_2022734301310136554_0_video.jpg",
+          "media/2026-12/2026-12-19_2134295639303352341_0_photo.jpg"
+        ],
+        "days": {
+          "14": {
+            "media": "",
+            "note": "Tria earn vaults crossed $750K on day one.",
+            "sticky": true
+          },
+          "15": {
+            "media": "media/derived/0115_01-15_fit.jpg",
+            "note": "Called InfoFi dead and looked toward the next creator era.",
+            "sticky": false,
+            "caption": "Chaos, opportunity"
+          },
+          "30": {
+            "media": "media/derived/0130_01-16_fit.jpg",
+            "note": "Cancelled all 30 Lunar ChatGPT seats and moved to Claude.",
+            "sticky": true,
+            "caption": "Naval almanack"
+          },
+          "31": {
+            "media": "media/derived/0131_01-23_fit.jpg",
+            "note": "Weighed market capitulation and Grvt's $19M privacy DEX push.",
+            "sticky": false,
+            "caption": "Fear and greed"
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "Staying loud when the market went quiet",
+        "sub": "Why February was about owning your audience and backing real builders.",
+        "hero_num": "101.7K",
+        "hero_label": "views across 50 pulled February posts and 7 active days",
+        "hits": [
+          {
+            "meta": "FEB 15 · TOP PULLED POST",
+            "text": "Kaito's community reckoning and what smart teams do next.",
+            "stat": "9,935 views · 66 likes"
+          },
+          {
+            "meta": "FEB 13 · PLATFORM LESSON",
+            "text": "If X policies make you nervous, you rely on one feed too much.",
+            "stat": "71 likes · own your blog and list"
+          }
+        ],
+        "mantra": {
+          "quote": "\"the valentines beach day worked out quite well\"",
+          "meta": "FEB 14 · PORTUGAL COAST WITH THE DOGS"
+        },
+        "footer_rows": [
+          [
+            "Pulled posts",
+            "50 original and quote posts"
+          ],
+          [
+            "Likes and replies",
+            "2,384 likes · 1,150 replies"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-14_2022734301310136554_0_video.jpg",
+          "media/2026-03/2026-03-14_2032912559544885728_0_photo.jpg",
+          "media/2026-12/2026-12-13_2132146513216422115_0_photo.jpg"
+        ],
+        "days": {
+          "13": {
+            "media": "",
+            "note": "Advised diversifying off X into blogs and newsletters.",
+            "sticky": true
+          },
+          "14": {
+            "media": "media/2026-02/2026-02-14_2022734301310136554_0_video.jpg",
+            "caption": "Beach day"
+          },
+          "15": {
+            "media": "",
+            "note": "Unpacked Kaito's next move and backed Kash prediction markets.",
+            "sticky": false
+          },
+          "25": {
+            "media": "",
+            "note": "Watched Perplexity launch its AI agent computer.",
+            "sticky": true
+          },
+          "26": {
+            "media": "",
+            "note": "Prepped X Spaces on social prediction markets with Kash.",
+            "sticky": false
+          },
+          "27": {
+            "media": "media/derived/0227_02-9_fit.jpg",
+            "note": "Gave away 500 Xeets ahead of Monday pack drops.",
+            "sticky": true,
+            "caption": "Growth webinar"
+          },
+          "28": {
+            "media": "media/derived/0228_02-15_fit.jpg",
+            "note": "Tested X's brand new paid partnership label live.",
+            "sticky": false,
+            "caption": "Transcend onchain"
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "photo1": "media/2026-03/2026-03-14_2032912559544885728_0_photo.jpg",
+        "photo2": "media/2026-03/2026-03-26_2037202120521159165_0_photo.jpg",
+        "top_label": "March 14 · Presenting AI agents in marketing in Lisbon",
+        "bot_label": "March 26 · Latest book out: AI is eating marketing",
+        "tape1": "332.8K VIEWS",
+        "tape2": "7,510 BOOKMARKS",
+        "notes": [
+          [
+            "Mar 14",
+            "One post on the free Claude Certified Architect course hit 332,786 views and 5,084 bookmarks."
+          ],
+          [
+            "Mar 15",
+            "The 40-page study guide follow-up added another 82,379 views and 1,760 bookmarks."
+          ],
+          [
+            "Mar 26",
+            "Started a directory of Portugal's AI and crypto creators that drew 29.6K views."
+          ],
+          [
+            "Mar 31",
+            "Closed March in Ericeira on a wedding-gift weekend from brothers Jack and Vide."
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-14_2032912559544885728_0_photo.jpg",
+          "media/2026-03/2026-03-26_2037202120521159165_0_photo.jpg",
+          "media/2026-04/2026-04-25_2048041037118025868_0_video.jpg"
+        ],
+        "days": {
+          "13": {
+            "media": "",
+            "note": "Drafted his playbook on not getting cooked by AI agents.",
+            "sticky": true
+          },
+          "14": {
+            "media": "media/derived/0314_cooked_fit.jpg",
+            "caption": "Cooked by AI"
+          },
+          "15": {
+            "media": "media/derived/0315_03-5_fit.jpg",
+            "note": "Shared the 40-page Claude Certified Architect study guide.",
+            "sticky": false,
+            "caption": "Blue ocean book"
+          },
+          "26": {
+            "media": "media/derived/0327_03-11_fit.jpg",
+            "caption": "EIP-7702 score"
+          },
+          "27": {
+            "media": "",
+            "note": "Spotlighted Paperclip, an open-source zero-human company tool.",
+            "sticky": true,
+            "caption": ""
+          },
+          "28": {
+            "media": "media/derived/0328_cliff_fit.jpg",
+            "note": "Called it plainly: Claude is AGI already (32.3K views).",
+            "sticky": false,
+            "caption": "Ericeira coast"
+          },
+          "29": {
+            "media": "media/derived/0329_kalshi_fit.jpg",
+            "note": "Teased a Friday webinar on AI agents for crypto BD teams.",
+            "sticky": true,
+            "caption": "Kalshi chart"
+          },
+          "30": {
+            "media": "",
+            "note": "Tracked the leaked Claude Mythos model news.",
+            "sticky": false
+          },
+          "31": {
+            "media": "media/derived/0331_03-20_fit.jpg",
+            "note": "Recharged in Ericeira on a wedding gift from Jack and Vide.",
+            "sticky": true,
+            "caption": "Ericeira pool"
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "When the Lisbon office became the room to be in",
+        "sub": "Paris Blockchain Week on stage, then two packed AI builder nights back home.",
+        "hero_num": "170.4K",
+        "hero_label": "views across 14 pulled April days and two packed Lisbon afterworks",
+        "hits": [
+          {
+            "meta": "APR 28 · HERMES AGENT AFTERWORK",
+            "text": "Another full house in Lisbon for live agent demos with Nous Research.",
+            "stat": "28,814 views · 101 likes"
+          },
+          {
+            "meta": "APR 25 · NEW ROLE",
+            "text": "Named Codex Ambassador for Portugal to bring OpenAI builders together.",
+            "stat": "20,325 views · 257 likes · 60 bookmarks"
+          },
+          {
+            "meta": "APR 15 · PARIS BLOCKCHAIN WEEK",
+            "text": "Moderated a stage panel on tokenisation and stablecoins in Paris.",
+            "stat": "62 likes · booth and live interviews"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Pulled April activity",
+            "50 posts across 14 active days"
+          ],
+          [
+            "Community momentum",
+            "2,401 likes · 232 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-28_2049177995194089745_0_photo.jpg",
+          "media/2026-04/2026-04-15_2044446492325228805_0_photo.jpg",
+          "media/2026-04/2026-04-25_2048041037118025868_0_video.jpg"
+        ],
+        "days": {
+          "9": {
+            "media": "",
+            "note": "Blockster interview on Luka joining Espressio AI as BD lead.",
+            "sticky": true
+          },
+          "10": {
+            "media": "",
+            "note": "Broke down Anthropic's unreleased Mythos model.",
+            "sticky": false
+          },
+          "11": {
+            "media": "media/derived/0411_steps_fit.jpg",
+            "note": "Asked when Tesla robotaxis will reach Lisbon streets.",
+            "sticky": true,
+            "caption": "Daily steps"
+          },
+          "12": {
+            "media": "media/derived/0412_founderseries_fit.jpg",
+            "note": "Announced Lovable coming to the Espressio office in Lisbon.",
+            "sticky": false,
+            "caption": "Founder Series"
+          },
+          "13": {
+            "media": "",
+            "note": "Compared a 6-week dev quote against 6 hours with Lovable.",
+            "sticky": true
+          },
+          "14": {
+            "media": "",
+            "note": "Landed in Paris to meet European AI agent leaders.",
+            "sticky": false
+          },
+          "15": {
+            "media": "media/2026-04/2026-04-15_2044446492325228805_1_photo.jpg",
+            "caption": "Paris panel"
+          },
+          "24": {
+            "media": "",
+            "note": "Celebrated another full house for Espressio AI in Lisbon.",
+            "sticky": true
+          },
+          "25": {
+            "media": "media/2026-04/2026-04-25_2048041037118025868_0_video.jpg",
+            "caption": "Codex Lisbon"
+          },
+          "26": {
+            "media": "media/derived/0426_friendly_fit.jpg",
+            "note": "Put out the call for Portugal Codex community demos.",
+            "sticky": false,
+            "caption": "Friendly machines"
+          },
+          "27": {
+            "media": "media/derived/0427_nvidia_fit.jpg",
+            "note": "Marvelled at one builder running 50 Codex agents in parallel.",
+            "sticky": true,
+            "caption": "NemoClaw stack"
+          },
+          "28": {
+            "media": "media/2026-04/2026-04-28_2049177995194089745_0_photo.jpg",
+            "caption": "Hermes night"
+          },
+          "29": {
+            "media": "",
+            "note": "Tracked Claude expanding into creative design tools.",
+            "sticky": false
+          },
+          "30": {
+            "media": "",
+            "note": "Covered Meta's new Ads MCP and CLI for marketers.",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "photo": "media/2026-05/2026-05-15_2055206416747507785_0_photo.jpg",
+        "top_left": "MAY 14 · LISBON",
+        "top_right": "100+ BUILDERS",
+        "mid_caption": "Over 100 builders packed the Lisbon office for Portugal's first Codex afterwork.",
+        "bot_label": "Three live demos, one panel, and the room stayed talking all evening.",
+        "center_quote": "\"the main value of X is a combination of fun and building business relationships\""
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-15_2055206416747507785_0_photo.jpg",
+          "media/2026-05/2026-05-15_2055206416747507785_1_photo.jpg",
+          "media/2026-04/2026-04-28_2049177995194089745_0_photo.jpg"
+        ],
+        "days": {
+          "8": {
+            "media": "",
+            "note": "Watched OpenAI's live 70-language translation demo in awe.",
+            "sticky": true
+          },
+          "9": {
+            "media": "",
+            "note": "Reflected on X turning fun posts into real business ties.",
+            "sticky": false
+          },
+          "10": {
+            "media": "",
+            "note": "Noted Codex moving out of the terminal into Chrome.",
+            "sticky": true
+          },
+          "11": {
+            "media": "",
+            "note": "Hosted 40 to 50 women builders with Lovable in Lisbon.",
+            "sticky": false
+          },
+          "12": {
+            "media": "",
+            "note": "Called deployment, not just models, the real AI race.",
+            "sticky": true
+          },
+          "13": {
+            "media": "media/derived/0513_05-9_fit.jpg",
+            "note": "Prepped his GPT 5.5 and Codex talk for Lisbon showtime.",
+            "sticky": false,
+            "caption": "Meetup invite"
+          },
+          "15": {
+            "media": "media/derived/0515_05-12_room_fit.jpg",
+            "caption": "Room before Codex"
+          },
+          "24": {
+            "media": "",
+            "note": "Watched AI turn into a utility like electricity and water.",
+            "sticky": true
+          },
+          "25": {
+            "media": "",
+            "note": "Argued collectibles are tokenisation's overlooked story.",
+            "sticky": false
+          },
+          "26": {
+            "media": "",
+            "note": "Noted how fast AI and crypto are merging onchain.",
+            "sticky": true
+          },
+          "27": {
+            "media": "",
+            "note": "Shared allocating USDC into Turtle private credit vaults.",
+            "sticky": false
+          },
+          "28": {
+            "media": "",
+            "note": "Joked about Claude reacting to GPT 5.5 taking the lead.",
+            "sticky": true
+          },
+          "29": {
+            "media": "",
+            "note": "Backed Base's ecosystem push into onchain agents.",
+            "sticky": false
+          },
+          "30": {
+            "media": "",
+            "note": "Rooted for Tesla self-driving approval across Europe.",
+            "sticky": true
+          },
+          "31": {
+            "media": "media/derived/0531_05-19_fit.jpg",
+            "note": "Named The Richest Man in Babylon his top finance book.",
+            "sticky": false,
+            "caption": "Top finance book"
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/2026-06/2026-06-06_2063340483795976486_2_photo.jpg",
+        "headline1": "Eleven live demos,",
+        "headline2": "sixteen active days",
+        "widget_title": "June in the pull · his busiest stretch",
+        "big_stat": "208.8K",
+        "rows": [
+          [
+            "Pulled June posts",
+            "50 across 16 active days"
+          ],
+          [
+            "Likes received",
+            "2,248 likes · 799 replies"
+          ],
+          [
+            "Top June post",
+            "Arc House launch (26.0K views)"
+          ],
+          [
+            "Monad Blitz Lisbon",
+            "11 builder demos on June 6"
+          ]
+        ],
+        "bottom_note": "Between Monad hackathon demos, Turtle RWA livestreams, and the Neobanks 2026 report, June never slowed down."
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-06_2063340483795976486_2_photo.jpg",
+          "media/2026-06/2026-06-06_2063340483795976486_1_photo.jpg",
+          "media/2026-06/2026-06-06_2063340483795976486_0_photo.jpg"
+        ],
+        "days": {
+          "6": {
+            "media": "media/2026-06/2026-06-06_2063340483795976486_1_photo.jpg",
+            "caption": "Monad Blitz"
+          },
+          "7": {
+            "media": "",
+            "note": "Watched a DeFi vault desk ship live during the hackathon.",
+            "sticky": true
+          },
+          "8": {
+            "media": "",
+            "note": "Shared A1 Research's deep dive into Turtle liquidity.",
+            "sticky": false
+          },
+          "9": {
+            "media": "",
+            "note": "Went live with Turtle for a high-energy community session.",
+            "sticky": true
+          },
+          "10": {
+            "media": "",
+            "note": "Questioned how quickly Chinese AI models are closing the gap.",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "note": "Hosted the first Turtle Live on real-world asset vaults.",
+            "sticky": true
+          },
+          "12": {
+            "media": "",
+            "note": "Studied World Cup prediction market growth strategies.",
+            "sticky": false
+          },
+          "13": {
+            "media": "",
+            "note": "Tracked Aerodrome and Morpho joining Arc (21.1K views).",
+            "sticky": true
+          },
+          "14": {
+            "media": "",
+            "note": "Hosted his first livestream unpacking Arc's GTM playbook.",
+            "sticky": false
+          },
+          "15": {
+            "media": "",
+            "note": "Called Uniswap joining Arc a major TradFi signal.",
+            "sticky": true
+          },
+          "23": {
+            "media": "media/derived/0623_06-15_fit.jpg",
+            "note": "Previewed the Neobanks 2026 report on category leaders.",
+            "sticky": false,
+            "caption": "Neobank map"
+          },
+          "24": {
+            "media": "",
+            "note": "Walked the dogs, finished a podcast, planned a neobank live.",
+            "sticky": true
+          },
+          "25": {
+            "media": "",
+            "note": "Weighed July 1 MiCA rules and Arc's USDC advantage.",
+            "sticky": false
+          },
+          "26": {
+            "media": "media/derived/0626_06-22_fit.jpg",
+            "note": "Mapped out the ether.fi neobank DeFi flywheel.",
+            "sticky": true,
+            "caption": "DeFi flywheel"
+          },
+          "28": {
+            "media": "",
+            "note": "Joined Arc House as Circle opened its builder community.",
+            "sticky": false
+          },
+          "30": {
+            "media": "",
+            "note": "Said Arc wins by backing real revenue-generating apps.",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "Turkiye, sea turtles, and Arc Portugal",
+        "sub": "A week by the water that turned into a GTM thesis and a 100-person kickoff.",
+        "hero_num": "197.0K",
+        "hero_label": "views across 15 pulled July days from Turkiye back to Lisbon",
+        "rows": [
+          {
+            "lead": "JUL 06",
+            "title": "Five years building before taking X seriously",
+            "detail": "Shared how showing up on X accelerated a business he had already run for five years."
+          },
+          {
+            "lead": "JUL 07",
+            "title": "Reading The Stoic Path to Wealth by the sea",
+            "detail": "Took a breath in Turkiye to think about capital allocation and being intentional."
+          },
+          {
+            "lead": "JUL 10",
+            "title": "Arc Portugal kick-off and Turkey GTM thesis",
+            "detail": "27.4K views announcing Arc Portugal, plus 18.3K views on why Turkey belongs in every crypto GTM."
+          },
+          {
+            "lead": "JUL 13",
+            "title": "100 sign-ups before the doors even opened",
+            "detail": "Portugal's first Arc meetup hit 100 registrations a full week ahead of launch night."
+          }
+        ],
+        "footer_rows": [
+          [
+            "Pulled July totals",
+            "50 posts · 2,356 likes · 891 replies"
+          ],
+          [
+            "Top July post",
+            "Arc Portugal kick-off (27,432 views)"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-12_2076306470468042965_0_video.jpg",
+          "media/2026-07/2026-07-07_2074395037757018217_0_photo.jpg",
+          "media/2026-07/2026-07-12_2076306470468042965_1_photo.jpg"
+        ],
+        "days": {
+          "6": {
+            "media": "",
+            "note": "Admitted X accelerated a crypto firm he ran quietly for 5 years.",
+            "sticky": true
+          },
+          "7": {
+            "media": "",
+            "caption": "",
+            "note": ""
+          },
+          "9": {
+            "media": "",
+            "note": "Teased Arc officially landing in Portugal at Onchain Lisbon.",
+            "sticky": false
+          },
+          "10": {
+            "media": "media/2026-07/2026-07-10_2075518596483010998_0_video.jpg",
+            "caption": "Turkiye GTM"
+          },
+          "11": {
+            "media": "",
+            "note": "Asked when SpaceX will put datacenters in orbit.",
+            "sticky": true
+          },
+          "12": {
+            "media": "",
+            "caption": "",
+            "note": ""
+          },
+          "13": {
+            "media": "media/derived/0713_07-11_fit.jpg",
+            "note": "Passed 100 sign-ups for Portugal's first Arc meetup.",
+            "sticky": false,
+            "caption": "Arc meetup"
+          },
+          "14": {
+            "media": "",
+            "note": "Dissected the X algorithm shift favoring long-term accounts.",
+            "sticky": true
+          },
+          "15": {
+            "media": "",
+            "note": "Asked the timeline if another ICO season is coming.",
+            "sticky": false
+          },
+          "26": {
+            "media": "",
+            "note": "Polled followers on which chain leads the next bull run.",
+            "sticky": true
+          },
+          "27": {
+            "media": "",
+            "note": "Asked who is ready for the next DeFi summer.",
+            "sticky": false
+          },
+          "28": {
+            "media": "",
+            "note": "Weighed whether an X neobank can out-incentivize rivals.",
+            "sticky": true
+          },
+          "29": {
+            "media": "",
+            "note": "Flagged robotics onchain as his favorite emerging narrative.",
+            "sticky": false
+          },
+          "30": {
+            "media": "media/derived/0730_news_fit.jpg",
+            "note": "Noted AI video creation finally crossing the quality bar.",
+            "sticky": true,
+            "caption": "Public stock unwind"
+          },
+          "31": {
+            "media": "",
+            "note": "Doubled down on his hunch that ICO season is returning.",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "Iced coffee before mainnet season",
+        "sub": "Lisbon summer rituals, Axis Robotics, and the quiet countdown to September 16.",
+        "hero_num": "140.8K",
+        "hero_label": "views across 50 pulled August posts in 5 intense posting days",
+        "rows": [
+          {
+            "lead": "AUG 14",
+            "title": "Locked in Lisbon's September 16 Arc mainnet night",
+            "detail": "Started organizing Portugal's launch event while Turtle prepped Korea and Singapore."
+          },
+          {
+            "lead": "AUG 15",
+            "title": "Remembered the 2019 \"not a spaceship\" store",
+            "detail": "Looked back on selling paper SpaceX rockets with brother Jack and learning creator distribution early."
+          },
+          {
+            "lead": "AUG 30",
+            "title": "Creator Wire campaigns queued up",
+            "detail": "Teased massive upcoming campaigns and reminded builders that a token is not valuable just because it exists."
+          },
+          {
+            "lead": "AUG 31",
+            "title": "Physical AI data with Axis Robotics",
+            "detail": "Broke down provenance and incentives as the two real reasons robotics data belongs onchain."
+          }
+        ],
+        "mantra": {
+          "quote": "\"A token is not valuable just because it exists\"",
+          "meta": "AUG 30 · 7,969 VIEWS"
+        },
+        "footer_rows": [
+          [
+            "Pulled August totals",
+            "50 posts · 2,194 likes · 57 bookmarks"
+          ],
+          [
+            "Lisbon summer fuel",
+            "Iced Americanos around the corner"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-15_2088598674871890149_0_photo.jpg",
+          "media/2026-08/2026-08-29_2093630761295282587_0_photo.jpg",
+          "media/2026-08/2026-08-14_2088214089377935416_0_photo.jpg"
+        ],
+        "days": {
+          "14": {
+            "media": "media/2026-08/2026-08-14_2088214089377935416_0_photo.jpg",
+            "caption": "Creator fuel"
+          },
+          "15": {
+            "media": "media/2026-08/2026-08-15_2088598674871890149_0_photo.jpg",
+            "caption": "Lisbon coffee"
+          },
+          "29": {
+            "media": "media/2026-08/2026-08-29_2093630761295282587_0_photo.jpg",
+            "caption": "Weekend read"
+          },
+          "30": {
+            "media": "media/derived/0830_underthehood_fit.jpg",
+            "note": "Teased Creator Wire campaigns and called out empty tokens.",
+            "sticky": true,
+            "caption": "Under the hood"
+          },
+          "31": {
+            "media": "",
+            "note": "Interviewed Axis Robotics and counted down to Arc mainnet.",
+            "sticky": false,
+            "caption": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · PINNED PLAYBOOK & SEOUL",
+        "lines": [
+          "Early morning padel.",
+          "Zero to $5M TVL guide.",
+          "Full house in Seoul.",
+          "Capital moving onchain."
+        ],
+        "detail_photo": "media/2026-09/2026-09-15_2099752421861867948_0_photo.jpg",
+        "main_photo": "media/2026-09/2026-09-30_2105097610415788420_0_photo.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-30_2105097610415788420_0_photo.jpg",
+          "media/2026-09/2026-09-29_2104855209872851270_0_photo.jpg",
+          "media/2026-09/2026-09-30_2105220765670953143_0_photo.jpg"
+        ],
+        "days": {
+          "13": {
+            "media": "",
+            "note": "Argued crypto-native portfolios should include stocks too.",
+            "sticky": true
+          },
+          "14": {
+            "media": "media/derived/0914_09-1_fit.jpg",
+            "note": "Marked Arc mainnet week and teased Creator Wire season.",
+            "sticky": false,
+            "caption": "Something coming"
+          },
+          "15": {
+            "media": "",
+            "caption": "",
+            "note": ""
+          },
+          "27": {
+            "media": "",
+            "note": "Landed in Seoul while gearing up for Singapore with Turtle.",
+            "sticky": true
+          },
+          "28": {
+            "media": "media/2026-09/2026-09-28_2104555582720274806_0_photo.jpg",
+            "caption": "Bridge Summit"
+          },
+          "29": {
+            "media": "media/derived/0929_09-6_panel_fit.jpg",
+            "caption": "Success stories"
+          },
+          "30": {
+            "media": "",
+            "caption": "",
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/2026-07/2026-07-12_2076306470468042965_1_photo.jpg",
+        "search_text": "from Lisbon afterworks to Seoul stages",
+        "stops": [
+          {
+            "num": "01",
+            "label": "Lisbon · Codex",
+            "photo": "media/2026-05/2026-05-15_2055206416747507785_1_photo.jpg",
+            "x": 68,
+            "y": 330
+          },
+          {
+            "num": "02",
+            "label": "Paris · Stage",
+            "photo": "media/2026-04/2026-04-15_2044446492325228805_0_photo.jpg",
+            "x": 836,
+            "y": 395
+          },
+          {
+            "num": "03",
+            "label": "Turkiye · Sea",
+            "photo": "media/2026-07/2026-07-07_2074395037757018217_0_photo.jpg",
+            "x": 230,
+            "y": 785
+          },
+          {
+            "num": "04",
+            "label": "Seoul · Turtle",
+            "photo": "media/2026-09/2026-09-29_2104855209872851270_0_photo.jpg",
+            "x": 740,
+            "y": 1000
+          }
+        ],
+        "leg_labels": [
+          "4 cities in 2026",
+          "571 pulled posts"
+        ],
+        "mantra_note": "\"ambassador programs are breaking because projects treat creators as free distribution\" (Oct 30 · 258 likes)"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-31_2116502018760093731_0_video.jpg",
+          "media/2026-09/2026-09-29_2104766657101250961_0_video.jpg",
+          "media/2026-04/2026-04-15_2044293740362141766_0_photo.jpg"
+        ],
+        "days": {
+          "29": {
+            "media": "media/derived/1029_claw_fit.jpg",
+            "note": "Unpacked the real-world economics of claw machine investing.",
+            "sticky": true,
+            "caption": "Claw machine math"
+          },
+          "30": {
+            "media": "media/derived/1030_10-3_fit.jpg",
+            "note": "Called out unpaid ambassador programs and praised honest crisis PR.",
+            "sticky": false,
+            "caption": "Soneium premiere"
+          },
+          "31": {
+            "media": "media/2026-10/2026-10-31_2116502018760093731_0_video.jpg",
+            "caption": "Link NYC stage"
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/nov_indigo_gradient.jpg",
+        "kicker": "31 GROK BOTS, TWO ULTRA PLANS, ZERO PATIENCE FOR SLOW STARTUPS",
+        "title_html": "Reasons to follow (or unfollow) Tim",
+        "notes": [
+          "Follow if you want field notes from someone actually running 31 Grok Bots on two Ultra plans.",
+          "Follow for honest GTM playbooks written by a founder who has been in the arena since 2019.",
+          "Follow if you live in Lisbon and want an invite to packed Codex, Hermes, or Arc rooms.",
+          "Unfollow if you want hype threads about tokens that have zero users and zero urgency.",
+          "Unfollow if you think ambassador programs mean asking creators for free unpaid ads.",
+          "Unfollow if you hate iced Americanos, morning padel, or blunt one-liners like \"Without urgency, your startup will fail\"."
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-19_2134295639303352341_0_photo.jpg",
+          "media/2026-05/2026-05-15_2055206416747507785_0_photo.jpg",
+          "media/2026-09/2026-09-30_2105220765670953143_0_photo.jpg"
+        ],
+        "days": {
+          "14": {
+            "media": "",
+            "note": "Previewed the upcoming Creator Wire score (5.2K views).",
+            "sticky": true
+          },
+          "15": {
+            "media": "media/derived/1115_11-2_fit.jpg",
+            "note": "Shared 3 rules to win on Creator Wire: test, opine, film.",
+            "sticky": false,
+            "caption": "Token bar charts"
+          },
+          "26": {
+            "media": "media/derived/1126_11-7_fit.jpg",
+            "note": "Tracked hourly GPU compute pricing going live on Polymarket.",
+            "sticky": true,
+            "caption": "GPU pricing"
+          },
+          "27": {
+            "media": "media/derived/1129_11-9_fit.jpg",
+            "note": "Dropped his sharpest startup rule: without urgency, you fail.",
+            "sticky": false,
+            "caption": "Anthropic sit out"
+          },
+          "28": {
+            "media": "",
+            "note": "Posted his late-year motto: a Grok Bot, X account, and a dream.",
+            "sticky": true
+          },
+          "29": {
+            "media": "media/derived/1130_11-13_fit.jpg",
+            "note": "Mapped 10 ways marketers will run Grok Bot teams in 2027.",
+            "sticky": false,
+            "caption": "Marketing tools map"
+          },
+          "30": {
+            "media": "",
+            "note": "Open-sourced a startup marketing funnel builder for founders.",
+            "sticky": true,
+            "caption": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "Words and numbers of Tim's 2026",
+        "words": [
+          "MARKET",
+          "CRYPTO",
+          "ARC",
+          "AGENTS",
+          "CLAUDE",
+          "LISBON",
+          "DEFI",
+          "GROK",
+          "TURTLE"
+        ],
+        "numbers": [
+          "571",
+          "1.99M",
+          "29.3K",
+          "8.4K",
+          "108"
+        ],
+        "vertical_word": "ARENA",
+        "legend_words": "AI (182) · MARKET (78) · CRYPTO (55) · ARC (52) · AGENTS (42) · CLAUDE (38) · LISBON (30) · DEFI (30) · GROK (26) · TURTLE (19)",
+        "legend_numbers": "571 PULLED POSTS · 1.99M VIEWS · 29.3K LIKES · 8.4K BOOKMARKS · 108 ACTIVE DAYS",
+        "strip_left": "TIM HALDORSSON · 2026 WRAPPED",
+        "strip_right": "HIGHLIGHTS PULL · JAN 14 TO DEC 20"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-13_2132146513216422115_0_photo.jpg",
+          "media/2026-12/2026-12-19_2134295639303352341_0_photo.jpg",
+          "media/2026-12/2026-12-20_2134590716475318511_0_photo.jpg"
+        ],
+        "days": {
+          "13": {
+            "media": "media/2026-12/2026-12-13_2132146513216422115_0_photo.jpg",
+            "caption": "Beach & swim"
+          },
+          "14": {
+            "media": "",
+            "note": "Wrote that the best creators are builders in the arena.",
+            "sticky": true
+          },
+          "15": {
+            "media": "media/derived/1215_12-3_fit.jpg",
+            "note": "Called 2027 Chainlink season and watched EU robotaxis roll out.",
+            "sticky": false,
+            "caption": "Diamond hands"
+          },
+          "18": {
+            "media": "media/derived/1218_views_fit.jpg",
+            "note": "Covered Sterling's $30M raise and revisited AI Marketing Academy.",
+            "sticky": true,
+            "caption": "Views by length"
+          },
+          "19": {
+            "media": "media/2026-12/2026-12-19_2134295639303352341_0_photo.jpg",
+            "caption": "Saturday bots"
+          },
+          "20": {
+            "media": "media/derived/1220_12-11_bot_fit.jpg",
+            "caption": "Grok Bot demo"
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "photos": [
+      "media/2026-07/2026-07-12_2076306470468042965_0_video.jpg",
+      "media/2026-06/2026-06-06_2063340483795976486_0_photo.jpg",
+      "media/2026-09/2026-09-30_2105220765670953143_0_photo.jpg",
+      "media/2026-07/2026-07-12_2076306470468042965_2_photo.jpg",
+      "media/2026-12/2026-12-20_2134590716475318511_0_photo.jpg"
+    ],
+    "headline_html": "stay in the [[arena]]",
+    "subhead": "From Lisbon afterworks and Turkish sea turtles to 31 Grok Bots, 2026 was built out loud. Same urgency in 2027.",
+    "bottom_left": "2026 wrapped · highlights pull (Jan 14 to Dec 20)",
+    "stats": [
+      {
+        "value": "571",
+        "label": "pulled posts"
+      },
+      {
+        "value": "1.99M",
+        "label": "views"
+      },
+      {
+        "value": "29.3K",
+        "label": "likes"
+      },
+      {
+        "value": "8.4K",
+        "label": "bookmarks"
+      }
+    ]
+  }
+}

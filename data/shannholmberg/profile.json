@@ -1,0 +1,50 @@
+{
+ "created_at": "2021-11-03T20:44:36.000Z",
+ "description": "I cover AI marketing & growth. Sharing every framework as I build it. \n\nGrowth @lunarstrategy @turtledotxyz",
+ "entities": {
+  "description": {
+   "mentions": [
+    {
+     "end": 93,
+     "start": 79,
+     "username": "lunarstrategy"
+    },
+    {
+     "end": 107,
+     "start": 94,
+     "username": "turtledotxyz"
+    }
+   ]
+  },
+  "url": {
+   "urls": [
+    {
+     "display_url": "t.me/lunarshann",
+     "end": 23,
+     "expanded_url": "http://t.me/lunarshann",
+     "start": 0,
+     "url": "https://t.co/CeKH7sRjD6"
+    }
+   ]
+  }
+ },
+ "id": "1455999313453195265",
+ "location": "Lisbon, Portugal",
+ "name": "Shann³",
+ "pinned_post_id": "2098004743536750869",
+ "profile_banner_url": "https://pbs.twimg.com/profile_banners/1455999313453195265/1772543025",
+ "profile_image_url": "https://pbs.twimg.com/profile_images/2018272759122440192/JJPUdPDs_normal.jpg",
+ "protected": false,
+ "public_metrics": {
+  "followers_count": 39298,
+  "following_count": 12478,
+  "like_count": 22640,
+  "listed_count": 751,
+  "media_count": 1724,
+  "post_count": 11853
+ },
+ "url": "https://t.co/CeKH7sRjD6",
+ "username": "shannholmberg",
+ "verified": true,
+ "verified_type": "blue"
+}

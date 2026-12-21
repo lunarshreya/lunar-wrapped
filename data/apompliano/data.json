@@ -1,0 +1,1115 @@
+{
+  "slug": "apompliano",
+  "handle": "APompliano",
+  "category": "creator_analyst",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Anthony Pompliano",
+    "first_name": "Anthony",
+    "monogram": "AP",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "cfosilvia": "Silvia",
+    "jvisserlabs": "Jordi Visser",
+    "peterschiff": "Peter Schiff",
+    "ryancohen": "Ryan Cohen",
+    "polinapompliano": "Polina Pompliano",
+    "divestech": "Dan Ives",
+    "ryandetrick": "Ryan Detrick",
+    "morganlbrennan": "Morgan Brennan",
+    "varneyco": "Varney & Co",
+    "janvaneck3": "Jan van Eck",
+    "dgt10011": "Jeff Park",
+    "colemacro": "Cole Macro",
+    "shaincodes": "Shain",
+    "shaneparrish": "Shane Parrish",
+    "cprkrn": "a bitcoin investor",
+    "elonmusk": "Elon Musk",
+    "lizclaman": "Liz Claman",
+    "stoolpresidente": "Dave Portnoy",
+    "leopoldasch": "Leopold Aschenbrenner",
+    "philrosenn": "Phil Rosen",
+    "scottadamssays": "Scott Adams",
+    "novogratz": "Mike Novogratz",
+    "scaramucci": "Anthony Scaramucci",
+    "bohines": "Bo Hines",
+    "lynaldencontact": "Lyn Alden",
+    "grantcardone": "Grant Cardone",
+    "brandonlutnick": "Brandon Lutnick",
+    "fgthiel": "Fred Thiel",
+    "barrysilbert": "Barry Silbert",
+    "caitlinlong_": "Caitlin Long",
+    "markyusko": "Mark Yusko",
+    "robbiemitchnick": "Robbie Mitchnick",
+    "dtapcap": "Dan Tapiero",
+    "giancarlomkts": "Chris Giancarlo",
+    "alojoh": "Alojoh",
+    "nycmayor": "NYC Mayor",
+    "nataliepropy": "Natalia Karayaneva",
+    "saraeisen": "Sara Eisen",
+    "senatorkline": "Senator Kline",
+    "thedragonfeeder": "The Dragon Feeder",
+    "mlinford_": "Michael Linford",
+    "newslambert": "News Lambert",
+    "residentialclub": "Residential Club",
+    "ceoondas": "Eric Brock",
+    "convertbond": "ConvertBond",
+    "michaeljburry": "Michael Burry",
+    "crosbylegal": "Crosby Legal",
+    "m_franceschetti": "Matteo Franceschetti",
+    "procapinsights": "ProCap Insights",
+    "jaredhudson_al": "Jared Hudson",
+    "billackman": "Bill Ackman",
+    "strike": "Strike",
+    "jackmallers": "Jack Mallers",
+    "hut8corp": "Hut 8",
+    "ashergenoot": "Asher Genoot",
+    "laurenthomas": "Lauren Thomas",
+    "c_angermayer": "Christian Angermayer",
+    "davidsacks": "David Sacks",
+    "complex": "Complex",
+    "big_parmenides": "Big Parmenides",
+    "nothingsoffpod": "Nothing's Off",
+    "charliebilello": "Charlie Bilello",
+    "mikezaccardi": "Mike Zaccardi",
+    "petermallouk": "Peter Mallouk",
+    "oddstats": "OddStats",
+    "drjstrategy": "David Kelly",
+    "_the_prophet__": "The Prophet",
+    "avifelman": "Avi Felman",
+    "geoffwoo": "Geoff Woo",
+    "wallstreetpapii": "Wall Street Papi",
+    "dariusdale42": "Darius Dale",
+    "tthompson": "Tristan Thompson",
+    "neosinvestments": "NEOS Investments",
+    "mcagney": "Mike Cagney",
+    "madisonmills22": "Madison Mills",
+    "georgearison": "George Arison",
+    "foxbusiness": "Fox Business",
+    "muse": "Muse",
+    "citywinerynyc": "City Winery NYC",
+    "nejatian": "Kaz Nejatian",
+    "vishal_better": "Vishal Garg",
+    "jackcarrusa": "Jack Carr",
+    "bethanymac12": "Bethany McLean",
+    "investamerica24": "Invest America",
+    "clemdelangue": "Clem Delangue",
+    "clementdelangue": "Clem Delangue",
+    "zohrankmamdani": "Zohran Mamdani",
+    "ctnzr": "Bryan Catanzaro"
+  },
+  "cover": {
+    "photo": "media/derived/pomp_profile_esrgan_x4.png",
+    "photo_position": "center 20%",
+    "headline_lines": [
+      "Relentless",
+      "Every Morning"
+    ],
+    "callouts": [
+      "THE POMP LETTER & PODCAST",
+      "CEO AT PROCAP & SILVIA",
+      "BITCOIN & MACRO",
+      "OPEN-SOURCE AI",
+      "NEW YORK CITY",
+      "537 PULLED POSTS · 408.04M VIEWS"
+    ],
+    "edition_label": "ANTHONY POMPLIANO · (2026 EDITION)"
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · 50 PULLED POSTS · 31.97M VIEWS",
+        "blurb": "STARTED THE YEAR AT HIS BOOKSHELF DESK CALLING METALS MANIA, ARGUING DEFLATION BEATS INFLATION, AND GOING TOE-TO-TOE WITH PETER SCHIFF ON GOLD AND BITCOIN.",
+        "script_left": "meet",
+        "script_right": "Anthony",
+        "photo": "media/2026-01/2026-01-30_2017288717061275738_0_video.jpg",
+        "photo_position": "center 20%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-13_2011127801705894079_0_video.jpg",
+          "media/2026-01/2026-01-29_2016933426704609415_0_video.jpg",
+          "media/2026-01/2026-01-15_2011827189654650887_0_video.jpg"
+        ],
+        "days": {
+          "12": {
+            "media": "media/derived/jan12_fit.jpg",
+            "note": "Wanted two rivals settled on a podcast",
+            "caption": "Rivals at the table"
+          },
+          "13": {
+            "media": "media/2026-01/2026-01-13_2011127801705894079_0_video.jpg",
+            "caption": "Metals Mania"
+          },
+          "14": {
+            "media": "media/2026-01/2026-01-14_2011492249876439446_0_video.jpg",
+            "caption": "Deflation call"
+          },
+          "15": {
+            "media": "media/derived/jan15_fit.jpg",
+            "caption": "Jeff Park sit-down"
+          },
+          "28": {
+            "media": "media/2026-01/2026-01-28_2016619084494905465_0_video.jpg",
+            "caption": "Cut the rates"
+          },
+          "29": {
+            "media": "media/derived/jan29_fit.jpg",
+            "caption": "Schiff debate"
+          },
+          "30": {
+            "media": null,
+            "note": "Called for asset ownership before the supercycle",
+            "sticky": false
+          },
+          "31": {
+            "media": null,
+            "note": "Wrote an open letter to fast-learning AI agents",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "four convictions he never blinked on",
+        "sub": "the core theses running through 537 pulled posts all year",
+        "hero_num": "15.09M",
+        "hero_label": "february views across 24 pulled posts · 51.8K likes",
+        "rows": [
+          {
+            "lead": "133 posts",
+            "title": "AI Creates Abundance, Bitcoin Creates Scarcity",
+            "detail": "Argued all year that cheaper intelligence makes hard assets worth more"
+          },
+          {
+            "lead": "72 posts",
+            "title": "Bitcoin Through Every Drawdown",
+            "detail": "From February headwinds to the $1M thesis and 4-year cycle debates"
+          },
+          {
+            "lead": "51 posts",
+            "title": "Building Silvia Into an AI CFO",
+            "detail": "Free access after Block layoffs, $50B+ on platform, then free for all"
+          },
+          {
+            "lead": "48 posts",
+            "title": "The Morning Mantra That Never Missed",
+            "detail": "Started the day telling followers to get after it relentlessly"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Feb top by views",
+            "Why is bitcoin facing headwinds right now? (10.74M views)"
+          ],
+          [
+            "Feb most liked",
+            "US foreign policy post on Feb 28 (26,485 likes)"
+          ],
+          [
+            "Pulled window",
+            "Feb 26 to 28 · 24 posts · 2,545 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-27_2027465005013340363_0_video.jpg",
+          "media/2026-02/2026-02-27_2027449905191784790_0_video.jpg",
+          "media/2026-02/2026-02-27_2027434535969845459_0_video.jpg"
+        ],
+        "days": {
+          "26": {
+            "media": null,
+            "note": "Responded to Block layoffs with a contrarian AI view",
+            "sticky": true
+          },
+          "27": {
+            "media": "media/2026-02/2026-02-27_2027465005013340363_0_video.jpg",
+            "caption": "BTC headwinds"
+          },
+          "28": {
+            "media": "media/2026-02/2026-02-28_2027734073926459426_0_video.jpg",
+            "caption": "26.5K likes"
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · 50 PULLED POSTS",
+        "bot_label": "32.07M VIEWS · 61.8K LIKES · 6,832 BOOKMARKS",
+        "photo1": "media/2026-03/2026-03-13_2032526292239696309_0_video.jpg",
+        "tape1": "BORING BITCOIN",
+        "photo2": "media/2026-03/2026-03-28_2037927714900808037_0_video.jpg",
+        "tape2": "FAMILY TRAJECTORY",
+        "notes": [
+          [
+            "MAR 13",
+            "OIL SPIKING, BITCOIN HOLDING STEADY: 20.35M VIEWS"
+          ],
+          [
+            "MAR 28",
+            "YOUNG WOMAN CHANGING HER FAMILY'S FUTURE: 2,624 BOOKMARKS"
+          ],
+          [
+            "MAR 30",
+            "$BRR BECOMES THE FIRST PUBLIC AGENTIC FINANCE FIRM"
+          ]
+        ],
+        "title": "boring bitcoin, big family moment"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-13_2032526292239696309_0_video.jpg",
+          "media/2026-03/2026-03-28_2037927714900808037_0_video.jpg",
+          "media/2026-03/2026-03-13_2032512648865087723_0_video.jpg"
+        ],
+        "days": {
+          "10": {
+            "media": "media/2026-03/2026-03-10_2031408365797073307_0_video.jpg",
+            "note": "Pushed back against every recession call on the feed",
+            "caption": "Recession pushback"
+          },
+          "11": {
+            "media": "media/2026-03/2026-03-11_2031768119471968338_0_video.jpg",
+            "caption": "US vs China"
+          },
+          "12": {
+            "media": "media/derived/mar12_fit.jpg",
+            "caption": "Affirm COO"
+          },
+          "13": {
+            "media": "media/2026-03/2026-03-13_2032526292239696309_0_video.jpg",
+            "caption": "20.3M views"
+          },
+          "14": {
+            "media": "media/derived/mar14_fit.jpg",
+            "note": "Tracked equities, gold, and bonds after oil jumped",
+            "caption": "Two market views"
+          },
+          "15": {
+            "media": null,
+            "note": "Shared why he built Silvia for everyday portfolios",
+            "sticky": true
+          },
+          "27": {
+            "media": "media/2026-03/2026-03-27_2037608089885565279_0_video.jpg",
+            "caption": "S&P Thursdays"
+          },
+          "28": {
+            "media": "media/2026-03/2026-03-28_2037927714900808037_0_video.jpg",
+            "caption": "Family moment"
+          },
+          "29": {
+            "media": null,
+            "note": "Praised Tom Izzo and baseball's new automated strike zone",
+            "sticky": false
+          },
+          "30": {
+            "media": null,
+            "note": "Announced $BRR as the first public agentic finance firm",
+            "sticky": true
+          },
+          "31": {
+            "media": "media/2026-03/2026-03-31_2038980610950070739_0_video.jpg",
+            "caption": "Buffett on 0%"
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "when pessimism peaked, his optimism traveled furthest",
+        "sub": "shipping agentic wall street tools while betting on american resilience",
+        "hero_num": "25.2M",
+        "hero_label": "april views across 50 pulled posts · 43.3K likes",
+        "hits": [
+          {
+            "meta": "April Hit #1 · Apr 30",
+            "text": "Highlighted Unvault and the $5,700 in gold jewelry sitting in the average American home",
+            "stat": "14.24M views · 6,278 likes · 2,002 bookmarks"
+          },
+          {
+            "meta": "April Hit #2 · Apr 27",
+            "text": "Called out bears after a four-week stock rally pushed markets to fresh highs",
+            "stat": "1.90M views · 2,683 likes · 139 bookmarks"
+          }
+        ],
+        "mantra": {
+          "quote": "\"Never, ever bet against America\"",
+          "meta": "Apr 14 · 1.06M views · 1,386 likes"
+        },
+        "footer_rows": [
+          [
+            "Shipped in April",
+            "ProCap Insights & Best Stocks AI podcast"
+          ],
+          [
+            "Everyday hero",
+            "Honored the Pauls Valley High School principal"
+          ],
+          [
+            "Pulled engagement",
+            "3,958 bookmarks across 8 pulled days"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-27_2048803370350092728_0_video.jpg",
+          "media/2026-04/2026-04-13_2043751072875851883_0_video.jpg",
+          "media/2026-04/2026-04-30_2049825639163740356_0_photo.jpg"
+        ],
+        "days": {
+          "12": {
+            "media": null,
+            "note": "Launched ProCap Insights AI research platform",
+            "sticky": true
+          },
+          "13": {
+            "media": "media/2026-04/2026-04-13_2043751072875851883_0_video.jpg",
+            "caption": "Bitcoin ETF"
+          },
+          "14": {
+            "media": "media/2026-04/2026-04-14_2044097299308061082_0_video.jpg",
+            "caption": "Bet on America"
+          },
+          "15": {
+            "media": "media/derived/apr15_fit.jpg",
+            "note": "Launched Best Stocks, Wall Street's first agentic podcast",
+            "caption": "Best Stocks launch"
+          },
+          "27": {
+            "media": "media/2026-04/2026-04-27_2048803370350092728_0_video.jpg",
+            "caption": "4-week rally"
+          },
+          "28": {
+            "media": "media/2026-04/2026-04-28_2049139454175051921_0_video.jpg",
+            "note": "Admitted he changed his mind on AI and American jobs",
+            "caption": "Changed his mind"
+          },
+          "29": {
+            "media": "media/2026-04/2026-04-29_2049534181013868745_0_video.jpg",
+            "caption": "Fed holds fire"
+          },
+          "30": {
+            "media": "media/derived/apr30_fit.jpg",
+            "caption": "14.2M gold hit"
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "may 2026 · 50 pulled posts",
+        "top_right": "12.9M views · 3,915 bookmarks",
+        "mid_caption": "from the consensus stage to long-form sit-downs at the bookshelf",
+        "center_quote": "If you had invested $10,000 in Amazon on the day they went public, you would have $35 million today.",
+        "photo": "media/2026-05/2026-05-15_2055303530601136615_0_video.jpg",
+        "bot_label": "speaking onstage at consensus · may 15, 2026 · 7.52M views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-15_2055303530601136615_0_video.jpg",
+          "media/2026-05/2026-05-13_2054557371121144043_0_video.jpg",
+          "media/2026-05/2026-05-29_2060484370335506600_0_video.jpg"
+        ],
+        "days": {
+          "13": {
+            "media": "media/2026-05/2026-05-13_2054557371121144043_0_video.jpg",
+            "caption": "Ryan Cohen"
+          },
+          "14": {
+            "media": "media/derived/may14_fit.jpg",
+            "note": "Shared the WSJ interview where Ryan Cohen said eBay needs to go on Ozempic",
+            "caption": "Ryan Cohen on eBay"
+          },
+          "15": {
+            "media": "media/2026-05/2026-05-15_2055303530601136615_0_video.jpg",
+            "caption": "Consensus talk"
+          },
+          "28": {
+            "media": "media/2026-05/2026-05-28_2060096305188290763_0_video.jpg",
+            "caption": "Studio talk"
+          },
+          "29": {
+            "media": "media/2026-05/2026-05-29_2060484370335506600_0_video.jpg",
+            "caption": "Morgan Brennan"
+          },
+          "30": {
+            "media": "media/2026-05/2026-05-30_2060711699343171742_0_video.jpg",
+            "caption": "Jordi Visser"
+          },
+          "31": {
+            "media": "media/2026-05/2026-05-31_2061089385609597020_0_video.jpg",
+            "note": "Wrote simply about what everyday families actually want",
+            "caption": "Families first"
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/derived/jun_bg_shifted.jpg",
+        "headline1": "knicks win it all",
+        "headline2": "and the 4-year cycle debate hits 51.4M views",
+        "widget_title": "JUNE 2026 · 56.45M PULLED VIEWS",
+        "big_stat": "51.36M",
+        "rows": [
+          [
+            "Jun 14 Knicks title",
+            "Celebrated Jalen Brunson avenging 1999"
+          ],
+          [
+            "Jun 15 on live TV",
+            "Peter Schiff admitted bitcoin is not going to zero"
+          ],
+          [
+            "Jun 29 breakout",
+            "Is the 4-year cycle still king? (17.6K likes)"
+          ],
+          [
+            "Jun 30 in studio",
+            "Sat down with Dave Portnoy for The Pomp Podcast"
+          ]
+        ],
+        "bottom_note": "76.5K likes and 5,672 bookmarks in one unforgettable june"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-30_2072007776000262528_0_photo.jpg",
+          "media/2026-06/2026-06-29_2071663159203520922_0_video.jpg",
+          "media/2026-06/2026-06-15_2066616623704809834_0_video.jpg"
+        ],
+        "days": {
+          "13": {
+            "media": "media/2026-06/2026-06-13_2065791095171158426_0_video.jpg",
+            "caption": "Jordi in NYC"
+          },
+          "14": {
+            "media": "media/derived/jun14_fit.jpg",
+            "note": "Celebrated the New York Knicks winning the 2026 NBA Finals",
+            "caption": "Knicks champions"
+          },
+          "15": {
+            "media": "media/2026-06/2026-06-15_2066616623704809834_0_video.jpg",
+            "caption": "Schiff on Fox"
+          },
+          "27": {
+            "media": "media/2026-06/2026-06-27_2071001133678465169_0_video.jpg",
+            "caption": "AI labs debate"
+          },
+          "28": {
+            "media": null,
+            "note": "Talked rising costs with a local NYC pizza shop owner",
+            "sticky": false
+          },
+          "29": {
+            "media": "media/2026-06/2026-06-29_2071663159203520922_0_video.jpg",
+            "caption": "51.4M views"
+          },
+          "30": {
+            "media": "media/2026-06/2026-06-30_2072007776000262528_0_photo.jpg",
+            "caption": "Portnoy & hero"
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the voices who sat across his table all year",
+        "sub": "recurring sparring partners, founders, and thinkers on the feed",
+        "hero_num": "33.8K",
+        "hero_label": "july likes across 50 pulled posts · 4.62M views",
+        "rows": [
+          {
+            "lead": "21 mentions",
+            "title": "Jordi Visser",
+            "detail": "His weekly macro sparring partner on AI, interest rates, and bitcoin"
+          },
+          {
+            "lead": "5 mentions",
+            "title": "Peter Schiff",
+            "detail": "Went toe-to-toe on gold versus bitcoin in studio and on live TV"
+          },
+          {
+            "lead": "5 mentions",
+            "title": "Ryan Cohen",
+            "detail": "Broke down his eBay bid and headlined the Silvia Investor Summit"
+          },
+          {
+            "lead": "4 mentions",
+            "title": "Polina Pompliano",
+            "detail": "Hidden Genius paperback launch and late-October podcast sit-down"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Jul 14 alignment",
+            "Took a $1 CEO salary at $BRR with zero cash bonus"
+          ],
+          [
+            "Jul 15 on the street",
+            "Interviewed fans outside Yankee Stadium on prices"
+          ],
+          [
+            "Jul 27 top post",
+            "California lifeguard rescue video (13,954 likes)"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-15_2077381457924772052_0_video.jpg",
+          "media/2026-07/2026-07-28_2081894349986541991_0_photo.jpg",
+          "media/2026-07/2026-07-27_2081783908526424464_0_video.jpg"
+        ],
+        "days": {
+          "14": {
+            "media": "media/2026-07/2026-07-14_2077121673413755322_0_video.jpg",
+            "note": "Announced his $1 CEO salary at $BRR for full alignment",
+            "caption": "$1 CEO salary"
+          },
+          "15": {
+            "media": "media/2026-07/2026-07-15_2077381457924772052_0_video.jpg",
+            "caption": "Yankee Stadium"
+          },
+          "27": {
+            "media": "media/2026-07/2026-07-27_2081783908526424464_0_video.jpg",
+            "caption": "Hero lifeguard"
+          },
+          "28": {
+            "media": "media/2026-07/2026-07-28_2081894349986541991_0_photo.jpg",
+            "caption": "NYC twilight"
+          },
+          "29": {
+            "media": "media/2026-07/2026-07-29_2082497548804030966_0_video.jpg",
+            "note": "Called out doomsday rate predictors after the Fed held",
+            "caption": "Fed holds"
+          },
+          "30": {
+            "media": "media/2026-07/2026-07-30_2082808952765419770_0_video.jpg",
+            "caption": "AI trade lives"
+          },
+          "31": {
+            "media": "media/2026-07/2026-07-31_2083219646904139795_0_video.jpg",
+            "note": "Defended Leopold Aschenbrenner against the internet mob",
+            "caption": "Defending Leopold"
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "shipping silvia while calling the ai supercycle",
+        "sub": "ten pulled august days mixing company milestones with market conviction",
+        "hero_num": "$50B+",
+        "hero_label": "assets on silvia · 20,000+ users announced aug 15",
+        "rows": [
+          {
+            "lead": "Aug 13",
+            "title": "Q2 earnings update for $BRR",
+            "detail": "Walked shareholders through business results and strategy in 12 minutes"
+          },
+          {
+            "lead": "Aug 15",
+            "title": "Silvia crosses $50B+ on platform",
+            "detail": "More than 20,000 users managing portfolios alongside an AI CFO"
+          },
+          {
+            "lead": "Aug 26",
+            "title": "Nvidia hits $1 billion per day",
+            "detail": "937.8K views and 21,998 likes on the sheer speed of AI demand"
+          },
+          {
+            "lead": "Aug 31",
+            "title": "Could bitcoin hit $1 million?",
+            "detail": "20.63M views making the long-term case for digital scarcity"
+          }
+        ],
+        "footer_rows": [
+          [
+            "August totals",
+            "50 pulled posts · 27.15M views · 63.5K likes"
+          ],
+          [
+            "Aug 27 thesis",
+            "\"AI creates abundance of intelligence. Bitcoin creates economic scarcity.\""
+          ],
+          [
+            "Pulled engagement",
+            "4,173 bookmarks across 10 pulled days"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-12_2087651452621578298_0_video.jpg",
+          "media/2026-08/2026-08-31_2094490946415284247_0_video.jpg",
+          "media/2026-08/2026-08-13_2087993844629741901_0_video.jpg"
+        ],
+        "days": {
+          "12": {
+            "media": "media/2026-08/2026-08-12_2087651452621578298_0_video.jpg",
+            "caption": "Silvia launch"
+          },
+          "13": {
+            "media": "media/2026-08/2026-08-13_2087993844629741901_0_video.jpg",
+            "caption": "$BRR Q2 update"
+          },
+          "14": {
+            "media": "media/2026-08/2026-08-14_2088233550734668195_0_video.jpg",
+            "caption": "AI capex take"
+          },
+          "15": {
+            "media": "media/2026-08/2026-08-15_2088665094926290946_0_video.jpg",
+            "caption": "$50B+ Silvia"
+          },
+          "26": {
+            "media": null,
+            "note": "Nvidia crossed $1B in daily revenue: 22K likes",
+            "sticky": true
+          },
+          "27": {
+            "media": null,
+            "note": "Paired AI abundance with bitcoin scarcity in one post",
+            "sticky": false
+          },
+          "28": {
+            "media": null,
+            "note": "Tracked Nvidia, inflation, and M2 money supply together",
+            "sticky": true
+          },
+          "29": {
+            "media": null,
+            "note": "Weekend ask: best thing you read, watched, or heard",
+            "sticky": false
+          },
+          "30": {
+            "media": "media/2026-08/2026-08-30_2094064908056830156_0_video.jpg",
+            "caption": "Jordi Sunday"
+          },
+          "31": {
+            "media": "media/2026-08/2026-08-31_2094490946415284247_0_video.jpg",
+            "caption": "$1M BTC thesis"
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · 189.77M PULLED VIEWS · HIS BIGGEST MONTH",
+        "lines": [
+          "open 20%",
+          "of the time,",
+          "106.7M views",
+          "in one post."
+        ],
+        "detail_photo": "media/2026-09/2026-09-28_2104683102710739343_0_video.jpg",
+        "main_photo": "media/2026-09/2026-09-30_2105405757160387064_0_video.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-30_2105311096361861603_0_video.jpg",
+          "media/2026-09/2026-09-28_2104674220831629343_0_photo.jpg",
+          "media/2026-09/2026-09-29_2104944322902688030_0_photo.jpg"
+        ],
+        "days": {
+          "12": {
+            "media": "media/2026-09/2026-09-12_2098811162737439186_0_video.jpg",
+            "caption": "Rates & AI"
+          },
+          "13": {
+            "media": "media/2026-09/2026-09-13_2099214451119439894_0_video.jpg",
+            "caption": "Clarity Act"
+          },
+          "14": {
+            "media": "media/2026-09/2026-09-14_2099489256192225415_0_video.jpg",
+            "caption": "Fox Business"
+          },
+          "15": {
+            "media": null,
+            "note": "Wrote that bitcoin already has clarity on its own",
+            "sticky": true
+          },
+          "28": {
+            "media": "media/2026-09/2026-09-28_2104674220831629343_0_photo.jpg",
+            "caption": "Book launch"
+          },
+          "29": {
+            "media": "media/2026-09/2026-09-29_2104944322902688030_0_photo.jpg",
+            "caption": "72.9M & Summit"
+          },
+          "30": {
+            "media": "media/2026-09/2026-09-30_2105311096361861603_0_video.jpg",
+            "caption": "106.7M #1 post"
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/oct_route_indigo_bg.jpg",
+        "search_text": "october on the feed, four silvia and market stops",
+        "stops": [
+          {
+            "num": "01",
+            "label": "silvia legacy · oct 29",
+            "photo": "media/2026-10/2026-10-29_2115809630278607102_0_video.jpg"
+          },
+          {
+            "num": "02",
+            "label": "fox business · oct 29",
+            "photo": "media/2026-10/2026-10-29_2115917642607579567_0_video.jpg"
+          },
+          {
+            "num": "03",
+            "label": "binance hack talk · oct 31",
+            "photo": "media/2026-10/2026-10-31_2116534641343496491_0_video.jpg"
+          },
+          {
+            "num": "04",
+            "label": "jordi on eli lilly · oct 31",
+            "photo": "media/2026-10/2026-10-31_2116608090401542213_0_video.jpg"
+          }
+        ],
+        "leg_labels": [],
+        "mantra_note": "Oct 30: Binance hacked for $6B and bitcoin sold off under 5%. One word: Bullish."
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-31_2116345995730592206_0_video.jpg",
+          "media/2026-10/2026-10-30_2116198454493892888_0_video.jpg",
+          "media/2026-10/2026-10-31_2116534641343496491_0_video.jpg"
+        ],
+        "days": {
+          "28": {
+            "media": null,
+            "note": "BlackRock disclosed a 6%+ stake in Silvia ($SVIA)",
+            "sticky": true
+          },
+          "29": {
+            "media": "media/2026-10/2026-10-29_2115809630278607102_0_video.jpg",
+            "caption": "Silvia Legacy"
+          },
+          "30": {
+            "media": "media/derived/oct30_fit.jpg",
+            "caption": "BTC resilience"
+          },
+          "31": {
+            "media": "media/2026-10/2026-10-31_2116345995730592206_0_video.jpg",
+            "caption": "Polina podcast"
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/nov_reasons_indigo_bg.jpg",
+        "kicker": "NOVEMBER 2026 · 50 PULLED POSTS · 65.1K LIKES · 5,896 BOOKMARKS",
+        "title_html": "reasons to follow (or unfollow) pomp",
+        "notes": [
+          "greets the timeline at sunrise with the same relentless mantra",
+          "takes a $1 ceo salary and buys back 25% of $svia stock",
+          "will debate peter schiff on gold versus bitcoin any day",
+          "stops mid-macro thread to honor a lifeguard or school principal",
+          "believes open-source ai and bitcoin belong to everyday people",
+          "asks every weekend for the best thing you read, watched, or heard"
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-13_2121243924085764604_0_video.jpg",
+          "media/2026-11/2026-11-28_2126738800005075032_0_video.jpg",
+          "media/2026-11/2026-11-26_2125983616320610367_0_video.jpg"
+        ],
+        "days": {
+          "12": {
+            "media": null,
+            "note": "Reacted in real time to Jensen Huang leaving Nvidia",
+            "sticky": true
+          },
+          "13": {
+            "media": "media/2026-11/2026-11-13_2121243924085764604_0_video.jpg",
+            "caption": "Onstage talk"
+          },
+          "14": {
+            "media": "media/2026-11/2026-11-14_2121618323850858619_0_video.jpg",
+            "caption": "AI & Nvidia"
+          },
+          "15": {
+            "media": "media/derived/nov15_fit.jpg",
+            "note": "Shared decade-long crypto conviction during market fear",
+            "caption": "Jensen chess move"
+          },
+          "26": {
+            "media": "media/2026-11/2026-11-26_2125983616320610367_0_video.jpg",
+            "caption": "Thanksgiving"
+          },
+          "27": {
+            "media": null,
+            "note": "Made the case for Elon Musk as capitalist and philanthropist",
+            "sticky": true
+          },
+          "28": {
+            "media": "media/2026-11/2026-11-28_2126738800005075032_0_video.jpg",
+            "caption": "AI in 10 years"
+          },
+          "29": {
+            "media": null,
+            "note": "Noted 90% of all bitcoin has already been mined",
+            "sticky": false
+          },
+          "30": {
+            "media": "media/derived/nov30_fit.jpg",
+            "note": "Repurchased 25% of $SVIA and welcomed 23-hour stock trading",
+            "caption": "$SVIA buyback"
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "every obsession spelled out in ink",
+        "rows": [
+          "K 2 0 2 6 R A I Q 5 3 7 Z",
+          "P B I T C O I N W V X D H",
+          "O X S I L V I A K 4 0 8 M",
+          "M M O R N I N G J U C Y F",
+          "P W M A R K E T Q 6 6 8 K",
+          "L I N F L A T I O N B V E",
+          "I Z S T O C K S H G 5 4 K",
+          "A A N T H R O P I C W D R",
+          "N Q A M E R I C A X T Y J",
+          "O G O L D U N V I D I A B",
+          "V C K N I C K S P M F E W"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 1,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 0,
+            "col": 6,
+            "len": 2,
+            "kind": "word"
+          },
+          {
+            "row": 0,
+            "col": 9,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 9,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 9,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "len": 9,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 10,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "len": 9,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 6,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 1,
+          "col": 0,
+          "len": 9
+        },
+        "legend_words": "AI (133) · BITCOIN (72) · MORNING (58) · SILVIA (51) · MARKET (43) · INFLATION (30) · STOCKS (25) · GOLD (21) · AMERICA (19) · ANTHROPIC (19) · NVIDIA (14) · KNICKS (8)",
+        "legend_numbers": "2026 · 537 pulled posts · 408.04M views · 668.3K likes · 54K bookmarks",
+        "strip_left": "Closed December by making Silvia free for everyone and betting on open-source AI.",
+        "strip_right": "{month_posts:12} pulled posts<br/>{month_likes:12} likes"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-14_2132471179306848657_0_photo.jpg",
+          "media/2026-12/2026-12-19_2134285127488340411_0_video.jpg",
+          "media/2026-12/2026-12-14_2132538950044508237_0_video.jpg"
+        ],
+        "days": {
+          "12": {
+            "media": "media/2026-12/2026-12-12_2131807562483798144_0_video.jpg",
+            "caption": "Best peers"
+          },
+          "13": {
+            "media": "media/derived/dec13_fit.jpg",
+            "caption": "18 tax days"
+          },
+          "14": {
+            "media": "media/2026-12/2026-12-14_2132471179306848657_0_photo.jpg",
+            "caption": "Batman & BTC"
+          },
+          "15": {
+            "media": "media/2026-12/2026-12-15_2132664489229058249_0_video.jpg",
+            "caption": "Hard assets"
+          },
+          "16": {
+            "media": null,
+            "note": "Backed open-source technology from bitcoin to modern AI",
+            "sticky": true
+          },
+          "17": {
+            "media": "media/2026-12/2026-12-17_2133611300647223355_0_video.jpg",
+            "caption": "Blackstone holiday video"
+          },
+          "18": {
+            "media": "media/derived/dec18_fit.jpg",
+            "note": "Declared that open-source AI must win the decade",
+            "caption": "Open-source AI"
+          },
+          "19": {
+            "media": "media/2026-12/2026-12-19_2134285127488340411_0_video.jpg",
+            "caption": "Silvia is free"
+          },
+          "20": {
+            "media": null,
+            "note": "Highlighted Nvidia racing to lead open-source AI research",
+            "sticky": true
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "headline_html": "get after it [[relentlessly]]",
+    "subhead": "Scarcity in money, abundance in intelligence, and back at the desk in 2027.",
+    "photos": [
+      "media/2026-06/2026-06-30_2072080274029174797_0_video.jpg",
+      "media/2026-12/2026-12-17_2133370121334751368_0_video.jpg",
+      "media/2026-09/2026-09-28_2104543142062207168_0_video.jpg",
+      "media/2026-08/2026-08-12_2087545481618465104_0_video.jpg",
+      "media/2026-12/2026-12-19_2134310680777892079_0_video.jpg"
+    ],
+    "stats": [
+      {
+        "value": "{posts}",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "{views}",
+        "label": "Pulled Views"
+      },
+      {
+        "value": "{likes}",
+        "label": "Total Likes"
+      },
+      {
+        "value": "{bookmarks}",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "537 pulled highlight posts · Jan 12 to Dec 20, 2026"
+  }
+}

@@ -1,0 +1,994 @@
+{
+  "slug": "ryansadams",
+  "handle": "RyanSAdams",
+  "category": "creator_analyst",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Ryan Sean Adams",
+    "first_name": "Ryan",
+    "monogram": "RSA",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "bankless": "Bankless",
+    "banklessvc": "Bankless Ventures",
+    "bitmnr": "BitMine",
+    "camirusso": "Camila Russo",
+    "coinbase": "Coinbase",
+    "darioamodei": "Dario Amodei",
+    "eastdakota": "Matthew Prince",
+    "ethcforg": "Etherealize",
+    "etheconomiczone": "Ethereum Economic Zone",
+    "etherealize_io": "Etherealize",
+    "ethereum": "Ethereum",
+    "fundstrat": "Fundstrat",
+    "gakonst": "Georgios Konstantopoulos",
+    "gnosis_": "Gnosis",
+    "hesterpeirce": "Hester Peirce",
+    "jbaylina": "Jordi Baylina",
+    "justdeauit": "Michael Nadeau",
+    "koeppelmann": "Martin Köppelmann",
+    "matt_levine": "Matt Levine",
+    "megapot": "Megapot",
+    "michaelselig": "Michael Selig",
+    "mikemcg0": "Mike",
+    "nic_carter": "Nic Carter",
+    "polymarket": "Polymarket",
+    "scottmelker": "Scott Melker",
+    "secpaulsatkins": "Paul Atkins",
+    "steipete": "Peter Steinberger",
+    "the_defi_report": "The DeFi Report",
+    "tkstanczak": "Tomasz Stańczak",
+    "trustlessstate": "David"
+  },
+  "cover": {
+    "photo": "media/derived/profile_pic_esrgan_x4.png",
+    "photo_position": "center 25%",
+    "headline_lines": [
+      "The First Era",
+      "Closed in May"
+    ],
+    "edition_label": "Ryan Sean Adams · (2026 EDITION)",
+    "callouts": [
+      "INVESTOR · BANKLESS CO-HOST",
+      "ETHEREUM, ETH THE ASSET, AI",
+      "275,324 FOLLOWERS",
+      "{posts} PULLED POSTS · {views} VIEWS",
+      "{likes} LIKES · {bookmarks} BOOKMARKS",
+      "TOP POST MAY 20 · 503.9K VIEWS"
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · {month_posts:01} PULLED POSTS · {month_views:01} VIEWS",
+        "blurb": "HE OPENED THE YEAR ON AI, ETHEREUM AS MONEY, AND A PINNED WARNING: DON’T KEEP CRYPTO AT HOME. HE CHEERED ETHEREUM’S QUANTUM PLANS, WATCHED MOLTBOOK’S AI AGENTS, AND ASKED WHAT RIGHTS THOSE AGENTS WILL HAVE.",
+        "script_left": "meet",
+        "script_right": "Ryan",
+        "photo": "media/derived/profile_pic_esrgan_x4.png",
+        "photo_position": "center 30%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-16_2012294951661404336_0_photo.jpg",
+          "media/2026-01/2026-01-31_2017698231879078248_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "8": {
+            "media": "",
+            "note": "Get really good at using AI"
+          },
+          "14": {
+            "media": "",
+            "note": "Stablecoin yield and the bank lobby",
+            "sticky": true
+          },
+          "16": {
+            "media": "media/derived/m01_16_cell_fit.jpg",
+            "caption": "MrBeeth",
+            "fit": "cover",
+            "position": "center center"
+          },
+          "22": {
+            "media": "",
+            "note": "DeFi is enough"
+          },
+          "23": {
+            "media": "",
+            "note": "Bullish on Ethereum and quantum"
+          },
+          "26": {
+            "media": "",
+            "note": "Gold hit $5k without one DAT"
+          },
+          "27": {
+            "media": "",
+            "note": "Whoa, this is too fast",
+            "sticky": true
+          },
+          "28": {
+            "media": "",
+            "note": "Pinned: don’t keep crypto at home"
+          },
+          "30": {
+            "media": "",
+            "note": "Moltbook: everything has changed"
+          },
+          "31": {
+            "media": "media/derived/m01_31_cell_fit.jpg",
+            "caption": "Watch List",
+            "fit": "cover",
+            "position": "center center"
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "february argued with the future",
+        "sub": "privacy, AI agents, the four year cycle, and a bear market that felt like forced selling",
+        "hero_num": "{month_views:02}",
+        "hero_label": "february views across {month_posts:02} pulled posts, his busiest month",
+        "rows": [
+          {
+            "lead": "Feb 6",
+            "title": "4 year cycle undefeated",
+            "detail": "He would doubt the physical existence of reality before doubting the 4 year cycle again"
+          },
+          {
+            "lead": "Feb 9",
+            "title": "Absolute privacy nightmare.",
+            "detail": "He called for zk identity and a digital civil rights act (127.5K views, 1,435 likes)"
+          },
+          {
+            "lead": "Feb 20",
+            "title": "ETH the internet bond for AI",
+            "detail": "AI agents running validators, voting in DAOs, and holding bank accounts of their own"
+          },
+          {
+            "lead": "Feb 27",
+            "title": "The Times said crypto is pointless",
+            "detail": "Right on time. Mega bullish. We’re going to make it."
+          }
+        ],
+        "footer_rows": [
+          [
+            "February likes",
+            "{month_likes:02} across {month_active_days:02} active days"
+          ],
+          [
+            "February bookmarks",
+            "{month_bookmarks:02}"
+          ],
+          [
+            "Privacy call",
+            "Feb 9 Discord face scan and ID story"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-24_2026318161306419511_0_photo.jpg",
+          "media/2026-02/2026-02-27_2027392307050188828_0_photo.jpg",
+          "media/2026-02/2026-02-09_2020988572640162113_0_photo.jpg"
+        ],
+        "days": {
+          "5": {
+            "media": "",
+            "note": "The Fat Pitch is here"
+          },
+          "6": {
+            "media": "",
+            "note": "4 year cycle undefeated",
+            "sticky": true
+          },
+          "7": {
+            "media": "",
+            "note": "New era: strong L1, strong ETH"
+          },
+          "9": {
+            "media": "media/derived/m02_09_cell_fit.jpg",
+            "caption": "Privacy",
+            "fit": "cover",
+            "position": "center center"
+          },
+          "10": {
+            "media": "",
+            "note": "Two ingredients: conviction, being right"
+          },
+          "11": {
+            "media": "",
+            "note": "Digital ledgers no one controls"
+          },
+          "12": {
+            "media": "",
+            "note": "Podcasts still human and untouched",
+            "sticky": true
+          },
+          "13": {
+            "media": "",
+            "note": "Reminder: don’t keep crypto at home"
+          },
+          "18": {
+            "media": "media/derived/m02_18_cell_fit.jpg",
+            "caption": "Base leaves",
+            "fit": "cover",
+            "position": "center center"
+          },
+          "19": {
+            "media": "",
+            "note": "zk identity is a human right."
+          },
+          "20": {
+            "media": "media/derived/m02_20_cell_fit.jpg",
+            "caption": "COIN or HOOD?",
+            "fit": "cover",
+            "position": "center center"
+          },
+          "23": {
+            "media": "",
+            "note": "The most bullish bear piece"
+          },
+          "24": {
+            "media": "media/derived/m02_24_cell_fit.jpg",
+            "caption": "People vs. AI",
+            "fit": "cover",
+            "position": "center center"
+          },
+          "25": {
+            "media": "",
+            "note": "ai is eth/acc"
+          },
+          "26": {
+            "media": "",
+            "note": "jack read the citrini post"
+          },
+          "27": {
+            "media": "media/derived/m02_27_cell_fit.jpg",
+            "caption": "Crypto essay",
+            "fit": "cover",
+            "position": "center center"
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · THE REGULATORS FINALLY NAMED NAMES",
+        "bot_label": "{month_posts:03} PULLED POSTS · {month_views:03} VIEWS",
+        "photo1": "media/2026-03/2026-03-24_2036484957422456922_0_photo.jpg",
+        "tape1": "POST QUANTUM",
+        "photo2": "media/derived/mar_left_p2_clarity_fit.jpg",
+        "tape2": "CLARITY ACT 69%",
+        "notes": [
+          [
+            "MAR 17",
+            "\"THEY DID IT.\" THE SEC AND CFTC CLASSIFIED CRYPTO ASSETS BY NAME (394K VIEWS, 1,244 BOOKMARKS)"
+          ],
+          [
+            "MAR 24",
+            "\"Ethereum has the strongest post quantum roadmap.\" BULLISH CRYPTOGRAPHY, BULLISH ETH"
+          ],
+          [
+            "MAR 31",
+            "GOOGLE WARNED THAT BREAKING ECDSA NEEDS 20X FEWER QUBITS THAN THOUGHT (208.4K VIEWS)"
+          ]
+        ],
+        "title": "march named names"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-24_2036484957422456922_0_photo.jpg",
+          "media/2026-03/2026-03-20_2035085893053141082_0_photo.jpg",
+          "media/2026-03/2026-03-27_2037547617358348737_0_photo.jpg"
+        ],
+        "days": {
+          "17": {
+            "media": "",
+            "note": "\"THEY DID IT.\" SEC and CFTC",
+            "sticky": true
+          },
+          "18": {
+            "media": "",
+            "note": "Recorded with Tempo on mainnet"
+          },
+          "19": {
+            "media": "",
+            "note": "The most underfollowed show"
+          },
+          "20": {
+            "media": "media/derived/m03_20_cell_fit.jpg",
+            "caption": "Clarity 69%",
+            "fit": "cover",
+            "position": "center center"
+          },
+          "24": {
+            "media": "media/derived/m03_24_cell_fit.jpg",
+            "caption": "Post quantum",
+            "fit": "cover",
+            "position": "center center"
+          },
+          "25": {
+            "media": "",
+            "note": "Do banks need Clarity more?"
+          },
+          "26": {
+            "media": "",
+            "note": "Product companies win."
+          },
+          "27": {
+            "media": "media/derived/m03_27_cell_fit.jpg",
+            "caption": "Job sentiment",
+            "fit": "cover",
+            "position": "center center"
+          },
+          "28": {
+            "media": "",
+            "note": "Cheering on the ETH community"
+          },
+          "30": {
+            "media": "",
+            "note": "United Chains of Ethereum",
+            "sticky": true
+          },
+          "31": {
+            "media": "",
+            "note": "Quantum timelines accelerating"
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "april got loud about freedom",
+        "sub": "DeFi won a broker exemption, AI started asking for ID, and bridges kept breaking",
+        "hero_num": "{month_views:04}",
+        "hero_label": "april views across {month_posts:04} pulled posts, his second busiest month",
+        "hits": [
+          {
+            "meta": "APR 13",
+            "text": "\"The SEC just gave DeFi a broker exemption.\"",
+            "stat": "169.8K views · 1,237 likes · 236 bookmarks"
+          },
+          {
+            "meta": "APR 15",
+            "text": "\"AI KYC is here.\" New Claude subscribers were asked for a government ID and photo.",
+            "stat": "161.7K views · 289 bookmarks"
+          },
+          {
+            "meta": "APR 20",
+            "text": "Bridges were the biggest category of DeFi losses: we can’t build DeFi on rickety bridges.",
+            "stat": "61K views · a painful setback, in his words"
+          },
+          {
+            "meta": "APR 24",
+            "text": "\"This is an absolute indictment of American Capital Markets.\"",
+            "stat": "149.5K views · 718 likes"
+          }
+        ],
+        "mantra": {
+          "quote": "\"No tool has been this valuable to me this fast.\"",
+          "meta": "APR 20 · HIS COUNTERPOINT TO THE BEARS"
+        },
+        "footer_rows": [
+          [
+            "April likes",
+            "{month_likes:04}"
+          ],
+          [
+            "April bookmarks",
+            "{month_bookmarks:04}"
+          ],
+          [
+            "Active days",
+            "{month_active_days:04} of 30"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-15_2044467341694578990_0_photo.jpg",
+          "media/2026-04/2026-04-15_2044491861125996617_0_photo.jpg",
+          "media/2026-04/2026-04-24_2047703084671914475_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "note": "Saylor is coming on Bankless today."
+          },
+          "2": {
+            "media": "",
+            "note": "Safe team always shipping",
+            "sticky": true
+          },
+          "3": {
+            "media": "media/derived/m04_03_cell_fit.jpg",
+            "caption": "DEX share",
+            "fit": "cover",
+            "position": "center center"
+          },
+          "13": {
+            "media": "",
+            "note": "Huge! DeFi broker exemption",
+            "sticky": true
+          },
+          "14": {
+            "media": "",
+            "note": "ETH up 14%. Up is good."
+          },
+          "15": {
+            "media": "media/derived/m04_15_cell_fit.jpg",
+            "caption": "AI KYC",
+            "fit": "cover",
+            "position": "center center"
+          },
+          "20": {
+            "media": "",
+            "note": "No rickety bridges for DeFi"
+          },
+          "21": {
+            "media": "media/derived/m04_21_cell_fit.jpg",
+            "caption": "Surveillance",
+            "fit": "cover",
+            "position": "center center"
+          },
+          "23": {
+            "media": "",
+            "note": "ETH can hit $250k",
+            "sticky": true
+          },
+          "24": {
+            "media": "media/derived/m04_24_cell_fit.jpg",
+            "caption": "Private giants",
+            "fit": "cover",
+            "position": "center center"
+          },
+          "28": {
+            "media": "",
+            "note": "Europe’s data center test"
+          },
+          "29": {
+            "media": "media/derived/m04_29_cell_fit.jpg",
+            "caption": "NFTs bid?",
+            "fit": "cover",
+            "position": "center center"
+          },
+          "30": {
+            "media": "media/derived/m04_30_cell_fit.jpg",
+            "caption": "Debt levels",
+            "fit": "cover",
+            "position": "center center"
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "may 2026 · {month_posts:05} pulled posts",
+        "top_right": "{month_views:05} views · his biggest month",
+        "mid_caption": "The month he said something out loud.",
+        "center_quote": "\"The first era of Bankless has concluded.\"",
+        "photo": "media/derived/may_left_reportcard_fit.jpg",
+        "bot_label": "may 14 · Bankless thesis report card"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-14_2054969401154130163_0_photo.png",
+          "media/2026-05/2026-05-05_2051773131807690847_0_photo.jpg",
+          "media/2026-05/2026-05-24_2058588835521392739_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "media/derived/m05_01_cell_fit.jpg",
+            "caption": "MegaETH",
+            "fit": "cover",
+            "position": "center center"
+          },
+          "5": {
+            "media": "media/derived/m05_05_cell_fit.jpg",
+            "caption": "L1 woke up",
+            "fit": "cover",
+            "position": "center center"
+          },
+          "7": {
+            "media": "",
+            "note": "Therefore: buy.",
+            "sticky": true
+          },
+          "8": {
+            "media": "",
+            "note": "20 prompts from a billion"
+          },
+          "14": {
+            "media": "media/derived/m05_14_cell_fit.jpg",
+            "caption": "Report card",
+            "fit": "cover",
+            "position": "center center"
+          },
+          "18": {
+            "media": "",
+            "note": "Bitmine owns 4.35% of all ETH"
+          },
+          "19": {
+            "media": "",
+            "note": "Ethereum can’t depend on the EF",
+            "sticky": true
+          },
+          "20": {
+            "media": "",
+            "note": "The first era of Bankless has concluded."
+          },
+          "21": {
+            "media": "",
+            "note": "Vouching for the Bankless team",
+            "sticky": true
+          },
+          "22": {
+            "media": "",
+            "note": "The bottom signal for ETH"
+          },
+          "24": {
+            "media": "media/derived/m05_24_cell_fit.jpg",
+            "fit": "cover",
+            "position": "center center",
+            "caption": "Vitalik on ETH"
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/derived/jun_indigo_editorial_bg.jpg",
+        "headline1": "june, still friends",
+        "headline2": "one argument he refused to let go: Ethereum not ETH",
+        "widget_title": "JUNE IN THE PULLED FEED",
+        "big_stat": "{month_posts:06} posts",
+        "rows": [
+          [
+            "Jun 4, Ethereum not ETH fallacy",
+            "191.1K views"
+          ],
+          [
+            "Jun 12, debate with his co-host",
+            "two podcast clips"
+          ],
+          [
+            "Jun 24, don’t fade the cycle",
+            "25.1K views"
+          ],
+          [
+            "June likes",
+            "{month_likes:06}"
+          ]
+        ],
+        "bottom_note": "Still friends. The argument continues."
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-15_2044467341694578990_0_photo.jpg",
+          "media/2026-02/2026-02-24_2026318161306419511_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "4": {
+            "media": "",
+            "note": "The Ethereum not ETH fallacy",
+            "sticky": true
+          },
+          "12": {
+            "media": "",
+            "note": "We took the fight to the podcast."
+          },
+          "24": {
+            "media": "",
+            "note": "Don’t fade the cycle",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the people he kept vouching for",
+        "sub": "july had no pulled posts, so here are the collaborators he named across 2026",
+        "hero_num": "0",
+        "hero_label": "pulled original or quote posts in july · replies and reposts not in the pull",
+        "rows": [
+          {
+            "lead": "8 mentions",
+            "title": "Michael Nadeau, The DeFi Report",
+            "detail": "His most correct cycle caller, and Mike and the TDR are criminally underfollowed"
+          },
+          {
+            "lead": "May 20",
+            "title": "David, his co-host",
+            "detail": "\"David has the helm. He has my full support.\" Still on the pod every week"
+          },
+          {
+            "lead": "May 21",
+            "title": "Jack, Kristi, Lex and JP",
+            "detail": "The day after stepping back, he vouched for the Bankless team one by one"
+          },
+          {
+            "lead": "Mar 17",
+            "title": "Hester Peirce",
+            "detail": "Her eight years of principles based curiosity, credited on the SEC and CFTC rule"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Bankless mentions",
+            "11 pulled posts named Bankless"
+          ],
+          [
+            "Top post of the year",
+            "May 20, the first era of Bankless concluded"
+          ],
+          [
+            "July main feed",
+            "no pulled posts"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-05/2026-05-14_2054969401154130163_0_photo.png",
+          "media/2026-01/2026-01-16_2012294951661404336_0_photo.jpg"
+        ]
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "august came back for two posts",
+        "sub": "one shout out for The DeFi Report, one warning about knowledge work in the age of AI",
+        "hero_num": "{month_views:08}",
+        "hero_label": "august views across {month_posts:08} pulled posts, both on aug 27",
+        "rows": [
+          {
+            "lead": "Aug 27",
+            "title": "Mike and the TDR are criminally underfollowed.",
+            "detail": "A shout out for Michael Nadeau and The DeFi Report (15.2K views)"
+          },
+          {
+            "lead": "Aug 27",
+            "title": "AI is a mech suit for knowledge work.",
+            "detail": "Knowledge workers still in their meat suits against literal mechs (18.2K views)"
+          },
+          {
+            "lead": "Since May",
+            "title": "The quieter second half",
+            "detail": "After May 24 the pulled feed carried only June, August and December posts"
+          }
+        ],
+        "footer_rows": [
+          [
+            "August likes",
+            "{month_likes:08}"
+          ],
+          [
+            "August replies",
+            "{month_replies:08}"
+          ],
+          [
+            "Active days",
+            "{month_active_days:08}"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-27_2037547617358348737_0_photo.jpg",
+          "media/2026-03/2026-03-24_2036484957422456922_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "27": {
+            "media": "",
+            "note": "AI is a mech suit for knowledge work.",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · NO PULLED POSTS · THE SECOND ERA",
+        "lines": [
+          "david has",
+          "the helm.",
+          "still bullish",
+          "ETH."
+        ],
+        "detail_photo": "media/derived/sep_detail_indigo_bg.jpg",
+        "main_photo": "media/derived/sep_main_indigo_bg.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-24_2058588835521392739_0_photo.jpg",
+          "media/2026-02/2026-02-27_2027392307050188828_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ]
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/oct_indigo_editorial_bg.jpg",
+        "search_text": "the road through his 2026 feed",
+        "stops": [
+          {
+            "num": "01",
+            "label": "jan 28: pinned PSA",
+            "photo": "media/derived/oct_stop01_indigo.jpg"
+          },
+          {
+            "num": "02",
+            "label": "mar 17: they did it",
+            "photo": "media/derived/oct_stop02_indigo.jpg"
+          },
+          {
+            "num": "03",
+            "label": "may 20: first era ends",
+            "photo": "media/derived/oct_stop03_indigo.jpg"
+          },
+          {
+            "num": "04",
+            "label": "jun 4: ETH, full stop",
+            "photo": "media/derived/oct_stop04_indigo.jpg"
+          }
+        ],
+        "leg_labels": [
+          "48 days",
+          "64 days"
+        ],
+        "mantra_note": "October had no pulled posts. The stops are the four turns that shaped his 2026 feed."
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-05_2051773131807690847_0_photo.jpg",
+          "media/2026-04/2026-04-24_2047703084671914475_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ]
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/nov_indigo_editorial_bg.jpg",
+        "kicker": "NOVEMBER 2026 · NO PULLED POSTS · A FIELD GUIDE TO RYAN",
+        "title_html": "reasons to follow (or unfollow) ryan",
+        "notes": [
+          "He will defend ETH the asset like it is personal, because it is.",
+          "He calls a Times crypto is pointless essay mega bullish.",
+          "He reads every Friday asset report from The DeFi Report.",
+          "He asked Claude to grade six years of Bankless, then gave himself a B.",
+          "He stepped back from Bankless and kept showing up on the pod.",
+          "He wants the superintelligence pointed at cancer, please."
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-04/2026-04-15_2044467341694578990_0_photo.jpg",
+          "media/2026-05/2026-05-14_2054969401154130163_0_photo.png"
+        ]
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "2026 in Letters & Numbers",
+        "rows": [
+          "Q W 2 0 2 6 X R Y A N K V",
+          "Z E T H E R E U M A 1 6 6",
+          "B Q U A N T U M 5 . 9 5 M",
+          "A C L A R I T Y W K M Z Q",
+          "N D E F I P R I V A C Y K",
+          "K H E L M A G E N T S W V",
+          "L C Y C L E Q 5 2 . 5 K M",
+          "E R B A C K S E A T J N P",
+          "S T M A Y 2 0 H 6 7 K D F",
+          "S V P O D C A S T X B N Q",
+          "P L S E C O N D E R A W F"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 0,
+            "col": 7,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 10,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 8,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 5,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 5,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 7,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 8,
+            "len": 2,
+            "kind": "num"
+          },
+          {
+            "row": 9,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 2,
+            "len": 9,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 2,
+          "col": 0,
+          "len": 8
+        },
+        "legend_words": "ETHEREUM · BANKLESS · QUANTUM · CLARITY · PRIVACY · DEFI · HELM · AGENTS · CYCLE · BACKSEAT · MAY 20 · PODCAST · SECOND ERA · RYAN",
+        "legend_numbers": "166 pulled posts · 67 active days · 5.95M views · 52.5K likes · 5,343 bookmarks · 2026",
+        "strip_left": "December highlight: his Dec 3 ask to point superintelligence at cancer drew 5,224 likes, his most liked pulled post of 2026.",
+        "strip_right": "{month_posts:12} posts<br/>{month_views:12} views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-02/2026-02-24_2026318161306419511_0_photo.jpg",
+          "media/2026-05/2026-05-14_2054969401154130163_0_photo.png"
+        ],
+        "days": {
+          "3": {
+            "media": "",
+            "note": "Point superintelligence at cancer",
+            "sticky": true
+          },
+          "11": {
+            "media": "",
+            "note": "USA becomes USAI."
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "headline_html": "david has the [[helm]]",
+    "subhead": "Six years of the first era, a backseat role in the second, and still bullish ETH.",
+    "photos": [
+      "media/derived/profile_pic_esrgan_x4.png",
+      "media/derived/closing_eth_thumb_fit.jpg",
+      "media/2026-02/2026-02-24_2026318161306419511_0_photo.jpg",
+      "media/2026-04/2026-04-15_2044467341694578990_0_photo.jpg",
+      "media/2026-05/2026-05-14_2054969401154130163_0_photo.png"
+    ],
+    "stats": [
+      {
+        "value": "{posts}",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "{views}",
+        "label": "Views"
+      },
+      {
+        "value": "{likes}",
+        "label": "Likes"
+      },
+      {
+        "value": "{bookmarks}",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 8 TO DEC 11, 2026 · {active_days} ACTIVE DAYS · HIGHLIGHTS PULL"
+  }
+}

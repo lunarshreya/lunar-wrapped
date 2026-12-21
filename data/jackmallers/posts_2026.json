@@ -1,0 +1,3477 @@
+{
+ "user": {
+  "created_at": "2014-02-25T00:44:09.000Z",
+  "description": "Yo",
+  "entities": {
+   "url": {
+    "urls": [
+     {
+      "display_url": "strike.me",
+      "end": 23,
+      "expanded_url": "https://strike.me",
+      "start": 0,
+      "url": "https://t.co/IaXpF3ah97"
+     }
+    ]
+   }
+  },
+  "id": "2360241314",
+  "location": "Chicago, IL",
+  "name": "Jack Mallers",
+  "pinned_tweet_id": "895818261429878784",
+  "profile_banner_url": "https://pbs.twimg.com/profile_banners/2360241314/1706055125",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/1865106740397621248/0zv_Fccm_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+   "followers_count": 712950,
+   "following_count": 705,
+   "like_count": 18860,
+   "listed_count": 5667,
+   "media_count": 1346,
+   "tweet_count": 10920
+  },
+  "url": "https://t.co/IaXpF3ah97",
+  "username": "jackmallers",
+  "verified": true,
+  "verified_type": "blue"
+ },
+ "total_posts": 94,
+ "pull_mode": "highlights",
+ "posts": [
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2008974574860341248"
+    ]
+   },
+   "conversation_id": "2008985350266565008",
+   "created_at": "2026-01-07T19:33:27.000Z",
+   "edit_history_tweet_ids": [
+    "2008985350266565008"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/h7d9K22M3j",
+      "end": 299,
+      "expanded_url": "https://x.com/jackmallers/status/2008985350266565008/video/1",
+      "media_key": "13_2008974574860341248",
+      "start": 276,
+      "url": "https://t.co/h7d9K22M3j"
+     }
+    ]
+   },
+   "id": "2008985350266565008",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 534,
+    "impression_count": 221180,
+    "like_count": 3943,
+    "quote_count": 43,
+    "reply_count": 199,
+    "retweet_count": 485
+   },
+   "text": "Venezuela isn’t about oil. It’s about critical minerals and territory where China, Iran and Russia operate simultaneously.\n\nAnother sign the post-1971 fiat system is dead.\n\nThe world is moving back to real things with real constraints. We'll all need real money. Buy bitcoin. https://t.co/h7d9K22M3j",
+   "url": "https://x.com/i/status/2008985350266565008",
+   "full_text": "Venezuela isn’t about oil. It’s about critical minerals and territory where China, Iran and Russia operate simultaneously.\n\nAnother sign the post-1971 fiat system is dead.\n\nThe world is moving back to real things with real constraints. We'll all need real money. Buy bitcoin. https://t.co/h7d9K22M3j"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2011157002530021376"
+    ]
+   },
+   "conversation_id": "2011167873654530365",
+   "created_at": "2026-01-13T20:06:01.000Z",
+   "edit_history_tweet_ids": [
+    "2011167873654530365"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/M6xJZ8Rq2z",
+      "end": 298,
+      "expanded_url": "https://x.com/jackmallers/status/2011167873654530365/video/1",
+      "media_key": "13_2011157002530021376",
+      "start": 275,
+      "url": "https://t.co/M6xJZ8Rq2z"
+     }
+    ]
+   },
+   "id": "2011167873654530365",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 294,
+    "impression_count": 102455,
+    "like_count": 2491,
+    "quote_count": 34,
+    "reply_count": 110,
+    "retweet_count": 442
+   },
+   "text": "The Fed has never been independent.\n\nWith US debt-to-GDP over 120% and interest expense exceeding government receipts, \"Fed independence\" would mean interest rates define US economic policy, foreign policy and defense.\n\nThe Fed has never been more dependent. It’s just math. https://t.co/M6xJZ8Rq2z",
+   "url": "https://x.com/i/status/2011167873654530365",
+   "full_text": "The Fed has never been independent.\n\nWith US debt-to-GDP over 120% and interest expense exceeding government receipts, \"Fed independence\" would mean interest rates define US economic policy, foreign policy and defense.\n\nThe Fed has never been more dependent. It’s just math. https://t.co/M6xJZ8Rq2z"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2014005785756401666"
+    ]
+   },
+   "conversation_id": "2014022546790719537",
+   "created_at": "2026-01-21T17:09:28.000Z",
+   "edit_history_tweet_ids": [
+    "2014022546790719537"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/P9wf05FKHO",
+      "end": 304,
+      "expanded_url": "https://x.com/jackmallers/status/2014022546790719537/video/1",
+      "media_key": "13_2014005785756401666",
+      "start": 281,
+      "url": "https://t.co/P9wf05FKHO"
+     }
+    ]
+   },
+   "id": "2014022546790719537",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 168,
+    "impression_count": 87925,
+    "like_count": 1450,
+    "quote_count": 7,
+    "reply_count": 93,
+    "retweet_count": 196
+   },
+   "text": "Bitcoin and the Nasdaq diverged. Why?\n\nMarkets are now a political utility. Nasdaq NgU is state-sponsored. The US is distorting free market signals so capital floods into everything AI.\n\nBitcoin is doing its job: reflecting fiat liquidity and protecting property rights. Patience. https://t.co/P9wf05FKHO",
+   "url": "https://x.com/i/status/2014022546790719537",
+   "full_text": "Bitcoin and the Nasdaq diverged. Why?\n\nMarkets are now a political utility. Nasdaq NgU is state-sponsored. The US is distorting free market signals so capital floods into everything AI.\n\nBitcoin is doing its job: reflecting fiat liquidity and protecting property rights. Patience. https://t.co/P9wf05FKHO"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2016913087312396289"
+    ]
+   },
+   "conversation_id": "2016913390220750860",
+   "created_at": "2026-01-29T16:36:39.000Z",
+   "edit_history_tweet_ids": [
+    "2016913390220750860"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/Nk0HJicnnR",
+      "end": 293,
+      "expanded_url": "https://x.com/jackmallers/status/2016913390220750860/video/1",
+      "media_key": "13_2016913087312396289",
+      "start": 270,
+      "url": "https://t.co/Nk0HJicnnR"
+     }
+    ]
+   },
+   "id": "2016913390220750860",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 238,
+    "impression_count": 111419,
+    "like_count": 2320,
+    "quote_count": 26,
+    "reply_count": 125,
+    "retweet_count": 253
+   },
+   "text": "The future is hyperbitcoinization, but that's not where we are today. Today, Bitcoin is too small to compete with sovereign debt, and that's ok.\n\nGold running is bullish for Bitcoin. Fiat is dying.\n\nGold front-runs liquidity. Bitcoin responds to liquidity. Nothing new. https://t.co/Nk0HJicnnR",
+   "url": "https://x.com/i/status/2016913390220750860",
+   "full_text": "The future is hyperbitcoinization, but that's not where we are today. Today, Bitcoin is too small to compete with sovereign debt, and that's ok.\n\nGold running is bullish for Bitcoin. Fiat is dying.\n\nGold front-runs liquidity. Bitcoin responds to liquidity. Nothing new. https://t.co/Nk0HJicnnR"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2018758746608914433"
+    ]
+   },
+   "created_at": "2026-02-03T18:57:06.000Z",
+   "edit_history_tweet_ids": [
+    "2018760677511319763"
+   ],
+   "id": "2018760677511319763",
+   "public_metrics": {
+    "bookmark_count": 1251,
+    "impression_count": 669551,
+    "like_count": 8093,
+    "quote_count": 310,
+    "reply_count": 1159,
+    "retweet_count": 1735
+   },
+   "text": "Bitcoin is a neutral, open-source public utility. Like fire, water, or the internet.\n\nIt is not a person. It is not an institution. It has no secrets.\n\nCorrupt people do not get to rob humanity of our chance to fix the mess we inherited. Bitcoin is the solution, not the problem. https://t.co/awJUSM3UKB",
+   "url": "https://x.com/i/status/2018760677511319763",
+   "full_text": "Bitcoin is a neutral, open-source public utility. Like fire, water, or the internet.\n\nIt is not a person. It is not an institution. It has no secrets.\n\nCorrupt people do not get to rob humanity of our chance to fix the mess we inherited. Bitcoin is the solution, not the problem. https://t.co/awJUSM3UKB"
+  },
+  {
+   "created_at": "2026-02-05T17:25:20.000Z",
+   "edit_history_tweet_ids": [
+    "2019462355613266425"
+   ],
+   "id": "2019462355613266425",
+   "public_metrics": {
+    "bookmark_count": 16,
+    "impression_count": 86278,
+    "like_count": 1022,
+    "quote_count": 5,
+    "reply_count": 80,
+    "retweet_count": 42
+   },
+   "referenced_tweets": [
+    {
+     "id": "2019453916472025526",
+     "type": "quoted"
+    }
+   ],
+   "text": "Sorry for any inconvenience there. We’re seeing a massive influx of traffic and volume.\n\nAll services are fully operational. Huge credit to the team for the quick turnaround. Thanks for your patience.\n\nIf you have any issues, let us know. We’re on standby to serve Bitcoiners. https://t.co/hayVuJm8Ug",
+   "url": "https://x.com/i/status/2019462355613266425",
+   "full_text": "Sorry for any inconvenience there. We’re seeing a massive influx of traffic and volume.\n\nAll services are fully operational. Huge credit to the team for the quick turnaround. Thanks for your patience.\n\nIf you have any issues, let us know. We’re on standby to serve Bitcoiners. https://t.co/hayVuJm8Ug"
+  },
+  {
+   "created_at": "2026-02-05T22:35:22.000Z",
+   "edit_history_tweet_ids": [
+    "2019540378295365930"
+   ],
+   "id": "2019540378295365930",
+   "public_metrics": {
+    "bookmark_count": 61,
+    "impression_count": 172139,
+    "like_count": 2515,
+    "quote_count": 9,
+    "reply_count": 133,
+    "retweet_count": 145
+   },
+   "referenced_tweets": [
+    {
+     "id": "2019489713174810783",
+     "type": "quoted"
+    }
+   ],
+   "text": "I love these moments in Bitcoin. Where opportunity is born and legacy is made.\n\nRemember, words are cheap. The WORDS/BTC exchange rate is and will always be zero.\n\nWe are heads down, building the Bitcoin financial institution of the future at @Strike. Proof of work. https://t.co/Wj8nhi2i0F",
+   "url": "https://x.com/i/status/2019540378295365930",
+   "full_text": "I love these moments in Bitcoin. Where opportunity is born and legacy is made.\n\nRemember, words are cheap. The WORDS/BTC exchange rate is and will always be zero.\n\nWe are heads down, building the Bitcoin financial institution of the future at @Strike. Proof of work. https://t.co/Wj8nhi2i0F"
+  },
+  {
+   "created_at": "2026-02-06T18:02:34.000Z",
+   "edit_history_tweet_ids": [
+    "2019834114380009820"
+   ],
+   "id": "2019834114380009820",
+   "public_metrics": {
+    "bookmark_count": 13,
+    "impression_count": 80985,
+    "like_count": 1033,
+    "quote_count": 5,
+    "reply_count": 77,
+    "retweet_count": 44
+   },
+   "referenced_tweets": [
+    {
+     "id": "2019821857885794516",
+     "type": "quoted"
+    }
+   ],
+   "text": "At @Strike, we’ll continue to show up, listen, work relentlessly, and care deeply about both Bitcoin and Bitcoiners.\n\nI’m incredibly proud of the team for listening to customers and building for them yesterday in the thick of the storm.\n\nBuilt by Bitcoiners, for Bitcoiners 🫡 https://t.co/wtxPNEKe7c",
+   "url": "https://x.com/i/status/2019834114380009820",
+   "full_text": "At @Strike, we’ll continue to show up, listen, work relentlessly, and care deeply about both Bitcoin and Bitcoiners.\n\nI’m incredibly proud of the team for listening to customers and building for them yesterday in the thick of the storm.\n\nBuilt by Bitcoiners, for Bitcoiners 🫡 https://t.co/wtxPNEKe7c"
+  },
+  {
+   "created_at": "2026-02-09T15:33:46.000Z",
+   "edit_history_tweet_ids": [
+    "2020883834162614415"
+   ],
+   "id": "2020883834162614415",
+   "public_metrics": {
+    "bookmark_count": 186,
+    "impression_count": 161877,
+    "like_count": 3139,
+    "quote_count": 29,
+    "reply_count": 222,
+    "retweet_count": 246
+   },
+   "text": "Bitcoiners have long viewed Bitcoin as the solution to currency decline. Better gold. Ultimate money.\n\nInstead, the broader market has treated it like a software stock.\n\nPainful, but this dip may be how Bitcoin stops trading like tech and starts trading like a hard asset.",
+   "url": "https://x.com/i/status/2020883834162614415",
+   "full_text": "Bitcoiners have long viewed Bitcoin as the solution to currency decline. Better gold. Ultimate money.\n\nInstead, the broader market has treated it like a software stock.\n\nPainful, but this dip may be how Bitcoin stops trading like tech and starts trading like a hard asset."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2021300077101449216"
+    ]
+   },
+   "created_at": "2026-02-10T19:24:59.000Z",
+   "edit_history_tweet_ids": [
+    "2021304408898707657"
+   ],
+   "id": "2021304408898707657",
+   "public_metrics": {
+    "bookmark_count": 190,
+    "impression_count": 105974,
+    "like_count": 2630,
+    "quote_count": 27,
+    "reply_count": 183,
+    "retweet_count": 312
+   },
+   "text": "Bitcoin is not a software company. It has traded like one because many who own it don't understand it.\n\nThis drawdown is painful, but it may be the process of washing out levered software capital and letting Bitcoin finally trade like the hard money it is.\n\nHang in there. BTFD. https://t.co/xGgM39Ovya",
+   "url": "https://x.com/i/status/2021304408898707657",
+   "full_text": "Bitcoin is not a software company. It has traded like one because many who own it don't understand it.\n\nThis drawdown is painful, but it may be the process of washing out levered software capital and letting Bitcoin finally trade like the hard money it is.\n\nHang in there. BTFD. https://t.co/xGgM39Ovya"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2021946838262460426",
+     "3_2021946859749818368"
+    ]
+   },
+   "created_at": "2026-02-12T14:03:47.000Z",
+   "edit_history_tweet_ids": [
+    "2021948351730598098"
+   ],
+   "id": "2021948351730598098",
+   "public_metrics": {
+    "bookmark_count": 80,
+    "impression_count": 99389,
+    "like_count": 1731,
+    "quote_count": 12,
+    "reply_count": 137,
+    "retweet_count": 188
+   },
+   "referenced_tweets": [
+    {
+     "id": "2021625934919369208",
+     "type": "quoted"
+    }
+   ],
+   "text": "The stock market is “smashing records” in dollars because the US keeps printing money and stealing from the American people via inflation.\n\nMeasured in assets the US can’t print, like Bitcoin or Gold, the stock market is getting crushed.\n\nShould we talk about that? https://t.co/qzMMQHMSrN https://t.co/yoX8WL0Jka",
+   "url": "https://x.com/i/status/2021948351730598098",
+   "full_text": "The stock market is “smashing records” in dollars because the US keeps printing money and stealing from the American people via inflation.\n\nMeasured in assets the US can’t print, like Bitcoin or Gold, the stock market is getting crushed.\n\nShould we talk about that? https://t.co/qzMMQHMSrN https://t.co/yoX8WL0Jka"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2023941098243346432"
+    ]
+   },
+   "created_at": "2026-02-18T02:46:28.000Z",
+   "edit_history_tweet_ids": [
+    "2023952224028594662"
+   ],
+   "id": "2023952224028594662",
+   "public_metrics": {
+    "bookmark_count": 139,
+    "impression_count": 168981,
+    "like_count": 2072,
+    "quote_count": 23,
+    "reply_count": 130,
+    "retweet_count": 135
+   },
+   "text": "Bitcoin (orange) has been labeled \"weak\" since it diverged from the Nasdaq (white).\n\nWhat if it’s the smoke alarm, the only truly free market left? If an AI-driven credit shock is coming, would Bitcoin detect it first?\n\nMaybe it’s telling us what centrally planned markets can’t. https://t.co/zSvJPHRiiJ",
+   "url": "https://x.com/i/status/2023952224028594662",
+   "full_text": "Bitcoin (orange) has been labeled \"weak\" since it diverged from the Nasdaq (white).\n\nWhat if it’s the smoke alarm, the only truly free market left? If an AI-driven credit shock is coming, would Bitcoin detect it first?\n\nMaybe it’s telling us what centrally planned markets can’t. https://t.co/zSvJPHRiiJ"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2024210956012703744"
+    ]
+   },
+   "created_at": "2026-02-18T21:00:47.000Z",
+   "edit_history_tweet_ids": [
+    "2024227621467217931"
+   ],
+   "id": "2024227621467217931",
+   "public_metrics": {
+    "bookmark_count": 134,
+    "impression_count": 72268,
+    "like_count": 1270,
+    "quote_count": 9,
+    "reply_count": 75,
+    "retweet_count": 156
+   },
+   "text": "We may already be in a sovereign debt crisis.\n\nSince 1800, every country but one with debt/GDP over 130% has defaulted. Japan was the exception.\n\nIf Japan is now testing limits, the fantasy of borrowing forever without consequences might be over. \n\n\"Print or die\" - @RayDalio https://t.co/MJIy19Y9wZ",
+   "url": "https://x.com/i/status/2024227621467217931",
+   "full_text": "We may already be in a sovereign debt crisis.\n\nSince 1800, every country but one with debt/GDP over 130% has defaulted. Japan was the exception.\n\nIf Japan is now testing limits, the fantasy of borrowing forever without consequences might be over. \n\n\"Print or die\" - @RayDalio https://t.co/MJIy19Y9wZ"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2026326290844864513"
+    ]
+   },
+   "created_at": "2026-02-24T16:10:02.000Z",
+   "edit_history_tweet_ids": [
+    "2026328777588875357"
+   ],
+   "id": "2026328777588875357",
+   "public_metrics": {
+    "bookmark_count": 195,
+    "impression_count": 92118,
+    "like_count": 1509,
+    "quote_count": 13,
+    "reply_count": 83,
+    "retweet_count": 183
+   },
+   "text": "We've reached the \"everyone knows that everyone knows\" chapter. AI is a deflationary force barreling into our highly indebted fiat pile of trash financial system.\n\nWith this much debt, authorities can only take so much pain.\n\nWhen do they surrender and whip out the money printer? https://t.co/hBrxefgrN2",
+   "url": "https://x.com/i/status/2026328777588875357",
+   "full_text": "We've reached the \"everyone knows that everyone knows\" chapter. AI is a deflationary force barreling into our highly indebted fiat pile of trash financial system.\n\nWith this much debt, authorities can only take so much pain.\n\nWhen do they surrender and whip out the money printer? https://t.co/hBrxefgrN2"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2027093483052216321"
+    ]
+   },
+   "created_at": "2026-02-26T19:54:01.000Z",
+   "edit_history_tweet_ids": [
+    "2027109918721839170"
+   ],
+   "id": "2027109918721839170",
+   "public_metrics": {
+    "bookmark_count": 369,
+    "impression_count": 53201,
+    "like_count": 1374,
+    "quote_count": 24,
+    "reply_count": 91,
+    "retweet_count": 239
+   },
+   "text": "Money is information. Information is power.\n\nMoney represents your time and effort. When governments debase money, they debase you.\n\nPrinting, censoring, and confiscating money are affronts to human dignity. Bitcoin fixes this.\n\nMy latest keynote: Fix the money, fix the world. https://t.co/jhZBTWaOM8",
+   "url": "https://x.com/i/status/2027109918721839170",
+   "full_text": "Money is information. Information is power.\n\nMoney represents your time and effort. When governments debase money, they debase you.\n\nPrinting, censoring, and confiscating money are affronts to human dignity. Bitcoin fixes this.\n\nMy latest keynote: Fix the money, fix the world. https://t.co/jhZBTWaOM8"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2028966423263838208"
+    ]
+   },
+   "conversation_id": "2028973725010305081",
+   "created_at": "2026-03-03T23:20:07.000Z",
+   "edit_history_tweet_ids": [
+    "2028973725010305081"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 22,
+      "id": "1214622906749198337",
+      "start": 15,
+      "username": "Strike"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/dRSXBth0d7",
+      "end": 289,
+      "expanded_url": "https://x.com/jackmallers/status/2028973725010305081/video/1",
+      "media_key": "13_2028966423263838208",
+      "start": 266,
+      "url": "https://t.co/dRSXBth0d7"
+     }
+    ]
+   },
+   "id": "2028973725010305081",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 1201,
+    "impression_count": 400589,
+    "like_count": 2517,
+    "quote_count": 53,
+    "reply_count": 204,
+    "retweet_count": 304
+   },
+   "text": "Announcing the @Strike Bitcoin Line of Credit.\n\nWhat's the best way to live on bitcoin? What if you never had to sell?\n\nSave in bitcoin. Spend in fiat. Avoid selling. Save better money. Stack more sats. Gresham's Law. Speculative attack.\n\nThe Bitcoiner's Life Hack. https://t.co/dRSXBth0d7",
+   "url": "https://x.com/i/status/2028973725010305081",
+   "full_text": "Announcing the @Strike Bitcoin Line of Credit.\n\nWhat's the best way to live on bitcoin? What if you never had to sell?\n\nSave in bitcoin. Spend in fiat. Avoid selling. Save better money. Stack more sats. Gresham's Law. Speculative attack.\n\nThe Bitcoiner's Life Hack. https://t.co/dRSXBth0d7"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2029220812725919744",
+     "3_2029220886625275904"
+    ]
+   },
+   "conversation_id": "2029224145590817070",
+   "created_at": "2026-03-04T15:55:12.000Z",
+   "edit_history_tweet_ids": [
+    "2029224145590817070"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 38,
+      "id": "1214622906749198337",
+      "start": 31,
+      "username": "Strike"
+     },
+     {
+      "end": 116,
+      "id": "1214622906749198337",
+      "start": 109,
+      "username": "Strike"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/YIMmcbGkm9",
+      "end": 301,
+      "expanded_url": "https://x.com/jackmallers/status/2029224145590817070/photo/1",
+      "media_key": "3_2029220812725919744",
+      "start": 278,
+      "url": "https://t.co/YIMmcbGkm9"
+     },
+     {
+      "display_url": "pic.x.com/YIMmcbGkm9",
+      "end": 301,
+      "expanded_url": "https://x.com/jackmallers/status/2029224145590817070/photo/2",
+      "media_key": "3_2029220886625275904",
+      "start": 278,
+      "url": "https://t.co/YIMmcbGkm9"
+     },
+     {
+      "display_url": "x.com/jackmallers/st…",
+      "end": 325,
+      "expanded_url": "https://twitter.com/jackmallers/status/2028973725010305081",
+      "start": 302,
+      "url": "https://t.co/XLa8UJF4kw"
+     }
+    ]
+   },
+   "id": "2029224145590817070",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 231,
+    "impression_count": 141942,
+    "like_count": 1147,
+    "quote_count": 11,
+    "reply_count": 126,
+    "retweet_count": 97
+   },
+   "text": "My electricity bill? Paid with @Strike using my Bitcoin line of credit.\n\nAll of my life expenses run through @Strike: Direct deposit, bill pay, and using my line of credit.\n\nNo sats sold. No fiat savings. More sats stacked.\n\nGresham’s Law: Spend (borrowed) fiat. Stack bitcoin. https://t.co/YIMmcbGkm9 https://t.co/XLa8UJF4kw",
+   "url": "https://x.com/i/status/2029224145590817070",
+   "full_text": "My electricity bill? Paid with @Strike using my Bitcoin line of credit.\n\nAll of my life expenses run through @Strike: Direct deposit, bill pay, and using my line of credit.\n\nNo sats sold. No fiat savings. More sats stacked.\n\nGresham’s Law: Spend (borrowed) fiat. Stack bitcoin. https://t.co/YIMmcbGkm9 https://t.co/XLa8UJF4kw"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2029586640990076928"
+    ]
+   },
+   "conversation_id": "2029602272213184514",
+   "created_at": "2026-03-05T16:57:44.000Z",
+   "edit_history_tweet_ids": [
+    "2029602272213184514"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/1LQ6gYm804",
+      "end": 303,
+      "expanded_url": "https://x.com/jackmallers/status/2029602272213184514/video/1",
+      "media_key": "13_2029586640990076928",
+      "start": 280,
+      "url": "https://t.co/1LQ6gYm804"
+     }
+    ]
+   },
+   "id": "2029602272213184514",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 150,
+    "impression_count": 71549,
+    "like_count": 1787,
+    "quote_count": 25,
+    "reply_count": 115,
+    "retweet_count": 272
+   },
+   "text": "Two ways to express power: voice and exit. When voice is no longer sufficient, we have one option: exit.\n\nThe system is broken. Voice doesn't work anymore, so I'm out. Bitcoin, open source software, and distributed systems. That's our exit.\n\nBuy bitcoin. Build software. End war. https://t.co/1LQ6gYm804",
+   "url": "https://x.com/i/status/2029602272213184514",
+   "full_text": "Two ways to express power: voice and exit. When voice is no longer sufficient, we have one option: exit.\n\nThe system is broken. Voice doesn't work anymore, so I'm out. Bitcoin, open source software, and distributed systems. That's our exit.\n\nBuy bitcoin. Build software. End war. https://t.co/1LQ6gYm804"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2029694148161540096"
+    ]
+   },
+   "conversation_id": "2029698944826065061",
+   "created_at": "2026-03-05T23:21:53.000Z",
+   "edit_history_tweet_ids": [
+    "2029698944826065061"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 18,
+      "id": "1214622906749198337",
+      "start": 11,
+      "username": "Strike"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/tLvYOHBLnF",
+      "end": 205,
+      "expanded_url": "https://x.com/jackmallers/status/2029698944826065061/video/1",
+      "media_key": "13_2029694148161540096",
+      "start": 182,
+      "url": "https://t.co/tLvYOHBLnF"
+     }
+    ]
+   },
+   "id": "2029698944826065061",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 63,
+    "impression_count": 62042,
+    "like_count": 1331,
+    "quote_count": 7,
+    "reply_count": 102,
+    "retweet_count": 117
+   },
+   "text": "Announcing @Strike in New York.\n\nWe have secured our BitLicense. The finance capital of the world now has the world's best Bitcoin experience.\n\nBuilt by Bitcoiners, for Bitcoiners 🫡 https://t.co/tLvYOHBLnF",
+   "url": "https://x.com/i/status/2029698944826065061",
+   "full_text": "Announcing @Strike in New York.\n\nWe have secured our BitLicense. The finance capital of the world now has the world's best Bitcoin experience.\n\nBuilt by Bitcoiners, for Bitcoiners 🫡 https://t.co/tLvYOHBLnF"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2031761337513058304"
+    ]
+   },
+   "conversation_id": "2031764211735437545",
+   "created_at": "2026-03-11T16:08:31.000Z",
+   "edit_history_tweet_ids": [
+    "2031764211735437545"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 41,
+      "id": "1879644163769335808",
+      "start": 30,
+      "username": "WhiteHouse"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/EUQm4727iz",
+      "end": 301,
+      "expanded_url": "https://x.com/jackmallers/status/2031764211735437545/video/1",
+      "media_key": "13_2031761337513058304",
+      "start": 278,
+      "url": "https://t.co/EUQm4727iz"
+     }
+    ]
+   },
+   "id": "2031764211735437545",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 220,
+    "impression_count": 124152,
+    "like_count": 3430,
+    "quote_count": 34,
+    "reply_count": 207,
+    "retweet_count": 508
+   },
+   "text": "They think we're stupid.\n\nThe @WhiteHouse said Iran’s nuclear facilities were \"obliterated\" in June 2025. Now we're escalating again? Why? And we're expected to finance this spending via inflation?\n\nFiat is perpetual war, debt, and inflation.\n\nOpt out. Sell bonds. Buy bitcoin. https://t.co/EUQm4727iz",
+   "url": "https://x.com/i/status/2031764211735437545",
+   "full_text": "They think we're stupid.\n\nThe @WhiteHouse said Iran’s nuclear facilities were \"obliterated\" in June 2025. Now we're escalating again? Why? And we're expected to finance this spending via inflation?\n\nFiat is perpetual war, debt, and inflation.\n\nOpt out. Sell bonds. Buy bitcoin. https://t.co/EUQm4727iz"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2039354104779317248"
+    ]
+   },
+   "created_at": "2026-04-01T15:40:50.000Z",
+   "edit_history_tweet_ids": [
+    "2039367393361674680"
+   ],
+   "id": "2039367393361674680",
+   "public_metrics": {
+    "bookmark_count": 203,
+    "impression_count": 124520,
+    "like_count": 2472,
+    "quote_count": 18,
+    "reply_count": 86,
+    "retweet_count": 339
+   },
+   "text": "COVID: flatten the curve... just one shot... shots &amp; boosters... still get sick, stuck inside, inflation isn't transitory.\n\nIran: we WON'T negotiate... we're negotiating... going well... Hormuz still closed, oil shock.\n\nFiat is deception, debt, and war. Opt out, buy bitcoin. https://t.co/Z9UdRY6OTF",
+   "url": "https://x.com/i/status/2039367393361674680",
+   "full_text": "COVID: flatten the curve... just one shot... shots &amp; boosters... still get sick, stuck inside, inflation isn't transitory.\n\nIran: we WON'T negotiate... we're negotiating... going well... Hormuz still closed, oil shock.\n\nFiat is deception, debt, and war. Opt out, buy bitcoin. https://t.co/Z9UdRY6OTF"
+  },
+  {
+   "created_at": "2026-04-08T15:06:32.000Z",
+   "edit_history_tweet_ids": [
+    "2041895475700232629"
+   ],
+   "id": "2041895475700232629",
+   "public_metrics": {
+    "bookmark_count": 191,
+    "impression_count": 207947,
+    "like_count": 3903,
+    "quote_count": 36,
+    "reply_count": 119,
+    "retweet_count": 549
+   },
+   "referenced_tweets": [
+    {
+     "id": "2041867392825848093",
+     "type": "quoted"
+    }
+   ],
+   "text": "\"Is Bitcoin actually competing to be the future world reserve currency?\"\n\nYes.\n\nWhen you need money that nobody can debase, that is free to hold and receive, that is cheap to transfer, that is censorship-resistant, and that even enemies can settle in... there is no second best. https://t.co/dVNF6EOCnQ",
+   "url": "https://x.com/i/status/2041895475700232629",
+   "full_text": "\"Is Bitcoin actually competing to be the future world reserve currency?\"\n\nYes.\n\nWhen you need money that nobody can debase, that is free to hold and receive, that is cheap to transfer, that is censorship-resistant, and that even enemies can settle in... there is no second best. https://t.co/dVNF6EOCnQ"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2042318106719125504"
+    ]
+   },
+   "created_at": "2026-04-09T19:22:56.000Z",
+   "edit_history_tweet_ids": [
+    "2042322386528194750"
+   ],
+   "id": "2042322386528194750",
+   "public_metrics": {
+    "bookmark_count": 115,
+    "impression_count": 134611,
+    "like_count": 1816,
+    "quote_count": 13,
+    "reply_count": 69,
+    "retweet_count": 192
+   },
+   "referenced_tweets": [
+    {
+     "id": "2042247033575129096",
+     "type": "quoted"
+    }
+   ],
+   "text": "The Strait is still closed.\n\nThe ultimate fight is monetary, not military. Iran accepting Bitcoin or Yuan is foreshadowing.\n\nThe inevitable battle: Internet (Bitcoin) vs CCP (semi-gold-backed Yuan). Open vs controlled. Freedom vs empire.\n\nWhat world do you want to live in? https://t.co/ekulGhmR1k https://t.co/dKGGyfWL19",
+   "url": "https://x.com/i/status/2042322386528194750",
+   "full_text": "The Strait is still closed.\n\nThe ultimate fight is monetary, not military. Iran accepting Bitcoin or Yuan is foreshadowing.\n\nThe inevitable battle: Internet (Bitcoin) vs CCP (semi-gold-backed Yuan). Open vs controlled. Freedom vs empire.\n\nWhat world do you want to live in? https://t.co/ekulGhmR1k https://t.co/dKGGyfWL19"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2045607996819124224",
+     "3_2045607996806287361",
+     "3_2045607996672053248",
+     "3_2045607996714061824"
+    ]
+   },
+   "created_at": "2026-04-18T20:58:48.000Z",
+   "edit_history_tweet_ids": [
+    "2045608002955194435"
+   ],
+   "id": "2045608002955194435",
+   "public_metrics": {
+    "bookmark_count": 120,
+    "impression_count": 420596,
+    "like_count": 9353,
+    "quote_count": 40,
+    "reply_count": 1489,
+    "retweet_count": 143
+   },
+   "text": "https://t.co/SsTnet6iLd",
+   "url": "https://x.com/i/status/2045608002955194435",
+   "full_text": "https://t.co/SsTnet6iLd"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2049608645596569600"
+    ]
+   },
+   "created_at": "2026-04-29T21:57:13.000Z",
+   "edit_history_tweet_ids": [
+    "2049608973901582821"
+   ],
+   "id": "2049608973901582821",
+   "public_metrics": {
+    "bookmark_count": 22,
+    "impression_count": 59056,
+    "like_count": 750,
+    "quote_count": 8,
+    "reply_count": 78,
+    "retweet_count": 40
+   },
+   "text": "The Bitcoin Company.\n\nNakamoto Stage, 6:50pm ET, @TheBitcoinConf https://t.co/fW0qltawVu",
+   "url": "https://x.com/i/status/2049608973901582821",
+   "full_text": "The Bitcoin Company.\n\nNakamoto Stage, 6:50pm ET, @TheBitcoinConf https://t.co/fW0qltawVu"
+  },
+  {
+   "conversation_id": "2051299850021396781",
+   "created_at": "2026-05-04T13:56:10.000Z",
+   "edit_history_tweet_ids": [
+    "2051299850021396781"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/WSJ/status/205…",
+      "end": 302,
+      "expanded_url": "https://twitter.com/WSJ/status/2051121338253754495",
+      "start": 279,
+      "url": "https://t.co/j3HurPMQVs"
+     }
+    ]
+   },
+   "id": "2051299850021396781",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 52,
+    "impression_count": 66804,
+    "like_count": 1180,
+    "quote_count": 6,
+    "reply_count": 61,
+    "retweet_count": 129
+   },
+   "text": "Debasing the currency turns everyone into a speculator.\n\nPrediction markets aren't freedom, they're Las Vegas in a new outfit. They're monetizing the desperation fiat has created, and selling it back to you as empowerment.\n\nBitcoin lets you to save. Casinos make sure you can't. https://t.co/j3HurPMQVs",
+   "url": "https://x.com/i/status/2051299850021396781",
+   "full_text": "Debasing the currency turns everyone into a speculator.\n\nPrediction markets aren't freedom, they're Las Vegas in a new outfit. They're monetizing the desperation fiat has created, and selling it back to you as empowerment.\n\nBitcoin lets you to save. Casinos make sure you can't. https://t.co/j3HurPMQVs"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2051735340298190854"
+    ]
+   },
+   "conversation_id": "2051737513912394016",
+   "created_at": "2026-05-05T18:55:17.000Z",
+   "edit_history_tweet_ids": [
+    "2051737513912394016"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 277,
+      "start": 273,
+      "tag": "XXI"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/Rumg8FH3iT",
+      "end": 302,
+      "expanded_url": "https://x.com/jackmallers/status/2051737513912394016/video/1",
+      "media_key": "13_2051735340298190854",
+      "start": 279,
+      "url": "https://t.co/Rumg8FH3iT"
+     }
+    ]
+   },
+   "id": "2051737513912394016",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 211,
+    "impression_count": 69342,
+    "like_count": 951,
+    "quote_count": 7,
+    "reply_count": 105,
+    "retweet_count": 59
+   },
+   "text": "What does the dream Bitcoin company look like?\n\nToday you have:\n\n- High profits, low Bitcoin conviction (crypto companies)\n- High conviction, low operating income (treasury cos)\n\nI want to build a Bitcoin company that executes the best of both worlds. That’s my vision for $XXI. https://t.co/Rumg8FH3iT",
+   "url": "https://x.com/i/status/2051737513912394016",
+   "full_text": "What does the dream Bitcoin company look like?\n\nToday you have:\n\n- High profits, low Bitcoin conviction (crypto companies)\n- High conviction, low operating income (treasury cos)\n\nI want to build a Bitcoin company that executes the best of both worlds. That’s my vision for $XXI. https://t.co/Rumg8FH3iT"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2054282575951052800"
+    ]
+   },
+   "conversation_id": "2054284685509841305",
+   "created_at": "2026-05-12T19:36:50.000Z",
+   "edit_history_tweet_ids": [
+    "2054284685509841305"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/rCjbfiDCNO",
+      "end": 303,
+      "expanded_url": "https://x.com/jackmallers/status/2054284685509841305/video/1",
+      "media_key": "13_2054282575951052800",
+      "start": 280,
+      "url": "https://t.co/rCjbfiDCNO"
+     }
+    ]
+   },
+   "id": "2054284685509841305",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 71,
+    "impression_count": 61201,
+    "like_count": 1267,
+    "quote_count": 9,
+    "reply_count": 72,
+    "retweet_count": 149
+   },
+   "text": "The gap between Wall Street and Main Street has never been wider, with sentiment at all time lows.\n\nFiat did this. Bitcoin fixes this.\n\nBe angry. Be sad. But understand we have hope. We have an exit. We have a solution.\n\nWe get to build the future financial system for the world. https://t.co/rCjbfiDCNO",
+   "url": "https://x.com/i/status/2054284685509841305",
+   "full_text": "The gap between Wall Street and Main Street has never been wider, with sentiment at all time lows.\n\nFiat did this. Bitcoin fixes this.\n\nBe angry. Be sad. But understand we have hope. We have an exit. We have a solution.\n\nWe get to build the future financial system for the world. https://t.co/rCjbfiDCNO"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2056841333210271744"
+    ]
+   },
+   "conversation_id": "2056846507123355830",
+   "created_at": "2026-05-19T21:16:36.000Z",
+   "edit_history_tweet_ids": [
+    "2056846507123355830"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/JLazBW1mTB",
+      "end": 302,
+      "expanded_url": "https://x.com/jackmallers/status/2056846507123355830/video/1",
+      "media_key": "13_2056841333210271744",
+      "start": 279,
+      "url": "https://t.co/JLazBW1mTB"
+     }
+    ]
+   },
+   "id": "2056846507123355830",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 218,
+    "impression_count": 79564,
+    "like_count": 1995,
+    "quote_count": 22,
+    "reply_count": 64,
+    "retweet_count": 288
+   },
+   "text": "Hidden in the chaos is arguably Bitcoin's greatest adoption story to date.\n\nIn the middle of a war, a country chose Bitcoin to settle trade. Not gold. Not the dollar. Not stablecoins.\n\nWhy? Because in the end, the best money wins. Bitcoin is money for all when you need it most. https://t.co/JLazBW1mTB",
+   "url": "https://x.com/i/status/2056846507123355830",
+   "full_text": "Hidden in the chaos is arguably Bitcoin's greatest adoption story to date.\n\nIn the middle of a war, a country chose Bitcoin to settle trade. Not gold. Not the dollar. Not stablecoins.\n\nWhy? Because in the end, the best money wins. Bitcoin is money for all when you need it most. https://t.co/JLazBW1mTB"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2059356731264671744"
+    ]
+   },
+   "conversation_id": "2059363671323660766",
+   "created_at": "2026-05-26T19:58:55.000Z",
+   "edit_history_tweet_ids": [
+    "2059363671323660766"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/sXFBM1p0Iu",
+      "end": 303,
+      "expanded_url": "https://x.com/jackmallers/status/2059363671323660766/video/1",
+      "media_key": "13_2059356731264671744",
+      "start": 280,
+      "url": "https://t.co/sXFBM1p0Iu"
+     }
+    ]
+   },
+   "id": "2059363671323660766",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 56,
+    "impression_count": 38960,
+    "like_count": 621,
+    "quote_count": 3,
+    "reply_count": 24,
+    "retweet_count": 77
+   },
+   "text": "We will always want more than we can produce. The gap between them is scarcity.\n\nHow do we trade fairly when everyone wants more than they can produce? Money.\n\nMoney should be a receipt for what you produced. Proof of work. Fiat is fraudulent money: receipts printed, not earned. https://t.co/sXFBM1p0Iu",
+   "url": "https://x.com/i/status/2059363671323660766",
+   "full_text": "We will always want more than we can produce. The gap between them is scarcity.\n\nHow do we trade fairly when everyone wants more than they can produce? Money.\n\nMoney should be a receipt for what you produced. Proof of work. Fiat is fraudulent money: receipts printed, not earned. https://t.co/sXFBM1p0Iu"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2062172877948862464"
+    ]
+   },
+   "conversation_id": "2062172971678990577",
+   "created_at": "2026-06-03T14:02:04.000Z",
+   "edit_history_tweet_ids": [
+    "2062172971678990577"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/jjYFpApIMG",
+      "end": 298,
+      "expanded_url": "https://x.com/jackmallers/status/2062172971678990577/video/1",
+      "media_key": "13_2062172877948862464",
+      "start": 275,
+      "url": "https://t.co/jjYFpApIMG"
+     }
+    ]
+   },
+   "id": "2062172971678990577",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 270,
+    "impression_count": 223597,
+    "like_count": 3134,
+    "quote_count": 44,
+    "reply_count": 172,
+    "retweet_count": 336
+   },
+   "text": "Everybody wants to buy the dip until it's time to buy the dip.\n\nYou don't end up on the receiving end of the greatest wealth transfer in human history by believing what everyone already believes.\n\nYou get there through proof of work and conviction when everyone else doubts. https://t.co/jjYFpApIMG",
+   "url": "https://x.com/i/status/2062172971678990577",
+   "full_text": "Everybody wants to buy the dip until it's time to buy the dip.\n\nYou don't end up on the receiving end of the greatest wealth transfer in human history by believing what everyone already believes.\n\nYou get there through proof of work and conviction when everyone else doubts. https://t.co/jjYFpApIMG"
+  },
+  {
+   "conversation_id": "2062692024805957954",
+   "created_at": "2026-06-05T00:24:36.000Z",
+   "edit_history_tweet_ids": [
+    "2062692024805957954"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/Strike/status/…",
+      "end": 292,
+      "expanded_url": "https://twitter.com/Strike/status/2062628304679497934",
+      "start": 269,
+      "url": "https://t.co/kDZULnPfWq"
+     }
+    ]
+   },
+   "id": "2062692024805957954",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 31,
+    "impression_count": 57165,
+    "like_count": 441,
+    "quote_count": 2,
+    "reply_count": 35,
+    "retweet_count": 26
+   },
+   "text": "This is one of our most underrated features.\n\nMost Bitcoin-backed lenders liquidate all of your bitcoin during volatility. We design and build Strike to protect you and your Bitcoin.\n\nLiquidation-proof loans are next. Launching to all eligible customers this month 🤞🔒🚀 https://t.co/kDZULnPfWq",
+   "url": "https://x.com/i/status/2062692024805957954",
+   "full_text": "This is one of our most underrated features.\n\nMost Bitcoin-backed lenders liquidate all of your bitcoin during volatility. We design and build Strike to protect you and your Bitcoin.\n\nLiquidation-proof loans are next. Launching to all eligible customers this month 🤞🔒🚀 https://t.co/kDZULnPfWq"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2062907167187881984"
+    ]
+   },
+   "conversation_id": "2062907170904019360",
+   "created_at": "2026-06-05T14:39:31.000Z",
+   "edit_history_tweet_ids": [
+    "2062907170904019360"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/LBd1bPTfHy",
+      "end": 23,
+      "expanded_url": "https://x.com/jackmallers/status/2062907170904019360/photo/1",
+      "media_key": "3_2062907167187881984",
+      "start": 0,
+      "url": "https://t.co/LBd1bPTfHy"
+     },
+     {
+      "display_url": "x.com/jackmallers/st…",
+      "end": 47,
+      "expanded_url": "https://twitter.com/jackmallers/status/2062172971678990577",
+      "start": 24,
+      "url": "https://t.co/m8WHJSwHvi"
+     }
+    ]
+   },
+   "id": "2062907170904019360",
+   "lang": "zxx",
+   "public_metrics": {
+    "bookmark_count": 20,
+    "impression_count": 42971,
+    "like_count": 534,
+    "quote_count": 3,
+    "reply_count": 35,
+    "retweet_count": 43
+   },
+   "text": "https://t.co/LBd1bPTfHy https://t.co/m8WHJSwHvi",
+   "url": "https://x.com/i/status/2062907170904019360",
+   "full_text": "https://t.co/LBd1bPTfHy https://t.co/m8WHJSwHvi"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2065064500441563136"
+    ]
+   },
+   "conversation_id": "2065066747963613459",
+   "created_at": "2026-06-11T13:40:54.000Z",
+   "edit_history_tweet_ids": [
+    "2065066747963613459"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/eM3UqIA8FA",
+      "end": 301,
+      "expanded_url": "https://x.com/jackmallers/status/2065066747963613459/video/1",
+      "media_key": "13_2065064500441563136",
+      "start": 278,
+      "url": "https://t.co/eM3UqIA8FA"
+     }
+    ]
+   },
+   "id": "2065066747963613459",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 49,
+    "impression_count": 50208,
+    "like_count": 850,
+    "quote_count": 6,
+    "reply_count": 58,
+    "retweet_count": 75
+   },
+   "text": "Bitcoin finds a home where it's treated best.\n\nThe over-levered, the unprofitable, the indebted are forced sellers. The responsible, the patient, the solvent are dip buyers.\n\nBear markets transfer from the weak to the strong.\n\nEarn more than you spend. Stay humble. Stack sats. https://t.co/eM3UqIA8FA",
+   "url": "https://x.com/i/status/2065066747963613459",
+   "full_text": "Bitcoin finds a home where it's treated best.\n\nThe over-levered, the unprofitable, the indebted are forced sellers. The responsible, the patient, the solvent are dip buyers.\n\nBear markets transfer from the weak to the strong.\n\nEarn more than you spend. Stay humble. Stack sats. https://t.co/eM3UqIA8FA"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2066958424705789953"
+    ]
+   },
+   "conversation_id": "2066960318593474716",
+   "created_at": "2026-06-16T19:05:16.000Z",
+   "edit_history_tweet_ids": [
+    "2066960318593474716"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/0CWCd0E60f",
+      "end": 287,
+      "expanded_url": "https://x.com/jackmallers/status/2066960318593474716/video/1",
+      "media_key": "13_2066958424705789953",
+      "start": 264,
+      "url": "https://t.co/0CWCd0E60f"
+     }
+    ]
+   },
+   "id": "2066960318593474716",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 133,
+    "impression_count": 63122,
+    "like_count": 1193,
+    "quote_count": 20,
+    "reply_count": 98,
+    "retweet_count": 160
+   },
+   "text": "Ego is the most expensive burden a person can carry.\n\nBitcoin is an ego test. It's a journey that comes with humility, then curiosity, then experience, then wisdom.\n\nEgo is fiat. Wisdom is proof of work.\n\nKill your ego. Ask questions. Stay curious. Keep learning. https://t.co/0CWCd0E60f",
+   "url": "https://x.com/i/status/2066960318593474716",
+   "full_text": "Ego is the most expensive burden a person can carry.\n\nBitcoin is an ego test. It's a journey that comes with humility, then curiosity, then experience, then wisdom.\n\nEgo is fiat. Wisdom is proof of work.\n\nKill your ego. Ask questions. Stay curious. Keep learning. https://t.co/0CWCd0E60f"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2068759886800838656"
+    ]
+   },
+   "conversation_id": "2068759966593200166",
+   "created_at": "2026-06-21T18:16:26.000Z",
+   "edit_history_tweet_ids": [
+    "2068759966593200166"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/1x0lMAlWBs",
+      "end": 301,
+      "expanded_url": "https://x.com/jackmallers/status/2068759966593200166/video/1",
+      "media_key": "13_2068759886800838656",
+      "start": 278,
+      "url": "https://t.co/1x0lMAlWBs"
+     }
+    ]
+   },
+   "id": "2068759966593200166",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 99,
+    "impression_count": 64689,
+    "like_count": 699,
+    "quote_count": 10,
+    "reply_count": 40,
+    "retweet_count": 88
+   },
+   "text": "The question of our time: Who absorbs the loss?\n\nGovernments pulled forward and misallocated decades of human effort, labor, energy, and time. An affront to our dignity.\n\nWho foots that bill? I don’t know.\n\nWhat I do know is if you have bitcoin in cold storage, it can’t be you https://t.co/1x0lMAlWBs",
+   "url": "https://x.com/i/status/2068759966593200166",
+   "full_text": "The question of our time: Who absorbs the loss?\n\nGovernments pulled forward and misallocated decades of human effort, labor, energy, and time. An affront to our dignity.\n\nWho foots that bill? I don’t know.\n\nWhat I do know is if you have bitcoin in cold storage, it can’t be you https://t.co/1x0lMAlWBs"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2069441021830901760"
+    ]
+   },
+   "conversation_id": "2069448332607467539",
+   "created_at": "2026-06-23T15:51:45.000Z",
+   "edit_history_tweet_ids": [
+    "2069448332607467539"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/pSEcSr945U",
+      "end": 308,
+      "expanded_url": "https://x.com/jackmallers/status/2069448332607467539/video/1",
+      "media_key": "13_2069441021830901760",
+      "start": 285,
+      "url": "https://t.co/pSEcSr945U"
+     }
+    ]
+   },
+   "id": "2069448332607467539",
+   "lang": "en",
+   "note_tweet": {
+    "text": "The Human Renaissance: Bitcoin, AI & the Return of Human Creativity\n\nBitcoin saves the time we've spent. AI multiplies what we can do with the time ahead. Together, a renaissance is born.\n\nWe got paper money and paperwork. Let's give our children Bitcoin and cathedrals (in space)"
+   },
+   "public_metrics": {
+    "bookmark_count": 195,
+    "impression_count": 59506,
+    "like_count": 650,
+    "quote_count": 7,
+    "reply_count": 29,
+    "retweet_count": 90
+   },
+   "text": "The Human Renaissance: Bitcoin, AI &amp; the Return of Human Creativity\n\nBitcoin saves the time we've spent. AI multiplies what we can do with the time ahead. Together, a renaissance is born.\n\nWe got paper money and paperwork. Let's give our children Bitcoin and cathedrals (in space) https://t.co/pSEcSr945U",
+   "url": "https://x.com/i/status/2069448332607467539",
+   "full_text": "The Human Renaissance: Bitcoin, AI & the Return of Human Creativity\n\nBitcoin saves the time we've spent. AI multiplies what we can do with the time ahead. Together, a renaissance is born.\n\nWe got paper money and paperwork. Let's give our children Bitcoin and cathedrals (in space)"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2072342526233866240"
+    ]
+   },
+   "created_at": "2026-07-01T16:14:39.000Z",
+   "edit_history_tweet_ids": [
+    "2072353197650518196"
+   ],
+   "id": "2072353197650518196",
+   "public_metrics": {
+    "bookmark_count": 87,
+    "impression_count": 98857,
+    "like_count": 1575,
+    "quote_count": 9,
+    "reply_count": 92,
+    "retweet_count": 126
+   },
+   "text": "Bitcoin knows no borders.\n\n@Strike is now authorized under MiCA, live across all 27 EU member states, now including Italy and Spain.\n\nMany had the chance to build the global Bitcoin company. Most chased altcoins and gambling. We didn't.\n\nOne company. One focus. Bitcoin. 🇪🇺 https://t.co/TwvNnqa79Q",
+   "url": "https://x.com/i/status/2072353197650518196",
+   "full_text": "Bitcoin knows no borders.\n\n@Strike is now authorized under MiCA, live across all 27 EU member states, now including Italy and Spain.\n\nMany had the chance to build the global Bitcoin company. Most chased altcoins and gambling. We didn't.\n\nOne company. One focus. Bitcoin. 🇪🇺 https://t.co/TwvNnqa79Q"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2072781385472135168"
+    ]
+   },
+   "created_at": "2026-07-02T20:37:01.000Z",
+   "edit_history_tweet_ids": [
+    "2072781610852999392"
+   ],
+   "id": "2072781610852999392",
+   "public_metrics": {
+    "bookmark_count": 119,
+    "impression_count": 94259,
+    "like_count": 1355,
+    "quote_count": 14,
+    "reply_count": 83,
+    "retweet_count": 114
+   },
+   "text": "Bitcoin bear markets are brutal.\n\nEgo gets punished. Leverage gets punished. Fraud gets punished. Illusion gets cleared.\n\nBut if you let them, they make you better.\n\nDo not ask Bitcoin to be gentle. Ask it to be honest and then become the type of person who can handle the truth. https://t.co/1tUC0nAlfV",
+   "url": "https://x.com/i/status/2072781610852999392",
+   "full_text": "Bitcoin bear markets are brutal.\n\nEgo gets punished. Leverage gets punished. Fraud gets punished. Illusion gets cleared.\n\nBut if you let them, they make you better.\n\nDo not ask Bitcoin to be gentle. Ask it to be honest and then become the type of person who can handle the truth. https://t.co/1tUC0nAlfV"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2074521449587425280"
+    ]
+   },
+   "created_at": "2026-07-07T17:12:55.000Z",
+   "edit_history_tweet_ids": [
+    "2074542188306759954"
+   ],
+   "id": "2074542188306759954",
+   "public_metrics": {
+    "bookmark_count": 614,
+    "impression_count": 385706,
+    "like_count": 1875,
+    "quote_count": 52,
+    "reply_count": 177,
+    "retweet_count": 158
+   },
+   "text": "Introducing volatility-proof loans by @Strike: bitcoin-backed loans the price can never liquidate.\n\nNo margin calls. No price liquidations. No matter how far bitcoin falls, your bitcoin doesn't move.\n\nVolatility is inevitable. Liquidation isn't. Borrow dollars. Keep the bitcoin. https://t.co/U1DtEtt6Jm",
+   "url": "https://x.com/i/status/2074542188306759954",
+   "full_text": "Introducing volatility-proof loans by @Strike: bitcoin-backed loans the price can never liquidate.\n\nNo margin calls. No price liquidations. No matter how far bitcoin falls, your bitcoin doesn't move.\n\nVolatility is inevitable. Liquidation isn't. Borrow dollars. Keep the bitcoin. https://t.co/U1DtEtt6Jm"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2075641798509096962"
+    ]
+   },
+   "created_at": "2026-07-10T18:07:07.000Z",
+   "edit_history_tweet_ids": [
+    "2075642992388424138"
+   ],
+   "id": "2075642992388424138",
+   "public_metrics": {
+    "bookmark_count": 97,
+    "impression_count": 103488,
+    "like_count": 1528,
+    "quote_count": 24,
+    "reply_count": 138,
+    "retweet_count": 191
+   },
+   "text": "Don't let anyone convince you that Bitcoin belongs to Wall Street or big corporations.\n\nIts strength comes from the millions of people around the world who wake up every day and earn, save, stack, and hold.\n\nYou matter. Bitcoin has always been a grassroots monetary revolution. https://t.co/GpNE3cUczk",
+   "url": "https://x.com/i/status/2075642992388424138",
+   "full_text": "Don't let anyone convince you that Bitcoin belongs to Wall Street or big corporations.\n\nIts strength comes from the millions of people around the world who wake up every day and earn, save, stack, and hold.\n\nYou matter. Bitcoin has always been a grassroots monetary revolution. https://t.co/GpNE3cUczk"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2077067492548128768"
+    ]
+   },
+   "created_at": "2026-07-14T18:45:01.000Z",
+   "edit_history_tweet_ids": [
+    "2077102079676461099"
+   ],
+   "id": "2077102079676461099",
+   "public_metrics": {
+    "bookmark_count": 91,
+    "impression_count": 81232,
+    "like_count": 1171,
+    "quote_count": 9,
+    "reply_count": 65,
+    "retweet_count": 132
+   },
+   "text": "Satoshi solved digital scarcity. Bitcoin solved money.\n\nWhen someone tells you they need another token, a money where they're the central bank, ask: Why?\n\nIf your product is valuable, why does it need its own money?\n\nNo man should work for what another man can print. https://t.co/uxPIr7nozN",
+   "url": "https://x.com/i/status/2077102079676461099",
+   "full_text": "Satoshi solved digital scarcity. Bitcoin solved money.\n\nWhen someone tells you they need another token, a money where they're the central bank, ask: Why?\n\nIf your product is valuable, why does it need its own money?\n\nNo man should work for what another man can print. https://t.co/uxPIr7nozN"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2079541432440807424"
+    ]
+   },
+   "created_at": "2026-07-21T12:27:18.000Z",
+   "edit_history_tweet_ids": [
+    "2079543739815497742"
+   ],
+   "id": "2079543739815497742",
+   "public_metrics": {
+    "bookmark_count": 1142,
+    "impression_count": 2073732,
+    "like_count": 7846,
+    "quote_count": 389,
+    "reply_count": 1785,
+    "retweet_count": 541
+   },
+   "text": "I've decided to step down as CEO of Twenty One.\n\nThis wasn't an easy decision, but it was the right one. This experience brought tremendous clarity about who I am and what I want to build.\n\nMy life's work remains Bitcoin. My Bitcoin company is @Strike.\n\nThe work continues. https://t.co/L70YFYPt11",
+   "url": "https://x.com/i/status/2079543739815497742",
+   "full_text": "I've decided to step down as CEO of Twenty One.\n\nThis wasn't an easy decision, but it was the right one. This experience brought tremendous clarity about who I am and what I want to build.\n\nMy life's work remains Bitcoin. My Bitcoin company is @Strike.\n\nThe work continues. https://t.co/L70YFYPt11"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2079974634481483776",
+     "3_2079974634426912768"
+    ]
+   },
+   "created_at": "2026-07-22T17:01:09.000Z",
+   "edit_history_tweet_ids": [
+    "2079975046832062811"
+   ],
+   "id": "2079975046832062811",
+   "public_metrics": {
+    "bookmark_count": 105,
+    "impression_count": 114715,
+    "like_count": 1172,
+    "quote_count": 11,
+    "reply_count": 187,
+    "retweet_count": 90
+   },
+   "text": "This is the letter I sent to @Strike investors.\n\nStrike is my home. It's where I get to build what I want to see exist in the world.\n\nDespite the bear market, Strike has never been stronger. We've continued to grow, remained profitable, expanded our products and global footprint, https://t.co/vl3LCvBoN8",
+   "url": "https://x.com/i/status/2079975046832062811",
+   "full_text": "This is the letter I sent to @Strike investors.\n\nStrike is my home. It's where I get to build what I want to see exist in the world.\n\nDespite the bear market, Strike has never been stronger. We've continued to grow, remained profitable, expanded our products and global footprint, https://t.co/vl3LCvBoN8"
+  },
+  {
+   "article": {
+    "title": "The Last Honest Market"
+   },
+   "created_at": "2026-07-23T21:41:12.000Z",
+   "edit_history_tweet_ids": [
+    "2080407911222612091"
+   ],
+   "id": "2080407911222612091",
+   "public_metrics": {
+    "bookmark_count": 308,
+    "impression_count": 69572,
+    "like_count": 627,
+    "quote_count": 15,
+    "reply_count": 70,
+    "retweet_count": 78
+   },
+   "text": "The Last Honest Market\n\nThis essay started as a bear market manifesto. It became an attempt to understand why Bitcoin can hurt so badly and still leave us more hopeful, more alive, and more determined to build. https://t.co/XeJ4a2Lg4S",
+   "url": "https://x.com/i/status/2080407911222612091",
+   "full_text": "The Last Honest Market\n\nThis essay started as a bear market manifesto. It became an attempt to understand why Bitcoin can hurt so badly and still leave us more hopeful, more alive, and more determined to build. https://t.co/XeJ4a2Lg4S"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2083217944750739458"
+    ]
+   },
+   "created_at": "2026-07-31T16:12:21.000Z",
+   "edit_history_tweet_ids": [
+    "2083224256976953706"
+   ],
+   "id": "2083224256976953706",
+   "public_metrics": {
+    "bookmark_count": 985,
+    "impression_count": 742625,
+    "like_count": 5419,
+    "quote_count": 82,
+    "reply_count": 368,
+    "retweet_count": 767
+   },
+   "text": "If you use a Coldcard hardware wallet, please pay attention. If you know someone who uses one, call them. Text them.\n\nThis appears to be one of the most serious wallet security incidents Bitcoin has seen.\n\nIf you're affected, don't wait. If you need help, reach out. https://t.co/jfJLvc66Fw",
+   "url": "https://x.com/i/status/2083224256976953706",
+   "full_text": "If you use a Coldcard hardware wallet, please pay attention. If you know someone who uses one, call them. Text them.\n\nThis appears to be one of the most serious wallet security incidents Bitcoin has seen.\n\nIf you're affected, don't wait. If you need help, reach out. https://t.co/jfJLvc66Fw"
+  },
+  {
+   "conversation_id": "2083588234127331761",
+   "created_at": "2026-08-01T16:18:40.000Z",
+   "edit_history_tweet_ids": [
+    "2083588234127331761"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 217,
+      "id": "1214622906749198337",
+      "start": 210,
+      "username": "Strike"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/jackmallers/st…",
+      "end": 302,
+      "expanded_url": "https://twitter.com/jackmallers/status/2083224256976953706",
+      "start": 279,
+      "url": "https://t.co/5xU6gGFabj"
+     }
+    ]
+   },
+   "id": "2083588234127331761",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 107,
+    "impression_count": 252377,
+    "like_count": 1817,
+    "quote_count": 10,
+    "reply_count": 101,
+    "retweet_count": 205
+   },
+   "text": "Update:  Don’t assume you have time.\n\nIf your seed was generated on a Coldcard and you haven’t already moved your bitcoin, please act immediately. Call your friends. Call your family. Make sure they know.\n\nThe @Strike team and I are here to help if you need us, customer or not. https://t.co/5xU6gGFabj",
+   "url": "https://x.com/i/status/2083588234127331761",
+   "full_text": "Update:  Don’t assume you have time.\n\nIf your seed was generated on a Coldcard and you haven’t already moved your bitcoin, please act immediately. Call your friends. Call your family. Make sure they know.\n\nThe @Strike team and I are here to help if you need us, customer or not. https://t.co/5xU6gGFabj"
+  },
+  {
+   "conversation_id": "2083981066688217125",
+   "created_at": "2026-08-02T18:19:39.000Z",
+   "edit_history_tweet_ids": [
+    "2083981066688217125"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "1214622906749198337",
+      "start": 9,
+      "username": "Strike"
+     },
+     {
+      "end": 126,
+      "id": "1863959670169501696",
+      "start": 112,
+      "username": "Kimi_Moonshot"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/Rob1Ham/status…",
+      "end": 294,
+      "expanded_url": "https://twitter.com/Rob1Ham/status/2083428863887994962",
+      "start": 271,
+      "url": "https://t.co/OEUHi26MCZ"
+     }
+    ]
+   },
+   "id": "2083981066688217125",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 95,
+    "impression_count": 118943,
+    "like_count": 1155,
+    "quote_count": 6,
+    "reply_count": 48,
+    "retweet_count": 64
+   },
+   "text": "Yes.\n\nAt @Strike, we built an agentic system that reviews our codebase daily with frontier AI models, including @Kimi_Moonshot K3, searching for vulnerabilities alongside our security team.\n\nWe’ll share more soon and share what we can with the broader Bitcoin community. https://t.co/OEUHi26MCZ",
+   "url": "https://x.com/i/status/2083981066688217125",
+   "full_text": "Yes.\n\nAt @Strike, we built an agentic system that reviews our codebase daily with frontier AI models, including @Kimi_Moonshot K3, searching for vulnerabilities alongside our security team.\n\nWe’ll share more soon and share what we can with the broader Bitcoin community. https://t.co/OEUHi26MCZ"
+  },
+  {
+   "conversation_id": "2085043603135459680",
+   "created_at": "2026-08-05T16:41:47.000Z",
+   "edit_history_tweet_ids": [
+    "2085043603135459680"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "1214622906749198337",
+      "start": 3,
+      "username": "Strike"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/Strike/status/…",
+      "end": 301,
+      "expanded_url": "https://twitter.com/Strike/status/2084672747888632187",
+      "start": 278,
+      "url": "https://t.co/3Okjk2S73m"
+     }
+    ]
+   },
+   "id": "2085043603135459680",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 26,
+    "impression_count": 73712,
+    "like_count": 592,
+    "quote_count": 6,
+    "reply_count": 48,
+    "retweet_count": 35
+   },
+   "text": "At @Strike, we built a red team of frontier AI agents that challenges our systems 24/7.\n\nAI has collapsed the cost of finding vulnerabilities. A single attacker can now investigate software like an expert team.\n\nTrust will be earned by challenging yourself before attackers do. https://t.co/3Okjk2S73m",
+   "url": "https://x.com/i/status/2085043603135459680",
+   "full_text": "At @Strike, we built a red team of frontier AI agents that challenges our systems 24/7.\n\nAI has collapsed the cost of finding vulnerabilities. A single attacker can now investigate software like an expert team.\n\nTrust will be earned by challenging yourself before attackers do. https://t.co/3Okjk2S73m"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2087228830469500928"
+    ]
+   },
+   "conversation_id": "2087230192318062800",
+   "created_at": "2026-08-11T17:30:31.000Z",
+   "edit_history_tweet_ids": [
+    "2087230192318062800"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/SNK0o1OIdb",
+      "end": 301,
+      "expanded_url": "https://x.com/jackmallers/status/2087230192318062800/video/1",
+      "media_key": "13_2087228830469500928",
+      "start": 278,
+      "url": "https://t.co/SNK0o1OIdb"
+     }
+    ]
+   },
+   "id": "2087230192318062800",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 53,
+    "impression_count": 64211,
+    "like_count": 1075,
+    "quote_count": 5,
+    "reply_count": 52,
+    "retweet_count": 98
+   },
+   "text": "AI didn’t break Bitcoin. AI made human mistakes cheaper to find.\n\nWe’re living through a repricing of security. The answer isn’t fear, it's more scrutiny, more openness, and using AI ourselves to challenge our own assumptions before others do.\n\nBitcoin will be stronger for it. https://t.co/SNK0o1OIdb",
+   "url": "https://x.com/i/status/2087230192318062800",
+   "full_text": "AI didn’t break Bitcoin. AI made human mistakes cheaper to find.\n\nWe’re living through a repricing of security. The answer isn’t fear, it's more scrutiny, more openness, and using AI ourselves to challenge our own assumptions before others do.\n\nBitcoin will be stronger for it. https://t.co/SNK0o1OIdb"
+  },
+  {
+   "conversation_id": "2088005426189054135",
+   "created_at": "2026-08-13T20:51:01.000Z",
+   "edit_history_tweet_ids": [
+    "2088005426189054135"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/Strike/status/…",
+      "end": 298,
+      "expanded_url": "https://twitter.com/Strike/status/2087990571683983563",
+      "start": 275,
+      "url": "https://t.co/gR7lT7Sjil"
+     }
+    ]
+   },
+   "id": "2088005426189054135",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 51,
+    "impression_count": 99437,
+    "like_count": 959,
+    "quote_count": 10,
+    "reply_count": 62,
+    "retweet_count": 106
+   },
+   "text": "Broken money turns everyone into a speculator.\n\nWhen saving no longer feels like a path to a home, our kids buy Dogecoin and bet on March Madness. “Everything finance” apps are just Las Vegas in your pocket.\n\nBitcoin is savings technology. Shitcoins are gambling technology. https://t.co/gR7lT7Sjil",
+   "url": "https://x.com/i/status/2088005426189054135",
+   "full_text": "Broken money turns everyone into a speculator.\n\nWhen saving no longer feels like a path to a home, our kids buy Dogecoin and bet on March Madness. “Everything finance” apps are just Las Vegas in your pocket.\n\nBitcoin is savings technology. Shitcoins are gambling technology. https://t.co/gR7lT7Sjil"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2089766778528227328"
+    ]
+   },
+   "conversation_id": "2089777539128631494",
+   "created_at": "2026-08-18T18:12:46.000Z",
+   "edit_history_tweet_ids": [
+    "2089777539128631494"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/EFLGqUaDxt",
+      "end": 299,
+      "expanded_url": "https://x.com/jackmallers/status/2089777539128631494/video/1",
+      "media_key": "13_2089766778528227328",
+      "start": 276,
+      "url": "https://t.co/EFLGqUaDxt"
+     }
+    ]
+   },
+   "id": "2089777539128631494",
+   "lang": "en",
+   "note_tweet": {
+    "text": "Yes, AI will make us unimaginably more abundant. No, AI won’t eliminate scarcity.\n\nAs long as humans can want more than we can have, we’ll have to economize. That gap is why economics exists, and why money won’t disappear.\n\nIn an age of AI abundance, you’re going to want the hardest money you can find."
+   },
+   "public_metrics": {
+    "bookmark_count": 52,
+    "impression_count": 51039,
+    "like_count": 596,
+    "quote_count": 3,
+    "reply_count": 41,
+    "retweet_count": 58
+   },
+   "text": "Yes, AI will make us unimaginably more abundant. No, AI won’t eliminate scarcity.\n\nAs long as humans can want more than we can have, we’ll have to economize. That gap is why economics exists, and why money won’t disappear.\n\nIn an age of AI abundance, you’re going to want the https://t.co/EFLGqUaDxt",
+   "url": "https://x.com/i/status/2089777539128631494",
+   "full_text": "Yes, AI will make us unimaginably more abundant. No, AI won’t eliminate scarcity.\n\nAs long as humans can want more than we can have, we’ll have to economize. That gap is why economics exists, and why money won’t disappear.\n\nIn an age of AI abundance, you’re going to want the hardest money you can find."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2090139050019536896",
+     "3_2090139061193261056"
+    ]
+   },
+   "conversation_id": "2090139239866364360",
+   "created_at": "2026-08-19T18:10:02.000Z",
+   "edit_history_tweet_ids": [
+    "2090139239866364360"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/jjzqGz5SpN",
+      "end": 301,
+      "expanded_url": "https://x.com/jackmallers/status/2090139239866364360/photo/1",
+      "media_key": "3_2090139050019536896",
+      "start": 278,
+      "url": "https://t.co/jjzqGz5SpN"
+     },
+     {
+      "display_url": "pic.x.com/jjzqGz5SpN",
+      "end": 301,
+      "expanded_url": "https://x.com/jackmallers/status/2090139239866364360/photo/2",
+      "media_key": "3_2090139061193261056",
+      "start": 278,
+      "url": "https://t.co/jjzqGz5SpN"
+     }
+    ]
+   },
+   "id": "2090139239866364360",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 158,
+    "impression_count": 138442,
+    "like_count": 2126,
+    "quote_count": 25,
+    "reply_count": 105,
+    "retweet_count": 169
+   },
+   "text": "What if Bitcoin hasn’t had a real bull run since 2021?\n\nIt made new USD highs in 2025, but failed to hold price discovery vs gold and fell back to ~15 oz/BTC.\n\nOverlay QE/QT, factor in today’s Treasury “liquidity support”, and maybe the real bull run is just getting started... https://t.co/jjzqGz5SpN",
+   "url": "https://x.com/i/status/2090139239866364360",
+   "full_text": "What if Bitcoin hasn’t had a real bull run since 2021?\n\nIt made new USD highs in 2025, but failed to hold price discovery vs gold and fell back to ~15 oz/BTC.\n\nOverlay QE/QT, factor in today’s Treasury “liquidity support”, and maybe the real bull run is just getting started... https://t.co/jjzqGz5SpN"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2090549986723233792"
+    ]
+   },
+   "conversation_id": "2090562506980753665",
+   "created_at": "2026-08-20T22:11:57.000Z",
+   "edit_history_tweet_ids": [
+    "2090562506980753665"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/tzxa9AmmcV",
+      "end": 303,
+      "expanded_url": "https://x.com/jackmallers/status/2090562506980753665/video/1",
+      "media_key": "13_2090549986723233792",
+      "start": 280,
+      "url": "https://t.co/tzxa9AmmcV"
+     }
+    ]
+   },
+   "id": "2090562506980753665",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 93,
+    "impression_count": 56680,
+    "like_count": 988,
+    "quote_count": 9,
+    "reply_count": 31,
+    "retweet_count": 117
+   },
+   "text": "Japan was always the exception used to justify runaway debt. 200%+ debt/GDP and no formal default.\n\nNow the US is helping defend the yen while Treasury expands buybacks for “liquidity support”. Turns out, we’re starting to look a lot more like Japan...\n\nStudy Japan. Buy Bitcoin. https://t.co/tzxa9AmmcV",
+   "url": "https://x.com/i/status/2090562506980753665",
+   "full_text": "Japan was always the exception used to justify runaway debt. 200%+ debt/GDP and no formal default.\n\nNow the US is helping defend the yen while Treasury expands buybacks for “liquidity support”. Turns out, we’re starting to look a lot more like Japan...\n\nStudy Japan. Buy Bitcoin. https://t.co/tzxa9AmmcV"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "7_2090105341199437824"
+    ],
+    "media_source_tweet_id": [
+     "2090106550127825292"
+    ]
+   },
+   "conversation_id": "2090867353672098147",
+   "created_at": "2026-08-21T18:23:18.000Z",
+   "edit_history_tweet_ids": [
+    "2090867353672098147"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/TRJV2JSUQS",
+      "end": 274,
+      "expanded_url": "https://x.com/PlanBElsalvador/status/2090106550127825292/video/1",
+      "media_key": "7_2090105341199437824",
+      "start": 251,
+      "url": "https://t.co/TRJV2JSUQS"
+     }
+    ]
+   },
+   "id": "2090867353672098147",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 65,
+    "impression_count": 53215,
+    "like_count": 1299,
+    "quote_count": 7,
+    "reply_count": 46,
+    "retweet_count": 166
+   },
+   "text": "Demand always finds supply. Bitcoin is the first monetary asset whose supply can’t respond to demand.\n\nNo mine, factory, or anyone can make more bitcoin because demand rises. The market has to find supply at a higher price.\n\nWelcome to true scarcity. https://t.co/TRJV2JSUQS",
+   "url": "https://x.com/i/status/2090867353672098147",
+   "full_text": "Demand always finds supply. Bitcoin is the first monetary asset whose supply can’t respond to demand.\n\nNo mine, factory, or anyone can make more bitcoin because demand rises. The market has to find supply at a higher price.\n\nWelcome to true scarcity. https://t.co/TRJV2JSUQS"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2092370626333822976"
+    ]
+   },
+   "conversation_id": "2092370738866954715",
+   "created_at": "2026-08-25T21:57:13.000Z",
+   "edit_history_tweet_ids": [
+    "2092370738866954715"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/1tDgM94T8M",
+      "end": 288,
+      "expanded_url": "https://x.com/jackmallers/status/2092370738866954715/video/1",
+      "media_key": "13_2092370626333822976",
+      "start": 265,
+      "url": "https://t.co/1tDgM94T8M"
+     }
+    ]
+   },
+   "id": "2092370738866954715",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 85,
+    "impression_count": 67559,
+    "like_count": 1150,
+    "quote_count": 11,
+    "reply_count": 48,
+    "retweet_count": 123
+   },
+   "text": "Bitcoin’s performance comes in violent repricings. You blink and it rips another 30%.\n\nMiss its 10 best days a year, and even owning Bitcoin the other 355 days historically loses money. This is why we HODL.\n\nBitcoin rewards humility. Stay humble. Stack sats. HODL. https://t.co/1tDgM94T8M",
+   "url": "https://x.com/i/status/2092370738866954715",
+   "full_text": "Bitcoin’s performance comes in violent repricings. You blink and it rips another 30%.\n\nMiss its 10 best days a year, and even owning Bitcoin the other 355 days historically loses money. This is why we HODL.\n\nBitcoin rewards humility. Stay humble. Stack sats. HODL. https://t.co/1tDgM94T8M"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2092986011349319680"
+    ]
+   },
+   "conversation_id": "2092986014377611413",
+   "created_at": "2026-08-27T14:42:06.000Z",
+   "edit_history_tweet_ids": [
+    "2092986014377611413"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 216,
+      "id": "1214622906749198337",
+      "start": 209,
+      "username": "Strike"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/VVFWt29sTy",
+      "end": 300,
+      "expanded_url": "https://x.com/jackmallers/status/2092986014377611413/photo/1",
+      "media_key": "3_2092986011349319680",
+      "start": 277,
+      "url": "https://t.co/VVFWt29sTy"
+     },
+     {
+      "display_url": "x.com/ts_hodl/status…",
+      "end": 324,
+      "expanded_url": "https://twitter.com/ts_hodl/status/2092273553810838012",
+      "start": 301,
+      "url": "https://t.co/C1fbzVZW1D"
+     }
+    ]
+   },
+   "id": "2092986014377611413",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 16,
+    "impression_count": 52747,
+    "like_count": 515,
+    "quote_count": 1,
+    "reply_count": 39,
+    "retweet_count": 27
+   },
+   "text": "The world needs serious Bitcoin financial services, not another casino in your pocket. As Bitcoin continues to grow, so will the needs of the people and institutions adopting it.\n\nExcited to have Trey leading @Strike Private. We are building the Bitcoin financial institution. https://t.co/VVFWt29sTy https://t.co/C1fbzVZW1D",
+   "url": "https://x.com/i/status/2092986014377611413",
+   "full_text": "The world needs serious Bitcoin financial services, not another casino in your pocket. As Bitcoin continues to grow, so will the needs of the people and institutions adopting it.\n\nExcited to have Trey leading @Strike Private. We are building the Bitcoin financial institution. https://t.co/VVFWt29sTy https://t.co/C1fbzVZW1D"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2095519951180451840"
+    ]
+   },
+   "created_at": "2026-09-03T14:41:55.000Z",
+   "edit_history_tweet_ids": [
+    "2095522685891621296"
+   ],
+   "id": "2095522685891621296",
+   "public_metrics": {
+    "bookmark_count": 183,
+    "impression_count": 54795,
+    "like_count": 1463,
+    "quote_count": 15,
+    "reply_count": 79,
+    "retweet_count": 267
+   },
+   "text": "As bankers debate how much our lives should be inflated away, ask yourself:\n\nWhy do we need inflation at all?\n\nWe don't need our money destroyed to make us spend. We want to save. We want productivity to make things cheaper. We want money to hold its value.\n\nBitcoin fixes this. https://t.co/PphNwMgcaM",
+   "url": "https://x.com/i/status/2095522685891621296",
+   "full_text": "As bankers debate how much our lives should be inflated away, ask yourself:\n\nWhy do we need inflation at all?\n\nWe don't need our money destroyed to make us spend. We want to save. We want productivity to make things cheaper. We want money to hold its value.\n\nBitcoin fixes this. https://t.co/PphNwMgcaM"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2095630885601095690"
+    ]
+   },
+   "created_at": "2026-09-03T22:07:16.000Z",
+   "edit_history_tweet_ids": [
+    "2095634760148091138"
+   ],
+   "id": "2095634760148091138",
+   "public_metrics": {
+    "bookmark_count": 164,
+    "impression_count": 137373,
+    "like_count": 1486,
+    "quote_count": 15,
+    "reply_count": 126,
+    "retweet_count": 107
+   },
+   "text": "Announcing https://t.co/QeQjbqviSx\n\nNow anyone, anywhere to call into my show. Totally anonymous. Totally faceless. Audio only. No rules.\n\nOnce a week I'll sit down, play your messages, and respond.\n\nThis is going to be awesome. Let's have some fun! 🫡 https://t.co/ccfsHri79C",
+   "url": "https://x.com/i/status/2095634760148091138",
+   "full_text": "Announcing https://t.co/QeQjbqviSx\n\nNow anyone, anywhere to call into my show. Totally anonymous. Totally faceless. Audio only. No rules.\n\nOnce a week I'll sit down, play your messages, and respond.\n\nThis is going to be awesome. Let's have some fun! 🫡 https://t.co/ccfsHri79C"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2097714594013962240"
+    ]
+   },
+   "created_at": "2026-09-09T15:53:07.000Z",
+   "edit_history_tweet_ids": [
+    "2097714929205735552"
+   ],
+   "id": "2097714929205735552",
+   "public_metrics": {
+    "bookmark_count": 49,
+    "impression_count": 68916,
+    "like_count": 924,
+    "quote_count": 1,
+    "reply_count": 43,
+    "retweet_count": 94
+   },
+   "referenced_tweets": [
+    {
+     "id": "2097706509106835939",
+     "type": "quoted"
+    }
+   ],
+   "text": "Increased buybacks are sending yields higher. Oops.\n\nTurns out people don’t want to lend to a system that destroys the purchasing power they’re paid back in.\n\nMaybe nothing stops this train. Maybe Bitcoiners aren’t so crazy. Maybe save in what they can’t print. Maybe buy bitcoin https://t.co/12c5PDtij9 https://t.co/seUxZq5LQr",
+   "url": "https://x.com/i/status/2097714929205735552",
+   "full_text": "Increased buybacks are sending yields higher. Oops.\n\nTurns out people don’t want to lend to a system that destroys the purchasing power they’re paid back in.\n\nMaybe nothing stops this train. Maybe Bitcoiners aren’t so crazy. Maybe save in what they can’t print. Maybe buy bitcoin https://t.co/12c5PDtij9 https://t.co/seUxZq5LQr"
+  },
+  {
+   "created_at": "2026-09-14T15:10:18.000Z",
+   "edit_history_tweet_ids": [
+    "2099516094633435405"
+   ],
+   "id": "2099516094633435405",
+   "public_metrics": {
+    "bookmark_count": 25,
+    "impression_count": 70194,
+    "like_count": 1009,
+    "quote_count": 5,
+    "reply_count": 49,
+    "retweet_count": 76
+   },
+   "referenced_tweets": [
+    {
+     "id": "2098773920774074715",
+     "type": "quoted"
+    }
+   ],
+   "text": "AI productivity was supposed to grow governments out of their debt crisis. Now the people building frontier AI want to \"slow it down\".\n\nIf productivity can’t outrun the debt, then what? How does anyone get paid back?\n\nNobody can “slow down” Bitcoin. Stay humble. Stack sats. https://t.co/SdHjv6WXRR",
+   "url": "https://x.com/i/status/2099516094633435405",
+   "full_text": "AI productivity was supposed to grow governments out of their debt crisis. Now the people building frontier AI want to \"slow it down\".\n\nIf productivity can’t outrun the debt, then what? How does anyone get paid back?\n\nNobody can “slow down” Bitcoin. Stay humble. Stack sats. https://t.co/SdHjv6WXRR"
+  },
+  {
+   "created_at": "2026-09-15T19:11:49.000Z",
+   "edit_history_tweet_ids": [
+    "2099939259679461748"
+   ],
+   "id": "2099939259679461748",
+   "public_metrics": {
+    "bookmark_count": 65,
+    "impression_count": 123270,
+    "like_count": 1650,
+    "quote_count": 3,
+    "reply_count": 120,
+    "retweet_count": 72
+   },
+   "referenced_tweets": [
+    {
+     "id": "2099489467631382840",
+     "type": "quoted"
+    }
+   ],
+   "text": "We want to be your Bitcoin company.\n\nBuy, sell, save, borrow, bank, get paid, pay bills, custody, and more.\n\nOne account. Bitcoin only. https://t.co/LRlnqFWjiK",
+   "url": "https://x.com/i/status/2099939259679461748",
+   "full_text": "We want to be your Bitcoin company.\n\nBuy, sell, save, borrow, bank, get paid, pay bills, custody, and more.\n\nOne account. Bitcoin only. https://t.co/LRlnqFWjiK"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2102059880571981824"
+    ]
+   },
+   "created_at": "2026-09-21T15:48:45.000Z",
+   "edit_history_tweet_ids": [
+    "2102062486262264193"
+   ],
+   "id": "2102062486262264193",
+   "public_metrics": {
+    "bookmark_count": 79,
+    "impression_count": 91409,
+    "like_count": 3177,
+    "quote_count": 19,
+    "reply_count": 71,
+    "retweet_count": 237
+   },
+   "text": "Bitcoin always crashes loudly and recovers quietly.\n\nZoom out and watch for lost levels slowly reclaimed through terrible sentiment. We don't need clarity bills or rate cuts. Fiat is broken. The long-term trend is in tact.\n\nIf you're not paying attention, you should be. https://t.co/qwKpwJBfO3",
+   "url": "https://x.com/i/status/2102062486262264193",
+   "full_text": "Bitcoin always crashes loudly and recovers quietly.\n\nZoom out and watch for lost levels slowly reclaimed through terrible sentiment. We don't need clarity bills or rate cuts. Fiat is broken. The long-term trend is in tact.\n\nIf you're not paying attention, you should be. https://t.co/qwKpwJBfO3"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2102441584642150400"
+    ]
+   },
+   "created_at": "2026-09-22T16:55:55.000Z",
+   "edit_history_tweet_ids": [
+    "2102441776552591561"
+   ],
+   "id": "2102441776552591561",
+   "public_metrics": {
+    "bookmark_count": 484,
+    "impression_count": 205518,
+    "like_count": 3313,
+    "quote_count": 78,
+    "reply_count": 148,
+    "retweet_count": 503
+   },
+   "text": "$40,000,000,000,000.\n\nThe U.S. national debt has gotten so large that the number almost loses meaning.\n\nSo how big is the debt, really? https://t.co/JACfotkhQD",
+   "url": "https://x.com/i/status/2102441776552591561",
+   "full_text": "$40,000,000,000,000.\n\nThe U.S. national debt has gotten so large that the number almost loses meaning.\n\nSo how big is the debt, really? https://t.co/JACfotkhQD"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2102157833714229249"
+    ]
+   },
+   "created_at": "2026-09-23T17:45:28.000Z",
+   "edit_history_tweet_ids": [
+    "2102816632188059913"
+   ],
+   "id": "2102816632188059913",
+   "public_metrics": {
+    "bookmark_count": 54,
+    "impression_count": 59496,
+    "like_count": 1895,
+    "quote_count": 22,
+    "reply_count": 84,
+    "retweet_count": 188
+   },
+   "text": "Bitcoin doesn’t need any more “clarity”.\n\n21 million. That’s all the clarity we ever needed. https://t.co/ByUQGPuu26",
+   "url": "https://x.com/i/status/2102816632188059913",
+   "full_text": "Bitcoin doesn’t need any more “clarity”.\n\n21 million. That’s all the clarity we ever needed. https://t.co/ByUQGPuu26"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2106089168975605760"
+    ]
+   },
+   "created_at": "2026-10-02T18:29:22.000Z",
+   "edit_history_tweet_ids": [
+    "2106089172482326793"
+   ],
+   "id": "2106089172482326793",
+   "public_metrics": {
+    "bookmark_count": 105,
+    "impression_count": 73204,
+    "like_count": 2773,
+    "quote_count": 29,
+    "reply_count": 88,
+    "retweet_count": 341
+   },
+   "text": "Unfortunately, it seems governments are offering us all two choices:\n\n1. They default on their debt\n2. They pay us back in worthless paper\n\nIt’s never too late to buy bitcoin. https://t.co/cfok7UaY2n",
+   "url": "https://x.com/i/status/2106089172482326793",
+   "full_text": "Unfortunately, it seems governments are offering us all two choices:\n\n1. They default on their debt\n2. They pay us back in worthless paper\n\nIt’s never too late to buy bitcoin. https://t.co/cfok7UaY2n"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2107490069703499776"
+    ]
+   },
+   "created_at": "2026-10-06T15:36:57.000Z",
+   "edit_history_tweet_ids": [
+    "2107495335220383901"
+   ],
+   "id": "2107495335220383901",
+   "public_metrics": {
+    "bookmark_count": 217,
+    "impression_count": 115071,
+    "like_count": 1819,
+    "quote_count": 34,
+    "reply_count": 156,
+    "retweet_count": 157
+   },
+   "text": "Announcing Bitcoin Interest on Cash.\n\nYour cash now earns 3.6% interest, paid out in bitcoin, on @Strike.\n\n✅ FDIC-insured up to $250,000.\n✅ Interest accrues daily, pays monthly.\n✅ No minimums or maximums. https://t.co/6h3vaxl27N",
+   "url": "https://x.com/i/status/2107495335220383901",
+   "full_text": "Announcing Bitcoin Interest on Cash.\n\nYour cash now earns 3.6% interest, paid out in bitcoin, on @Strike.\n\n✅ FDIC-insured up to $250,000.\n✅ Interest accrues daily, pays monthly.\n✅ No minimums or maximums. https://t.co/6h3vaxl27N"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2107871547411066880"
+    ]
+   },
+   "created_at": "2026-10-07T17:20:08.000Z",
+   "edit_history_tweet_ids": [
+    "2107883686448251010"
+   ],
+   "id": "2107883686448251010",
+   "public_metrics": {
+    "bookmark_count": 103,
+    "impression_count": 80637,
+    "like_count": 723,
+    "quote_count": 20,
+    "reply_count": 97,
+    "retweet_count": 63
+   },
+   "text": "Announcing Stacks. Organize your savings on @Strike.\n\n🗂️ Organize your bitcoin into distinct Stacks\n🔁 Set up separate no-fee DCAs for each\n↔️ Move bitcoin between Stacks\n\nAvailable everywhere @Strike is, for personal and business accounts 🫡 https://t.co/L0Iia4pBE2",
+   "url": "https://x.com/i/status/2107883686448251010",
+   "full_text": "Announcing Stacks. Organize your savings on @Strike.\n\n🗂️ Organize your bitcoin into distinct Stacks\n🔁 Set up separate no-fee DCAs for each\n↔️ Move bitcoin between Stacks\n\nAvailable everywhere @Strike is, for personal and business accounts 🫡 https://t.co/L0Iia4pBE2"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2110044803622641664"
+    ]
+   },
+   "created_at": "2026-10-13T16:44:47.000Z",
+   "edit_history_tweet_ids": [
+    "2110049119473660261"
+   ],
+   "id": "2110049119473660261",
+   "public_metrics": {
+    "bookmark_count": 120,
+    "impression_count": 34403,
+    "like_count": 549,
+    "quote_count": 6,
+    "reply_count": 34,
+    "retweet_count": 101
+   },
+   "text": "The Fed's inflation fight has one problem: the biggest borrower and spender is the US government.\n\nWelcome to fiscal dominance. https://t.co/O0qnNwb52J",
+   "url": "https://x.com/i/status/2110049119473660261",
+   "full_text": "The Fed's inflation fight has one problem: the biggest borrower and spender is the US government.\n\nWelcome to fiscal dominance. https://t.co/O0qnNwb52J"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2110397211930419200"
+    ]
+   },
+   "created_at": "2026-10-14T16:14:43.000Z",
+   "edit_history_tweet_ids": [
+    "2110403938818445599"
+   ],
+   "id": "2110403938818445599",
+   "public_metrics": {
+    "bookmark_count": 134,
+    "impression_count": 73885,
+    "like_count": 696,
+    "quote_count": 13,
+    "reply_count": 28,
+    "retweet_count": 72
+   },
+   "text": "The US sold euros to support Japan. Why? Is pressuring Europe first part of Bessent’s broader monetary reset?\n\nFrance is under stress. EUR/JPY took another leg lower today.\n\nMaybe weakening Europe before the dollar isn’t such a crazy theory after all. Makes you wonder... https://t.co/qxlC7ZsEbd",
+   "url": "https://x.com/i/status/2110403938818445599",
+   "full_text": "The US sold euros to support Japan. Why? Is pressuring Europe first part of Bessent’s broader monetary reset?\n\nFrance is under stress. EUR/JPY took another leg lower today.\n\nMaybe weakening Europe before the dollar isn’t such a crazy theory after all. Makes you wonder... https://t.co/qxlC7ZsEbd"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2112601629451235328"
+    ]
+   },
+   "created_at": "2026-10-20T17:48:21.000Z",
+   "edit_history_tweet_ids": [
+    "2112601829527924986"
+   ],
+   "id": "2112601829527924986",
+   "public_metrics": {
+    "bookmark_count": 349,
+    "impression_count": 119111,
+    "like_count": 1973,
+    "quote_count": 32,
+    "reply_count": 77,
+    "retweet_count": 398
+   },
+   "text": "Inflation is how we ended up in a world where you can make more money than your parents and afford less.\n\nWe’ve never been better at producing things. Yet somehow, buying a home, raising a family, and saving for the future have become harder.\n\nSomething is broken. https://t.co/AswvDOkD2P",
+   "url": "https://x.com/i/status/2112601829527924986",
+   "full_text": "Inflation is how we ended up in a world where you can make more money than your parents and afford less.\n\nWe’ve never been better at producing things. Yet somehow, buying a home, raising a family, and saving for the future have become harder.\n\nSomething is broken. https://t.co/AswvDOkD2P"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2115462935900291072"
+    ]
+   },
+   "created_at": "2026-10-28T15:19:30.000Z",
+   "edit_history_tweet_ids": [
+    "2115463475552227412"
+   ],
+   "id": "2115463475552227412",
+   "public_metrics": {
+    "bookmark_count": 175,
+    "impression_count": 72087,
+    "like_count": 1732,
+    "quote_count": 16,
+    "reply_count": 77,
+    "retweet_count": 212
+   },
+   "text": "My dad always said: for everything in life, even gold, more demand finds more supply.\n\nHe was right. Until bitcoin. https://t.co/39k7B5kICT",
+   "url": "https://x.com/i/status/2115463475552227412",
+   "full_text": "My dad always said: for everything in life, even gold, more demand finds more supply.\n\nHe was right. Until bitcoin. https://t.co/39k7B5kICT"
+  },
+  {
+   "created_at": "2026-10-30T17:26:04.000Z",
+   "edit_history_tweet_ids": [
+    "2116220100617314656"
+   ],
+   "id": "2116220100617314656",
+   "public_metrics": {
+    "bookmark_count": 52,
+    "impression_count": 53372,
+    "like_count": 1014,
+    "quote_count": 2,
+    "reply_count": 65,
+    "retweet_count": 57
+   },
+   "referenced_tweets": [
+    {
+     "id": "2116168436686401943",
+     "type": "quoted"
+    }
+   ],
+   "text": "The world has been living under a false sense of security, until now. Complexity is the enemy.\n\nStrike is bitcoin only. Our only focus is serving bitcoiners simple, secure, powerful tools to build their future in this new era. https://t.co/R0JeZxold4",
+   "url": "https://x.com/i/status/2116220100617314656",
+   "full_text": "The world has been living under a false sense of security, until now. Complexity is the enemy.\n\nStrike is bitcoin only. Our only focus is serving bitcoiners simple, secure, powerful tools to build their future in this new era. https://t.co/R0JeZxold4"
+  },
+  {
+   "created_at": "2026-11-17T18:24:10.000Z",
+   "edit_history_tweet_ids": [
+    "2122757706306232588"
+   ],
+   "id": "2122757706306232588",
+   "public_metrics": {
+    "bookmark_count": 143,
+    "impression_count": 167093,
+    "like_count": 7708,
+    "quote_count": 53,
+    "reply_count": 350,
+    "retweet_count": 526
+   },
+   "text": "Everyone wants to buy the dip until it’s time to buy the dip",
+   "url": "https://x.com/i/status/2122757706306232588",
+   "full_text": "Everyone wants to buy the dip until it’s time to buy the dip"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2123501093761998848"
+    ]
+   },
+   "created_at": "2026-11-19T19:38:56.000Z",
+   "edit_history_tweet_ids": [
+    "2123501297274069221"
+   ],
+   "id": "2123501297274069221",
+   "public_metrics": {
+    "bookmark_count": 156,
+    "impression_count": 59237,
+    "like_count": 1911,
+    "quote_count": 20,
+    "reply_count": 87,
+    "retweet_count": 211
+   },
+   "text": "Bull markets introduce you to bitcoin. \n\nBear markets introduce you to conviction. https://t.co/acEeFp7Nik",
+   "url": "https://x.com/i/status/2123501297274069221",
+   "full_text": "Bull markets introduce you to bitcoin. \n\nBear markets introduce you to conviction. https://t.co/acEeFp7Nik"
+  },
+  {
+   "created_at": "2026-11-21T00:40:23.000Z",
+   "edit_history_tweet_ids": [
+    "2123939547843346619"
+   ],
+   "id": "2123939547843346619",
+   "public_metrics": {
+    "bookmark_count": 176,
+    "impression_count": 145793,
+    "like_count": 5518,
+    "quote_count": 24,
+    "reply_count": 206,
+    "retweet_count": 384
+   },
+   "text": "Bitcoin was always a revolution to me. A chance to fight for a future worth believing in.\n\nAlmost 14 years in, the moments I cherish most are when the world says it’s over and we look them in the eye and smile.\n\nBull markets are fun. Bear markets are where legacies are made",
+   "url": "https://x.com/i/status/2123939547843346619",
+   "full_text": "Bitcoin was always a revolution to me. A chance to fight for a future worth believing in.\n\nAlmost 14 years in, the moments I cherish most are when the world says it’s over and we look them in the eye and smile.\n\nBull markets are fun. Bear markets are where legacies are made"
+  },
+  {
+   "created_at": "2026-11-24T16:16:05.000Z",
+   "edit_history_tweet_ids": [
+    "2125262187677565336"
+   ],
+   "id": "2125262187677565336",
+   "public_metrics": {
+    "bookmark_count": 108,
+    "impression_count": 71476,
+    "like_count": 2402,
+    "quote_count": 9,
+    "reply_count": 77,
+    "retweet_count": 197
+   },
+   "text": "Everything you want is on the other side of hard. Easy won’t get you there",
+   "url": "https://x.com/i/status/2125262187677565336",
+   "full_text": "Everything you want is on the other side of hard. Easy won’t get you there"
+  },
+  {
+   "created_at": "2026-11-28T22:32:58.000Z",
+   "edit_history_tweet_ids": [
+    "2126806584311284007"
+   ],
+   "id": "2126806584311284007",
+   "public_metrics": {
+    "bookmark_count": 66,
+    "impression_count": 69205,
+    "like_count": 1956,
+    "quote_count": 8,
+    "reply_count": 88,
+    "retweet_count": 133
+   },
+   "referenced_tweets": [
+    {
+     "id": "2126399791844495564",
+     "type": "quoted"
+    }
+   ],
+   "text": "Bitcoin earns credibility by surviving attempts to discredit, undermine, and destroy it. It doesn't ask anyone to believe it's resilient. It earns trust by surviving everything thrown at it.\n\nFor 17 years, we've been told Bitcoin will die, yet here we are. Tick tock, next block. https://t.co/SoJwaK97io",
+   "url": "https://x.com/i/status/2126806584311284007",
+   "full_text": "Bitcoin earns credibility by surviving attempts to discredit, undermine, and destroy it. It doesn't ask anyone to believe it's resilient. It earns trust by surviving everything thrown at it.\n\nFor 17 years, we've been told Bitcoin will die, yet here we are. Tick tock, next block. https://t.co/SoJwaK97io"
+  },
+  {
+   "conversation_id": "2127799228806402545",
+   "created_at": "2026-12-01T16:17:23.000Z",
+   "edit_history_tweet_ids": [
+    "2127799228806402545"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/WatcherGuru/st…",
+      "end": 261,
+      "expanded_url": "https://twitter.com/WatcherGuru/status/2127781455694532925",
+      "start": 238,
+      "url": "https://t.co/GibJSMOIaT"
+     }
+    ]
+   },
+   "id": "2127799228806402545",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 151,
+    "impression_count": 100731,
+    "like_count": 3560,
+    "quote_count": 21,
+    "reply_count": 78,
+    "retweet_count": 355
+   },
+   "text": "What if I told you the very architecture that people claim makes Bitcoin vulnerable is actually what makes it uniquely resilient?\n\nOpen source. Decentralized. No central authority. No single point of failure.\n\nYou are not bullish enough. https://t.co/GibJSMOIaT",
+   "url": "https://x.com/i/status/2127799228806402545",
+   "full_text": "What if I told you the very architecture that people claim makes Bitcoin vulnerable is actually what makes it uniquely resilient?\n\nOpen source. Decentralized. No central authority. No single point of failure.\n\nYou are not bullish enough. https://t.co/GibJSMOIaT"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2127915505357099009"
+    ]
+   },
+   "conversation_id": "2127915698743816492",
+   "created_at": "2026-12-02T00:00:11.000Z",
+   "edit_history_tweet_ids": [
+    "2127915698743816492"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/2zUjWVyrQq",
+      "end": 57,
+      "expanded_url": "https://x.com/jackmallers/status/2127915698743816492/photo/1",
+      "media_key": "3_2127915505357099009",
+      "start": 34,
+      "url": "https://t.co/2zUjWVyrQq"
+     }
+    ]
+   },
+   "id": "2127915698743816492",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 63,
+    "impression_count": 58090,
+    "like_count": 2880,
+    "quote_count": 13,
+    "reply_count": 51,
+    "retweet_count": 232
+   },
+   "text": "Be greedy when others are fearful https://t.co/2zUjWVyrQq",
+   "url": "https://x.com/i/status/2127915698743816492",
+   "full_text": "Be greedy when others are fearful https://t.co/2zUjWVyrQq"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2128555260897857536"
+    ]
+   },
+   "conversation_id": "2128556573639442548",
+   "created_at": "2026-12-03T18:26:48.000Z",
+   "edit_history_tweet_ids": [
+    "2128556573639442548"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/abhbclXdr9",
+      "end": 267,
+      "expanded_url": "https://x.com/jackmallers/status/2128556573639442548/video/1",
+      "media_key": "13_2128555260897857536",
+      "start": 244,
+      "url": "https://t.co/abhbclXdr9"
+     }
+    ]
+   },
+   "id": "2128556573639442548",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 518,
+    "impression_count": 239566,
+    "like_count": 4352,
+    "quote_count": 41,
+    "reply_count": 202,
+    "retweet_count": 507
+   },
+   "text": "Emergency Press Conference: Is Bitcoin broken? No.\n\nThe NSA says there is no immediate, widespread threat. But the need to prepare for a post-quantum future is real.\n\nNo panic. No complacency. Bitcoin can and will upgrade. Time to get to work. https://t.co/abhbclXdr9",
+   "url": "https://x.com/i/status/2128556573639442548",
+   "full_text": "Emergency Press Conference: Is Bitcoin broken? No.\n\nThe NSA says there is no immediate, widespread threat. But the need to prepare for a post-quantum future is real.\n\nNo panic. No complacency. Bitcoin can and will upgrade. Time to get to work. https://t.co/abhbclXdr9"
+  },
+  {
+   "conversation_id": "2128934906155954379",
+   "created_at": "2026-12-04T19:30:09.000Z",
+   "edit_history_tweet_ids": [
+    "2128934906155954379"
+   ],
+   "id": "2128934906155954379",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 107,
+    "impression_count": 156244,
+    "like_count": 3856,
+    "quote_count": 32,
+    "reply_count": 273,
+    "retweet_count": 341
+   },
+   "text": "Is a house that hasn't been used in a while \"lost\"? Does it still belong to its owner?\n\nWho gets to decide when someones property is lost and who has the right to freeze it?\n\nAs Bitcoin prepares for future threats, we can't forget what we're protecting: property rights.",
+   "url": "https://x.com/i/status/2128934906155954379",
+   "full_text": "Is a house that hasn't been used in a while \"lost\"? Does it still belong to its owner?\n\nWho gets to decide when someones property is lost and who has the right to freeze it?\n\nAs Bitcoin prepares for future threats, we can't forget what we're protecting: property rights."
+  },
+  {
+   "conversation_id": "2128989188972220591",
+   "created_at": "2026-12-04T23:05:52.000Z",
+   "edit_history_tweet_ids": [
+    "2128989188972220591"
+   ],
+   "id": "2128989188972220591",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 311,
+    "impression_count": 442125,
+    "like_count": 13594,
+    "quote_count": 117,
+    "reply_count": 890,
+    "retweet_count": 1070
+   },
+   "text": "Bitcoin is not broken. This is our chance at a monetary revolution. We will prevail because we must.\n\nI'm not selling a single sat. I will die on this hill.\n\nFuck em. I'm buying more.",
+   "url": "https://x.com/i/status/2128989188972220591",
+   "full_text": "Bitcoin is not broken. This is our chance at a monetary revolution. We will prevail because we must.\n\nI'm not selling a single sat. I will die on this hill.\n\nFuck em. I'm buying more."
+  },
+  {
+   "conversation_id": "2129281034693009803",
+   "created_at": "2026-12-05T18:25:33.000Z",
+   "edit_history_tweet_ids": [
+    "2129281034693009803"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 55,
+      "id": "1214622906749198337",
+      "start": 48,
+      "username": "Strike"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/Strike/status/…",
+      "end": 298,
+      "expanded_url": "https://twitter.com/Strike/status/2129273086063132862",
+      "start": 275,
+      "url": "https://t.co/JMiyPTCrft"
+     }
+    ]
+   },
+   "id": "2129281034693009803",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 28925,
+    "like_count": 552,
+    "quote_count": 0,
+    "reply_count": 34,
+    "retweet_count": 25
+   },
+   "text": "Through extreme volatility and record activity, @Strike had zero downtime across the markets we serve.\n\nOur relentless focus on Bitcoin has enabled us to build financial services Bitcoiners can rely on when it matters most.\n\nIncredibly proud of the team. Much more to come 🖤 https://t.co/JMiyPTCrft",
+   "url": "https://x.com/i/status/2129281034693009803",
+   "full_text": "Through extreme volatility and record activity, @Strike had zero downtime across the markets we serve.\n\nOur relentless focus on Bitcoin has enabled us to build financial services Bitcoiners can rely on when it matters most.\n\nIncredibly proud of the team. Much more to come 🖤 https://t.co/JMiyPTCrft"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2129303977288249346"
+    ]
+   },
+   "conversation_id": "2129307977270055165",
+   "created_at": "2026-12-05T20:12:37.000Z",
+   "edit_history_tweet_ids": [
+    "2129307977270055165"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/woVMxItOVM",
+      "end": 297,
+      "expanded_url": "https://x.com/jackmallers/status/2129307977270055165/video/1",
+      "media_key": "13_2129303977288249346",
+      "start": 274,
+      "url": "https://t.co/woVMxItOVM"
+     }
+    ]
+   },
+   "id": "2129307977270055165",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 416,
+    "impression_count": 176308,
+    "like_count": 4349,
+    "quote_count": 40,
+    "reply_count": 244,
+    "retweet_count": 528
+   },
+   "text": "Emergency Press Conference: Bitcoin isn't broken and is preparing to become quantum-proof money.\n\nBitcoin Core developers are targeting January 2027 for draft proposals to add post-quantum signatures.\n\nAs a community, let's keep it simple, build consensus, and get to work. https://t.co/woVMxItOVM",
+   "url": "https://x.com/i/status/2129307977270055165",
+   "full_text": "Emergency Press Conference: Bitcoin isn't broken and is preparing to become quantum-proof money.\n\nBitcoin Core developers are targeting January 2027 for draft proposals to add post-quantum signatures.\n\nAs a community, let's keep it simple, build consensus, and get to work. https://t.co/woVMxItOVM"
+  },
+  {
+   "conversation_id": "2129694891366047928",
+   "created_at": "2026-12-06T21:50:04.000Z",
+   "edit_history_tweet_ids": [
+    "2129694891366047928"
+   ],
+   "id": "2129694891366047928",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 63,
+    "impression_count": 98295,
+    "like_count": 2368,
+    "quote_count": 10,
+    "reply_count": 78,
+    "retweet_count": 208
+   },
+   "text": "Open networks and open source win. Lessons from the internet.\n\nBitcoin is the Avengers. When it's needed, the best of the best on earth just show up to fight for the people.\n\nYou can fade a company. You can't fade an open global revolution. If you come at us, you best not miss.",
+   "url": "https://x.com/i/status/2129694891366047928",
+   "full_text": "Open networks and open source win. Lessons from the internet.\n\nBitcoin is the Avengers. When it's needed, the best of the best on earth just show up to fight for the people.\n\nYou can fade a company. You can't fade an open global revolution. If you come at us, you best not miss."
+  },
+  {
+   "conversation_id": "2130145866488955062",
+   "created_at": "2026-12-08T03:42:05.000Z",
+   "edit_history_tweet_ids": [
+    "2130145866488955062"
+   ],
+   "id": "2130145866488955062",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 17,
+    "impression_count": 58436,
+    "like_count": 2163,
+    "quote_count": 15,
+    "reply_count": 87,
+    "retweet_count": 154
+   },
+   "text": "Don’t trust. Verify.",
+   "url": "https://x.com/i/status/2130145866488955062",
+   "full_text": "Don’t trust. Verify."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2130738785398784000"
+    ]
+   },
+   "conversation_id": "2130740217409581328",
+   "created_at": "2026-12-09T19:03:49.000Z",
+   "edit_history_tweet_ids": [
+    "2130740217409581328"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/JIbgiVT7XL",
+      "end": 263,
+      "expanded_url": "https://x.com/jackmallers/status/2130740217409581328/video/1",
+      "media_key": "13_2130738785398784000",
+      "start": 240,
+      "url": "https://t.co/JIbgiVT7XL"
+     }
+    ]
+   },
+   "id": "2130740217409581328",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 111,
+    "impression_count": 60251,
+    "like_count": 1583,
+    "quote_count": 15,
+    "reply_count": 66,
+    "retweet_count": 195
+   },
+   "text": "A week ago they said AI and quantum would break Bitcoin. Today Bitcoin is working toward consensus on a quantum-resistant and AI-resistant upgrade.\n\nCloudflare can upgrade but Bitcoin can't? Please.\n\nYou come at the king, you best not miss https://t.co/JIbgiVT7XL",
+   "url": "https://x.com/i/status/2130740217409581328",
+   "full_text": "A week ago they said AI and quantum would break Bitcoin. Today Bitcoin is working toward consensus on a quantum-resistant and AI-resistant upgrade.\n\nCloudflare can upgrade but Bitcoin can't? Please.\n\nYou come at the king, you best not miss https://t.co/JIbgiVT7XL"
+  },
+  {
+   "conversation_id": "2131448192105406578",
+   "created_at": "2026-12-11T17:57:04.000Z",
+   "edit_history_tweet_ids": [
+    "2131448192105406578"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 71,
+      "id": "1214622906749198337",
+      "start": 64,
+      "username": "Strike"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/strike/status/…",
+      "end": 265,
+      "expanded_url": "https://twitter.com/strike/status/2131092706730688988",
+      "start": 242,
+      "url": "https://t.co/4lsmlJy6lt"
+     }
+    ]
+   },
+   "id": "2131448192105406578",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 13,
+    "impression_count": 50144,
+    "like_count": 594,
+    "quote_count": 4,
+    "reply_count": 15,
+    "retweet_count": 44
+   },
+   "text": "The Fed hiked rates. We passed it straight back to Bitcoiners.\n\n@Strike now pays 3.85% on cash, paid in bitcoin or dollars. Individuals and businesses.\n\nIf the Fed is going to make massive policy errors, we might as well stack sats off them. https://t.co/4lsmlJy6lt",
+   "url": "https://x.com/i/status/2131448192105406578",
+   "full_text": "The Fed hiked rates. We passed it straight back to Bitcoiners.\n\n@Strike now pays 3.85% on cash, paid in bitcoin or dollars. Individuals and businesses.\n\nIf the Fed is going to make massive policy errors, we might as well stack sats off them. https://t.co/4lsmlJy6lt"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2131481505666928640"
+    ]
+   },
+   "conversation_id": "2131481961017364734",
+   "created_at": "2026-12-11T20:11:15.000Z",
+   "edit_history_tweet_ids": [
+    "2131481961017364734"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/RRaPE1Qhv1",
+      "end": 112,
+      "expanded_url": "https://x.com/jackmallers/status/2131481961017364734/video/1",
+      "media_key": "13_2131481505666928640",
+      "start": 89,
+      "url": "https://t.co/RRaPE1Qhv1"
+     }
+    ]
+   },
+   "id": "2131481961017364734",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 14,
+    "impression_count": 44865,
+    "like_count": 976,
+    "quote_count": 1,
+    "reply_count": 53,
+    "retweet_count": 35
+   },
+   "text": "Lost my bitcoins in a boating accident. These dolphins broke Elliptic Curve Cryptography https://t.co/RRaPE1Qhv1",
+   "url": "https://x.com/i/status/2131481961017364734",
+   "full_text": "Lost my bitcoins in a boating accident. These dolphins broke Elliptic Curve Cryptography https://t.co/RRaPE1Qhv1"
+  },
+  {
+   "conversation_id": "2132902175126790653",
+   "created_at": "2026-12-15T18:14:40.000Z",
+   "edit_history_tweet_ids": [
+    "2132902175126790653"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 244,
+      "id": "1214622906749198337",
+      "start": 237,
+      "username": "Strike"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/Strike/status/…",
+      "end": 291,
+      "expanded_url": "https://twitter.com/Strike/status/2132879435951223034",
+      "start": 268,
+      "url": "https://t.co/AQlYyV349P"
+     }
+    ]
+   },
+   "id": "2132902175126790653",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 27,
+    "impression_count": 49439,
+    "like_count": 629,
+    "quote_count": 1,
+    "reply_count": 37,
+    "retweet_count": 42
+   },
+   "text": "Strike has become much more than a buy button.\n\nBuy, hold, borrow, get paid, pay bills, run your business, and more. Bitcoin only, built for those whose future has Bitcoin in it.\n\nThis Thursday I'm doing a webinar on how our clients use @Strike. Free, open to anyone. https://t.co/AQlYyV349P",
+   "url": "https://x.com/i/status/2132902175126790653",
+   "full_text": "Strike has become much more than a buy button.\n\nBuy, hold, borrow, get paid, pay bills, run your business, and more. Bitcoin only, built for those whose future has Bitcoin in it.\n\nThis Thursday I'm doing a webinar on how our clients use @Strike. Free, open to anyone. https://t.co/AQlYyV349P"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2132946800843669504"
+    ]
+   },
+   "conversation_id": "2132948983786152292",
+   "created_at": "2026-12-15T21:20:40.000Z",
+   "edit_history_tweet_ids": [
+    "2132948983786152292"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/oNxPXeOrlI",
+      "end": 271,
+      "expanded_url": "https://x.com/jackmallers/status/2132948983786152292/video/1",
+      "media_key": "13_2132946800843669504",
+      "start": 248,
+      "url": "https://t.co/oNxPXeOrlI"
+     }
+    ]
+   },
+   "id": "2132948983786152292",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 180,
+    "impression_count": 82300,
+    "like_count": 2350,
+    "quote_count": 32,
+    "reply_count": 90,
+    "retweet_count": 355
+   },
+   "text": "The Fed raised rates on the people, then 48 hours later started expanding its balance sheet again.\n\nPrinted for Wall Street. Hiked for Main Street.\n\nRemember: someone always has to lose, and these people are not to be trusted. This is why Bitcoin. https://t.co/oNxPXeOrlI",
+   "url": "https://x.com/i/status/2132948983786152292",
+   "full_text": "The Fed raised rates on the people, then 48 hours later started expanding its balance sheet again.\n\nPrinted for Wall Street. Hiked for Main Street.\n\nRemember: someone always has to lose, and these people are not to be trusted. This is why Bitcoin. https://t.co/oNxPXeOrlI"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2133257362110631937"
+    ],
+    "media_source_tweet_id": [
+     "2133259971865477139"
+    ]
+   },
+   "conversation_id": "2133277552454348967",
+   "created_at": "2026-12-16T19:06:17.000Z",
+   "edit_history_tweet_ids": [
+    "2133277552454348967"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/aHPM2eH98W",
+      "end": 85,
+      "expanded_url": "https://x.com/jackmallersshow/status/2133259971865477139/video/1",
+      "media_key": "13_2133257362110631937",
+      "start": 62,
+      "url": "https://t.co/aHPM2eH98W"
+     }
+    ]
+   },
+   "id": "2133277552454348967",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 71,
+    "impression_count": 41201,
+    "like_count": 948,
+    "quote_count": 11,
+    "reply_count": 47,
+    "retweet_count": 96
+   },
+   "text": "I don’t know when they will print, but I know that they must  https://t.co/aHPM2eH98W",
+   "url": "https://x.com/i/status/2133277552454348967",
+   "full_text": "I don’t know when they will print, but I know that they must  https://t.co/aHPM2eH98W"
+  },
+  {
+   "conversation_id": "2133994139209343173",
+   "created_at": "2026-12-18T18:33:45.000Z",
+   "edit_history_tweet_ids": [
+    "2133994139209343173"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/i/status/21337…",
+      "end": 302,
+      "expanded_url": "https://twitter.com/i/status/2133738102019489893",
+      "start": 279,
+      "url": "https://t.co/XlsjakbQi8"
+     }
+    ]
+   },
+   "id": "2133994139209343173",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 79,
+    "impression_count": 108022,
+    "like_count": 2381,
+    "quote_count": 14,
+    "reply_count": 100,
+    "retweet_count": 190
+   },
+   "text": "Bitcoin price is reacting to liquidity, not existential threats. Fed policy errors, strong dollar, macro panic.\n\nBitcoin is fine and will upgrade like everything else.\n\nThe all-of-a-sudden math experts in media should probably focus more on the tech behind their bank accounts 🙂 https://t.co/XlsjakbQi8",
+   "url": "https://x.com/i/status/2133994139209343173",
+   "full_text": "Bitcoin price is reacting to liquidity, not existential threats. Fed policy errors, strong dollar, macro panic.\n\nBitcoin is fine and will upgrade like everything else.\n\nThe all-of-a-sudden math experts in media should probably focus more on the tech behind their bank accounts 🙂 https://t.co/XlsjakbQi8"
+  }
+ ],
+ "media": {
+  "13_2016913087312396289": {
+   "duration_ms": 107720,
+   "height": 1080,
+   "media_key": "13_2016913087312396289",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2016913087312396289/img/summMkaB7PNylRwV.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2014005785756401666": {
+   "duration_ms": 90760,
+   "height": 1080,
+   "media_key": "13_2014005785756401666",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2014005785756401666/img/CB5jCpxuMpjKRexj.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2011157002530021376": {
+   "duration_ms": 125320,
+   "height": 1080,
+   "media_key": "13_2011157002530021376",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2011157002530021376/img/7C-jxt45uFOuZLMB.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2008974574860341248": {
+   "duration_ms": 126360,
+   "height": 1080,
+   "media_key": "13_2008974574860341248",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2008974574860341248/img/i6WIxlch86KJVoAq.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2027093483052216321": {
+   "duration_ms": 939688,
+   "height": 1080,
+   "media_key": "13_2027093483052216321",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2027093483052216321/img/OxXOvlm0JCjbsr7z.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2026326290844864513": {
+   "duration_ms": 83000,
+   "height": 1080,
+   "media_key": "13_2026326290844864513",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2026326290844864513/img/KRlo-84WftGHSCQC.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2024210956012703744": {
+   "duration_ms": 82207,
+   "height": 1080,
+   "media_key": "13_2024210956012703744",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2024210956012703744/img/c7135aSINF1cy9He.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "3_2023941098243346432": {
+   "height": 1370,
+   "media_key": "3_2023941098243346432",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HBZ7tJ8b0AAhL58.jpg",
+   "width": 2810
+  },
+  "3_2021946838262460426": {
+   "height": 2798,
+   "media_key": "3_2021946838262460426",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HA9l78lbsAoagzH.jpg",
+   "width": 2794
+  },
+  "3_2021946859749818368": {
+   "height": 2798,
+   "media_key": "3_2021946859749818368",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HA9l9MoawAAPF2T.jpg",
+   "width": 2786
+  },
+  "13_2021300077101449216": {
+   "duration_ms": 110320,
+   "height": 1080,
+   "media_key": "13_2021300077101449216",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2021300077101449216/img/EBXyDQMMje5mLHwj.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2018758746608914433": {
+   "duration_ms": 193120,
+   "height": 1080,
+   "media_key": "13_2018758746608914433",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2018758746608914433/img/h_EDDFYbX07ezQU7.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2031761337513058304": {
+   "duration_ms": 86040,
+   "height": 1080,
+   "media_key": "13_2031761337513058304",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2031761337513058304/img/jnX2tO51AsO_I2Ur.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2029694148161540096": {
+   "duration_ms": 448225,
+   "height": 2968,
+   "media_key": "13_2029694148161540096",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2029694148161540096/img/7TEpZvUucVHb8stY.jpg",
+   "type": "video",
+   "width": 3008
+  },
+  "13_2029586640990076928": {
+   "duration_ms": 122966,
+   "height": 1080,
+   "media_key": "13_2029586640990076928",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2029586640990076928/img/iruLXuv2r6JzDUyC.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "3_2029220812725919744": {
+   "height": 1269,
+   "media_key": "3_2029220812725919744",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HCk9k_FboAA0Wsa.jpg",
+   "width": 1206
+  },
+  "3_2029220886625275904": {
+   "height": 826,
+   "media_key": "3_2029220886625275904",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HCk9pSYaUAAiudL.jpg",
+   "width": 1034
+  },
+  "13_2028966423263838208": {
+   "duration_ms": 1703818,
+   "height": 2968,
+   "media_key": "13_2028966423263838208",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2028966423263838208/img/SUsLd5BI7WpmkhQn.jpg",
+   "type": "video",
+   "width": 3008
+  },
+  "3_2049608645596569600": {
+   "height": 964,
+   "media_key": "3_2049608645596569600",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HHGsNDFaYAA7pgU.jpg",
+   "width": 1716
+  },
+  "3_2045607996819124224": {
+   "height": 2048,
+   "media_key": "3_2045607996819124224",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HGN1opAaMAAy3C9.jpg",
+   "width": 1366
+  },
+  "3_2045607996806287361": {
+   "height": 2048,
+   "media_key": "3_2045607996806287361",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HGN1oo9WUAE1HoU.jpg",
+   "width": 1366
+  },
+  "3_2045607996672053248": {
+   "height": 2048,
+   "media_key": "3_2045607996672053248",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HGN1oodWEAAEuvv.jpg",
+   "width": 1366
+  },
+  "3_2045607996714061824": {
+   "height": 2048,
+   "media_key": "3_2045607996714061824",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HGN1oonXEAAEDUC.jpg",
+   "width": 1366
+  },
+  "13_2042318106719125504": {
+   "duration_ms": 90840,
+   "height": 1080,
+   "media_key": "13_2042318106719125504",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2042318106719125504/img/IvU0IDbwz2VFogTL.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2039354104779317248": {
+   "duration_ms": 89833,
+   "height": 1080,
+   "media_key": "13_2039354104779317248",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2039354104779317248/img/XO9Kqj8uy00PlKZ1.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2059356731264671744": {
+   "duration_ms": 116400,
+   "height": 1080,
+   "media_key": "13_2059356731264671744",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2059356731264671744/img/-pLxJLfqeiB6ni4M.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2056841333210271744": {
+   "duration_ms": 109160,
+   "height": 1080,
+   "media_key": "13_2056841333210271744",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2056841333210271744/img/CdmaFrcwrf2ACNa7.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2054282575951052800": {
+   "duration_ms": 101900,
+   "height": 1080,
+   "media_key": "13_2054282575951052800",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2054282575951052800/img/tIXEl5rx8KkHFSKy.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2051735340298190854": {
+   "duration_ms": 240080,
+   "height": 1080,
+   "media_key": "13_2051735340298190854",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2051735340298190854/img/mrCWNk9zsLm0vhS0.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2069441021830901760": {
+   "duration_ms": 2962417,
+   "height": 1080,
+   "media_key": "13_2069441021830901760",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2069441021830901760/img/XFbS9Ms3vyYNDHUG.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2068759886800838656": {
+   "duration_ms": 214433,
+   "height": 720,
+   "media_key": "13_2068759886800838656",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2068759886800838656/img/aNXrrrNB4hQ-ze03.jpg",
+   "type": "video",
+   "width": 1254
+  },
+  "13_2066958424705789953": {
+   "duration_ms": 78633,
+   "height": 1080,
+   "media_key": "13_2066958424705789953",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2066958424705789953/img/a34iP6lIwQCllGA7.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2065064500441563136": {
+   "duration_ms": 68360,
+   "height": 1080,
+   "media_key": "13_2065064500441563136",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2065064500441563136/img/TrLmPS0Or90PKRP6.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "3_2062907167187881984": {
+   "height": 1152,
+   "media_key": "3_2062907167187881984",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HKDrI4jXUAAMZ0M.jpg",
+   "width": 2048
+  },
+  "13_2062172877948862464": {
+   "duration_ms": 102058,
+   "height": 1080,
+   "media_key": "13_2062172877948862464",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2062172877948862464/img/CO4yWWb52Xw_tgrh.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2083217944750739458": {
+   "duration_ms": 290866,
+   "height": 1080,
+   "media_key": "13_2083217944750739458",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2083217944750739458/img/UZn-8BKtP7-XyvaS.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "3_2079974634481483776": {
+   "height": 2112,
+   "media_key": "3_2079974634481483776",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HN2N6O4XgAAYfPY.png",
+   "width": 1638
+  },
+  "3_2079974634426912768": {
+   "height": 2112,
+   "media_key": "3_2079974634426912768",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HN2N6OrW0AAb-B-.png",
+   "width": 1634
+  },
+  "13_2079541432440807424": {
+   "duration_ms": 261627,
+   "height": 720,
+   "media_key": "13_2079541432440807424",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2079541432440807424/img/9NUIkBeczm_qyznS.jpg",
+   "type": "video",
+   "width": 1280
+  },
+  "13_2077067492548128768": {
+   "duration_ms": 58640,
+   "height": 1080,
+   "media_key": "13_2077067492548128768",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2077067492548128768/img/oZJtS41OCAxk8vQ8.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2075641798509096962": {
+   "duration_ms": 84080,
+   "height": 1080,
+   "media_key": "13_2075641798509096962",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2075641798509096962/img/zqAESYDuORzA-xJk.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2074521449587425280": {
+   "duration_ms": 840216,
+   "height": 1562,
+   "media_key": "13_2074521449587425280",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2074521449587425280/img/jcIYh9oqvXyuyzR7.jpg",
+   "type": "video",
+   "width": 2628
+  },
+  "13_2072781385472135168": {
+   "duration_ms": 100680,
+   "height": 1080,
+   "media_key": "13_2072781385472135168",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2072781385472135168/img/JZUwCMn8y2pVzcZ8.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2072342526233866240": {
+   "duration_ms": 639431,
+   "height": 1598,
+   "media_key": "13_2072342526233866240",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2072342526233866240/img/wH4-91s8XRTc43x6.jpg",
+   "type": "video",
+   "width": 2648
+  },
+  "3_2092986011349319680": {
+   "height": 675,
+   "media_key": "3_2092986011349319680",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HQvHsC5WgAAvLKv.jpg",
+   "width": 1200
+  },
+  "13_2092370626333822976": {
+   "duration_ms": 80880,
+   "height": 1080,
+   "media_key": "13_2092370626333822976",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2092370626333822976/img/eXK8Xn_sJezhJ2VT.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "7_2090105341199437824": {
+   "duration_ms": 67500,
+   "height": 1280,
+   "media_key": "7_2090105341199437824",
+   "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2090105341199437824/pu/img/APc7HI3D7C7AnQb5.jpg",
+   "type": "video",
+   "width": 720
+  },
+  "13_2090549986723233792": {
+   "duration_ms": 82207,
+   "height": 1080,
+   "media_key": "13_2090549986723233792",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2090549986723233792/img/CbT2qK41_v_-nCfj.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "3_2090139050019536896": {
+   "height": 2160,
+   "media_key": "3_2090139050019536896",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HQGqZFeWQAAMk0y.jpg",
+   "width": 3840
+  },
+  "3_2090139061193261056": {
+   "height": 2160,
+   "media_key": "3_2090139061193261056",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HQGqZvGXwAAMjUr.jpg",
+   "width": 3840
+  },
+  "13_2089766778528227328": {
+   "duration_ms": 85960,
+   "height": 1080,
+   "media_key": "13_2089766778528227328",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2089766778528227328/img/GXWMLbACQm7fqkCL.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2087228830469500928": {
+   "duration_ms": 126680,
+   "height": 1080,
+   "media_key": "13_2087228830469500928",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2087228830469500928/img/LhD6pa-gh-xfaSct.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2102157833714229249": {
+   "duration_ms": 27994,
+   "height": 1080,
+   "media_key": "13_2102157833714229249",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2102157833714229249/img/AFTNX9KSrX6-SKyj.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2102441584642150400": {
+   "duration_ms": 60208,
+   "height": 1080,
+   "media_key": "13_2102441584642150400",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2102441584642150400/img/v30Gg-eHg0hYGc-e.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "3_2102059880571981824": {
+   "height": 2514,
+   "media_key": "3_2102059880571981824",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HSwEUv4X0AAynw5.jpg",
+   "width": 2782
+  },
+  "13_2097714594013962240": {
+   "duration_ms": 41240,
+   "height": 1080,
+   "media_key": "13_2097714594013962240",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2097714594013962240/img/rJXx03rYByv0OvG1.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2095630885601095690": {
+   "duration_ms": 163366,
+   "height": 720,
+   "media_key": "13_2095630885601095690",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2095630885601095690/img/yqQf89Td41y0NLz0.jpg",
+   "type": "video",
+   "width": 1280
+  },
+  "13_2095519951180451840": {
+   "duration_ms": 145720,
+   "height": 1080,
+   "media_key": "13_2095519951180451840",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2095519951180451840/img/p-ZTKpPoog7o--tK.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2115462935900291072": {
+   "duration_ms": 51200,
+   "height": 1080,
+   "media_key": "13_2115462935900291072",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115462935900291072/img/i5CGKJIdhe8WRmCX.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2112601629451235328": {
+   "duration_ms": 122880,
+   "height": 1080,
+   "media_key": "13_2112601629451235328",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112601629451235328/img/ztSIPnV4T9CZbW_C.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2110397211930419200": {
+   "duration_ms": 93560,
+   "height": 1080,
+   "media_key": "13_2110397211930419200",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110397211930419200/img/qW6_5iJ_FZtvMRNe.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2110044803622641664": {
+   "duration_ms": 205466,
+   "height": 1080,
+   "media_key": "13_2110044803622641664",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110044803622641664/img/9TX-jtD8k16fFJzh.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2107871547411066880": {
+   "duration_ms": 262433,
+   "height": 1080,
+   "media_key": "13_2107871547411066880",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107871547411066880/img/OFz9k4XKWgI5_G0j.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2107490069703499776": {
+   "duration_ms": 556683,
+   "height": 1080,
+   "media_key": "13_2107490069703499776",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107490069703499776/img/JGagfZV98E1NlsnL.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "3_2106089168975605760": {
+   "height": 721,
+   "media_key": "3_2106089168975605760",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HTpU8M4WsAA5_OK.jpg",
+   "width": 640
+  },
+  "13_2123501093761998848": {
+   "duration_ms": 88640,
+   "height": 1080,
+   "media_key": "13_2123501093761998848",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123501093761998848/img/juLrDTinsQNg7L4C.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2131481505666928640": {
+   "duration_ms": 8133,
+   "height": 1920,
+   "media_key": "13_2131481505666928640",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2131481505666928640/img/HbQ1O3W-R9lgvsd2.jpg",
+   "type": "video",
+   "width": 1080
+  },
+  "13_2130738785398784000": {
+   "duration_ms": 109640,
+   "height": 360,
+   "media_key": "13_2130738785398784000",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130738785398784000/img/g7jHs2Euej9iy5Xx.jpg",
+   "type": "video",
+   "width": 640
+  },
+  "13_2129303977288249346": {
+   "duration_ms": 283266,
+   "height": 1080,
+   "media_key": "13_2129303977288249346",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129303977288249346/img/CoebH4ZpE4AL5kqq.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2128555260897857536": {
+   "duration_ms": 326100,
+   "height": 1080,
+   "media_key": "13_2128555260897857536",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128555260897857536/img/tClSoZEyTIqlu_mI.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "3_2127915505357099009": {
+   "height": 1024,
+   "media_key": "3_2127915505357099009",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HYff4MDbEAE8vuW.jpg",
+   "width": 1536
+  },
+  "13_2133257362110631937": {
+   "duration_ms": 72733,
+   "height": 1080,
+   "media_key": "13_2133257362110631937",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133257362110631937/img/R6m-dODyaEtSyhkO.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "13_2132946800843669504": {
+   "duration_ms": 146200,
+   "height": 1080,
+   "media_key": "13_2132946800843669504",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132946800843669504/img/oFtzkUT2LKMNQFGc.jpg",
+   "type": "video",
+   "width": 1920
+  }
+ },
+ "pull_notes": "Highlights pull: monthly search windows (plus backfill windows where needed), query from:jackmallers -is:retweet -is:reply, up to 25 most recent posts per window. Original posts and quotes only. Not a complete archive."
+}

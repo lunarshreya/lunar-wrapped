@@ -1,0 +1,778 @@
+{
+  "slug": "zachxbt",
+  "handle": "zachxbt",
+  "category": "creator_analyst",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "ZachXBT",
+    "first_name": "ZachXBT",
+    "monogram": "ZX",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json"
+  },
+  "mention_names": {
+    "AxiomExchange": "Axiom Exchange",
+    "Binance": "Binance",
+    "LABtrade_": "LAB",
+    "OKX": "OKX",
+    "Tether_to": "Tether",
+    "WheresBroox": "Broox Bauer",
+    "jerallaire": "Jeremy Allaire",
+    "paradigm": "Paradigm",
+    "xxxkeym": "Keym"
+  },
+  "cover": {
+    "photo": "media/derived/cover_feb23_penguin_nocaption.jpg",
+    "photo_position": "center 35%",
+    "headline_lines": [
+      "Every Trail",
+      "Leads Onchain"
+    ],
+    "callouts": [
+      "2D ONCHAIN INVESTIGATOR",
+      "ADVISOR, PARADIGM",
+      "26 CASE FILES",
+      "60.5M VIEWS IN 2026",
+      "222.0K LIKES · 43.4K SAVES",
+      "1.12M WATCHING THE CHAIN"
+    ],
+    "edition_label": "ZACHXBT · (2026 CASEBOOK)"
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · 5 ORIGINAL POSTS · 11.2M VIEWS",
+        "blurb": "OPENED THE YEAR WITH FIVE RELENTLESS CASE FILES: A LEDGER CUSTOMER BREACH VIA GLOBAL-E, A $282M HARDWARE WALLET HEIST, AND TRACING $40M+ IN STOLEN US GOVERNMENT SEIZURE WALLETS STRAIGHT TO A VIRGINIA CONTRACTOR'S SON.",
+        "script_left": "meet",
+        "script_right": "ZachXBT",
+        "photo": "media/profile_pic.jpg",
+        "photo_position": "center 30%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-23_2014685263327351116_1_photo.jpg",
+          "media/2026-01/2026-01-25_2015430549846777964_1_photo.jpg",
+          "media/2026-01/2026-01-15_2011842355633275090_3_photo.jpg"
+        ],
+        "days": {
+          "5": {
+            "media": "media/derived/jan05_fit.jpg",
+            "caption": "Ledger breach",
+            "note": "Global-e breach leaks Ledger customer data"
+          },
+          "15": {
+            "media": "media/derived/jan15_fit.jpg",
+            "caption": "InfoFi ends",
+            "note": "Called out projects running AI slop InfoFi campaigns"
+          },
+          "16": {
+            "media": "",
+            "note": "$282M+ LTC and BTC hardware wallet scam traced to Monero",
+            "sticky": true
+          },
+          "23": {
+            "media": "media/derived/jan23_fit.jpg",
+            "caption": "$23M flex",
+            "note": "Exposed John (Lick) flexing $23M tied to $90M+ thefts"
+          },
+          "25": {
+            "media": "media/derived/jan25_fit.jpg",
+            "caption": "CMDSS contract",
+            "note": "Tied $40M+ USMS seizure theft to dad's CMDSS contract"
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "stat_hits",
+      "left": {
+        "title": "21.5M views on three posts",
+        "sub": "when one penguin silhouette stopped the whole industry cold",
+        "hero_num": "21.5M",
+        "hero_label": "february views · 47,935 likes · 5,334 bookmarks",
+        "hits": [
+          {
+            "stat": "13.8M views",
+            "label": "Feb 23 · The black penguin teaser for Feb 26",
+            "note": "28,513 likes · 2,641 bookmarks · #1 post of the year"
+          },
+          {
+            "stat": "7.25M views",
+            "label": "Feb 26 · Axiom Exchange insider trading file",
+            "note": "Exposed Broox Bauer allegedly abusing internal lookup tools"
+          },
+          {
+            "stat": "427.8K views",
+            "label": "Feb 5 · Dry shoutout to Jeremy Allaire",
+            "note": "Called out exit liquidity after a microcap pump and dump"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Posts",
+            "3 original posts"
+          ],
+          [
+            "Most saved",
+            "Feb 23 investigation teaser (2,641 bookmarks)"
+          ],
+          [
+            "Engagement",
+            "47,935 likes · 9,517 replies received"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-23_2025917891678523644_0_photo.jpg",
+          "media/2026-02/2026-02-26_2027016064534757659_2_photo.png",
+          "media/2026-02/2026-02-05_2019225664549998889_2_photo.jpg"
+        ],
+        "days": {
+          "5": {
+            "media": "media/derived/feb05_fit.jpg",
+            "caption": "Exit liquidity",
+            "note": "Dry shoutout to Jeremy Allaire on Purch pump and dump"
+          },
+          "23": {
+            "media": "media/2026-02/2026-02-23_2025917891678523644_0_photo.jpg",
+            "caption": "13.8M teaser",
+            "note": "Announced major Feb 26 insider trading investigation"
+          },
+          "26": {
+            "media": "media/derived/feb26_fit.jpg",
+            "caption": "Axiom file",
+            "note": "Published Axiom Exchange internal tool abuse thread"
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026",
+        "bot_label": "3 ORIGINAL POSTS · 2.84M VIEWS",
+        "photo1": "media/derived/mar05_snap_fit.jpg",
+        "tape1": "LAST LAUGH",
+        "photo2": "media/derived/mar24_snap_fit.jpg",
+        "tape2": "KHINKIS FILE",
+        "notes": [
+          [
+            "MAR 05",
+            "JOHN DAGHITA ARRESTED IN THE CARIBBEAN AFTER DUST-ATTACKING ZACHXBT'S PUBLIC WALLET"
+          ],
+          [
+            "MAR 23",
+            "EXPOSED 10+ ACCOUNTS MANUFACTURING WAR PANIC TO FUNNEL TRAFFIC INTO CRYPTO SCAMS"
+          ],
+          [
+            "MAR 24",
+            "NAMED RUSSIAN OTC BROKER ALEKS KHINKIS OVER $4.7M+ IN RANSOMWARE LAUNDERING"
+          ]
+        ],
+        "title": "an arrest and two exposures"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-05_2029577374057296175_2_photo.jpg",
+          "media/2026-03/2026-03-24_2036430847986003992_0_photo.jpg"
+        ],
+        "days": {
+          "5": {
+            "media": "media/2026-03/2026-03-05_2029577374057296175_2_photo.jpg",
+            "caption": "Lick arrested",
+            "note": "John Daghita arrested in the Caribbean; Thanks for the last laugh"
+          },
+          "23": {
+            "media": "",
+            "note": "10+ doomposting accounts exposed funneling panic to scams",
+            "sticky": true
+          },
+          "24": {
+            "media": "",
+            "note": "Russian OTC broker Aleks Khinkis tied to 796 BTC ransom",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "narratives",
+      "left": {
+        "title": "four fronts in one month",
+        "sub": "compliance tables, leaked servers, and real-world arrests",
+        "hero_num": "4.65M",
+        "hero_label": "april views · 4 posts · 5,124 bookmarks",
+        "rows": [
+          {
+            "lead": "Apr 03",
+            "title": "The Circle $USDC Compliance Files",
+            "detail": "$420M+ in alleged failures across 15 illicit fund cases since 2022"
+          },
+          {
+            "lead": "Apr 08",
+            "title": "Exfiltrated North Korean Payment Server",
+            "detail": "390 accounts, chat logs, and a ~$1M/month forged-ID scheme"
+          },
+          {
+            "lead": "Apr 19",
+            "title": "RAVE -95% Crash & $25K Bounty",
+            "detail": "Pressed Binance, Bitget, and Gate to investigate market manipulation"
+          },
+          {
+            "lead": "Apr 22",
+            "title": "French Kidnapping Freeze & Arrests",
+            "detail": "Helped freeze ~$800K with Binance Security; six suspects arrested"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Most saved",
+            "North Korean payment server file (1,994 bookmarks)"
+          ],
+          [
+            "Most liked",
+            "Circle $USDC files (7,308 likes)"
+          ],
+          [
+            "April totals",
+            "4 original posts · 27,652 likes · 2,762 replies"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-03_2040055757211885953_0_photo.jpg",
+          "media/2026-04/2026-04-08_2041873508180095032_0_photo.jpg",
+          "media/2026-04/2026-04-22_2046911569532231725_1_photo.jpg"
+        ],
+        "days": {
+          "3": {
+            "media": "media/derived/apr03_fit.jpg",
+            "caption": "Circle $420M+",
+            "note": "Published the Circle USDC $420M+ compliance files"
+          },
+          "8": {
+            "media": "media/derived/apr08_fit.jpg",
+            "caption": "DPRK server",
+            "note": "Analyzed leaked DPRK payment server with 390 accounts"
+          },
+          "19": {
+            "media": "media/derived/apr19_fit.jpg",
+            "caption": "RAVE -95%",
+            "note": "RAVE timeline after $25K bounty for exchange probes"
+          },
+          "22": {
+            "media": "media/derived/apr22_fit.jpg",
+            "caption": "6 arrested",
+            "note": "Shared $800K freeze and six arrests in French kidnapping"
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "MAY 2026 · 3 CASE FILES",
+        "top_right": "$41.5M+ FROZEN",
+        "mid_caption": "When Ponzi money tried to vanish across chains, the wallets froze first",
+        "bot_label": "DSJEX PONZI · DRITAN $19M · LAB $6B FDV",
+        "center_quote": "You can flex the watches online, until the ledger speaks.",
+        "photo": "media/2026-05/2026-05-05_2051645845993648517_0_photo.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-05_2051645845993648517_0_photo.jpg",
+          "media/2026-05/2026-05-14_2054898749923860819_0_photo.jpg",
+          "media/2026-05/2026-05-12_2054170002945987029_0_photo.jpg"
+        ],
+        "days": {
+          "5": {
+            "media": "media/derived/may05_fit.jpg",
+            "caption": "$41.5M frozen",
+            "note": "Helped freeze $41.5M+ from $150M+ DSJEX Ponzi collapse"
+          },
+          "12": {
+            "media": "media/derived/may12_fit.jpg",
+            "caption": "Dritan $19M",
+            "note": "Exposed Dritan Kapllani Jr over $19M social engineering thefts"
+          },
+          "14": {
+            "media": "media/derived/may14_fit.jpg",
+            "caption": "LAB $6B FDV",
+            "note": "Dissected >95% supply control behind LAB pump to $6B FDV"
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "headline1": "quiet feed,",
+        "headline2": "loud ledger",
+        "widget_title": "JUNE 2026 · 1 ORIGINAL POST",
+        "big_stat": "794.2K",
+        "rows": [
+          [
+            "Jun 19 case",
+            "5.73 BTC ($475K) self-report"
+          ],
+          [
+            "Cluster total",
+            "$1M+ from elderly victims"
+          ],
+          [
+            "Likes & saves",
+            "3,856 likes · 684 bookmarks"
+          ],
+          [
+            "Replies",
+            "542 replies"
+          ]
+        ],
+        "bottom_note": "A scammer DM'd him complaining about frozen Bitcoin, so he plotted the cluster and exposed the whole ring.",
+        "bg_photo": "media/derived/indigo_editorial_bg.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-19_2067938523986932005_1_photo.jpg"
+        ],
+        "days": {
+          "19": {
+            "media": "media/derived/jun19_fit.jpg",
+            "caption": "5.73 BTC plot",
+            "note": "Scammers DM'd about frozen BTC; plotted $1M+ elderly theft ring"
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the silent month on the feed",
+        "sub": "zero original posts in july, while the real work stayed underground",
+        "hero_num": "0",
+        "hero_label": "original posts in july",
+        "rows": [
+          {
+            "lead": "The method",
+            "title": "Hold the Thread Until the Freeze Lands",
+            "detail": "Sensitive kidnapping and heist probes stay off the timeline until law enforcement moves"
+          },
+          {
+            "lead": "The grind",
+            "title": "Long Hours Inside Unlabeled Clusters",
+            "detail": "Tracing chain-hops, mixers, and OTC brokers takes weeks before a single post goes live"
+          },
+          {
+            "lead": "The coalition",
+            "title": "Quiet Calls With Security Teams",
+            "detail": "Coordinating freezes behind the scenes with Tether, Binance, OKX, and investigators"
+          },
+          {
+            "lead": "The archive",
+            "title": "Quiet on the Timeline",
+            "detail": "No original posts in July 2026"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Posts",
+            "0 original or quote posts in July 2026"
+          ],
+          [
+            "Why it matters",
+            "Silence on ZachXBT's feed usually means a bigger file is loading"
+          ],
+          [
+            "Next drop",
+            "August came back with 4.77M views across two cases"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [],
+        "days": {}
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "the cost of flaunting stolen funds",
+        "sub": "two august threads that turned social media flexing into court-ready evidence",
+        "hero_num": "4.77M",
+        "hero_label": "august views · 2 posts · 5,443 bookmarks",
+        "rows": [
+          {
+            "lead": "Aug 10",
+            "title": "Meet Tiffany Milanovich ($5M+ Thefts)",
+            "detail": "3.13M views, 3,397 bookmarks: support impersonation scams, recorded victim taunts, and luxury flexing"
+          },
+          {
+            "lead": "Aug 24",
+            "title": "Meet M1llionz (French Home Invasions)",
+            "detail": "1.64M views, 2,046 bookmarks: laundering $667K from two violent robberies in France; $93K Tether freeze"
+          },
+          {
+            "lead": "The pattern",
+            "title": "Ego Leaves the Cleanest Breadcrumbs",
+            "detail": "Diamond watches, casino clips, and stacked iPhone boxes matched right back to drained wallets"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Top Aug post",
+            "Tiffany Milanovich thread (3.13M views · 10,466 likes)"
+          ],
+          [
+            "Asset freeze",
+            "$93K Tether freeze tied to French home invasions"
+          ],
+          [
+            "August totals",
+            "2 original posts · 19,352 likes · 1,702 replies"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-10_2086785482487456201_1_video.jpg",
+          "media/2026-08/2026-08-24_2091858014236295170_1_video.jpg",
+          "media/2026-08/2026-08-24_2091858014236295170_0_photo.jpg"
+        ],
+        "days": {
+          "10": {
+            "media": "media/2026-08/2026-08-10_2086785482487456201_1_video.jpg",
+            "caption": "Tiffany $5M",
+            "note": "Exposed Tiffany Milanovich over $5M+ support scams"
+          },
+          "24": {
+            "media": "media/2026-08/2026-08-24_2091858014236295170_1_video.jpg",
+            "caption": "M1llionz file",
+            "note": "Named M1llionz in French robberies; $93K Tether frozen"
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · 1 BREAKING FILE · 2.61M VIEWS",
+        "lines": [
+          "FOLLOW THE BRIDGES",
+          "TRACE THE MIXERS",
+          "MAP EVERY ALIAS",
+          "PUBLISH THE GRAPH"
+        ],
+        "detail_photo": "media/derived/sep28_detail_fit.jpg",
+        "main_photo": "media/derived/sep28_graph_bottom_fit.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-28_2104528688469647700_1_photo.jpg",
+          "media/2026-09/2026-09-28_2104528688469647700_0_photo.jpg"
+        ],
+        "days": {
+          "28": {
+            "media": "media/derived/sep28_fit.jpg",
+            "caption": "$387M Bitget",
+            "note": "Tracked DPRK launderers across $387M Bitget and Kelp DAO"
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/indigo_editorial_bg.jpg",
+        "search_text": "TRACE THE $1B+ LAUNDERING ROUTE",
+        "stops": [
+          {
+            "num": "01",
+            "label": "SYNDICATE CHATS",
+            "photo": "media/derived/oct_stop1_fit.jpg",
+            "x": 220,
+            "y": 310,
+            "fit": "contain"
+          },
+          {
+            "num": "02",
+            "label": "GROUP CHATS",
+            "photo": "media/derived/oct_stop2_green_fit.jpg",
+            "x": 820,
+            "y": 420,
+            "fit": "contain"
+          },
+          {
+            "num": "03",
+            "label": "$1B+ LAUNDERED",
+            "photo": "media/derived/oct05_fit.jpg",
+            "x": 280,
+            "y": 780,
+            "fit": "contain"
+          },
+          {
+            "num": "04",
+            "label": "UNDERCOVER",
+            "photo": "media/derived/oct_stop4_green_fit.jpg",
+            "x": 830,
+            "y": 920,
+            "fit": "contain"
+          }
+        ],
+        "leg_labels": [
+          "11,001 BOOKMARKS ON OCT 5",
+          "$30.5M FROZEN ON OCT 30"
+        ],
+        "mantra_note": "Posing as a client inside a $1B+ Lazarus laundering syndicate, then helping execute a $30.5M Arbitrum freeze."
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-05_2107081638073319437_1_photo.jpg",
+          "media/2026-10/2026-10-05_2107081638073319437_0_photo.jpg"
+        ],
+        "days": {
+          "5": {
+            "media": "media/derived/oct05_fit.jpg",
+            "caption": "$1B+ syndicate",
+            "note": "Infiltrated Chinese syndicate laundering $1B+ for Lazarus"
+          },
+          "30": {
+            "media": "",
+            "note": "Arbitrum Security Council freezes ~$30.5M from Binance exploit",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/indigo_editorial_bg.jpg",
+        "kicker": "NOVEMBER 2026 · 1.40M VIEWS · THE RECORD",
+        "title_html": "reasons to follow or fear the penguin",
+        "notes": [
+          "Drops 13.8M-view teasers with one black penguin silhouette",
+          "Freezes $41.5M+ before stolen funds finish bridging",
+          "Defends an innocent investor when police trace a bridge wrong",
+          "Poses as a client inside a $1B+ Lazarus syndicate",
+          "Waits months in silence so real-world arrests can land",
+          "Never lets a scammer who taunts him have the last laugh"
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-17_2122669479700099192_0_photo.jpg",
+          "media/2026-11/2026-11-17_2122669479700099192_1_photo.jpg",
+          "media/2026-11/2026-11-17_2122669479700099192_5_photo.jpg"
+        ],
+        "days": {
+          "17": {
+            "media": "media/derived/nov17_fit.jpg",
+            "caption": "$3M Gate case",
+            "note": "Proved Indian LE mistook Merlin bridge, freezing innocent $3M"
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "2026 IN ONE LEDGER",
+        "rows": [
+          "D C R Y P T O K Q 2 0 2 6",
+          "U P O N C H A I N K Q G R",
+          "Z R F U N D S M V 6 0 M Q",
+          "A Q B I N A N C E M V J W",
+          "C W S T O L E N D N 2 6 V",
+          "H V W A L L E T U 2 2 2 K",
+          "X Y F R O Z E N G 4 3 K D",
+          "B D E X P L O I T Q G R U",
+          "T U B R I D G E J W 1 B G",
+          "Q A R R E S T E D V J W K",
+          "W V I C T I M D T H E F T"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 0,
+            "col": 9,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 9,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 10,
+            "len": 2,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 9,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 9,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 10,
+            "len": 2,
+            "kind": "num"
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 8,
+            "len": 5,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 2,
+          "col": 0,
+          "len": 7
+        },
+        "legend_words": "BTC (23) · FUNDS (14) · CRYPTO (9) · BINANCE (8) · STOLEN (6) · WALLET (6) · FROZEN (5) · THEFT (5) · EXPLOIT (4) · BRIDGE (4) · VICTIM (4) · ARRESTED (3) · ONCHAIN (3)",
+        "legend_numbers": "26 original posts · 60.5M views · 222.0K likes · 43.4K bookmarks · $1B+ syndicate · 2026",
+        "strip_left": "December Finale: Daytwo (Christian Nieves) arrested and indicted by US law enforcement over $4M+ stolen from 30+ victims",
+        "strip_right": "1 original post<br/>488.1K views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-04_2128832171704213716_0_photo.jpg",
+          "media/2026-12/2026-12-04_2128832171704213716_3_video.jpg"
+        ],
+        "days": {
+          "4": {
+            "media": "media/derived/dec04_fit.jpg",
+            "caption": "DOJ indictment",
+            "note": "Daytwo arrested and indicted by US law enforcement"
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "headline_html": "case closed on [[2026]]",
+    "subhead": "The wallets never sleep, and neither does the penguin.",
+    "photos": [
+      "media/2026-02/2026-02-23_2025917891678523644_0_photo.jpg",
+      "media/2026-04/2026-04-03_2040055757211885953_0_photo.jpg",
+      "media/2026-08/2026-08-10_2086785482487456201_1_video.jpg",
+      "media/2026-09/2026-09-28_2104528688469647700_1_photo.jpg",
+      "media/2026-12/2026-12-04_2128832171704213716_0_photo.jpg"
+    ],
+    "stats": [
+      {
+        "value": "26",
+        "label": "Original Posts"
+      },
+      {
+        "value": "60.5M",
+        "label": "Views"
+      },
+      {
+        "value": "222.0K",
+        "label": "Likes"
+      },
+      {
+        "value": "43.4K",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 1 TO DEC 20, 2026 · 26 ORIGINAL & QUOTE POSTS · 26,973 REPLIES"
+  }
+}

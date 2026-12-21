@@ -1,0 +1,1505 @@
+{
+  "slug": "raoulgmi",
+  "handle": "RaoulGMI",
+  "category": "creator_analyst",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Raoul Pal",
+    "first_name": "Raoul",
+    "monogram": "RP",
+    "portrait": "media/2026-07/2026-07-27_2081721395164188817_0_photo.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "raster_art": "Raster",
+    "theemozilla": "Emozilla",
+    "toadswiback": "Diewiththemostlikes",
+    "sares_at": "Sares",
+    "realvision": "Real Vision",
+    "youtube": "YouTube",
+    "agurevich23": "Alex",
+    "maxkarlan": "Max Karlan",
+    "blondie23lmd": "Blondie",
+    "evgeny_re7": "Evgeny",
+    "xcopyart": "XCOPY",
+    "coldie": "Coldie",
+    "rogerdickerman": "Roger Dickerman",
+    "nikitabier": "Nikita Bier",
+    "xer0x_xyz": "Xer0x",
+    "kimasendorf": "Kim Asendorf",
+    "jdh": "JDH",
+    "blockworksdas": "Blockworks DAS",
+    "anthropicai": "Anthropic",
+    "d33v33d0": "D33v33d0",
+    "parataxis_cap": "Parataxis",
+    "goldmembrrr": "Goldmember",
+    "vipowow": "Vipowow",
+    "farokh": "Farokh",
+    "0xbeepit": "Beep It",
+    "thomasfarley": "Thomas Farley",
+    "vivekventures": "Vivek",
+    "dannyryan": "Danny Ryan",
+    "andreassteno": "Andreas Steno",
+    "rosenvoldgeo": "Rosenvold",
+    "peterdiamandis": "Peter Diamandis",
+    "salimismail": "Salim Ismail",
+    "kostascrypto": "Kostas",
+    "truth_terminal": "Truth Terminal",
+    "andyayrey": "Andy Ayrey",
+    "thegoodtimeline": "Ryan",
+    "jamie1coutts": "Jamie Coutts",
+    "suinetwork": "Sui",
+    "nousresearch": "Nous Research",
+    "bitteljulien": "Julien Bittel",
+    "grok": "Grok",
+    "jvisserlabs": "Jordi Visser",
+    "beeple": "Beeple",
+    "erikvoorhees": "Erik Voorhees",
+    "punk6529": "6529",
+    "rewkang": "Rewkang",
+    "dmattin": "David Mattin",
+    "transientlabs": "Transient Labs",
+    "chadcascarilla": "Chad Cascarilla",
+    "bot": "Grok Bot",
+    "armaniferrante": "Armani Ferrante",
+    "jackbutcher": "Jack Butcher",
+    "solanaevents": "Solana Events",
+    "suibasedcamp": "Sui Basecamp",
+    "jungle4eva": "Jungle",
+    "emostaque": "Emad Mostaque",
+    "kevinwshpod": "Kevin",
+    "susouthafrica": "Sui South Africa",
+    "cryptomanran": "Ran Neuner",
+    "micmannsa": "Mic Mann",
+    "shaynemann": "Shayne Mann",
+    "new_era_finance": "New Era Finance",
+    "cryptomichnl": "Michael van de Poppe",
+    "aeyakovenko": "Toly",
+    "aeyakovenko7": "Toly",
+    "toly": "Toly",
+    "solana": "Solana",
+    "gametheorizing": "Game Theorizing",
+    "selinicapital": "Selini Capital",
+    "proofoftalk": "Proof of Talk",
+    "rainisto": "Rainisto",
+    "claudeai": "Claude",
+    "24_hours_art": "24 Hours of Art",
+    "whitewallsapp": "White Walls"
+  },
+  "cover": {
+    "photo": "media/2026-07/2026-07-27_2081721395164188817_0_photo.jpg",
+    "photo_position": "62% 30%",
+    "headline_lines": [
+      "As Ever,",
+      "Zoom Out"
+    ],
+    "callouts": [
+      "FOUNDER AND CEO, GLOBAL MACRO INVESTOR",
+      "CO FOUNDER AND CEO, REAL VISION",
+      "AUTHOR OF THE EVERYTHING CODE",
+      "16 X ARTICLES IN 2026",
+      "1.53M FOLLOWERS",
+      "409 PULLED POSTS · 77.1M VIEWS"
+    ],
+    "edition_label": "Raoul Pal · (2026 Pulled Highlights)"
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · {month_posts:01} PULLED POSTS · {month_views:01} VIEWS",
+        "blurb": "JANUARY OPENED IN THE CULTURE VAULT AND CLOSED IN MIAMI. BETWEEN DIGITAL ART, THE FIRST JOURNEY MAN OF THE YEAR AND A CRYPTO GATHERING FULL OF CHAOS, RAOUL KEPT ASKING ONE QUESTION: WHAT RETAINS VALUE AFTER THE ECONOMIC SINGULARITY?",
+        "script_left": "meet",
+        "script_right": "Raoul",
+        "photo": "media/2026-01/2026-01-24_2015188848800580017_0_photo.jpg",
+        "photo_position": "38% 40%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-24_2015188848800580017_0_photo.jpg",
+          "media/2026-01/2026-01-08_2009264074488709215_0_video.jpg",
+          "media/2026-01/2026-01-24_2015086071705464940_0_photo.jpg"
+        ],
+        "days": {
+          "7": {
+            "note": "Miami calling, the Crypto Gathering awaits",
+            "media": ""
+          },
+          "8": {
+            "note": "First Journey Man of 2026: open source AI",
+            "media": "media/2026-01/2026-01-08_2009264074488709215_0_video.jpg",
+            "caption": "Journey Man"
+          },
+          "9": {
+            "note": "Persona by Sares enters The Culture Vault",
+            "media": "media/2026-01/2026-01-09_2009683508378402817_0_video.jpg",
+            "caption": "Culture Vault"
+          },
+          "10": {
+            "note": "Crypto now, overpriced JPEGs forever",
+            "media": "media/2026-01/2026-01-10_2010034373689553164_0_photo.jpg",
+            "caption": "Salt Bae art"
+          },
+          "12": {
+            "note": "The rules based global order unravels",
+            "media": ""
+          },
+          "14": {
+            "note": "Miami plans, a blast promised for next week",
+            "media": "",
+            "sticky": true
+          },
+          "15": {
+            "note": "What retains value after the Singularity?",
+            "media": "media/2026-01/2026-01-15_2011800545833730401_0_video.jpg",
+            "caption": "Singularity"
+          },
+          "22": {
+            "note": "Let the Miami chaos begin",
+            "media": ""
+          },
+          "23": {
+            "note": "Weekly crypto setup, live from Miami",
+            "media": ""
+          },
+          "24": {
+            "note": "I love Miami!",
+            "media": "media/2026-01/2026-01-24_2015188848800580017_0_photo.jpg",
+            "caption": "Miami stage"
+          },
+          "26": {
+            "note": "Gold outperformance over BTC, zoomed out",
+            "media": "media/2026-01/2026-01-26_2015798620939792686_0_photo.png",
+            "caption": "Gold versus BTC"
+          },
+          "27": {
+            "note": "Downloading Alex on becoming a better investor",
+            "media": "",
+            "sticky": true
+          },
+          "28": {
+            "note": "ChatGPT 5.2 is godawful at creative writing",
+            "media": ""
+          },
+          "29": {
+            "note": "As ever, zoom out on the divergence",
+            "media": "media/2026-01/2026-01-29_2016880049907986472_0_photo.png",
+            "caption": "NDX divergence"
+          },
+          "30": {
+            "note": "Great chat. As ever, hope it helps",
+            "media": ""
+          },
+          "31": {
+            "note": "Welcome to the Exponential Age",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "february wrote the code behind everything",
+        "sub": "90,000 words with Claude, The Universal Code, and his most bookmarked month",
+        "hero_num": "{month_bookmarks:02}",
+        "hero_label": "february bookmarks across {month_posts:02} pulled posts, more than any other pulled month",
+        "rows": [
+          {
+            "lead": "Feb 16 · 5,380 bookmarks",
+            "title": "The Universal Code: Everything is Compute",
+            "detail": "1.6M views, his most bookmarked pulled post of 2026"
+          },
+          {
+            "lead": "Feb 24 · 1.9M views",
+            "title": "I think this is the more correct take on AI disruption",
+            "detail": "4,590 bookmarks, his second most viewed pulled post"
+          },
+          {
+            "lead": "Feb 15",
+            "title": "Claude and I wrote 90,000 words today",
+            "detail": "Towards a book on The Universal Code. What a time to be alive."
+          },
+          {
+            "lead": "Feb 5 · X Article",
+            "title": "Crashes, Manias and Panic's",
+            "detail": "849K views and 1,830 bookmarks to open the month"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Feb 16",
+            "This might be the most uncomfortable article he ever published"
+          ],
+          [
+            "Feb 25",
+            "The Convergence: why every TAM on the planet is about to break"
+          ],
+          [
+            "Active days",
+            "{month_active_days:02} of 28 · {month_likes:02} likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-12_2021947649658957836_0_video.jpg",
+          "media/2026-02/2026-02-06_2019598568353591335_0_photo.jpg",
+          "media/2026-02/2026-02-08_2020578419302666459_0_photo.png"
+        ],
+        "days": {
+          "5": {
+            "note": "X Article: Crashes, Manias and Panic's",
+            "media": ""
+          },
+          "6": {
+            "note": "Presented without comment",
+            "media": "media/2026-02/2026-02-06_2019598568353591335_0_photo.jpg",
+            "caption": "Fear and greed"
+          },
+          "8": {
+            "note": "Claude might be the greatest tech product ever",
+            "media": "media/2026-02/2026-02-08_2020578419302666459_0_photo.png",
+            "caption": "Vault pickup"
+          },
+          "9": {
+            "note": "Everything else is noise. This is THE moment",
+            "media": ""
+          },
+          "12": {
+            "note": "Running a DeFi hedge fund today",
+            "media": "media/2026-02/2026-02-12_2021947649658957836_0_video.jpg",
+            "caption": "DeFi episode"
+          },
+          "13": {
+            "note": "Nobody is ready for AGI in robots",
+            "media": ""
+          },
+          "14": {
+            "note": "Quick poll: what is crypto, best guess?",
+            "media": "",
+            "sticky": true
+          },
+          "15": {
+            "note": "90,000 words with Claude in a single day",
+            "media": ""
+          },
+          "16": {
+            "note": "The Universal Code lands, 5,380 bookmarks",
+            "media": "media/2026-02/2026-02-16_2023516169022677400_0_animated_gif.jpg",
+            "caption": "Vault art"
+          },
+          "19": {
+            "note": "Stablecoins as a geopolitical tool, via Brent",
+            "media": ""
+          },
+          "20": {
+            "note": "Roger is cataloging the story of digital art",
+            "media": ""
+          },
+          "24": {
+            "note": "The more correct take on AI disruption",
+            "media": ""
+          },
+          "25": {
+            "note": "AI agents will double the TAM of technology",
+            "media": ""
+          },
+          "26": {
+            "note": "Universal Law 1: intelligence per energy",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · THE MONTH A CYBERTRUCK DROVE ITSELF INTO THE TIMELINE",
+        "bot_label": "{month_posts:03} PULLED POSTS · {month_views:03} VIEWS · {month_likes:03} LIKES",
+        "photo1": "media/2026-03/2026-03-19_2034723351206195273_0_video.jpg",
+        "tape1": "four year cycle",
+        "photo2": "media/2026-03/2026-03-02_2028615137079259491_0_animated_gif.jpg",
+        "tape2": "Culture Vault",
+        "notes": [
+          [
+            "MAR 18",
+            "TESLA FSD IS NOTHING SHORT OF MAGIC. 23.3M VIEWS, HIS MOST VIEWED PULLED POST OF 2026"
+          ],
+          [
+            "MAR 8",
+            "LIQUIDITY IS RISING WHILE THE CHARTISTS SAY CRYPTO IS OVER. HE DOES NOT AGREE"
+          ],
+          [
+            "MAR 19",
+            "THE FOUR YEAR CYCLE ISN'T THE STORY ANYMORE, WITH ED AND TJ OF PARATAXIS"
+          ]
+        ],
+        "title": "a cybertruck drove itself"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-19_2034723351206195273_0_video.jpg",
+          "media/2026-03/2026-03-02_2028615137079259491_0_animated_gif.jpg",
+          "media/2026-03/2026-03-12_2032237658345185592_0_video.jpg"
+        ],
+        "days": {
+          "2": {
+            "note": "Ninento Supercluster joins The Culture Vault",
+            "media": "media/2026-03/2026-03-02_2028615137079259491_0_animated_gif.jpg",
+            "caption": "Pixel art"
+          },
+          "3": {
+            "note": "Three old macro blokes and a Canadian",
+            "media": ""
+          },
+          "5": {
+            "note": "Claude is the greatest product of all time",
+            "media": ""
+          },
+          "6": {
+            "note": "There is no stopping the tech revolution",
+            "media": "",
+            "sticky": true
+          },
+          "7": {
+            "note": "Kim Asendorf's new Pixel Pod works",
+            "media": "media/2026-03/2026-03-07_2030383979669393482_0_video.jpg",
+            "caption": "Pixel Pods"
+          },
+          "8": {
+            "note": "Chartists say it is over. He does not agree",
+            "media": ""
+          },
+          "12": {
+            "note": "An AI grew a tomato",
+            "media": "media/2026-03/2026-03-12_2032237658345185592_0_video.jpg",
+            "caption": "AI tomato"
+          },
+          "15": {
+            "note": "Hunting for intimate omakase in NYC",
+            "media": ""
+          },
+          "16": {
+            "note": "XCOPY may outsell Banksy and Hirst",
+            "media": ""
+          },
+          "18": {
+            "note": "Tesla FSD is nothing short of magic",
+            "media": ""
+          },
+          "19": {
+            "note": "The four year cycle is not the story anymore",
+            "media": "media/2026-03/2026-03-19_2034723351206195273_0_video.jpg",
+            "caption": "Cycle talk"
+          },
+          "23": {
+            "note": "Anthropic ships a big feature every few days",
+            "media": ""
+          },
+          "24": {
+            "note": "One week left, the playing field is open",
+            "media": "",
+            "sticky": true
+          },
+          "26": {
+            "note": "A Miami panel, posted while travelling",
+            "media": "media/derived/mar26_clean.jpg",
+            "caption": "Miami panel"
+          },
+          "30": {
+            "note": "Doom on Iran, echoes of the Ukraine panic",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "april watched the liquidity tide turn upward",
+        "sub": "{month_posts:04} pulled posts · {month_likes:04} likes, 4.24M views",
+        "hero_num": "{month_likes:04}",
+        "hero_label": "april likes across {month_posts:04} pulled posts · {month_views:04} views",
+        "hits": [
+          {
+            "meta": "Apr 8 · Liquidity",
+            "text": "Total Global Liquidity is rising. \"Try not to over think it.\"",
+            "stat": "605K views · 6,490 likes"
+          },
+          {
+            "meta": "Apr 6 · Patience",
+            "text": "\"Too many people trade.\" Too few accumulate and let it compound",
+            "stat": "283K views · 4,259 likes"
+          },
+          {
+            "meta": "Apr 27 · After AGI",
+            "text": "Forget UBI. The answer is Universal Basic Equity",
+            "stat": "238K views · 1,369 bookmarks"
+          }
+        ],
+        "mantra": {
+          "quote": "\"Try not to over think it.\"",
+          "meta": "APR 8, 2026"
+        },
+        "footer_rows": [
+          [
+            "Apr 16",
+            "Wall Street is moving onchain, with Etherealize"
+          ],
+          [
+            "Apr 26",
+            "With Kostas and the Mysten and Sui team in Athens"
+          ],
+          [
+            "Active days",
+            "{month_active_days:04} of 30 · {month_bookmarks:04} bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-26_2048357811759743327_1_photo.jpg",
+          "media/2026-04/2026-04-26_2048357811759743327_0_photo.jpg",
+          "media/2026-04/2026-04-07_2041662421639573894_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Join us in Geneva, it will be a great event",
+            "media": ""
+          },
+          "3": {
+            "note": "Blockchain was built for machines, not humans",
+            "media": "media/derived/2026-04-03_2040044086296506794_0_video_fit.jpg",
+            "caption": "Agent economy"
+          },
+          "6": {
+            "note": "Too many people trade, too few accumulate",
+            "media": ""
+          },
+          "7": {
+            "note": "The ETH/BTC cross is getting interesting",
+            "media": "media/2026-04/2026-04-07_2041662421639573894_0_photo.jpg",
+            "caption": "ETH/BTC cross"
+          },
+          "8": {
+            "note": "Liquidity is rising. Try not to over think it",
+            "media": ""
+          },
+          "9": {
+            "note": "The institutional wave is already being built",
+            "media": "media/2026-04/2026-04-09_2042212932885631224_0_video.jpg",
+            "caption": "Bullish talk"
+          },
+          "11": {
+            "note": "An update of his view, if you care",
+            "media": "",
+            "sticky": true
+          },
+          "13": {
+            "note": "A single arrow pointing down the feed",
+            "media": ""
+          },
+          "14": {
+            "note": "The Everything Code in a nutshell",
+            "media": ""
+          },
+          "15": {
+            "note": "NDX and liquidity, a 97% correlation",
+            "media": ""
+          },
+          "16": {
+            "note": "Wall Street is moving onchain",
+            "media": "media/2026-04/2026-04-16_2044775651954045063_0_video.jpg",
+            "caption": "Etherealize"
+          },
+          "17": {
+            "note": "The smartest, kindest people he has ever met",
+            "media": ""
+          },
+          "23": {
+            "note": "Institutions break faster than they adapt",
+            "media": "media/2026-04/2026-04-23_2047288618675318787_0_video.jpg",
+            "caption": "Diamandis chat"
+          },
+          "26": {
+            "note": "Athens, with Kostas and the Sui team",
+            "media": "media/2026-04/2026-04-26_2048357811759743327_1_photo.jpg",
+            "caption": "Athens crew"
+          },
+          "27": {
+            "note": "Universal Basic Equity, a pension after AGI",
+            "media": ""
+          },
+          "29": {
+            "note": "Down a deep rabbit hole with Truth Terminal",
+            "media": ""
+          },
+          "30": {
+            "note": "Thirty years on, closer to the universe",
+            "media": "media/2026-04/2026-04-30_2049884482183045616_0_video.jpg",
+            "caption": "Abra Real Vision"
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "may 2026 · {month_posts:05} pulled posts · {month_views:05} views",
+        "top_right": "{month_likes:05} likes · {month_active_days:05} active days",
+        "mid_caption": "three X Articles, one Universal Code, and too many time zones to count",
+        "center_quote": "The greatest mistake in crypto isn't bad timing. It's touching a position you should have held forever.",
+        "photo": "media/2026-05/2026-05-28_2059969938023154065_0_video.jpg",
+        "bot_label": "From The Journeyman, May 28, 2026"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-28_2059969938023154065_0_video.jpg",
+          "media/2026-05/2026-05-21_2057465222986711312_0_video.jpg",
+          "media/2026-05/2026-05-14_2054894500443516974_0_video.jpg"
+        ],
+        "days": {
+          "8": {
+            "note": "Travelling so much he lost track of the day",
+            "media": ""
+          },
+          "9": {
+            "note": "Welcome to the Exponential Age",
+            "media": "media/2026-05/2026-05-09_2052975671257776403_0_photo.jpg",
+            "caption": "Pixel art friend"
+          },
+          "11": {
+            "note": "A rising probability of a super cycle",
+            "media": ""
+          },
+          "13": {
+            "note": "The Universal Code, presented at Sui Live",
+            "media": "media/2026-05/2026-05-13_2054673756115652772_0_video.jpg",
+            "caption": "Sui Live"
+          },
+          "14": {
+            "note": "Crypto art and impermanence, with Coldie",
+            "media": "media/2026-05/2026-05-14_2054894500443516974_0_video.jpg",
+            "caption": "Coldie talk"
+          },
+          "16": {
+            "note": "Rates will not blow up the economy, anon",
+            "media": ""
+          },
+          "17": {
+            "note": "Who uses Hermes agents in the wildest way?",
+            "media": "",
+            "sticky": true
+          },
+          "18": {
+            "note": "The US China AI race nobody can afford to lose",
+            "media": ""
+          },
+          "20": {
+            "note": "The Economic Singularity in a nutshell",
+            "media": ""
+          },
+          "21": {
+            "note": "Global liquidity with Julien Bittel",
+            "media": "media/derived/may21_clean.jpg",
+            "caption": "Liquidity"
+          },
+          "23": {
+            "note": "The greatest pfps, and only five exist",
+            "media": ""
+          },
+          "24": {
+            "note": "Is this true? Grok as the killer social AI app",
+            "media": ""
+          },
+          "26": {
+            "note": "Sui is built differently",
+            "media": "",
+            "sticky": true
+          },
+          "27": {
+            "note": "Mate, why has crypto got ebola?",
+            "media": ""
+          },
+          "28": {
+            "note": "Never touch a position you should hold forever",
+            "media": "media/2026-05/2026-05-28_2059969938023154065_0_video.jpg",
+            "caption": "Journeyman"
+          },
+          "29": {
+            "note": "As ever, a great conversation with Kevin",
+            "media": ""
+          },
+          "30": {
+            "note": "Saturday thoughts while writing GMI",
+            "media": ""
+          },
+          "31": {
+            "note": "This, he thinks, is under appreciated",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/2026-06/2026-06-18_2067580083045278112_0_video.jpg",
+        "headline1": "a summer of questions, and an AI of his own",
+        "headline2": "june built an Exponential Age index and taught his thinking to talk back",
+        "widget_title": "FOUR JUNE MOMENTS FROM THE PULLED POSTS",
+        "big_stat": "{month_views:06} views",
+        "rows": [
+          [
+            "Jun 21 · Index",
+            "An Exponential Age index built on Universal Code Law 1"
+          ],
+          [
+            "Jun 25 · Live AMA",
+            "Special Drinks with Raoul, ten member questions answered"
+          ],
+          [
+            "Jun 29 · AI Raoul",
+            "Sit and talk to my AI on Real Vision, trained on a decade"
+          ],
+          [
+            "Jun 13 · Fable",
+            "The ban on Fable and Mythos reads like censorship"
+          ]
+        ],
+        "bottom_note": "{month_active_days:06} active days · {month_likes:06} likes · {month_bookmarks:06} bookmarks"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-11_2065043367961280875_0_video.jpg",
+          "media/2026-06/2026-06-21_2068831275528462363_0_photo.jpg",
+          "media/2026-06/2026-06-18_2067580083045278112_0_video.jpg"
+        ],
+        "days": {
+          "11": {
+            "note": "The biggest marketplace will be data AI needs",
+            "media": "media/2026-06/2026-06-11_2065043367961280875_0_video.jpg",
+            "caption": "Data markets"
+          },
+          "12": {
+            "note": "Giga Chad, getting more valuable by the day",
+            "media": ""
+          },
+          "13": {
+            "note": "The Fable ban reads like censorship",
+            "media": ""
+          },
+          "17": {
+            "note": "The big tell about Warsh is productivity",
+            "media": ""
+          },
+          "18": {
+            "note": "Separate thought from the state",
+            "media": "media/2026-06/2026-06-18_2067580083045278112_0_video.jpg",
+            "caption": "Voorhees"
+          },
+          "21": {
+            "note": "An Exponential Age index, built on Law 1",
+            "media": "media/2026-06/2026-06-21_2068831275528462363_0_photo.jpg",
+            "caption": "Exp. index"
+          },
+          "22": {
+            "note": "Ten questions that make him think hardest",
+            "media": ""
+          },
+          "23": {
+            "note": "Two days left to send in a question",
+            "media": ""
+          },
+          "24": {
+            "note": "Send me your best",
+            "media": "",
+            "sticky": true
+          },
+          "25": {
+            "note": "Special Drinks with Raoul AMA goes live",
+            "media": ""
+          },
+          "27": {
+            "note": "A 6529 thread on ASI and our collective future",
+            "media": ""
+          },
+          "28": {
+            "note": "Every RV Pro trade call, on record",
+            "media": ""
+          },
+          "29": {
+            "note": "You can now sit and talk to my AI",
+            "media": ""
+          },
+          "30": {
+            "note": "The Princess Bride must not be desecrated",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "july gathered the thinkers of the Exponential Age",
+        "sub": "three X Articles, paella in Texas, and a little Ibiza in between",
+        "hero_num": "{month_likes:07}",
+        "hero_label": "july likes, his most liked pulled month · {month_posts:07} pulled posts · {month_views:07} views",
+        "rows": [
+          {
+            "lead": "Jul 7",
+            "title": "X Article: The Everything Code",
+            "detail": "318K views and 798 bookmarks for the framework behind the book"
+          },
+          {
+            "lead": "Jul 14",
+            "title": "X Article: The Exponential Age",
+            "detail": "AI as the greatest innovation since splitting the atom"
+          },
+          {
+            "lead": "Jul 28",
+            "title": "X Article: Where Crypto Fits",
+            "detail": "The rails for an economy heading onchain, 524 bookmarks"
+          },
+          {
+            "lead": "Jul 27",
+            "title": "Sometimes we do a little Ibiza",
+            "detail": "A cigar, a quiet afternoon, and the portraits of the year"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Jul 6",
+            "Teaching Texas the way of paella"
+          ],
+          [
+            "Jul 31",
+            "A November 2013 GMI note telling subscribers to buy Bitcoin"
+          ],
+          [
+            "Active days",
+            "{month_active_days:07} of 31 · {month_bookmarks:07} bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-27_2081720661433524497_0_photo.jpg",
+          "media/2026-07/2026-07-06_2073960127019852187_1_photo.jpg",
+          "media/2026-07/2026-07-06_2074237638786113979_0_photo.jpg"
+        ],
+        "days": {
+          "4": {
+            "note": "A lot of you told me what actually changed",
+            "media": ""
+          },
+          "5": {
+            "note": "Pricing closes at midnight ET tonight",
+            "media": ""
+          },
+          "6": {
+            "note": "Teaching Texas the way of paella",
+            "media": "media/2026-07/2026-07-06_2073960127019852187_0_photo.jpg",
+            "caption": "Paella day"
+          },
+          "7": {
+            "note": "X Article: The Everything Code",
+            "media": ""
+          },
+          "8": {
+            "note": "Everyone has an opinion on the stock market",
+            "media": "media/2026-07/2026-07-08_2074912839949558201_0_photo.jpg",
+            "caption": "Liquidity"
+          },
+          "9": {
+            "note": "Nobody can afford to pull the plug this time",
+            "media": "media/2026-07/2026-07-09_2075210409166909572_0_video.jpg",
+            "caption": "AI race"
+          },
+          "10": {
+            "note": "GDP grows from people, productivity and debt",
+            "media": "media/2026-07/2026-07-10_2075647263616147691_0_video.jpg",
+            "caption": "GDP formula"
+          },
+          "13": {
+            "note": "Crypto was made for the age ahead",
+            "media": "media/derived/2026-07-13_2076721878345920824_0_video_fit.jpg",
+            "caption": "Crypto rails"
+          },
+          "14": {
+            "note": "X Article: The Exponential Age",
+            "media": ""
+          },
+          "15": {
+            "note": "The biggest problem: running out of people",
+            "media": "media/2026-07/2026-07-15_2077416907427225701_0_video.jpg",
+            "caption": "Demographics"
+          },
+          "23": {
+            "note": "Below 11% a year, you tread water",
+            "media": "media/2026-07/2026-07-23_2080266544219640020_0_video.jpg",
+            "caption": "11% hurdle"
+          },
+          "24": {
+            "note": "$200 a month for PhD level AI",
+            "media": "media/2026-07/2026-07-24_2080652886204100638_0_video.jpg",
+            "caption": "Cost of AI"
+          },
+          "27": {
+            "note": "Sometimes we do a little Ibiza",
+            "media": "media/2026-07/2026-07-27_2081721395164188817_0_photo.jpg",
+            "caption": "Ibiza mood"
+          },
+          "28": {
+            "note": "Close the laptop and go for a walk",
+            "media": "media/2026-07/2026-07-28_2082190241683694029_0_video.jpg",
+            "caption": "Big picture"
+          },
+          "29": {
+            "note": "Long term trends, and conviction in L1s",
+            "media": "media/2026-07/2026-07-29_2082528040920158412_0_video.jpg",
+            "caption": "L1 conviction"
+          },
+          "30": {
+            "note": "Consciousness is the substrate",
+            "media": ""
+          },
+          "31": {
+            "note": "A 2013 GMI note that said buy Bitcoin",
+            "media": "media/derived/2026-07-31_2083174540088152569_0_photo_fit.jpg",
+            "caption": "GMI 2013"
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "august followed the agents onto the blockchain",
+        "sub": "retirement math, robots with legs, and the book taking shape",
+        "hero_num": "{month_views:08}",
+        "hero_label": "august views across {month_posts:08} pulled posts · {month_bookmarks:08} bookmarks",
+        "rows": [
+          {
+            "lead": "Aug 11",
+            "title": "X Article: The Retirement Crisis",
+            "detail": "The median American worker has $955 saved for retirement"
+          },
+          {
+            "lead": "Aug 20",
+            "title": "X Article: Intelligence is Growing Legs",
+            "detail": "Robots solve one of the biggest problems in the debt story"
+          },
+          {
+            "lead": "Aug 26",
+            "title": "X Article: DeFi Wasn't Meant For You",
+            "detail": "The agentic economy is going to run onchain"
+          },
+          {
+            "lead": "Aug 31",
+            "title": "21 years writing about why the economy stopped working",
+            "detail": "The Everything Code, revealed as a book"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Aug 26",
+            "CZ: the currency for AI is crypto"
+          ],
+          [
+            "Aug 28",
+            "A hundred agents for every human, maybe"
+          ],
+          [
+            "Active days",
+            "{month_active_days:08} of 31 · {month_likes:08} likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-31_2094471185060773891_0_photo.jpg",
+          "media/2026-08/2026-08-20_2090464688081600832_0_photo.jpg",
+          "media/2026-08/2026-08-24_2091727759957799122_0_photo.jpg"
+        ],
+        "days": {
+          "6": {
+            "note": "Three days to move money from the Caymans",
+            "media": "media/derived/2026-08-06_2085386325461512638_0_video_fit.jpg",
+            "caption": "Old plumbing"
+          },
+          "7": {
+            "note": "Bottleneck theory: find what stands in the way",
+            "media": "media/2026-08/2026-08-07_2085779691646898273_0_video.jpg",
+            "caption": "Bottlenecks"
+          },
+          "9": {
+            "note": "Fable 5 is magic, but the fees are insane",
+            "media": ""
+          },
+          "10": {
+            "note": "In the next year, AI will be smarter than us",
+            "media": "media/2026-08/2026-08-10_2086917192080044414_0_video.jpg",
+            "caption": "Smarter AI"
+          },
+          "11": {
+            "note": "$955 saved for retirement, not 955k",
+            "media": "media/2026-08/2026-08-11_2087275831446134926_0_photo.png",
+            "caption": "$955 saved"
+          },
+          "12": {
+            "note": "AI and robots are our way out of the debt trap",
+            "media": "media/2026-08/2026-08-12_2087673509367734575_0_video.jpg",
+            "caption": "Deflation"
+          },
+          "13": {
+            "note": "GDP as we know it will be obsolete by 2030",
+            "media": ""
+          },
+          "14": {
+            "note": "Everything is coming onchain",
+            "media": "media/2026-08/2026-08-14_2088324736388657526_0_video.jpg",
+            "caption": "Onchain"
+          },
+          "15": {
+            "note": "So obvious, yet people trade it away",
+            "media": ""
+          },
+          "20": {
+            "note": "The Universal Code, two years in the making",
+            "media": "media/2026-08/2026-08-20_2090464688081600832_0_photo.jpg",
+            "caption": "Universal Code"
+          },
+          "21": {
+            "note": "Real connection lives in inconvenience",
+            "media": ""
+          },
+          "22": {
+            "note": "Bitcoin sharply oversold versus Nasdaq",
+            "media": "media/2026-08/2026-08-22_2090992198959628611_0_photo.jpg",
+            "caption": "BTC vs Nasdaq"
+          },
+          "23": {
+            "note": "Humanoid production is ramping up",
+            "media": ""
+          },
+          "24": {
+            "note": "Heaven",
+            "media": "media/2026-08/2026-08-24_2091727759957799122_0_photo.jpg",
+            "caption": "Heaven"
+          },
+          "25": {
+            "note": "Laughed out of rooms for the agentic economy",
+            "media": ""
+          },
+          "26": {
+            "note": "The currency for AI is crypto",
+            "media": "media/2026-08/2026-08-26_2092704327227867585_0_video.jpg",
+            "caption": "AI money"
+          },
+          "27": {
+            "note": "The cycle has more runway than people think",
+            "media": "media/2026-08/2026-08-27_2092970956507492638_0_video.jpg",
+            "caption": "Cycle runway"
+          },
+          "28": {
+            "note": "A hundred agents for every human, maybe",
+            "media": ""
+          },
+          "29": {
+            "note": "The agent economy is ramping",
+            "media": "media/2026-08/2026-08-29_2093731342152245501_0_video.jpg",
+            "caption": "Agents"
+          },
+          "31": {
+            "note": "The Everything Code, the book, revealed",
+            "media": "media/2026-08/2026-08-31_2094471185060773891_0_photo.jpg",
+            "caption": "The book"
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · {month_posts:09} PULLED POSTS · {month_views:09} VIEWS",
+        "lines": [
+          "the book",
+          "found its",
+          "first",
+          "readers."
+        ],
+        "detail_photo": "media/2026-09/2026-09-25_2103510959549563227_0_photo.jpg",
+        "main_photo": "media/2026-09/2026-09-07_2097037995308109869_0_video.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-25_2103541536114008268_0_photo.jpg",
+          "media/2026-09/2026-09-26_2103707364830675205_0_video.jpg",
+          "media/2026-09/2026-09-24_2103135131976294422_0_video.jpg"
+        ],
+        "days": {
+          "5": {
+            "note": "Someone had fun with the AI version of me",
+            "media": ""
+          },
+          "6": {
+            "note": "This is the world we are going into",
+            "media": ""
+          },
+          "7": {
+            "note": "Not very good at sponsor reads for my own book",
+            "media": "media/2026-09/2026-09-07_2097037995308109869_0_video.jpg",
+            "caption": "Book preorder"
+          },
+          "8": {
+            "note": "X Article: Why The Buildout Can't Stop",
+            "media": ""
+          },
+          "9": {
+            "note": "He asked the AI him how much you need to earn",
+            "media": "media/2026-09/2026-09-09_2097823101694189975_0_video.jpg",
+            "caption": "Hyperscalers"
+          },
+          "10": {
+            "note": "The bond panic is noise",
+            "media": "media/derived/sep10_clean.jpg",
+            "caption": "Bond panic"
+          },
+          "11": {
+            "note": "The Palvatar: his video AI is kinda creepy",
+            "media": ""
+          },
+          "13": {
+            "note": "Thousands talk to his digital mind each week",
+            "media": ""
+          },
+          "14": {
+            "note": "The economy runs on one giant credit card",
+            "media": ""
+          },
+          "15": {
+            "note": "Sweating short horizons means you get it wrong",
+            "media": ""
+          },
+          "22": {
+            "note": "No time to read? Let AI me summarise",
+            "media": ""
+          },
+          "23": {
+            "note": "BlackRock gets the rails right",
+            "media": ""
+          },
+          "24": {
+            "note": "The GMI Monthly from May 2014, dug up",
+            "media": "media/derived/2026-09-24_2103202098464837874_0_photo_fit.jpg",
+            "caption": "GMI 2014"
+          },
+          "25": {
+            "note": "Pre order The Everything Code, out Nov 3rd",
+            "media": "media/derived/2026-09-25_2103510959549563227_0_photo_fit.jpg",
+            "caption": "Early copies"
+          },
+          "26": {
+            "note": "Jungle, live in Dallas",
+            "media": "media/2026-09/2026-09-26_2103707364830675205_0_video.jpg",
+            "caption": "Jungle live"
+          },
+          "27": {
+            "note": "Opus 5.5 is absurdly good. AGI is close",
+            "media": ""
+          },
+          "28": {
+            "note": "Can a machine that learned from him think?",
+            "media": ""
+          },
+          "29": {
+            "note": "Doomspreading on AI and bond yields",
+            "media": ""
+          },
+          "30": {
+            "note": "X Article: Here Comes The Sun",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/oct_route_indigo_bg.jpg",
+        "search_text": "october, the countdown to his first book",
+        "stops": [
+          {
+            "num": "01",
+            "label": "21 years of GMI",
+            "photo": "media/derived/oct23_gmi_square.jpg"
+          },
+          {
+            "num": "02",
+            "label": "macro talk, Oct 29",
+            "photo": "media/2026-10/2026-10-29_2115892105792856515_0_video.jpg"
+          },
+          {
+            "num": "03",
+            "label": "number 1 on Amazon",
+            "photo": "media/2026-10/2026-10-28_2115535093750018223_0_photo.jpg"
+          },
+          {
+            "num": "04",
+            "label": "signed in Singapore",
+            "photo": "media/2026-10/2026-10-30_2116204070252032430_2_photo.jpg"
+          }
+        ],
+        "leg_labels": [
+          "Oct 26 to Oct 27",
+          "Oct 28 to Oct 30"
+        ],
+        "mantra_note": "Oct 31: \"We have about four years.\""
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-30_2116204070252032430_2_photo.jpg",
+          "media/2026-10/2026-10-30_2116204070252032430_0_photo.jpg",
+          "media/2026-10/2026-10-29_2115862891849220359_0_photo.jpg"
+        ],
+        "days": {
+          "22": {
+            "note": "Democratising financial intelligence",
+            "media": ""
+          },
+          "23": {
+            "note": "Twenty one years of GMI: debt, demographics",
+            "media": ""
+          },
+          "26": {
+            "note": "Four frameworks, one code, on The Journeyman",
+            "media": ""
+          },
+          "27": {
+            "note": "One week until The Everything Code is out",
+            "media": "media/2026-10/2026-10-27_2114945696725885028_0_video.jpg",
+            "caption": "Token2049"
+          },
+          "28": {
+            "note": "Number 1 in its category on Amazon",
+            "media": "media/derived/2026-10-28_2115535093750018223_0_photo_fit.jpg",
+            "caption": "Amazon no. 1"
+          },
+          "29": {
+            "note": "A sneak peek at the table of contents",
+            "media": "media/derived/2026-10-29_2115862891849220359_0_photo_fit.jpg",
+            "caption": "Contents"
+          },
+          "30": {
+            "note": "Signing early copies at Sui Basecamp",
+            "media": "media/2026-10/2026-10-30_2116204070252032430_0_photo.jpg",
+            "caption": "Book signing"
+          },
+          "31": {
+            "note": "We have about four years",
+            "media": "media/2026-10/2026-10-31_2116516765077270755_0_video.jpg",
+            "caption": "Four years"
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/nov_reasons_indigo_bg.jpg",
+        "kicker": "NOVEMBER 2026 · {month_posts:11} PULLED POSTS · {month_views:11} VIEWS · {month_likes:11} LIKES",
+        "title_html": "reasons to follow (or unfollow) Raoul",
+        "notes": [
+          "his first book, The Everything Code, finally landed on Nov 3",
+          "he celebrated the launch and admits he did not celebrate responsibly",
+          "he says the wine in a box should be called Botty Box",
+          "he reads every single review readers leave for the book",
+          "he believes what endures is community, nature and each other",
+          "he posted a quick, honest update when times got tough for Real Vision"
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-06_2118720070595871024_0_photo.jpg",
+          "media/2026-11/2026-11-04_2118042456176386538_1_photo.jpg",
+          "media/2026-11/2026-11-26_2125999566734688289_0_video.jpg"
+        ],
+        "days": {
+          "4": {
+            "note": "My first book is out, celebrated responsibly",
+            "media": "media/2026-11/2026-11-04_2118042456176386538_1_photo.jpg",
+            "caption": "Book launch"
+          },
+          "5": {
+            "note": "If the system feels rigged, you are right",
+            "media": "media/2026-11/2026-11-05_2118329049097420891_0_video.jpg",
+            "caption": "Rigged system"
+          },
+          "6": {
+            "note": "On stage at the Summit in Johannesburg",
+            "media": "media/2026-11/2026-11-06_2118720070595871024_0_photo.jpg",
+            "caption": "Joburg panel"
+          },
+          "7": {
+            "note": "Chains are infrastructure, the token never was",
+            "media": "media/2026-11/2026-11-07_2119084712849232311_0_video.jpg",
+            "caption": "Chains"
+          },
+          "9": {
+            "note": "Digital art remains his favorite world",
+            "media": ""
+          },
+          "10": {
+            "note": "Debasement of currency is a tax you cannot see",
+            "media": "media/derived/2026-11-10_2120276344089010437_0_photo_fit.jpg",
+            "caption": "Debasement"
+          },
+          "11": {
+            "note": "After 35 years, what endures is community",
+            "media": ""
+          },
+          "12": {
+            "note": "GDP grows three ways, and more people is gone",
+            "media": "media/2026-11/2026-11-12_2121001356035039393_0_photo.jpg",
+            "caption": "Robots line"
+          },
+          "13": {
+            "note": "A lily patch doubles every day",
+            "media": "media/2026-11/2026-11-13_2121311494172180753_1_photo.jpg",
+            "caption": "Lily pads"
+          },
+          "14": {
+            "note": "This is not 2000 all over again",
+            "media": "media/2026-11/2026-11-14_2121747874782347490_0_video.jpg",
+            "caption": "Not 2000"
+          },
+          "23": {
+            "note": "Drinks with Raoul is back this Wednesday",
+            "media": ""
+          },
+          "24": {
+            "note": "Blackout Wednesday, respecting local customs",
+            "media": "",
+            "sticky": true
+          },
+          "25": {
+            "note": "Drinks with Raoul goes live, markets and macro",
+            "media": "media/2026-11/2026-11-25_2125657608627392537_0_video.jpg",
+            "caption": "Drinks live"
+          },
+          "26": {
+            "note": "Breakpoint, with Toly on The Journeyman",
+            "media": "media/2026-11/2026-11-26_2125999566734688289_0_video.jpg",
+            "caption": "Breakpoint"
+          },
+          "27": {
+            "note": "Black Friday at Real Vision",
+            "media": ""
+          },
+          "28": {
+            "note": "Times are tough: an update for the community",
+            "media": ""
+          },
+          "29": {
+            "note": "Last few hours of the Black Friday sale",
+            "media": ""
+          },
+          "30": {
+            "note": "Petrodollar to programmable dollar",
+            "media": "media/2026-11/2026-11-30_2127473637439746187_0_photo.jpg",
+            "caption": "Dollar shift"
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "the words and numbers of 2026",
+        "rows": [
+          "E 2 0 2 6 K R T V P X N M",
+          "X B L I Q U I D I T Y K Z",
+          "P X E X P O N E N T I A L",
+          "O R D E B A S E M E N T K",
+          "N Q 4 0 9 X Z H C T D V W",
+          "E T A G E N T S K F M Q R",
+          "N V C R Y P T O Z Q W H J",
+          "T Q 7 7 . 1 M R X H S M P",
+          "I M D E B T K P N D V W Q",
+          "A R W 2 9 2 . 6 K X T Q L",
+          "L F S I N G U L A R I T Y"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 1,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "len": 9,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 11,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "len": 10,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 3,
+            "len": 6,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 2,
+            "len": 11,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 0,
+          "col": 0,
+          "len": 11
+        },
+        "legend_words": "Pulled posts mentioning each word: EXPONENTIAL 64 · CRYPTO 63 · LIQUIDITY 31 · DEBT 31 · DEBASEMENT 24 · SINGULARITY 24",
+        "legend_numbers": "409 PULLED POSTS · 77.1M VIEWS · 292.6K LIKES · 76.8K BOOKMARKS · 2026",
+        "strip_left": "December closed with the four sectors that win The Exponential Age, a look ahead to 2027, and six lines from the book.",
+        "strip_right": "{month_posts:12} pulled posts<br/>{month_views:12} views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-18_2133963539878498476_0_photo.jpg",
+          "media/derived/2026-12-19_2134291410803474895_0_photo_fit.jpg",
+          "media/2026-12/2026-12-17_2133608216944644434_0_video.jpg"
+        ],
+        "days": {
+          "13": {
+            "note": "Rainisto, Fear and Loathing meets AI",
+            "media": ""
+          },
+          "14": {
+            "note": "X Article: My Christmas Gift Guide",
+            "media": ""
+          },
+          "15": {
+            "note": "Not a liquidity cycle, the dollar drives it",
+            "media": "media/2026-12/2026-12-15_2132930108256108846_0_video.jpg",
+            "caption": "Financial conditions"
+          },
+          "16": {
+            "note": "What holds value when AI does everything?",
+            "media": "media/2026-12/2026-12-16_2133306428748378502_0_video.jpg",
+            "caption": "XCOPY wall"
+          },
+          "17": {
+            "note": "A look ahead to 2027 on The Journeyman",
+            "media": "media/2026-12/2026-12-17_2133608216944644434_0_video.jpg",
+            "caption": "2027 outlook"
+          },
+          "18": {
+            "note": "The four sectors that win The Exponential Age",
+            "media": "media/derived/2026-12-18_2133963539878498476_0_photo_fit.jpg",
+            "caption": "Four sectors"
+          },
+          "19": {
+            "note": "Six lines of the book worth reading",
+            "media": "media/derived/2026-12-19_2134291410803474895_0_photo_fit.jpg",
+            "caption": "Six lines"
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "headline_html": "as ever, [[zoom out]]",
+    "subhead": "409 pulled posts from Jan 7 to Dec 19, 2026: liquidity, the Exponential Age, and a first book out on Nov 3.",
+    "photos": [
+      "media/2026-07/2026-07-27_2081721395164188817_0_photo.jpg",
+      "media/2026-10/2026-10-30_2116204070252032430_2_photo.jpg",
+      "media/2026-01/2026-01-24_2015188848800580017_0_photo.jpg",
+      "media/2026-11/2026-11-06_2118720070595871024_0_photo.jpg",
+      "media/2026-08/2026-08-31_2094471185060773891_0_photo.jpg"
+    ],
+    "stats": [
+      {
+        "value": "409",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "77.1M",
+        "label": "Pulled Views"
+      },
+      {
+        "value": "292.6K",
+        "label": "Likes"
+      },
+      {
+        "value": "76.8K",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "Raoul Pal · Jan 7 to Dec 19, 2026 · 183 active days"
+  }
+}

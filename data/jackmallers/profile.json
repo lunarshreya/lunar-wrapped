@@ -1,0 +1,36 @@
+{
+ "created_at": "2014-02-25T00:44:09.000Z",
+ "description": "Yo",
+ "entities": {
+  "url": {
+   "urls": [
+    {
+     "display_url": "strike.me",
+     "end": 23,
+     "expanded_url": "https://strike.me",
+     "start": 0,
+     "url": "https://t.co/IaXpF3ah97"
+    }
+   ]
+  }
+ },
+ "id": "2360241314",
+ "location": "Chicago, IL",
+ "name": "Jack Mallers",
+ "pinned_tweet_id": "895818261429878784",
+ "profile_banner_url": "https://pbs.twimg.com/profile_banners/2360241314/1706055125",
+ "profile_image_url": "https://pbs.twimg.com/profile_images/1865106740397621248/0zv_Fccm_normal.jpg",
+ "protected": false,
+ "public_metrics": {
+  "followers_count": 712950,
+  "following_count": 705,
+  "like_count": 18860,
+  "listed_count": 5667,
+  "media_count": 1346,
+  "tweet_count": 10920
+ },
+ "url": "https://t.co/IaXpF3ah97",
+ "username": "jackmallers",
+ "verified": true,
+ "verified_type": "blue"
+}

@@ -1,0 +1,43 @@
+{
+ "created_at": "2014-02-26T22:49:15.000Z",
+ "description": "GP @CrucibleCap. investing where energy, compute, and materials meet markets. thermodynamics enjoyer. priors in trading, oil & gas, and bitcoin.",
+ "entities": {
+  "description": {
+   "mentions": [
+    {
+     "end": 15,
+     "start": 3,
+     "username": "CrucibleCap"
+    }
+   ]
+  },
+  "url": {
+   "urls": [
+    {
+     "display_url": "cruciblecap.xyz",
+     "end": 23,
+     "expanded_url": "http://www.cruciblecap.xyz",
+     "start": 0,
+     "url": "https://t.co/2Y8qDu7iYb"
+    }
+   ]
+  }
+ },
+ "id": "2363290915",
+ "location": "NYC",
+ "name": "Meltem Demirors",
+ "profile_banner_url": "https://pbs.twimg.com/profile_banners/2363290915/1743528519",
+ "profile_image_url": "https://pbs.twimg.com/profile_images/1907123684243849216/FcR3jsHA_normal.jpg",
+ "protected": false,
+ "public_metrics": {
+  "followers_count": 344232,
+  "following_count": 858,
+  "like_count": 91599,
+  "listed_count": 5504,
+  "media_count": 3983,
+  "post_count": 47422
+ },
+ "url": "https://t.co/2Y8qDu7iYb",
+ "username": "Melt_Dem",
+ "verified": false
+}

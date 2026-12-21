@@ -1,0 +1,1486 @@
+{
+  "slug": "paoloardoino",
+  "handle": "paoloardoino",
+  "category": "founder_exec",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "name": "Paolo Ardoino",
+    "first_name": "Paolo",
+    "role": "CEO, Tether · CTO, Bitfinex",
+    "location": "P2P",
+    "bio": "CEO of Tether, CTO of Bitfinex, building Keet, Tether AI, and QVAC.",
+    "portrait": "media/profile_pic.jpg",
+    "display_name": "Paolo Ardoino"
+  },
+  "archive": {
+    "pull_mode": "highlights",
+    "posts": 515,
+    "views": 115426217,
+    "likes": 237754,
+    "replies": 22703,
+    "bookmarks": 19643,
+    "active_days": 186
+  },
+  "mention_names": {
+    "tether": "Tether",
+    "bitfinex": "Bitfinex",
+    "keet_io": "Keet",
+    "qvac": "QVAC",
+    "btc": "Bitcoin",
+    "g_bionics": "Generative Bionics",
+    "holepunch_to": "Holepunch",
+    "ishowspeedsui": "iShowSpeed",
+    "ericmigi": "Eric Migicovsky",
+    "raphazagury": "Rapha Zagury",
+    "bitfinexsecurities": "Bitfinex Securities",
+    "bfxsecurities": "Bitfinex Securities",
+    "m_franceschetti": "Matteo Franceschetti",
+    "eightsleep": "Eight Sleep",
+    "excellion": "Samson Mow",
+    "juansartoriuy": "Juan Sartori",
+    "sunderlandafc": "Sunderland AFC"
+  },
+  "cover": {
+    "photo": "media/2026-10/2026-10-24_2113978506543497393_0_photo.jpg",
+    "photo_position": "28% 18%",
+    "headline_lines": [
+      "Built To",
+      "Outlast",
+      "The Noise"
+    ],
+    "callouts": [
+      "CEO, TETHER · CTO, BITFINEX",
+      "KEET · TETHER AI · QVAC",
+      "USDT · USAT · XAUT",
+      "LOCAL AI & FREEDOM TECH",
+      "FIRST BIG 4 AUDIT BY KPMG",
+      "515 PULLED POSTS · 115.4M VIEWS"
+    ],
+    "edition_label": "PAOLO ARDOINO · 2026 EDITION"
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "HOW PAOLO STARTED HIS 2026 ON THE FEED",
+        "blurb": "He opened the year shipping USAT for American dollars, posting a ten-billion-dollar profit attestation, watching iShowSpeed spend USDT in Nigeria, and insisting that money, speech, and intelligence all belong on tools nobody can switch off.",
+        "photo": "media/derived/jan06_scudo_polaroid_fit.jpg",
+        "photo_position": "center",
+        "script_left": "built to",
+        "script_right": "last"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-30_2017115513462108600_0_video.jpg",
+          "media/2026-01/2026-01-07_2008890564607967582_0_photo.jpg",
+          "media/2026-10/2026-10-24_2113978506543497393_0_photo.jpg"
+        ],
+        "days": {
+          "6": {
+            "media": "",
+            "note": "Called the new year a paradigm shift."
+          },
+          "7": {
+            "media": "media/derived/jan07_rumble_cell_fit.jpg",
+            "caption": "Rumble Wallet built with WDK"
+          },
+          "8": {
+            "media": "",
+            "note": "Short verdict on the feed: this is the way."
+          },
+          "9": {
+            "media": "",
+            "note": "Claimed the clean Tether handle on X."
+          },
+          "12": {
+            "media": "",
+            "note": "Gold kept hitting all-time highs alongside XAUT."
+          },
+          "13": {
+            "media": "",
+            "note": "Keet gained traction where free speech felt fragile."
+          },
+          "14": {
+            "media": "",
+            "note": "Wallet Development Kit added RGB support."
+          },
+          "15": {
+            "media": "",
+            "note": "Quiet heart sign-off mid-month."
+          },
+          "25": {
+            "media": "",
+            "note": "Celebrated a clean 3-0 football scoreline."
+          },
+          "26": {
+            "media": "",
+            "note": "Defined Tether: Bitcoin, stables, gold, energy, land, tech."
+          },
+          "27": {
+            "media": "",
+            "note": "Launched USAT, a digital dollar made in the USA.",
+            "sticky": true
+          },
+          "30": {
+            "media": "media/2026-01/2026-01-30_2017115513462108600_0_video.jpg",
+            "caption": "USDT in Nigeria · 1.38M views"
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "A quieter defiance took shape in February",
+        "sub": "Fifty pulled posts, twenty active days, and 2.32M views across the month",
+        "hero_num": "94t",
+        "hero_label": "Tonnes of XAUT moved on-chain in six months for 0.0016% in fees",
+        "hits": [
+          {
+            "meta": "FEB 12 · 83.3K VIEWS",
+            "text": "Quoted Galileo to European regulators: 'And yet it moves.'",
+            "stat": "1,851 likes · 78 bookmarks"
+          },
+          {
+            "meta": "FEB 25 · 70.7K VIEWS",
+            "text": "Brought USDT, USAT, and WDK to Whop's 20 million users.",
+            "stat": "502 likes · $3B+ creator earnings"
+          },
+          {
+            "meta": "FEB 26 · 177K VIEWS",
+            "text": "Asked the timeline plainly: 'Maybe a new mobile OS is needed.'",
+            "stat": "3,283 likes · 152 bookmarks"
+          }
+        ],
+        "mantra": {
+          "quote": "Using Keet is like passing a piece of paper to a friend.",
+          "meta": "FEBRUARY 28 · PURE PEER-TO-PEER"
+        },
+        "footer_rows": [
+          [
+            "PULLED POSTS",
+            "50 original & quote posts"
+          ],
+          [
+            "MOST LIKED",
+            "Maybe a new mobile OS is needed (3,283)"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-19_2024606120086523996_0_photo.jpg",
+          "media/2026-10/2026-10-24_2113978506543497393_0_photo.jpg",
+          "media/2026-04/2026-04-09_2042232759133827436_0_video.jpg"
+        ],
+        "days": {
+          "3": {
+            "media": "",
+            "note": "Freedom of speech is on the menu."
+          },
+          "4": {
+            "media": "",
+            "note": "Shared the Q4 2025 USDT market report."
+          },
+          "5": {
+            "media": "",
+            "note": "Focus is all you need right now."
+          },
+          "6": {
+            "media": "",
+            "note": "Posted classic Bitcoin conviction gifs."
+          },
+          "7": {
+            "media": "",
+            "note": "El Salvador, cameras, and robots."
+          },
+          "8": {
+            "media": "",
+            "note": "One word for the market: consolidation."
+          },
+          "9": {
+            "media": "",
+            "note": "A quiet thank-you to the community."
+          },
+          "10": {
+            "media": "",
+            "note": "WDK integrated LayerZero to scale unified finance.",
+            "sticky": true
+          },
+          "11": {
+            "media": "",
+            "note": "Invited USDT merchants to list on the map."
+          },
+          "12": {
+            "media": "",
+            "note": "Quoted Galileo to Brussels: and yet it moves."
+          },
+          "14": {
+            "media": "",
+            "note": "Spoke up on safety in France."
+          },
+          "15": {
+            "media": "",
+            "note": "Venting in Italian after a rough Juventus match."
+          },
+          "19": {
+            "media": "media/derived/feb19_xaut_chart_cell_fit.jpg",
+            "caption": "94 tonnes of XAUT · 0.0016% fee"
+          },
+          "20": {
+            "media": "",
+            "note": "Proud of Bitfinex's early Lightning Network roots."
+          },
+          "21": {
+            "media": "",
+            "note": "Hoping X fixes a timeline bug."
+          },
+          "24": {
+            "media": "",
+            "note": "Dropped a cryptic eyes teaser that hit 320K views."
+          },
+          "25": {
+            "media": "",
+            "note": "Tether and Whop teamed up for 20M users."
+          },
+          "26": {
+            "media": "",
+            "note": "Asked if the world needs a new mobile OS.",
+            "sticky": true
+          },
+          "27": {
+            "media": "",
+            "note": "AI agents need fast rails for stablecoins."
+          },
+          "28": {
+            "media": "",
+            "note": "Keet feels like passing a note on paper."
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "log",
+      "left": {
+        "tone": "paper",
+        "title": "Before the world noticed, March set the fuse",
+        "sub": "A Big 4 audit signed, AI freedom defended, and a single letter left hanging",
+        "rows": [
+          {
+            "lead": "MAR 14",
+            "title": "AI was born already in captivity",
+            "detail": "Committed Tether resources to keep intelligence and communications free as in freedom."
+          },
+          {
+            "lead": "MAR 15",
+            "title": "Tether AI teased a breakthrough week",
+            "detail": "240.2K views and 2,605 likes as local-first intelligence moved to center stage."
+          },
+          {
+            "lead": "MAR 24",
+            "title": "Signed a Big 4 firm for a full audit",
+            "detail": "337.3K views on the announcement, plus a nod to retiring the Tether FUD dice."
+          },
+          {
+            "lead": "MAR 25",
+            "title": "Clarity is all you need",
+            "detail": "1,854 likes the morning after the Big 4 engagement went public."
+          },
+          {
+            "lead": "MAR 31",
+            "title": "Closed the month with one letter: Q",
+            "detail": "265.9K views from a single character pointing straight at QVAC."
+          }
+        ],
+        "footer_rows": [
+          [
+            "MARCH PULLED POSTS",
+            "50 posts · 2.40M views"
+          ],
+          [
+            "PROGRAMMABLE DOLLARS",
+            "12 years since USDT launched in 2014"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-24_2036464620886483206_0_photo.jpg",
+          "media/2026-03/2026-03-29_2038311954347856184_0_photo.jpg",
+          "media/2026-03/2026-03-27_2037536523361350123_0_photo.jpg"
+        ],
+        "days": {
+          "10": {
+            "media": "",
+            "note": "Not your AI, not your intelligence."
+          },
+          "11": {
+            "media": "",
+            "note": "What if everybody sticks together forever."
+          },
+          "12": {
+            "media": "",
+            "note": "Built an internal Bitcoin adoption dashboard."
+          },
+          "13": {
+            "media": "",
+            "note": "Down the rabbit hole."
+          },
+          "14": {
+            "media": "",
+            "note": "Twelve years of USDT, and keeping AI free.",
+            "sticky": true
+          },
+          "15": {
+            "media": "",
+            "note": "Promised a Tether AI breakthrough the next week."
+          },
+          "23": {
+            "media": "",
+            "note": "Previewed local, private health AI."
+          },
+          "24": {
+            "media": "media/2026-03/2026-03-24_2036464620886483206_0_photo.jpg",
+            "caption": "Big 4 audit signed · FUD dice"
+          },
+          "25": {
+            "media": "",
+            "note": "Clarity is all you need."
+          },
+          "26": {
+            "media": "",
+            "note": "XAUT listed on Binance."
+          },
+          "27": {
+            "media": "media/derived/mar27_usdt_chart_cell_fit.jpg",
+            "caption": "USDT built first, built to last"
+          },
+          "28": {
+            "media": "",
+            "note": "Celebrated USDT0 ubiquity across chains."
+          },
+          "29": {
+            "media": "media/2026-03/2026-03-29_2038311954347856184_0_photo.jpg",
+            "caption": "Coming soon: The People's Wallet"
+          },
+          "31": {
+            "media": "",
+            "note": "One letter, 266K views: Q.",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "April counted down to zero for the people's wallet",
+        "sub": "Fifty pulled posts, 3.94M views, and a self-custodial launch built for remittances",
+        "hero_num": "907K",
+        "hero_label": "Views on the day Tether Wallet launched with fees down to fractions of a cent",
+        "hits": [
+          {
+            "meta": "APR 12 · 984.4K VIEWS",
+            "text": "Three days out, he posted only a date and two eyes: '14.04.2026'.",
+            "stat": "1,954 likes · 174 bookmarks"
+          },
+          {
+            "meta": "APR 14 · 907.2K VIEWS",
+            "text": "Shipped Tether Wallet for the $900B global remittance corridor.",
+            "stat": "2,374 likes · 504 bookmarks"
+          },
+          {
+            "meta": "APR 27 TO 29 · OPEN SOURCE",
+            "text": "Open-sourced the Bitcoin Mining Dev Kit and committed to open-source Keet.",
+            "stat": "188B USDT all-time high on Apr 21"
+          }
+        ],
+        "footer_rows": [
+          [
+            "HACKER NEWS",
+            "Made the Top 10 on April 10"
+          ],
+          [
+            "PULLED TOTAL",
+            "50 posts · 18 active days · 3.94M views"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-09_2042232759133827436_0_video.jpg",
+          "media/2026-03/2026-03-29_2038311954347856184_0_photo.jpg",
+          "media/2026-10/2026-10-24_2113978506543497393_0_photo.jpg"
+        ],
+        "days": {
+          "9": {
+            "media": "media/2026-04/2026-04-09_2042232759133827436_0_video.jpg",
+            "caption": "An intelligence that doesn't die?"
+          },
+          "10": {
+            "media": "",
+            "note": "Hit the Top 10 on Hacker News."
+          },
+          "11": {
+            "media": "",
+            "note": "Two pears for Holepunch and Keet."
+          },
+          "12": {
+            "media": "",
+            "note": "Posted 14.04.2026 and pulled 984K views.",
+            "sticky": true
+          },
+          "13": {
+            "media": "",
+            "note": "Countdown reached minus one."
+          },
+          "14": {
+            "media": "",
+            "note": "Launched Tether Wallet, The People's Wallet.",
+            "sticky": true
+          },
+          "15": {
+            "media": "",
+            "note": "Opened tether.me username claims."
+          },
+          "18": {
+            "media": "",
+            "note": "One word: Together."
+          },
+          "19": {
+            "media": "",
+            "note": "Bitcoin is Resistance."
+          },
+          "21": {
+            "media": "",
+            "note": "USDT reached a 188 billion all-time high."
+          },
+          "22": {
+            "media": "",
+            "note": "Grateful note to supporters."
+          },
+          "23": {
+            "media": "",
+            "note": "QVAC SDK and Fabric brought local fine-tuning."
+          },
+          "24": {
+            "media": "",
+            "note": "USDT grew 5B+ in under fifteen days."
+          },
+          "26": {
+            "media": "",
+            "note": "Tested QVAC SDK on Strix Halo Max 395+."
+          },
+          "27": {
+            "media": "",
+            "note": "Open-sourced the Bitcoin Mining Development Kit."
+          },
+          "28": {
+            "media": "",
+            "note": "Opened the Bitcoin faucet for free sats."
+          },
+          "29": {
+            "media": "",
+            "note": "Committed to open-sourcing Keet."
+          },
+          "30": {
+            "media": "",
+            "note": "Closed April with an Italian movie nod."
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "build_log",
+      "left": {
+        "title": "May lived on airport shelves and summit stages",
+        "sub": "Fifty pulled posts across twenty days of real-world USDT and local AI",
+        "rows": [
+          {
+            "lead": "MAY 06",
+            "title": "Chocolate priced in USDT at La Paz airport",
+            "detail": "Wild Beni 86% dark chocolate sitting on a Bolivian duty-free shelf for USDT 10."
+          },
+          {
+            "lead": "MAY 07",
+            "title": "Released QVAC MedPsy for local medical AI",
+            "detail": "High-performance health intelligence designed to run privately on-device."
+          },
+          {
+            "lead": "MAY 08",
+            "title": "Announced The Last Question summit in Rome",
+            "detail": "A psychohistory geopolitech gathering at Corsie Sistine covering AI, politics, and society."
+          },
+          {
+            "lead": "MAY 13",
+            "title": "Clarity is coming, and a Pebble Time 2 arrived",
+            "detail": "232.3K views and 5,146 likes on the same day his new watch landed on his desk."
+          },
+          {
+            "lead": "MAY 14",
+            "title": "Demoed an open-source P2P search engine",
+            "detail": "Peer-to-peer Wikipedia search running without a central server."
+          }
+        ],
+        "mantra": {
+          "quote": "No limits. No boundaries. No masters.",
+          "meta": "MAY 15 · UNSTOPPABLE TOGETHER"
+        },
+        "footer_rows": [
+          [
+            "MAY PULLED POSTS",
+            "50 posts · 20 active days · 1.82M views"
+          ],
+          [
+            "MONTH CLOSER",
+            "Tether AI, insane new level unlocked"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-06_2051940413309677574_0_photo.jpg",
+          "media/2026-05/2026-05-08_2052671442450362435_0_photo.jpg",
+          "media/2026-05/2026-05-13_2054584320241566194_0_photo.jpg"
+        ],
+        "days": {
+          "5": {
+            "media": "",
+            "note": "Teased another local AI research breakthrough."
+          },
+          "6": {
+            "media": "media/derived/may06_chocolate_cell_fit.jpg",
+            "caption": "USDT 10 at La Paz airport"
+          },
+          "7": {
+            "media": "",
+            "note": "Released QVAC MedPsy local health AI."
+          },
+          "8": {
+            "media": "media/2026-05/2026-05-08_2052671442450362435_0_photo.jpg",
+            "caption": "The Last Question · Rome"
+          },
+          "11": {
+            "media": "",
+            "note": "Build together."
+          },
+          "12": {
+            "media": "",
+            "note": "Celebrated Bitfinex regulation in El Salvador."
+          },
+          "13": {
+            "media": "media/2026-05/2026-05-13_2054584320241566194_0_photo.jpg",
+            "caption": "Clarity is coming · Pebble Time 2"
+          },
+          "14": {
+            "media": "",
+            "note": "Demoed a peer-to-peer Wikipedia search engine."
+          },
+          "15": {
+            "media": "",
+            "note": "No limits. No boundaries. No masters.",
+            "sticky": true
+          },
+          "16": {
+            "media": "",
+            "note": "Zero lore, zero noise, unstoppable together."
+          },
+          "17": {
+            "media": "",
+            "note": "Zebra heart for Juventus."
+          },
+          "18": {
+            "media": "",
+            "note": "Added Qwen 3.5+ support to QVAC SDK."
+          },
+          "20": {
+            "media": "",
+            "note": "Backed Twenty One Capital on Bitcoin."
+          },
+          "22": {
+            "media": "",
+            "note": "Showcased robots meeting USDT and WDK."
+          },
+          "23": {
+            "media": "",
+            "note": "One word that matters: Utility."
+          },
+          "25": {
+            "media": "",
+            "note": "Sent love to Georgia."
+          },
+          "26": {
+            "media": "",
+            "note": "Kicked off the Tether AI hackathon."
+          },
+          "27": {
+            "media": "",
+            "note": "Wry Italian joke about a nation of 59 million."
+          },
+          "29": {
+            "media": "",
+            "note": "Spotted a gadget worth owning: need one."
+          },
+          "31": {
+            "media": "",
+            "note": "Tether AI unlocked a new level for June.",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "log",
+      "left": {
+        "tone": "primary",
+        "title": "In Genoa, a childhood wish met humanoid steel",
+        "sub": "Fifty pulled posts, twenty-one active days, and a fierce defense of open AI",
+        "rows": [
+          {
+            "lead": "JUN 04",
+            "title": "Keet landed on Flathub for Linux users",
+            "detail": "Opened June by bringing peer-to-peer messaging straight to the open desktop."
+          },
+          {
+            "lead": "JUN 11",
+            "title": "Remembered wanting an Emilio robot for Christmas",
+            "detail": "A personal Italian childhood memory, posted the night before visiting Genoa."
+          },
+          {
+            "lead": "JUN 12",
+            "title": "Field trip to Generative Bionics in Genoa",
+            "detail": "Stood between two Italian humanoid robots powered by local intelligence."
+          },
+          {
+            "lead": "JUN 29",
+            "title": "Called out big-tech AI's war on open source",
+            "detail": "171.5K views arguing safety excuses hide a capex business model under threat."
+          },
+          {
+            "lead": "JUN 30",
+            "title": "Welcome OUSD: Player 2 has entered the game",
+            "detail": "375.6K views and 2,337 likes closing the first half of the year."
+          }
+        ],
+        "mantra": {
+          "quote": "Cypherpunk v2.0 will be about Open-Source AI.",
+          "meta": "JUNE 13 · NOT YOUR AI, NOT YOUR INTELLIGENCE"
+        },
+        "footer_rows": [
+          [
+            "JUNE PULLED POSTS",
+            "50 posts · 21 active days · 2.77M views"
+          ],
+          [
+            "QVAC SDK",
+            "Climbing past react-native-executorch"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-12_2065469442327273630_0_photo.jpg",
+          "media/2026-04/2026-04-09_2042232759133827436_0_video.jpg",
+          "media/2026-10/2026-10-24_2113978506543497393_0_photo.jpg"
+        ],
+        "days": {
+          "4": {
+            "media": "",
+            "note": "Keet arrived on Flathub for Linux."
+          },
+          "5": {
+            "media": "",
+            "note": "Teased the timeline with 'What if' (372K views)."
+          },
+          "6": {
+            "media": "",
+            "note": "Followed up the next morning with 'Then' (222K views)."
+          },
+          "7": {
+            "media": "",
+            "note": "One community."
+          },
+          "10": {
+            "media": "",
+            "note": "Robots dream of electric money and local AI."
+          },
+          "11": {
+            "media": "",
+            "note": "Remembered wanting an Emilio robot as a kid."
+          },
+          "12": {
+            "media": "media/2026-06/2026-06-12_2065469442327273630_0_photo.jpg",
+            "caption": "Generative Bionics R&D · Genoa"
+          },
+          "13": {
+            "media": "",
+            "note": "Cypherpunk v2.0 is about open-source AI.",
+            "sticky": true
+          },
+          "14": {
+            "media": "",
+            "note": "Quiet visual post that drew 1,277 likes."
+          },
+          "15": {
+            "media": "",
+            "note": "Black cat curiosity on the feed."
+          },
+          "17": {
+            "media": "",
+            "note": "Plasma One Trillion."
+          },
+          "18": {
+            "media": "",
+            "note": "OpenClaw gained 100% local agents via QVAC."
+          },
+          "20": {
+            "media": "",
+            "note": "QVAC SDK closed in on top local-AI spot."
+          },
+          "22": {
+            "media": "",
+            "note": "USDT met football."
+          },
+          "23": {
+            "media": "",
+            "note": "Heart sign-off."
+          },
+          "24": {
+            "media": "",
+            "note": "Tether loves Brazil."
+          },
+          "25": {
+            "media": "",
+            "note": "Road to the Trillion."
+          },
+          "26": {
+            "media": "",
+            "note": "Robots, bubbles, and a pin on the map."
+          },
+          "27": {
+            "media": "",
+            "note": "Proud dad moment watching Emma play."
+          },
+          "29": {
+            "media": "",
+            "note": "Warned of big-tech AI's war on open source."
+          },
+          "30": {
+            "media": "",
+            "note": "Welcomed OUSD: Player 2 entered the game.",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "log",
+      "left": {
+        "tone": "paper",
+        "title": "Mid-year brought dry humor, edge vision, and water",
+        "sub": "Fifty pulled posts, twenty-one active days, and 3.46M views in July",
+        "rows": [
+          {
+            "lead": "JUL 06",
+            "title": "Keet added 100% private on-device translation",
+            "detail": "Powered locally by QVAC so conversations never touch a third-party server."
+          },
+          {
+            "lead": "JUL 22",
+            "title": "One playful word, 'Fefer', crossed 1.2M views",
+            "detail": "His biggest viral moment of July proved the timeline still loves dry wit."
+          },
+          {
+            "lead": "JUL 24",
+            "title": "Side-eyed '100% AI-written production code'",
+            "detail": "290.2K views and 1,309 likes from a builder who still reads the stack himself."
+          },
+          {
+            "lead": "JUL 29",
+            "title": "Shipped SOTA edge vision model VisionPsy-Nano",
+            "detail": "Benchmarked live on-device against every model in its weight class."
+          },
+          {
+            "lead": "JUL 31",
+            "title": "Q2 2026 attestation: ~$1.5B net operating profit",
+            "detail": "USDT users hit another all-time high despite volatile global markets."
+          }
+        ],
+        "mantra": {
+          "quote": "Be Water.",
+          "meta": "JULY 25 · 103.5K VIEWS"
+        },
+        "footer_rows": [
+          [
+            "JULY PULLED POSTS",
+            "50 posts · 21 active days · 3.46M views"
+          ],
+          [
+            "ON THE ROAD",
+            "Praised Georgia's culture and tech optimism"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-12_2065469442327273630_0_photo.jpg",
+          "media/2026-09/2026-09-21_2102184985927016496_0_photo.jpg",
+          "media/2026-05/2026-05-06_2051940413309677574_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "note": "Cheered Whop teaming up with Replit."
+          },
+          "2": {
+            "media": "",
+            "note": "First QVAC-powered robot by Generative Bionics."
+          },
+          "3": {
+            "media": "",
+            "note": "Messaging with 100% privacy."
+          },
+          "4": {
+            "media": "",
+            "note": "Broke down big-tech AI's capex mismatch."
+          },
+          "6": {
+            "media": "",
+            "note": "Keet added private on-device translation via QVAC."
+          },
+          "7": {
+            "media": "",
+            "note": "Tether loves Bitcoin (115.7K views)."
+          },
+          "9": {
+            "media": "",
+            "note": "Poked fun at EU rules and Bitcoin life."
+          },
+          "10": {
+            "media": "",
+            "note": "Celebrated real-world USDT adoption."
+          },
+          "11": {
+            "media": "",
+            "note": "Two words: Local AI."
+          },
+          "13": {
+            "media": "",
+            "note": "USDT became a cornerstone in emerging economies."
+          },
+          "14": {
+            "media": "",
+            "note": "USAT for payroll and everyday payments."
+          },
+          "15": {
+            "media": "",
+            "note": "Tether dot Me."
+          },
+          "21": {
+            "media": "",
+            "note": "BTC versus sats."
+          },
+          "22": {
+            "media": "media/derived/jul22_fefer_cell_fit.jpg",
+            "note": "Posted 'Fefer' and pulled 1.21M views.",
+            "sticky": true,
+            "caption": "Fefer"
+          },
+          "23": {
+            "media": "",
+            "note": "Praised Georgia as a tech-positive nation."
+          },
+          "24": {
+            "media": "",
+            "note": "Joked about '100% AI-written production code'."
+          },
+          "25": {
+            "media": "",
+            "note": "Be Water.",
+            "sticky": true
+          },
+          "27": {
+            "media": "",
+            "note": "Tether Gold."
+          },
+          "28": {
+            "media": "",
+            "note": "Praised Generative Bionics' fast humanoid progress."
+          },
+          "29": {
+            "media": "",
+            "note": "Launched SOTA VisionPsy edge model."
+          },
+          "31": {
+            "media": "",
+            "note": "Q2 attestation: ~$1.5B net operating profit."
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "stat_hits",
+      "left": {
+        "title": "August answered the oldest question in two words",
+        "sub": "KPMG U.S. audited Tether International and counted every single gold bar",
+        "hero_num": "726K",
+        "hero_label": "Views on 'Wen Tether audit? nOw.' when KPMG delivered a clean opinion",
+        "hits": [
+          {
+            "meta": "AUG 13 · UNQUALIFIED OPINION",
+            "text": "First full financial audit of Tether International by KPMG U.S.",
+            "stat": "3,096 likes · 238 bookmarks"
+          },
+          {
+            "meta": "AUG 13 · PHYSICAL GOLD",
+            "text": "KPMG physically counted and inspected every single gold bar.",
+            "stat": "194.8K views · 1,562 likes"
+          },
+          {
+            "meta": "AUG 30 TO 31 · NATURAL ASSETS",
+            "text": "Introduced Adecoagro's Stable Land division and posted a Stable Cow.",
+            "stat": "133.9K views · majority stake in AGRO"
+          }
+        ],
+        "mantra": {
+          "quote": "Never cared for what they say. Never cared for games they play.",
+          "meta": "AUGUST 15 · TWO DAYS AFTER THE AUDIT"
+        },
+        "footer_rows": [
+          [
+            "AUGUST PULLED POSTS",
+            "50 posts · 15 active days · 3.35M views"
+          ],
+          [
+            "CHAIN AGNOSTIC",
+            "Confirmed Tether is NOT building its own chain"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-24_2036464620886483206_0_photo.jpg",
+          "media/2026-02/2026-02-19_2024606120086523996_0_photo.jpg",
+          "media/2026-10/2026-10-24_2113978506543497393_0_photo.jpg"
+        ],
+        "days": {
+          "11": {
+            "media": "",
+            "note": "Holding Bitcoin mood."
+          },
+          "12": {
+            "media": "",
+            "note": "One word before the big morning: Inevitable."
+          },
+          "13": {
+            "media": "",
+            "note": "Wen Tether audit? nOw. Clean KPMG U.S. audit.",
+            "sticky": true
+          },
+          "14": {
+            "media": "media/2026-08/2026-08-14_2088139680223019466_0_photo.jpg",
+            "caption": "We'll need a new FUD dice"
+          },
+          "15": {
+            "media": "",
+            "note": "Confirmed Tether is not building a blockchain."
+          },
+          "20": {
+            "media": "",
+            "note": "Money versus credit."
+          },
+          "21": {
+            "media": "",
+            "note": "Very real."
+          },
+          "22": {
+            "media": "",
+            "note": "Nobody can resist Bitcoin."
+          },
+          "23": {
+            "media": "",
+            "note": "Highlighted USDT powering developing economies."
+          },
+          "24": {
+            "media": "",
+            "note": "Invited users to try the free sats Bitcoin faucet."
+          },
+          "25": {
+            "media": "",
+            "note": "Missed the classic Bitcoin memes."
+          },
+          "27": {
+            "media": "",
+            "note": "Robot to robot."
+          },
+          "28": {
+            "media": "",
+            "note": "Build on Pears."
+          },
+          "30": {
+            "media": "",
+            "note": "Contrasted 100% reserved stablecoins vs bank deposits."
+          },
+          "31": {
+            "media": "",
+            "note": "Posted 'Here's a Stable Cow' for Adecoagro.",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER BROUGHT USDT HOME TO BITCOIN",
+        "lines": [
+          "We solved",
+          "financial inclusion",
+          "now intelligence",
+          "stays free"
+        ],
+        "detail_photo": "media/derived/sep08_p2psearch_detail_fit.jpg",
+        "main_photo": "media/derived/sep22_tom_bottom_fit.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-21_2102184985927016496_0_photo.jpg",
+          "media/2026-04/2026-04-09_2042232759133827436_0_video.jpg",
+          "media/2026-10/2026-10-27_2115150237408886937_0_video.jpg"
+        ],
+        "days": {
+          "8": {
+            "media": "",
+            "note": "GM to Tether's unstoppable P2P search engine."
+          },
+          "9": {
+            "media": "",
+            "note": "Stable Fund."
+          },
+          "15": {
+            "media": "",
+            "note": "Dry joke: no North Pole demand to import ice.",
+            "sticky": true
+          },
+          "16": {
+            "media": "",
+            "note": "Tether loves Whop."
+          },
+          "17": {
+            "media": "",
+            "note": "Say no to Crick-O."
+          },
+          "20": {
+            "media": "",
+            "note": "Backing the world's cherries to raise capital."
+          },
+          "21": {
+            "media": "media/derived/sep21_qvac_cell_fit.jpg",
+            "caption": "Intelligence inclusion with QVAC"
+          },
+          "22": {
+            "media": "",
+            "note": "EU central banks questioned the MiCA 60% rule."
+          },
+          "23": {
+            "media": "",
+            "note": "Backed Matteo Franceschetti and Eight Sleep."
+          },
+          "24": {
+            "media": "",
+            "note": "USDT on Bitcoin. It's coming home.",
+            "sticky": true
+          },
+          "25": {
+            "media": "",
+            "note": "Celebrated $1B in intelligent mattress sales."
+          },
+          "26": {
+            "media": "",
+            "note": "Neobank cubed."
+          },
+          "29": {
+            "media": "",
+            "note": "Distributed local AI."
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "build_log",
+      "left": {
+        "title": "Six days in October held sixty-four million eyes",
+        "sub": "Only twenty-four pulled posts, yet they delivered over half the year's reach",
+        "hero_num": "64.4M",
+        "hero_label": "Views packed into six active October days from Lugano to the timeline",
+        "rows": [
+          {
+            "lead": "OCT 27",
+            "title": "Tether: a psychohistory interpretation",
+            "detail": "32.16M views, 8,816 likes, and 1,868 bookmarks on his pinned Plan B keynote."
+          },
+          {
+            "lead": "OCT 29",
+            "title": "Froze 1.567B+ USDT in a potential exchange hack",
+            "detail": "13,042 likes, his most liked pulled post of 2026, protecting users in real time."
+          },
+          {
+            "lead": "OCT 29",
+            "title": "Named Tether's four civilizational pillars",
+            "detail": "11.43M views on Stable Finance, Intelligence, Communications, and Energy."
+          },
+          {
+            "lead": "OCT 31",
+            "title": "Shared a Bitcoin explainer for kids and adults",
+            "detail": "10.90M views and 4,822 bookmarks, his most saved post of the year."
+          }
+        ],
+        "footer_rows": [
+          [
+            "FASE FOUNDATION",
+            "Swiss non-profit fighting scams and financial crime"
+          ],
+          [
+            "SIDE QUEST",
+            "Left Ubuntu for a new Linux distro on Oct 30"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-24_2113978506543497393_0_photo.jpg",
+          "media/2026-10/2026-10-27_2115150237408886937_0_video.jpg",
+          "media/2026-09/2026-09-21_2102184985927016496_0_photo.jpg"
+        ],
+        "days": {
+          "24": {
+            "media": "media/derived/oct24_lugano_cell_fit.jpg",
+            "caption": "On stage at Plan B Lugano"
+          },
+          "26": {
+            "media": "",
+            "note": "Thanked Samson Mow in Lugano."
+          },
+          "27": {
+            "media": "media/derived/oct27_keynote_cell_fit.jpg",
+            "caption": "Psychohistory keynote · 32.2M views"
+          },
+          "29": {
+            "media": "",
+            "note": "Four pillars post and 1.567B USDT hack freeze.",
+            "sticky": true
+          },
+          "30": {
+            "media": "",
+            "note": "Q3 attestation and switched Linux distros."
+          },
+          "31": {
+            "media": "",
+            "note": "Bitcoin explainer hit 10.9M views and 4.8K saves.",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "kicker": "A YEAR OF UNSTOPPABLE MONEY, LOCAL AI, AND DRY WIT",
+        "title_html": "reasons to follow (or unfollow) paolo",
+        "bg_photo": "media/derived/novB.jpg",
+        "notes": [
+          "He drops a single eyes emoji before a million-view product launch.",
+          "He quotes Galileo to central bankers and Bruce Lee to the timeline.",
+          "He thinks intelligence belongs on your phone, not three cloud farms.",
+          "He still remembers the Italian toy robot he never got for Christmas.",
+          "He freezes billions in illicit funds and demos Bluetooth Lego cars.",
+          "He posts a Big 4 audit at dawn and a one-word joke by afternoon."
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-07_2119053032180879759_0_video.jpg",
+          "media/2026-06/2026-06-12_2065469442327273630_0_photo.jpg",
+          "media/2026-10/2026-10-24_2113978506543497393_0_photo.jpg"
+        ],
+        "days": {
+          "7": {
+            "media": "media/2026-11/2026-11-07_2119053032180879759_0_video.jpg",
+            "caption": "Bluetooth in Tether's tech stack"
+          },
+          "8": {
+            "media": "",
+            "note": "Congratulated Sunderland AFC on beating Chelsea."
+          },
+          "9": {
+            "media": "",
+            "note": "USDT in a nutshell."
+          },
+          "11": {
+            "media": "",
+            "note": "Local AI shrank to fit the smallest devices (1.8M views)."
+          },
+          "12": {
+            "media": "",
+            "note": "USDT as a store of value in emerging markets (3.6M views).",
+            "sticky": true
+          },
+          "13": {
+            "media": "",
+            "note": "It's already happening."
+          },
+          "14": {
+            "media": "",
+            "note": "Pure Bitcoin energy on a Saturday."
+          },
+          "15": {
+            "media": "",
+            "note": "USDT is a lifeline for millions of Latin American families."
+          },
+          "16": {
+            "media": "",
+            "note": "One word: True."
+          },
+          "17": {
+            "media": "",
+            "note": "Warned against 3-to-5 datacenter internet fragility."
+          },
+          "18": {
+            "media": "",
+            "note": "In Italian: local intelligence is the future."
+          },
+          "20": {
+            "media": "",
+            "note": "Building resilient tech even when storms hit."
+          },
+          "21": {
+            "media": "",
+            "note": "Tether AI is building the real Jarvis."
+          },
+          "23": {
+            "media": "",
+            "note": "Green Monday."
+          },
+          "24": {
+            "media": "",
+            "note": "Tether AI open models moved fast (4.9M views).",
+            "sticky": true
+          },
+          "25": {
+            "media": "",
+            "note": "Aave app powered by Tether."
+          },
+          "26": {
+            "media": "",
+            "note": "Unstoppable together."
+          },
+          "29": {
+            "media": "",
+            "note": "Called Eight Sleep a life-changing product."
+          },
+          "30": {
+            "media": "",
+            "note": "USDT on Zero."
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "The year Paolo spoke into existence",
+        "rows": [
+          "Q T E T H E R S 5 1 5 R U",
+          "M S B B I T C O I N H E N",
+          "U S D T H E Q V A C Y C S",
+          "F M L O C A L Z Q K O H T",
+          "R 1 1 5 M H E G O L D Y O",
+          "E F M W A L L E T Q K O P",
+          "C F R E E D O M F M S B P",
+          "H E F M S B Y C 1 8 6 K A",
+          "Y C K E E T O H E F M S B",
+          "O H E F M A U D I T Z Q L",
+          "B 2 0 2 6 Q K O H E F M E"
+        ],
+        "highlights": [
+          {
+            "kind": "word",
+            "row": 0,
+            "col": 1,
+            "len": 6
+          },
+          {
+            "kind": "num",
+            "row": 0,
+            "col": 8,
+            "len": 3
+          },
+          {
+            "kind": "word",
+            "row": 1,
+            "col": 3,
+            "len": 7
+          },
+          {
+            "kind": "word",
+            "row": 2,
+            "col": 0,
+            "len": 4
+          },
+          {
+            "kind": "word",
+            "row": 2,
+            "col": 6,
+            "len": 4
+          },
+          {
+            "kind": "word",
+            "row": 3,
+            "col": 2,
+            "len": 5
+          },
+          {
+            "kind": "num",
+            "row": 4,
+            "col": 1,
+            "len": 4
+          },
+          {
+            "kind": "word",
+            "row": 4,
+            "col": 7,
+            "len": 4
+          },
+          {
+            "kind": "word",
+            "row": 5,
+            "col": 3,
+            "len": 6
+          },
+          {
+            "kind": "word",
+            "row": 6,
+            "col": 1,
+            "len": 7
+          },
+          {
+            "kind": "num",
+            "row": 7,
+            "col": 8,
+            "len": 3
+          },
+          {
+            "kind": "word",
+            "row": 8,
+            "col": 2,
+            "len": 4
+          },
+          {
+            "kind": "word",
+            "row": 9,
+            "col": 5,
+            "len": 5
+          },
+          {
+            "kind": "num",
+            "row": 10,
+            "col": 1,
+            "len": 4
+          }
+        ],
+        "vertical": {
+          "row": 0,
+          "col": 12,
+          "len": 11
+        },
+        "legend_words": "TETHER (116) · USDT (39) · BITCOIN (37) · QVAC (36) · LOCAL (34) · GOLD (21) · WALLET (20) · KEET (12) · FREEDOM (10)",
+        "legend_numbers": "515 PULLED POSTS · 115M VIEWS · 186 ACTIVE DAYS · 2026",
+        "strip_left": "VERTICAL: UNSTOPPABLE",
+        "strip_right": "JAN 6 TO DEC 19, 2026"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-27_2115150237408886937_0_video.jpg",
+          "media/2026-06/2026-06-12_2065469442327273630_0_photo.jpg",
+          "media/2026-05/2026-05-06_2051940413309677574_0_photo.jpg"
+        ],
+        "days": {
+          "13": {
+            "media": "",
+            "note": "Praised mindblowing Italian robotics engineering."
+          },
+          "14": {
+            "media": "",
+            "note": "Contrasted $7B+ bank penalties with Tether freezes (8.2M views).",
+            "sticky": true
+          },
+          "15": {
+            "media": "",
+            "note": "Pushed back sharply on tabloid coverage."
+          },
+          "16": {
+            "media": "",
+            "note": "Silver medal nod on the feed."
+          },
+          "17": {
+            "media": "",
+            "note": "Called Aave plus USAT a formidable partnership."
+          },
+          "18": {
+            "media": "",
+            "note": "Tether AI shipped an open enterprise inference engine.",
+            "sticky": true
+          },
+          "19": {
+            "media": "",
+            "note": "Closed the pull with 'XAUT > Gold ETF' and 'Inutility tokens'."
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "headline_html": "still building what [[outlasts]]",
+    "subhead": "Five hundred fifteen pulled posts, one clean Big 4 audit, and a stack built to stay free.",
+    "photos": [
+      "media/2026-10/2026-10-24_2113978506543497393_0_photo.jpg",
+      "media/2026-06/2026-06-12_2065469442327273630_0_photo.jpg",
+      "media/2026-05/2026-05-06_2051940413309677574_0_photo.jpg",
+      "media/2026-03/2026-03-24_2036464620886483206_0_photo.jpg",
+      "media/2026-10/2026-10-27_2115150237408886937_0_video.jpg"
+    ],
+    "stats": [
+      {
+        "value": "515",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "115.4M",
+        "label": "Pulled Views"
+      },
+      {
+        "value": "237.8K",
+        "label": "Pulled Likes"
+      },
+      {
+        "value": "19,643",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 6 TO DEC 19, 2026 · 186 ACTIVE DAYS · 22,703 REPLIES"
+  }
+}

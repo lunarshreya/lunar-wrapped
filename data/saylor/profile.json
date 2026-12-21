@@ -1,0 +1,85 @@
+{
+ "created_at": "2011-01-29T20:11:04.000Z",
+ "description": "Bitcoin is https://t.co/KbbYe74DgB | $BTC Hodler | @Strategy Founder & Chairman | bio https://t.co/9Zlq0oHYnP | free education https://t.co/4L1s0ix7FE | $MSTR $STRC",
+ "entities": {
+  "description": {
+   "cashtags": [
+    {
+     "end": 41,
+     "start": 37,
+     "tag": "BTC"
+    },
+    {
+     "end": 158,
+     "start": 153,
+     "tag": "MSTR"
+    },
+    {
+     "end": 164,
+     "start": 159,
+     "tag": "STRC"
+    }
+   ],
+   "mentions": [
+    {
+     "end": 60,
+     "start": 51,
+     "username": "Strategy"
+    }
+   ],
+   "urls": [
+    {
+     "display_url": "Hope.com",
+     "end": 34,
+     "expanded_url": "http://Hope.com",
+     "start": 11,
+     "url": "https://t.co/KbbYe74DgB"
+    },
+    {
+     "display_url": "michael.com",
+     "end": 109,
+     "expanded_url": "http://michael.com",
+     "start": 86,
+     "url": "https://t.co/9Zlq0oHYnP"
+    },
+    {
+     "display_url": "saylor.org",
+     "end": 150,
+     "expanded_url": "http://saylor.org",
+     "start": 127,
+     "url": "https://t.co/4L1s0ix7FE"
+    }
+   ]
+  },
+  "url": {
+   "urls": [
+    {
+     "display_url": "strategy.com",
+     "end": 23,
+     "expanded_url": "https://strategy.com",
+     "start": 0,
+     "url": "https://t.co/jJRaLeilaf"
+    }
+   ]
+  }
+ },
+ "id": "244647486",
+ "location": "Miami Beach, FL",
+ "name": "Michael Saylor",
+ "pinned_tweet_id": "2040438683380146574",
+ "profile_banner_url": "https://pbs.twimg.com/profile_banners/244647486/1738781752",
+ "profile_image_url": "https://pbs.twimg.com/profile_images/1485632175932383235/8t0DGo6V_normal.jpg",
+ "protected": false,
+ "public_metrics": {
+  "followers_count": 5247608,
+  "following_count": 811,
+  "like_count": 13781,
+  "listed_count": 28355,
+  "media_count": 2407,
+  "tweet_count": 8851
+ },
+ "url": "https://t.co/jJRaLeilaf",
+ "username": "saylor",
+ "verified": true,
+ "verified_type": "blue"
+}

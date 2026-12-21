@@ -1,0 +1,710 @@
+{
+  "slug": "cobie",
+  "handle": "cobie",
+  "category": "creator_analyst",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Cobie",
+    "first_name": "Cobie",
+    "monogram": "CB",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "echodotxyz": "Echo",
+    "coinbase": "Coinbase",
+    "uponlytv": "UpOnly"
+  },
+  "cover": {
+    "photo": "media/derived/profile_pic_esrgan_x4.png",
+    "photo_position": "center 20%",
+    "headline_lines": [
+      "Twenty Posts,",
+      "Still Here"
+    ],
+    "edition_label": "COBIE · 2026 WRAPPED",
+    "callouts": [
+      "ECHO · COINBASE · UPONLY",
+      "1.24M FOLLOWERS · SINCE 2013",
+      "20 PULLED MAIN POSTS",
+      "15.5M VIEWS · 118.6K LIKES",
+      "774K AVG VIEWS PER POST",
+      "TOP POST: 3.32M VIEWS"
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · 6 PULLED POSTS · 3.37M VIEWS",
+        "blurb": "HE OPENED THE YEAR QUOTING BUKOWSKI FOR CRYPTO BAGS, THEN SPENT JANUARY ROASTING COPPER INU AND TOOTHPASTE TOKEN. SIX PULLED MAIN POSTS ACROSS FIVE ACTIVE DAYS, AND THE HIGHEST MONTHLY VOLUME HE WOULD TOUCH ALL YEAR.",
+        "script_left": "meet",
+        "script_right": "Cobie",
+        "photo": "media/derived/jan_indigo_editorial_bg.jpg",
+        "photo_position": "center 18%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-08/2026-08-12_2087339271401148835_0_photo.jpg",
+          "media/2026-12/2026-12-05_2129105004879568918_0_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "has_post": true,
+            "note": "Your coins are your coins. Happy new year."
+          },
+          "18": {
+            "has_post": true,
+            "note": "Alien emoji, 372.5K views"
+          },
+          "26": {
+            "has_post": true,
+            "note": "Sigh, then Copper Inu on pumpfun (1.30M)"
+          },
+          "28": {
+            "has_post": true,
+            "note": "Psychological study on toothpaste token"
+          },
+          "30": {
+            "has_post": true,
+            "media": "",
+            "note": "January market meme drop (279.8K views)"
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "what actually made him type",
+        "sub": "zero pulled main posts in february, so we read the whole year's recurring obsessions",
+        "hero_num": "20",
+        "hero_label": "pulled original & quote posts in 2026 · 15.5M views · 118.6K likes",
+        "rows": [
+          {
+            "lead": "Memecoins",
+            "title": "Every random word becomes a ticker before lunch",
+            "detail": "Copper inu, pumpfun commodities, and raiders demanding support for toothpaste token"
+          },
+          {
+            "lead": "AI Satire",
+            "title": "Mocking the solo-founder hype machine from the inside",
+            "detail": "OpenClaw's 50,000 innovation invoices and wondering if Claude really cured a dog's cancer"
+          },
+          {
+            "lead": "Markets",
+            "title": "Gallows humor for people still staring at charts",
+            "detail": "Bukowski on Jan 2, BitMEX overload nostalgia, Plumbing School, and threatening to reinstall League"
+          },
+          {
+            "lead": "Minimalism",
+            "title": "Saying almost nothing and still breaking the timeline",
+            "detail": "An alien emoji, Sigh, gg, a two-character smiley for 1.97M views, and Nobody move"
+          }
+        ],
+        "footer_rows": [
+          [
+            "February main feed",
+            "0 pulled original or quote posts (replies excluded from pull)"
+          ],
+          [
+            "Signal to noise",
+            "774K average views and 5,929 likes per pulled post"
+          ],
+          [
+            "Off-main anchor",
+            "Echo, Coinbase, and UpOnly in his bio all year"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-05_2129105004879568918_0_photo.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-03/2026-03-02_2028431334486487129_0_photo.jpg"
+        ]
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · 3 PULLED POSTS",
+        "bot_label": "4.27M VIEWS · 7,892 BOOKMARKS",
+        "photo1": "media/derived/mar_left_openclaw_fit.jpg",
+        "tape1": "OPENCLAW",
+        "photo2": "media/derived/mar_indigo_dots_bg.jpg",
+        "tape2": "QUIET YEAR",
+        "notes": [
+          [
+            "MAR 02",
+            "INNOVATION INVOICES SATIRE HIT 3.32M VIEWS AND 7,536 BOOKMARKS"
+          ],
+          [
+            "MAR 11",
+            "TOOK HIS 96-YEAR-OLD GRANDMA TO WUTHERING HEIGHTS BY MISTAKE"
+          ],
+          [
+            "MAR 28",
+            "WONDERED IF CLAUDE CURED A DOG'S CANCER OR IF HE FELL FOR A HOAX"
+          ]
+        ],
+        "title": "50k invoices, one punchline"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-02_2028431334486487129_0_photo.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-12/2026-12-05_2129105004879568918_0_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "has_post": true,
+            "media": "media/derived/mar02_openclaw_cell_fit.jpg",
+            "caption": "OpenClaw invoices",
+            "note": "OpenClaw innovation invoices satire"
+          },
+          "11": {
+            "has_post": true,
+            "note": "Wuthering Heights with 96-year-old grandma"
+          },
+          "28": {
+            "has_post": true,
+            "note": "Did Claude really cure a dog's cancer"
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "when the market gets weird",
+        "sub": "five april posts about reinstalling league, losing his accent, and strawberry head videos",
+        "hero_num": "2.39M",
+        "hero_label": "april views across 5 pulled posts · 12.8K likes · 2,029 replies",
+        "hits": [
+          {
+            "date": "APR 19",
+            "text": "\"If the market gets any worse I am reinstalling League of Legends after a 4 year hiatus\"",
+            "stat": "521.8K views · 5,849 likes · 703 replies"
+          },
+          {
+            "date": "APR 24",
+            "text": "\"Why do they keep making these weird animated videos with a strawberry head guy. Who is the target audience for this content\"",
+            "stat": "595.0K views · 2,389 likes · 623 replies"
+          },
+          {
+            "date": "APR 03",
+            "text": "A two-letter quote post, \"gg\", that still pulled nearly half a million impressions",
+            "stat": "469.3K views · 1,366 likes · 448 bookmarks"
+          }
+        ],
+        "footer_rows": [
+          [
+            "April 21",
+            "Asked for the emo song made from political speeches (362.8K views)"
+          ],
+          [
+            "April 22",
+            "Wondered why everyone suddenly thought he sounded American (440.4K views)"
+          ],
+          [
+            "April volume",
+            "5 active days on main · 12,822 likes · 751 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-08/2026-08-12_2087339271401148835_0_photo.jpg",
+          "media/2026-03/2026-03-02_2028431334486487129_0_photo.jpg"
+        ],
+        "days": {
+          "3": {
+            "has_post": true,
+            "note": "gg (469.3K views, 448 bookmarks)"
+          },
+          "19": {
+            "has_post": true,
+            "note": "Threatened to reinstall League of Legends"
+          },
+          "21": {
+            "has_post": true,
+            "note": "Hunting for that lost emo song"
+          },
+          "22": {
+            "has_post": true,
+            "note": "Why does everyone think I sound American"
+          },
+          "24": {
+            "has_post": true,
+            "note": "Who watches the strawberry head videos"
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "MAY 2026 · 2 PULLED POSTS",
+        "top_right": "2.78M VIEWS · 10.1K LIKES",
+        "photo": "media/derived/may_indigo_editorial_bg.jpg",
+        "mid_caption": "Two characters on May 14 pulled 1.97M views, then four days later he looked up and realized it was already May.",
+        "bot_label": "MAY 18 · 813.6K VIEWS · 3,290 LIKES",
+        "center_quote": "⠀⠀⠀⠀⠀⠀⠀⠀\"Didn't realize it's already May\""
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-12/2026-12-05_2129105004879568918_0_photo.jpg",
+          "media/2026-07/2026-07-23_2080227632105267243_0_photo.jpg"
+        ],
+        "days": {
+          "14": {
+            "has_post": true,
+            "note": ":) pulled 1.97M views from two chars"
+          },
+          "18": {
+            "has_post": true,
+            "note": "Didn't realize it's already May"
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/derived/jun_indigo_editorial_bg.jpg",
+        "headline1": "quiet on main,",
+        "headline2": "never really gone",
+        "widget_title": "JUNE 2026 · OFF THE MAIN FEED",
+        "big_stat": "0",
+        "rows": [
+          [
+            "Pulled main posts in June",
+            "0 (replies excluded)"
+          ],
+          [
+            "Echo, Coinbase & UpOnly",
+            "Where the real calendar lives"
+          ],
+          [
+            "Followers waiting anyway",
+            "1.24M people"
+          ],
+          [
+            "Next main-feed drop",
+            "July 23 · 583.0K views"
+          ]
+        ],
+        "bottom_note": "Some people post twelve times a day to stay remembered. Cobie disappears for six weeks and lets the timeline write fan fiction."
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-12_2087339271401148835_0_photo.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-12/2026-12-05_2129105004879568918_0_photo.jpg"
+        ]
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the world we grew up in",
+        "sub": "one july screenshot that made every old crypto trader feel a decade older",
+        "hero_num": "583.0K",
+        "hero_label": "views on one july 23 post · 3,987 likes · 336 replies",
+        "rows": [
+          {
+            "lead": "Jul 23",
+            "title": "The Order Submission Error toast",
+            "detail": "\"The world you grew up in no longer exists\" paired with the classic system-overloaded error box"
+          },
+          {
+            "lead": "Echo",
+            "title": "Onchain investing without the old gatekeepers",
+            "detail": "Listed first in his bio all year while the public timeline stayed deliberately sparse"
+          },
+          {
+            "lead": "UpOnly",
+            "title": "The podcast that taught crypto how to talk",
+            "detail": "Anchored alongside Coinbase in his three-word bio through every quiet stretch"
+          },
+          {
+            "lead": "15.6K",
+            "title": "Lists still tracking every rare post",
+            "detail": "1,244,143 followers and 15,635 lists waiting for the next dry one-liner"
+          }
+        ],
+        "footer_rows": [
+          [
+            "July main feed",
+            "1 pulled post on July 23 · 3,987 likes · 139 bookmarks"
+          ],
+          [
+            "Account age",
+            "On X since December 23, 2013 · 72,961 lifetime posts"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-23_2080227632105267243_0_photo.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-08/2026-08-12_2087339271401148835_0_photo.jpg"
+        ],
+        "days": {
+          "23": {
+            "has_post": true,
+            "media": "media/derived/jul23_error_cell_fit.jpg",
+            "caption": "Overload error",
+            "note": "The world you grew up in no longer exists"
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "august broke the silence",
+        "sub": "one plumbing school cartoon and two words that stopped 1.68M scrolls",
+        "hero_num": "1.68M",
+        "hero_label": "august views across 2 pulled posts · 15.9K likes · 2,350 replies",
+        "hits": [
+          {
+            "date": "AUG 12",
+            "text": "Plumbing School cartoon with his own face pasted on: \"wat we apin today boyz?!\"",
+            "stat": "823.4K views · 6,501 likes · 811 replies"
+          },
+          {
+            "date": "AUG 21",
+            "text": "\"Nobody move\"",
+            "stat": "855.9K views · 9,376 likes · 1,539 replies"
+          }
+        ],
+        "mantra": {
+          "quote": "\"Nobody move\"",
+          "meta": "AUGUST 21 · TWO WORDS · 9,376 LIKES · 1,539 REPLIES"
+        },
+        "footer_rows": [
+          [
+            "August replies",
+            "2,350 replies across just two pulled posts"
+          ],
+          [
+            "August shares",
+            "1,013 reposts · 416 quotes · 276 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-12_2087339271401148835_0_photo.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-12/2026-12-05_2129105004879568918_0_photo.jpg"
+        ],
+        "days": {
+          "12": {
+            "has_post": true,
+            "media": "media/derived/aug12_plumbing_cell_fit.jpg",
+            "caption": "Plumbing School",
+            "note": "Plumbing School: wat we apin today boyz?!"
+          },
+          "21": {
+            "has_post": true,
+            "note": "Nobody move (9,376 likes)"
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · ZERO PULLED MAIN POSTS · WORDS THAT STAYED",
+        "lines": [
+          "Your coins",
+          "are your coins.",
+          "There is a light",
+          "somewhere."
+        ],
+        "detail_photo": "media/derived/sep_detail_indigo_bg.jpg",
+        "main_photo": "media/derived/sep_main_indigo_bg.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-05_2129105004879568918_0_photo.jpg",
+          "media/2026-08/2026-08-12_2087339271401148835_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ]
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/oct_indigo_editorial_bg.jpg",
+        "search_text": "Cobie's 2026 Main-Feed Arc (4 Stops)",
+        "stops": [
+          {
+            "num": "01",
+            "label": "Jan 2 · Bukowski note",
+            "photo": "media/derived/oct_stop01_indigo.jpg"
+          },
+          {
+            "num": "02",
+            "label": "Mar 2 · Innovation Invoices",
+            "photo": "media/derived/oct_stop02_indigo.jpg"
+          },
+          {
+            "num": "03",
+            "label": "Aug 12 · Plumbing School",
+            "photo": "media/derived/oct_stop03_indigo.jpg"
+          },
+          {
+            "num": "04",
+            "label": "Dec 5 · Still Hope",
+            "photo": "media/derived/oct_stop04_indigo.jpg"
+          }
+        ],
+        "mantra_note": "Zero pulled main posts in October, yet these four stops from January to December tell the entire story."
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-02_2028431334486487129_0_photo.jpg",
+          "media/2026-12/2026-12-05_2129105004879568918_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ]
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/nov_indigo_editorial_bg.jpg",
+        "kicker": "NOVEMBER 2026 · ZERO PULLED MAIN POSTS · FIELD GUIDE",
+        "title_html": "reasons to follow (or unfollow) cobie",
+        "notes": [
+          "He can drop two characters, \":)\", and pull 1.97M views without explaining a single thing.",
+          "He will invent a fake 50,000-invoice AI startup so convincing that 7,536 people bookmark it.",
+          "He might disappear from the main feed for two months straight while living off main.",
+          "He refuses to shill toothpaste token even when people raid his mentions all afternoon.",
+          "He still warns you before the market gets bad enough to reinstall League of Legends.",
+          "He shows up in December with one Lord of the Rings meme and reminds everyone there is still hope."
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-12/2026-12-05_2129105004879568918_0_photo.jpg",
+          "media/2026-03/2026-03-02_2028431334486487129_0_photo.jpg"
+        ]
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "2026 in Letters & Numbers",
+        "rows": [
+          "Q W 2 0 2 6 X C O B I E K",
+          "Z O P E N C L A W B 2 0 D",
+          "U X C O I N S H 1 5 . 5 M",
+          "P M E T A L S W J E C H O",
+          "O L E A G U E K 1 0 . 9 K",
+          "N V C L A U D E Y P 1 9 Q",
+          "L C O P P E R I N U X K V",
+          "Y R N O B O D Y M O V E M",
+          "W T O O T H P A S T E N P",
+          "K H O P E H 1 1 8 . 6 K F",
+          "P L I G H T S X 3 . 3 M G"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 0,
+            "col": 7,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 10,
+            "len": 2,
+            "kind": "num"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 8,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 9,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 8,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 10,
+            "len": 2,
+            "kind": "num"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "len": 9,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "len": 10,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "len": 10,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 6,
+            "len": 6,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 1,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 8,
+            "len": 4,
+            "kind": "num"
+          }
+        ],
+        "vertical": {
+          "row": 2,
+          "col": 0,
+          "len": 6
+        },
+        "legend_words": "COBIE · OPENCLAW · COINS · METALS · ECHO · LEAGUE · CLAUDE · COPPERINU · NOBODYMOVE · TOOTHPASTE · HOPE · LIGHT · UPONLY",
+        "legend_numbers": "20 pulled posts · 19 active days · 15.5M views · 118.6K likes · 10.9K bookmarks · 3.3M top post · 2026",
+        "strip_left": "December Highlight: Dec 5 Lord of the Rings meme (\"There is still hope\") drew 10,917 likes, his #2 most-liked post of 2026.",
+        "strip_right": "1 post<br/>406.8K views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-05_2129105004879568918_0_photo.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-08/2026-08-12_2087339271401148835_0_photo.jpg"
+        ],
+        "days": {
+          "5": {
+            "has_post": true,
+            "media": "media/derived/dec05_hope_cell_fit.jpg",
+            "caption": "Still hope",
+            "note": "There is still hope (10,917 likes)"
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "headline_html": "still [[here]] somehow",
+    "subhead": "Twenty pulled main posts, 15.5M views, and zero plans to post every day.",
+    "photos": [
+      "media/derived/profile_pic_esrgan_x4.png",
+      "media/derived/closing_cp2_mar02_fit.jpg",
+      "media/2026-08/2026-08-12_2087339271401148835_0_photo.jpg",
+      "media/derived/closing_cp4_dec05_fit.jpg",
+      "media/derived/closing_cp5_jul23_fit.jpg"
+    ],
+    "stats": [
+      {
+        "value": "20",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "15.5M",
+        "label": "Views"
+      },
+      {
+        "value": "118.6K",
+        "label": "Likes"
+      },
+      {
+        "value": "10.9K",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 2 TO DEC 5, 2026 · 13.5K REPLIES · HIGHLIGHTS PULL"
+  }
+}

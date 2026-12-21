@@ -1,0 +1,44 @@
+{
+ "created_at": "2014-04-19T16:15:17.000Z",
+ "description": "Founder/CEO Global Macro Investor, @RealVision. Figuring things out at the nexus of Macro, Web3 & the Exponential Age. Not a guru.",
+ "entities": {
+  "description": {
+   "mentions": [
+    {
+     "end": 46,
+     "start": 35,
+     "username": "RealVision"
+    }
+   ]
+  },
+  "url": {
+   "urls": [
+    {
+     "display_url": "lnk.to/everythingcode",
+     "end": 23,
+     "expanded_url": "https://lnk.to/everythingcode",
+     "start": 0,
+     "url": "https://t.co/dGVe8M1bSM"
+    }
+   ]
+  }
+ },
+ "id": "2453385626",
+ "location": "order The Everything Code",
+ "name": "Raoul Pal",
+ "pinned_post_id": "2133963539878498476",
+ "profile_banner_url": "https://pbs.twimg.com/profile_banners/2453385626/1796635120",
+ "profile_image_url": "https://pbs.twimg.com/profile_images/1722258300665044992/bo9clXct_normal.jpg",
+ "protected": false,
+ "public_metrics": {
+  "followers_count": 1525357,
+  "following_count": 1798,
+  "like_count": 115101,
+  "listed_count": 19348,
+  "media_count": 3769,
+  "post_count": 61707
+ },
+ "url": "https://t.co/dGVe8M1bSM",
+ "username": "RaoulGMI",
+ "verified": false
+}

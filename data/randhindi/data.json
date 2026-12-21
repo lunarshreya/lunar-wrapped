@@ -1,0 +1,1352 @@
+{
+  "slug": "randhindi",
+  "handle": "randhindi",
+  "category": "founder_exec",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Rand Hindi",
+    "first_name": "Rand",
+    "monogram": "RH",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "zama": "Zama",
+    "raycashxyz": "Raycash",
+    "twin_labs": "Twin",
+    "zachxbt": "ZachXBT",
+    "Zun2025": "Zun",
+    "KyleSamani": "Kyle Samani",
+    "trex_network": "T-REX",
+    "TokenOps_xyz": "TokenOps",
+    "blockscout": "Blockscout",
+    "Morpho": "Morpho",
+    "SteakhouseFi": "Steakhouse",
+    "Revolut": "Revolut",
+    "DefiLlama": "DefiLlama",
+    "OpenZeppelin": "OpenZeppelin",
+    "Bitpanda_global": "Bitpanda",
+    "Cointelegraph": "Cointelegraph",
+    "mert": "Mert",
+    "realchriswilder": "Chris",
+    "analog_kyle": "Kyle",
+    "toly": "Toly",
+    "therollupco": "The Rollup",
+    "eth_apple": "eth_apple",
+    "CoinList": "CoinList",
+    "kucoincom": "KuCoin",
+    "AragonProject": "Aragon",
+    "yield_xyz": "yield.xyz",
+    "bronwallet": "Bron",
+    "dfnsHQ": "DFNS",
+    "21shares": "21Shares",
+    "BNBCHAIN": "BNB Chain",
+    "solana": "Solana",
+    "ethereum": "Ethereum",
+    "Arcium": "Arcium",
+    "fhe_org": "FHE.org",
+    "Bankless": "Bankless",
+    "Ledger": "Ledger",
+    "VitalikButerin": "Vitalik",
+    "multicoin": "Multicoin",
+    "Kraken": "Kraken"
+  },
+  "cover": {
+    "photo": "media/derived/rand_ethcc_portrait.jpg",
+    "photo_position": "center center",
+    "headline_lines": [
+      "Encrypt All",
+      "The Money"
+    ],
+    "callouts": [
+      "FOUNDER, ZAMA",
+      "DEEPTECH INVESTOR, UNIT.VC",
+      "FHE & CONFIDENTIAL FINANCE",
+      "COMPETITIVE BIOHACKER",
+      "POST-QUANTUM CRYPTO",
+      "{posts} HIGHLIGHT POSTS · {views} VIEWS"
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · {month_posts:01} HIGHLIGHT POSTS",
+        "blurb": "OPENED THE YEAR WITH THE ZAMA AUCTION, SET FOR JAN 21 TO 24. STAKING WENT LIVE ON MAINNET ON JAN 19, AND ON JAN 30 ZAMA PASSED $100M IN TOTAL VALUE SHIELDED, LESS THAN A MONTH AFTER MAINNET.",
+        "script_left": "meet",
+        "script_right": "Rand",
+        "photo": "media/derived/jan_card_fit.jpg",
+        "photo_position": "center center"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-27_ethcc_clean.jpg",
+          "media/2026-02/2026-02-19_2024585259916943826_0_photo.jpg",
+          "media/2026-03/2026-03-08_2030549172319863043_0_photo.jpg"
+        ],
+        "days": {
+          "8": {
+            "note": "Great privacy devs all over Africa."
+          },
+          "9": {
+            "note": "Auction dates moved to January 21 to 24."
+          },
+          "10": {
+            "note": "This is great! Love it."
+          },
+          "15": {
+            "note": "The Zama auction is just the first step."
+          },
+          "16": {
+            "note": "Auction kept open longer for KYC problems."
+          },
+          "17": {
+            "note": "Good news: bidding gets even cheaper."
+          },
+          "18": {
+            "note": "This is huge! Can we add confidentiality?"
+          },
+          "19": {
+            "note": "Staking is now live on mainnet!"
+          },
+          "20": {
+            "note": "The Zama auction starts tomorrow."
+          },
+          "29": {
+            "note": "Kraken <3"
+          },
+          "30": {
+            "note": "$100m shielded, less than a month after mainnet."
+          },
+          "31": {
+            "note": "In crypto since 2013, four cycles seen."
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "log",
+      "left": {
+        "tone": "paper",
+        "title": "owning the rough parts out loud",
+        "sub": "february: a disappointing TGE, a friend under fire, then a turn toward builders",
+        "hero_num": "{month_posts:02}",
+        "hero_label": "february highlight posts · {month_views:02} views · {month_likes:02} likes",
+        "rows": [
+          {
+            "lead": "Feb 3",
+            "title": "Unclaimed sale tokens sent out",
+            "detail": "Public sale tokens sent straight to wallets with the refunded cUSDT"
+          },
+          {
+            "lead": "Feb 3",
+            "title": "\"I agree TGE was disappointing\"",
+            "detail": "Promised to share more soon about the plans (85,298 views)"
+          },
+          {
+            "lead": "Feb 4",
+            "title": "Standing up for Zun",
+            "detail": "Pushed back on FUD that was hurting community builders (91,050 views)"
+          },
+          {
+            "lead": "Feb 9",
+            "title": "Developers, apps, partnerships",
+            "detail": "Promised more builder updates and regular AMAs after the TGE"
+          },
+          {
+            "lead": "Feb 19",
+            "title": "Confidential tokens in DeFi",
+            "detail": "AMA takeaway: stake, lend and swap while balances stay shielded"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Feb top post",
+            "Defending Zun against FUD (91,050 views)"
+          ],
+          [
+            "Active days",
+            "{month_active_days:02} of 28"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-19_2024585259916943826_0_photo.jpg",
+          "media/2026-04/2026-04-27_ethcc_clean.jpg",
+          "media/2026-06/2026-06-15_2066561200398520416_0_photo.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "Unclaimed sale tokens sent to wallets."
+          },
+          "4": {
+            "note": "Standing up for Zun against the FUD."
+          },
+          "5": {
+            "note": "What is the bet?"
+          },
+          "6": {
+            "note": "This is not normal."
+          },
+          "7": {
+            "note": "Twin can fill your CRM from X and reddit."
+          },
+          "8": {
+            "note": "You should have received an email to claim."
+          },
+          "9": {
+            "note": "Now: developers, apps and partnerships."
+          },
+          "12": {
+            "note": "Link for the AMA next week."
+          },
+          "15": {
+            "note": "Kyle Samani joins Thursday's AMA."
+          },
+          "17": {
+            "note": "Confidential USDT for local payments? Count me in."
+          },
+          "19": {
+            "note": "Confidential tokens, usable in DeFi.",
+            "media": "media/derived/cal_feb19_fit.jpg",
+            "fit": "cover",
+            "position": "center center",
+            "caption": ""
+          },
+          "25": {
+            "note": "Shorts are brain cancer, and now we have proof."
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026",
+        "bot_label": "{month_posts:03} POSTS · {month_views:03} VIEWS",
+        "photo1": "media/2026-03/2026-03-08_2030549172319863043_0_photo.jpg",
+        "tape1": "AGING AT 0.64",
+        "photo2": "media/2026-02/2026-02-19_2024585259916943826_0_photo.jpg",
+        "tape2": "SHIELDED BALANCES",
+        "notes": [
+          {
+            "title": "MAR 08",
+            "body": "LONGEVITY CHECK: DUNEDINPACE OF AGING AT 0.64, NEXT GOAL BELOW 0.60"
+          },
+          {
+            "title": "MAR 13",
+            "body": "GSR COMPLETES THE FIRST CONFIDENTIAL OTC TRADE ON ETHEREUM WITH ZAMA"
+          },
+          {
+            "title": "MAR 24",
+            "body": "BIGGEST PARTNERSHIP TO DATE: ZAMA BECOMES THE CONFIDENTIALITY PROTOCOL FOR T-REX"
+          },
+          {
+            "title": "MAR 29",
+            "body": "FIRST INVESTMENT IN A COMPANY HIS TWIN AGENT FOUND ON REDDIT LONGEVITY FORUMS"
+          }
+        ],
+        "title": "march, in the lab"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-08_2030549172319863043_0_photo.jpg",
+          "media/2026-02/2026-02-19_2024585259916943826_0_photo.jpg",
+          "media/2026-04/2026-04-27_ethcc_clean.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "Should we add support for shielded BTC?"
+          },
+          "4": {
+            "note": "Private onchain ID is a massive use case."
+          },
+          "5": {
+            "note": "Can I have it?"
+          },
+          "6": {
+            "note": "Sorry about support, I'll chase it myself."
+          },
+          "8": {
+            "note": "DunedinPACE 0.64, next goal below 0.60.",
+            "media": "media/derived/cal_mar08_fit.jpg",
+            "fit": "cover",
+            "position": "center center",
+            "caption": ""
+          },
+          "9": {
+            "note": "Personal take on biological clocks."
+          },
+          "10": {
+            "note": "Claude :)"
+          },
+          "13": {
+            "note": "GSR completes the first confidential OTC trade."
+          },
+          "18": {
+            "note": "Zama"
+          },
+          "19": {
+            "note": "Blockscout now supports ERC-7984 tokens."
+          },
+          "20": {
+            "note": "Interesting."
+          },
+          "24": {
+            "note": "Biggest partnership to date: T-REX."
+          },
+          "25": {
+            "note": "Important: please redeem your tokens."
+          },
+          "26": {
+            "note": "Gustavo is working out agentic identity."
+          },
+          "27": {
+            "note": "The 1990s ran on private intranets."
+          },
+          "28": {
+            "note": "Public networks plus cryptography always win."
+          },
+          "29": {
+            "note": "First investment picked by my Twin agent."
+          },
+          "30": {
+            "note": "💛"
+          },
+          "31": {
+            "note": "New quantum attack on ECDSA is a big deal."
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stagger",
+      "left": {
+        "kicker": "APRIL 2026 · ETHCC[5] · {month_posts:04} HIGHLIGHT POSTS · {month_views:04} VIEWS",
+        "lines": [
+          "we need to",
+          "encrypt the",
+          "money",
+          "onchain."
+        ],
+        "detail_photo": "media/derived/apr16_detail_fit.jpg",
+        "main_photo": "media/derived/apr_bot_fit.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-27_ethcc_clean.jpg",
+          "media/2026-04/2026-04-16_2044896520462340408_0_photo.png",
+          "media/2026-02/2026-02-19_2024585259916943826_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Loool"
+          },
+          "3": {
+            "note": "One day, one attack on TEEs."
+          },
+          "4": {
+            "note": "💯"
+          },
+          "5": {
+            "note": "Records on half the French population breached."
+          },
+          "8": {
+            "note": "France wants wallets over €5k declared."
+          },
+          "10": {
+            "note": "Strong agree!"
+          },
+          "11": {
+            "note": "Lol, I'm one of the 74 I guess."
+          },
+          "13": {
+            "note": "Space with T-REX on RWA and privacy."
+          },
+          "14": {
+            "note": "Listed on Upbit and Bithumb."
+          },
+          "15": {
+            "note": "One crypto kidnapping every 5 days in France."
+          },
+          "16": {
+            "note": "France, finally a global leader in something.",
+            "media": "media/derived/cal_apr16_fit.jpg",
+            "fit": "cover",
+            "position": "center center",
+            "caption": ""
+          },
+          "20": {
+            "note": "Crypto is speedrunning 60 years of TradFi."
+          },
+          "22": {
+            "note": "TGBP now powers GBP trading on Coinbase."
+          },
+          "24": {
+            "note": "The DFNS deal is a big, BIG deal."
+          },
+          "27": {
+            "note": "Me in 2022: encrypt the money onchain.",
+            "media": "media/derived/cal_apr27_rand_fit.jpg",
+            "caption": "Me in 2022: encrypt the money onchain."
+          },
+          "28": {
+            "note": "Q1 quarterly update on the Zama protocol."
+          },
+          "29": {
+            "note": "Bron wallet integrates Zama natively."
+          },
+          "30": {
+            "note": "😂🤡"
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "build_log",
+      "left": {
+        "title": "the month Zama bought its way into distribution",
+        "sub": "may: a simpler SDK, a TokenOps acquisition, and a hard weekend on cUSDC",
+        "hero_num": "{month_views:05}",
+        "hero_label": "may views · {month_posts:05} highlight posts · {month_likes:05} likes",
+        "rows": [
+          {
+            "lead": "May 3",
+            "title": "Moats in the AI age",
+            "detail": "\"money, distribution, network effects, IP, brand. None of these are technical\" (44 bookmarks)"
+          },
+          {
+            "lead": "May 7",
+            "title": "SDK rebuilt around ERC-7984",
+            "detail": "OpenZeppelin relayer adds native Zama support the same week"
+          },
+          {
+            "lead": "May 20",
+            "title": "Zama acquires TokenOps",
+            "detail": "Token distribution and vesting used to distribute over $2b so far"
+          },
+          {
+            "lead": "May 30",
+            "title": "cUSDC freeze, root cause found",
+            "detail": "Credited ZachXBT: \"this has nothing to do with Zama, or privacy\" (160,002 views)"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Most viewed",
+            "May 30 root cause post, 160,002 views"
+          ],
+          [
+            "Active days",
+            "{month_active_days:05} of 31"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-15_2066561200398520416_0_photo.jpg",
+          "media/2026-03/2026-03-08_2030549172319863043_0_photo.jpg",
+          "media/2026-02/2026-02-19_2024585259916943826_0_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "note": "Then it collapses, and we rebuild from scratch."
+          },
+          "3": {
+            "note": "Moats in the AI age: none of them technical."
+          },
+          "4": {
+            "note": "KYC everything! Ban VPNs! Ban encryption!"
+          },
+          "6": {
+            "note": "Totally agree, but aim for faster finality."
+          },
+          "7": {
+            "note": "OpenZeppelin relayer supports Zama."
+          },
+          "8": {
+            "note": "The developing world is adopting the dollar via USDT."
+          },
+          "9": {
+            "note": "A claimed 2x that hides real latency."
+          },
+          "12": {
+            "note": "Clear signing, coming to confidential transactions."
+          },
+          "13": {
+            "note": "Blockscout did an incredible job on confidential tokens."
+          },
+          "15": {
+            "note": "Congrats on the launch, a great treasury use case."
+          },
+          "17": {
+            "note": "Grow the pie together 🤝"
+          },
+          "20": {
+            "note": "Zama acquires TokenOps."
+          },
+          "22": {
+            "note": "Nice!"
+          },
+          "24": {
+            "note": "People ask why I care so much about privacy."
+          },
+          "26": {
+            "note": "AMA today on the TokenOps acquisition."
+          },
+          "28": {
+            "note": "See a confidential tx, decrypt what you received."
+          },
+          "29": {
+            "note": "You should check out Raycash!"
+          },
+          "30": {
+            "note": "Root cause found, thanks to ZachXBT."
+          },
+          "31": {
+            "note": "A lot is happening behind the scenes."
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "stat_hits",
+      "left": {
+        "title": "when an AI agent picks the deal",
+        "sub": "june: a Twin agent scouting longevity startups, and yield arriving on shielded dollars",
+        "hero_num": "{month_bookmarks:06}",
+        "hero_label": "june bookmarks, the most of any pulled month · {month_posts:06} highlight posts",
+        "hits": [
+          {
+            "meta": "Jun 3 · Twin agent diary",
+            "text": "\"I just invested in a company my Twin agent found for me on reddit.\"",
+            "stat": "90 bookmarks · 11,513 views"
+          },
+          {
+            "meta": "Jun 17 · top June post",
+            "text": "\"You can now earn yield on your Confidential USDC with Morpho!\"",
+            "stat": "105,224 views · 353 likes · 72 bookmarks"
+          }
+        ],
+        "mantra": {
+          "quote": "\"vivons heureux, vivons cachés\": live happy, live hidden. Encrypt the money!",
+          "meta": "Rand on a French saying · Jun 7"
+        },
+        "footer_rows": [
+          [
+            "Jun 5",
+            "\"the worse crypto bear I've gone through\" (947 likes, his most liked pulled post)"
+          ],
+          [
+            "Jun 26",
+            "Investing with Kyle, mostly biotech: \"companies nobody understands\""
+          ],
+          [
+            "Active days",
+            "{month_active_days:06} of 30"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-15_2066561200398520416_0_photo.jpg",
+          "media/2026-02/2026-02-19_2024585259916943826_0_photo.jpg",
+          "media/2026-04/2026-04-27_ethcc_clean.jpg"
+        ],
+        "days": {
+          "2": {
+            "note": "On The Rollup today to talk cUSDC."
+          },
+          "3": {
+            "note": "Invested in a company my Twin agent found."
+          },
+          "4": {
+            "note": "At which point is enough enough?"
+          },
+          "5": {
+            "note": "The worst crypto bear I've been through."
+          },
+          "6": {
+            "note": "Joe should shield his ETH next time."
+          },
+          "7": {
+            "note": "Vivons heureux, vivons cachés. Encrypt the money!"
+          },
+          "10": {
+            "note": "It was unfrozen immediately, actually."
+          },
+          "12": {
+            "note": "The first trillionaire is a deep tech founder."
+          },
+          "13": {
+            "note": "I guess the US go is that third party."
+          },
+          "15": {
+            "note": "Rough sketch of Proof of Shielded Reserves.",
+            "media": "media/derived/cal_jun15_fit.jpg",
+            "fit": "cover",
+            "position": "center center",
+            "caption": ""
+          },
+          "16": {
+            "note": "🤫"
+          },
+          "17": {
+            "note": "Earn yield on confidential USDC with Morpho."
+          },
+          "19": {
+            "note": "Shielded 5m USDC from our own treasury.",
+            "media": "media/derived/cal_jun19_fit.jpg",
+            "fit": "cover",
+            "position": "center center",
+            "caption": ""
+          },
+          "20": {
+            "note": "Reminds me of when we started Zama."
+          },
+          "25": {
+            "note": "Congrats! You can already shield tGBP."
+          },
+          "26": {
+            "note": "Claude on TEE vs FHE attacks, last 24 months."
+          },
+          "27": {
+            "note": "Confidential vault now above $10m TVL."
+          },
+          "28": {
+            "note": "Science is about to change. We can solve everything."
+          },
+          "29": {
+            "note": "Morpho vault in the top 20 USDC vaults."
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "narratives",
+      "left": {
+        "title": "from 0.2 to 1,000 transfers a second",
+        "sub": "july: FHE gets fast, and most of the staked supply stays locked in",
+        "hero_num": "1,000",
+        "hero_label": "confidential transfers per second on GPUs, reached Jul 27",
+        "rows": [
+          {
+            "lead": "Jul 5",
+            "title": "cUSDC vault near $19m TVL",
+            "detail": "Top 10 biggest USDC Morpho vault on Ethereum"
+          },
+          {
+            "lead": "Jul 10",
+            "title": "Over a quarter billion shielded",
+            "detail": "Shielded through Zama in 2026 YTD, $41m still in the protocol"
+          },
+          {
+            "lead": "Jul 27",
+            "title": "1,000 confidential tps on GPUs",
+            "detail": "Up from 0.2 tps at the ETHcc 2022 demo, a 5,000x improvement (53,342 views)"
+          },
+          {
+            "lead": "Jul 28",
+            "title": "2b ZAMA staked",
+            "detail": "Around 70% of circulating supply, after 400m staked in 24 hours"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Jul 29",
+            "Staking dashboard: 70.3% of claimed rewards restaked"
+          ],
+          [
+            "Active days",
+            "{month_active_days:07} of 31"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-29_2082511011597226351_0_photo.jpg",
+          "media/2026-04/2026-04-27_ethcc_clean.jpg",
+          "media/2026-02/2026-02-19_2024585259916943826_0_photo.jpg"
+        ],
+        "days": {
+          "5": {
+            "note": "cUSDC vault in the top 10 USDC Morpho vaults."
+          },
+          "7": {
+            "note": "Vote NO to mass surveillance!"
+          },
+          "8": {
+            "note": "Turn these projects into companies."
+          },
+          "9": {
+            "note": "France couldn't protect its passport database.",
+            "media": ""
+          },
+          "10": {
+            "note": "Over a quarter billion shielded in 2026 YTD.",
+            "media": ""
+          },
+          "15": {
+            "note": "Anyone can see what you type on your phone."
+          },
+          "16": {
+            "note": "Speaking here now."
+          },
+          "17": {
+            "note": "Are they onboarding new people onchain?"
+          },
+          "18": {
+            "note": "Trillions or nothing."
+          },
+          "20": {
+            "note": "I grew up in a family of FX traders."
+          },
+          "27": {
+            "note": "1,000 confidential transfers per second on GPUs."
+          },
+          "28": {
+            "note": "2b ZAMA staked, about 70% of circulating supply."
+          },
+          "29": {
+            "note": "70.3% of claimed staking rewards restaked.",
+            "media": "media/derived/cal_jul29_fit.jpg",
+            "fit": "cover",
+            "position": "center center",
+            "caption": ""
+          },
+          "31": {
+            "note": "Vaults will be one of the biggest narratives of 2027."
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "log",
+      "left": {
+        "tone": "ink",
+        "title": "august was for shipping quietly, every day",
+        "sub": "{month_active_days:08} active days, the most of any pulled month",
+        "hero_num": "{month_posts:08}",
+        "hero_label": "highlight posts · {month_views:08} views · {month_likes:08} likes",
+        "rows": [
+          {
+            "lead": "Aug 4",
+            "title": "Confidential RFQ in private beta",
+            "detail": "Swapping a confidential vault position without leaking the trade"
+          },
+          {
+            "lead": "Aug 11",
+            "title": "Revolut lists $ZAMA",
+            "detail": "70m Revolut users can trade it in the app and on Revolut X"
+          },
+          {
+            "lead": "Aug 17",
+            "title": "Why FHE scales onchain",
+            "detail": "\"FHE is compute bound, while blockchains are networking bound\""
+          },
+          {
+            "lead": "Aug 27",
+            "title": "Governance layer for AI agents",
+            "detail": "Built internally to keep agents from going rogue, now spun out free and open source"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Aug 26",
+            "$ZAMA in the top 10 highest ranked tokens"
+          ],
+          [
+            "Bookmarks",
+            "{month_bookmarks:08}"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-08_2030549172319863043_0_photo.jpg",
+          "media/2026-06/2026-06-15_2066561200398520416_0_photo.jpg",
+          "media/2026-07/2026-07-29_2082511011597226351_0_photo.jpg"
+        ],
+        "days": {
+          "4": {
+            "note": "Confidential RFQ starts trading in private beta."
+          },
+          "5": {
+            "note": "Private analytics in smart contracts, one line of code."
+          },
+          "6": {
+            "note": "Good catch, we'll fix the link."
+          },
+          "7": {
+            "note": "Kind of sounds like how Europe votes laws."
+          },
+          "8": {
+            "note": "Follow it downstream and you reach nuclear fusion."
+          },
+          "9": {
+            "note": "Nice portfolio!"
+          },
+          "10": {
+            "note": "Privacy in trading is about enough uncertainty."
+          },
+          "11": {
+            "note": "Revolut lists $ZAMA for its 70m users."
+          },
+          "12": {
+            "note": "French tax department got hacked."
+          },
+          "14": {
+            "note": "Shield the revenue, use confidential RFQ."
+          },
+          "15": {
+            "note": "Reinvest revenue into growth and market capture."
+          },
+          "17": {
+            "note": "FHE is compute bound, blockchains networking bound."
+          },
+          "18": {
+            "note": "First breakthrough: encrypted table lookups."
+          },
+          "19": {
+            "note": "The bitcoin clock is still working, it seems!"
+          },
+          "24": {
+            "note": "3x vs 1000x revenue comes down to growth."
+          },
+          "26": {
+            "note": "$ZAMA in the top 10 highest ranked tokens."
+          },
+          "27": {
+            "note": "A governance layer for AI agents, spun out."
+          },
+          "28": {
+            "note": "New Telegram scam tactic going around."
+          },
+          "29": {
+            "note": "Please don't, too dangerous in Paris right now."
+          },
+          "30": {
+            "note": "Probably paid their Anthropic bill."
+          },
+          "31": {
+            "note": "LOL"
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "tribe",
+      "left": {
+        "title": "the people who made shielded money usable",
+        "sub": "september: bitcoin gets shielded, and partners keep plugging in",
+        "hero_num": "{month_posts:09}",
+        "hero_label": "september highlight posts · {month_views:09} views",
+        "rows": [
+          {
+            "lead": "Sep 10",
+            "title": "Aragon",
+            "detail": "Launched confidential voting for DAOs"
+          },
+          {
+            "lead": "Sep 22",
+            "title": "Raycash",
+            "detail": "Confidential self-custodial banking he kept pointing people to"
+          },
+          {
+            "lead": "Sep 24",
+            "title": "Solana",
+            "detail": "$ZAMA spot trading live, \"a first step\" before deploying the protocol there"
+          },
+          {
+            "lead": "Sep 30",
+            "title": "DefiLlama",
+            "detail": "Report on confidential DeFi, around 90m shielded TVL"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Sep 28",
+            "Shielded Bitcoin is live, 5% yield on shielded wBTC"
+          ],
+          [
+            "Active days",
+            "{month_active_days:09} of 30"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-19_2024585259916943826_0_photo.jpg",
+          "media/2026-06/2026-06-15_2066561200398520416_0_photo.jpg",
+          "media/2026-04/2026-04-27_ethcc_clean.jpg"
+        ],
+        "days": {
+          "2": {
+            "note": "Nice!! Great board member to have."
+          },
+          "3": {
+            "note": "Memecoins driving stock prices, creativity limitless."
+          },
+          "5": {
+            "note": "Whoever squats my username, make the top 10."
+          },
+          "6": {
+            "note": "Two use cases: store of value, onchain finance."
+          },
+          "10": {
+            "note": "Aragon launches confidential DAO voting."
+          },
+          "20": {
+            "note": "No worries brother, let's focus on the future!",
+            "media": ""
+          },
+          "22": {
+            "note": "Raycash's CEO is Italian, FYI."
+          },
+          "23": {
+            "note": "Don't forget you can stake your $ZAMA."
+          },
+          "24": {
+            "note": "$ZAMA spot trading goes live on Solana."
+          },
+          "25": {
+            "note": "ZK got hacked again?"
+          },
+          "27": {
+            "note": "Apples and oranges: encrypted gold vs encrypted DeFi."
+          },
+          "28": {
+            "note": "Shielded Bitcoin is live, with 5% yield."
+          },
+          "29": {
+            "note": "Business onchain is not different. Do what works."
+          },
+          "30": {
+            "note": "Imagine AI labs burning revenue instead of building."
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "OCTOBER 2026",
+        "bot_label": "{month_posts:10} POSTS · {month_views:10} VIEWS",
+        "photo1": "media/derived/oct_card1_fit.jpg",
+        "tape1": "STAKING, RESTAKED",
+        "photo2": "media/derived/oct_card2_fit.jpg",
+        "tape2": "PROOF OF RESERVES",
+        "notes": [
+          {
+            "title": "OCT 07",
+            "body": "TOKENOPS, ACQUIRED IN MAY, REBUILT FROM THE GROUND UP TO BE CONFIDENTIAL BY DESIGN"
+          },
+          {
+            "title": "OCT 09",
+            "body": "ON AI AND FHE: NO EVIDENCE LATTICES CAN BE BROKEN BY AI OR QUANTUM"
+          },
+          {
+            "title": "OCT 16",
+            "body": "\"WE ADDED $100M+ TVL IN 3 MONTHS, FASTER THAN ANY OTHER PRIVACY PROTOCOL EVER.\""
+          },
+          {
+            "title": "OCT 17",
+            "body": "A PRODUCT TO END INSECURE TELEGRAM TRADING: \"STAY TUNED!\""
+          }
+        ],
+        "title": "october, confidential by design"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-29_2082511011597226351_0_photo.jpg",
+          "media/2026-06/2026-06-15_2066561200398520416_0_photo.jpg",
+          "media/2026-03/2026-03-08_2030549172319863043_0_photo.jpg"
+        ],
+        "days": {
+          "4": {
+            "note": "Of course it's not random, it's a cold MPC wallet."
+          },
+          "7": {
+            "note": "TokenOps rebuilt for confidential vesting."
+          },
+          "8": {
+            "note": "Working on it!"
+          },
+          "9": {
+            "note": "How AI could impact FHE, a quick tldr."
+          },
+          "10": {
+            "note": "Top onchain revenue is 400x less than Google."
+          },
+          "12": {
+            "note": "The same government whose staff sold tax data."
+          },
+          "13": {
+            "note": "Lol, was literally working on this today."
+          },
+          "14": {
+            "note": "Congrats, well deserved 💪"
+          },
+          "16": {
+            "note": "$100m+ TVL added in 3 months, a record pace."
+          },
+          "17": {
+            "note": "Working on a fix for insecure Telegram trading."
+          },
+          "19": {
+            "note": "Pas assez de tronçonneuse!"
+          },
+          "20": {
+            "note": "Put the project on GitHub for everyone's PRs?"
+          },
+          "21": {
+            "note": "Alchemy is real: gold from other elements."
+          },
+          "22": {
+            "note": "No PHP or Railway anywhere in Zama infra."
+          },
+          "23": {
+            "note": "Banking apps need proper APIs for agents."
+          },
+          "24": {
+            "note": "Yes, but these are being solved."
+          },
+          "25": {
+            "note": "I think the UK told everyone to stash supplies."
+          },
+          "29": {
+            "note": "Binance incident, no direct impact on Zama."
+          },
+          "30": {
+            "note": "TradFi double checks before a billion moves."
+          },
+          "31": {
+            "note": "I just want a computer that works for me."
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/nov_rand_reframed.jpg",
+        "kicker": "NOVEMBER 2026 · {month_posts:11} HIGHLIGHT POSTS · {month_likes:11} LIKES · {month_bookmarks:11} BOOKMARKS",
+        "notes": [
+          "will explain why a scary crypto paper changes less than you think",
+          "quotes a French saying: vivons heureux, vivons cachés",
+          "tracks DunedinPACE and wants it below 0.60",
+          "lets an AI agent scout longevity startups on reddit",
+          "posts TVS, staking and float numbers like a dashboard",
+          "ends the quantum panic with WAGMI"
+        ],
+        "bg_position": "center center"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-27_ethcc_clean.jpg",
+          "media/2026-02/2026-02-19_2024585259916943826_0_photo.jpg",
+          "media/2026-07/2026-07-29_2082511011597226351_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Watching the confidential NFT space closely."
+          },
+          "3": {
+            "note": "French MP votes to tax data, gets a 300bn bill."
+          },
+          "4": {
+            "note": "This country protects criminals, not victims."
+          },
+          "5": {
+            "note": "Why we need Raycash: confidential banking."
+          },
+          "7": {
+            "note": "💯💯💯"
+          },
+          "9": {
+            "note": "Close to my heart: Lebanon's meltdown."
+          },
+          "10": {
+            "note": "Interesting!"
+          },
+          "11": {
+            "note": "So he's the one who dumped on all of us?"
+          },
+          "13": {
+            "note": "Two shocking things in this video."
+          },
+          "17": {
+            "note": "Confidential vaults in wallets, a few clicks away."
+          },
+          "18": {
+            "note": "Five new vaults for RWAs and private credit."
+          },
+          "19": {
+            "note": "Thanks for your years of service, epic run!"
+          },
+          "20": {
+            "note": "Maybe it really is that simple.",
+            "media": ""
+          },
+          "22": {
+            "note": "NP may just be P with galactic exponents."
+          },
+          "23": {
+            "note": "I've started being careful what I ask Claude."
+          },
+          "25": {
+            "note": "How cryptography is going to play out."
+          },
+          "26": {
+            "note": "Hyper-concentration into a handful of protocols."
+          },
+          "27": {
+            "note": "What about exchange tokens?"
+          },
+          "28": {
+            "note": "AI will push practical vs theoretical security."
+          },
+          "30": {
+            "note": "Of course there is a plan B."
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "rows": [
+          "Q W 2 0 2 6 X M P R K V A",
+          "Z C O N F I D E N T I A L",
+          "A X P R O T O C O L 6 9 0",
+          "M F H E S H I E L D E D X",
+          "A P R I V A C Y 3 . 8 M Z",
+          "X O N C H A I N K V Q W P",
+          "L C R Y P T O F R A N C E",
+          "E V A U L T J 3 6 K M X Q",
+          "W M O N E Y Q Z X B N P L",
+          "K T O K E N S H 4 1 K W D",
+          "P L E T S E N C R Y P T X"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 12,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 10,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "len": 3,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 4,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 8,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 7,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 7,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 8,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 4,
+            "len": 7,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 1,
+          "col": 0,
+          "len": 4
+        },
+        "legend_words": "ZAMA (123) · CONFIDENTIAL (76) · PROTOCOL (61) · FHE (57) · CRYPTO (51) · TOKENS (48) · ONCHAIN (43) · PRIVACY (37) · MONEY · SHIELDED · FRANCE · VAULT",
+        "legend_numbers": "690 highlight posts · 3.8M views · 35.9K likes · 41K followers · 2026",
+        "strip_left": "December: Zama live on BNB chain (Dec 15), ISO standardizes TFHE (Dec 17, 26,001 views)",
+        "strip_right": "{month_posts:12} posts<br/>{month_views:12} views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-04_2129001827790110839_0_photo.jpg",
+          "media/2026-04/2026-04-27_ethcc_clean.jpg",
+          "media/2026-07/2026-07-29_2082511011597226351_0_photo.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "How would this be used?"
+          },
+          "4": {
+            "note": "P=BQP does not weaken FHE.",
+            "media": "media/derived/cal_dec04_fit.jpg",
+            "fit": "cover",
+            "position": "center center",
+            "caption": ""
+          },
+          "5": {
+            "note": "Dinner with non-tech friends, zero doom."
+          },
+          "6": {
+            "note": "Why do bitcoiners pretend this isn't urgent?"
+          },
+          "7": {
+            "note": "Galactiness is emergent, not a fine-tune."
+          },
+          "8": {
+            "note": "What alternative exists for agentic finance?"
+          },
+          "9": {
+            "note": "Blockchains can migrate to post-quantum faster."
+          },
+          "11": {
+            "note": "The bear is brutal, but this is mega bullish!"
+          },
+          "15": {
+            "note": "Zama is live on BNB chain!"
+          },
+          "17": {
+            "note": "ISO standardizes TFHE."
+          },
+          "18": {
+            "note": "French tourists are shocked by US prices."
+          },
+          "19": {
+            "note": "It's easy: they haven't gotten wealthier."
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "photos": [
+      "media/derived/close1_fit.jpg",
+      "media/derived/close2_fit.jpg",
+      "media/derived/close3_fit.jpg",
+      "media/derived/close4_fit.jpg",
+      "media/derived/close5_fit.jpg"
+    ],
+    "subhead": "From a January auction to an ISO standard for TFHE. Confidential finance keeps compounding.",
+    "stats": [
+      {
+        "value": "{posts}",
+        "label": "Highlight Posts"
+      },
+      {
+        "value": "{views}",
+        "label": "Views"
+      },
+      {
+        "value": "{likes}",
+        "label": "Likes"
+      },
+      {
+        "value": "{bookmarks}",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 8 TO DEC 20, 2026 · {replies} REPLIES · HIGHLIGHTS PULL",
+    "headline_html": "still [[encrypting]], on to 2027",
+    "photo_positions": [
+      "center center",
+      "center center",
+      "center center",
+      "center center",
+      "center center"
+    ]
+  }
+}

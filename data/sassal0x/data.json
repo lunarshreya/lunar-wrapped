@@ -1,0 +1,779 @@
+{
+  "slug": "sassal0x",
+  "handle": "sassal0x",
+  "category": "creator_analyst",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Anthony Sassano",
+    "first_name": "Sassal",
+    "monogram": "AS",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "thedailygwei": "The Daily Gwei"
+  },
+  "cover": {
+    "photo": "media/2026-07/2026-07-19_2078789164313776415_0_photo.jpg",
+    "photo_position": "center 30%",
+    "headline_lines": [
+      "Believe in",
+      "somETHing"
+    ],
+    "edition_label": "SASSAL · 2026 WRAPPED",
+    "callouts": [
+      "INDEPENDENT ETHEREUM EDUCATOR",
+      "FOUNDER, THE DAILY GWEI",
+      "ANGEL INVESTOR & ADVISOR",
+      "295.9K FOLLOWERS ON X",
+      "40 PULLED POSTS · 1.20M VIEWS",
+      "TOP POST: 151.1K VIEWS"
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · 17 PULLED POSTS · 380.0K VIEWS",
+        "blurb": "HE OPENED 2026 THE WAY HE TEACHES: WITH PATIENCE AND HIS SIGNATURE ONE-WORD POST, ETHEREUM. BY MONTH'S END THE BPO FORK WAS LIVE, QUANTUM DEFENSE WAS ON HIS MIND, AND POLARIS BECAME HIS FIRST PURE-PLAY DEFI ANGEL BET SINCE 2023.",
+        "script_left": "meet",
+        "script_right": "Sassal",
+        "photo": "media/derived/jan_left_indigo_card.jpg",
+        "photo_position": "center 18%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-26_2015733217928925544_0_photo.jpg",
+          "media/2026-01/2026-01-14_2011356133790032131_0_photo.png"
+        ],
+        "days": {
+          "5": {
+            "has_post": true,
+            "media": "media/derived/2026-01-05_2008117935861371275_0_photo_cell_fit.jpg",
+            "caption": "First Refuel"
+          },
+          "6": {
+            "has_post": true,
+            "media": "",
+            "note": "Decentralized blockspace first"
+          },
+          "7": {
+            "has_post": true,
+            "media": "",
+            "note": "Second BPO fork live on mainnet"
+          },
+          "8": {
+            "has_post": true,
+            "media": "",
+            "note": "Glamsterdam next: ePBS and BALs"
+          },
+          "10": {
+            "has_post": true,
+            "media": "",
+            "note": "Said the feed was no longer fun"
+          },
+          "12": {
+            "has_post": true,
+            "media": "media/derived/2026-01-12_2010656507248214202_0_photo_cell_fit.jpg",
+            "caption": "Principles"
+          },
+          "14": {
+            "has_post": true,
+            "media": "media/derived/2026-01-14_2011356133790032131_0_photo_cell_fit.jpg",
+            "caption": "ETH treasuries"
+          },
+          "19": {
+            "has_post": true,
+            "media": "media/derived/2026-01-19_2013200925091848508_0_photo_cell_fit.jpg",
+            "caption": "ETFs and DATs"
+          },
+          "23": {
+            "has_post": true,
+            "media": "",
+            "note": "Believe in somETHing."
+          },
+          "24": {
+            "has_post": true,
+            "media": "",
+            "note": "Quantum-resistant settlement layer"
+          },
+          "25": {
+            "has_post": true,
+            "media": "",
+            "note": "1559, quoted with no caption"
+          },
+          "26": {
+            "has_post": true,
+            "media": "media/derived/2026-01-26_2015733217928925544_0_photo_cell_fit.jpg",
+            "caption": "Post-quantum"
+          },
+          "27": {
+            "has_post": true,
+            "media": "",
+            "note": "Polaris angel bet, 108 bookmarks"
+          },
+          "28": {
+            "has_post": true,
+            "media": "",
+            "note": "Fidelity stablecoin. Probably something."
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "the fights he kept picking",
+        "sub": "february belonged to FOCIL, layer 2 futures, and a long memory",
+        "hero_num": "11",
+        "hero_label": "february pulled posts · 214.1K views · 3,065 likes",
+        "rows": [
+          {
+            "lead": "Feb 19",
+            "title": "FOCIL finally headed for Hegota",
+            "detail": "\"Huge win for the ecosystem!\" after years of backing inclusion lists"
+          },
+          {
+            "lead": "Feb 04",
+            "title": "One special Refuel on layer 2 futures",
+            "detail": "A single-topic episode asking what Ethereum layer 2s look like next"
+          },
+          {
+            "lead": "Feb 05",
+            "title": "\"Built on Ethereum.\"",
+            "detail": "Three words, 27,772 views and 525 likes, no further explanation needed"
+          },
+          {
+            "lead": "Feb 24",
+            "title": "Terra remembered, plainly",
+            "detail": "Called it \"a very obvious ponzi\" and noted who once defended it"
+          }
+        ],
+        "footer_rows": [
+          [
+            "February rhythm",
+            "11 pulled posts across 9 active days"
+          ],
+          [
+            "Daily Gwei Refuel",
+            "5 episode announcements from Feb 2 to Feb 23"
+          ],
+          [
+            "February replies",
+            "293 replies received on the pulled posts"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-23_2025866563556081841_0_photo.jpg",
+          "media/2026-02/2026-02-04_2018982686774411318_0_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "has_post": true,
+            "media": "media/derived/2026-02-02_2018265540016603386_0_photo_cell_fit.jpg",
+            "caption": "TheDAO"
+          },
+          "4": {
+            "has_post": true,
+            "media": "media/derived/2026-02-04_2018982686774411318_0_photo_cell_fit.jpg",
+            "caption": "Layer 2 future"
+          },
+          "5": {
+            "has_post": true,
+            "media": "",
+            "note": "Built on Ethereum."
+          },
+          "7": {
+            "has_post": true,
+            "media": "",
+            "note": "That's my quant"
+          },
+          "10": {
+            "has_post": true,
+            "media": "media/derived/2026-02-10_2021157956486680718_0_photo_cell_fit.jpg",
+            "caption": "Security"
+          },
+          "16": {
+            "has_post": true,
+            "media": "media/derived/2026-02-16_2023333966452019222_0_photo_cell_fit.jpg",
+            "caption": "EF shakeup"
+          },
+          "19": {
+            "has_post": true,
+            "media": "",
+            "note": "FOCIL going live in Hegota"
+          },
+          "23": {
+            "has_post": true,
+            "media": "media/derived/2026-02-23_2025866563556081841_0_photo_cell_fit.jpg",
+            "caption": "FOCIL Hegota"
+          },
+          "24": {
+            "has_post": true,
+            "media": "",
+            "note": "Terra: a very obvious ponzi"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · 3 PULLED POSTS",
+        "bot_label": "105.6K VIEWS · 337 LIKES",
+        "photo1": "media/derived/2026-03-16_2033484415721263464_0_photo_snap_fit.jpg",
+        "tape1": "EF MANDATE",
+        "photo2": "media/derived/2026-03-04_2029132219072299470_0_photo_snap_fit.jpg",
+        "tape2": "ROADMAP REFUEL",
+        "notes": [
+          [
+            "MAR 04",
+            "REFUEL ON THE UPDATED ETHEREUM ROADMAP AND THE EF STAKING 70,000 ETH"
+          ],
+          [
+            "MAR 16",
+            "THE EF MANDATE REFUEL DREW 58,287 VIEWS, HIS MOST WATCHED EPISODE POST"
+          ],
+          [
+            "MAR 26",
+            "POST-QUANTUM ETHEREUM AND THE FAST CONFIRMATION RULE CLOSED THE MONTH"
+          ]
+        ],
+        "title": "three steady Refuels"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-04_2029132219072299470_0_photo.jpg",
+          "media/2026-03/2026-03-26_2037099999398682886_0_photo.jpg"
+        ],
+        "days": {
+          "4": {
+            "has_post": true,
+            "media": "media/derived/2026-03-04_2029132219072299470_0_photo_cell_fit.jpg",
+            "caption": "Roadmap"
+          },
+          "16": {
+            "has_post": true,
+            "media": "media/derived/2026-03-16_2033484415721263464_0_photo_cell_fit.jpg",
+            "caption": "The EF Mandate"
+          },
+          "26": {
+            "has_post": true,
+            "media": "media/derived/2026-03-26_2037099999398682886_0_photo_cell_fit.jpg",
+            "caption": "Post-quantum"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "one post, steady conviction",
+        "sub": "april gave the pulled feed a single, grounded statement of faith",
+        "hero_num": "15.1K",
+        "hero_label": "views on his one april post · 461 likes · 37 replies",
+        "hits": [
+          {
+            "meta": "APR 07 · THE ONLY PULLED APRIL POST",
+            "text": "\"Ethereum stands strong as a bastion of decentralization, security, reliability\"",
+            "stat": "15,118 views · 461 likes · 6 bookmarks"
+          },
+          {
+            "meta": "APR 07 · ON ETH",
+            "text": "\"And powering it all is ETH - the worlds best store of value.\"",
+            "stat": "Written amid geopolitical instability and the AI and quantum questions"
+          }
+        ],
+        "footer_rows": [
+          [
+            "April pulled feed",
+            "1 original post, on April 7"
+          ],
+          [
+            "April engagement",
+            "461 likes from 15,118 views"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [],
+        "days": {
+          "7": {
+            "has_post": true,
+            "media": "",
+            "note": "Ethereum stands strong as a bastion"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "MAY 2026 · 3 PULLED POSTS",
+        "top_right": "79.6K VIEWS · 2,014 LIKES",
+        "photo": "media/derived/may_indigo_editorial_bg.jpg",
+        "mid_caption": "After a quiet April, May brought back the educator, with a Refuel carrying \"Personal updates\" and a wink at ETH the asset.",
+        "bot_label": "MAY 21 · 38,922 VIEWS · 1,015 LIKES",
+        "center_quote": "\"Ethereum is the Ethereum of crypto.\""
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-22_2057776792266768595_0_photo.jpg"
+        ],
+        "days": {
+          "21": {
+            "has_post": true,
+            "media": "",
+            "note": "Ethereum is the Ethereum of crypto."
+          },
+          "22": {
+            "has_post": true,
+            "media": "media/derived/2026-05-22_2057776792266768595_0_photo_cell_fit.jpg",
+            "caption": "Personal news"
+          },
+          "24": {
+            "has_post": true,
+            "media": "",
+            "note": "This is the gwei."
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/derived/jun_indigo_editorial_bg.jpg",
+        "headline1": "one post,",
+        "headline2": "his biggest of the year",
+        "widget_title": "JUNE 2026 · ONE PULLED POST",
+        "big_stat": "151.1K",
+        "rows": [
+          [
+            "Jun 5 views",
+            "151,149"
+          ],
+          [
+            "Jun 5 likes",
+            "1,930"
+          ],
+          [
+            "Jun 5 replies",
+            "186"
+          ],
+          [
+            "Jun 5 bookmarks",
+            "41"
+          ]
+        ],
+        "bottom_note": "\"$ZEC is down 30%+ in 24 hours\" opened it, and \"Zcash works great regardless\" closed it. One calm line became his most viewed pulled post of 2026."
+      },
+      "calendar": {
+        "heroes": [],
+        "days": {
+          "5": {
+            "has_post": true,
+            "media": "",
+            "note": "$ZEC is down 30%+ in 24 hours"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the people he kept close",
+        "sub": "july brought a photo, two words, and an eleventh birthday for Ethereum",
+        "hero_num": "160.4K",
+        "hero_label": "july views across 2 pulled posts · 1,629 likes · 197 replies",
+        "rows": [
+          {
+            "lead": "Jul 19",
+            "title": "\"Lean Ethereum.\"",
+            "detail": "Posted with a photo of himself at a restaurant, 117,687 views and 1,096 likes"
+          },
+          {
+            "lead": "Jul 30",
+            "title": "\"11 years of Ethereum\"",
+            "detail": "A birthday note for the network, 42,706 views and 533 likes"
+          },
+          {
+            "lead": "Jan 14",
+            "title": "Vitalik, earlier in the year",
+            "detail": "\"Vitalik's posting spree on here over the last couple of weeks has been so inspiring and energizing.\""
+          },
+          {
+            "lead": "13",
+            "title": "Daily Gwei Refuel episodes",
+            "detail": "His show's announcements ran from Jan 5 to May 22, before the bio listed it on hiatus"
+          }
+        ],
+        "footer_rows": [
+          [
+            "July pulled feed",
+            "2 posts on July 19 and July 30"
+          ],
+          [
+            "Followers",
+            "295,890 on the profile pulled Dec 20"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-19_2078789164313776415_0_photo.jpg"
+        ],
+        "days": {
+          "19": {
+            "has_post": true,
+            "media": "media/derived/2026-07-19_jul19_cell_fit.jpg",
+            "caption": "Lean Ethereum"
+          },
+          "30": {
+            "has_post": true,
+            "media": "",
+            "note": "11 years of Ethereum"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "one word was enough",
+        "sub": "august held a single pulled post, and it said everything he needed",
+        "hero_num": "49.9K",
+        "hero_label": "views on his one august post · 981 likes · 73 replies",
+        "hits": [
+          {
+            "meta": "AUG 19 · THE ONLY PULLED AUGUST POST",
+            "text": "\"Ethereum.\"",
+            "stat": "49,931 views · 981 likes · 73 replies"
+          },
+          {
+            "meta": "JAN 05 · WHERE IT STARTED",
+            "text": "He opened the year with the same one-word post, \"Ethereum.\", for 13,113 views and 533 likes.",
+            "stat": "A signature line repeated across 2026"
+          }
+        ],
+        "mantra": {
+          "quote": "\"Ethereum.\"",
+          "meta": "AUGUST 19 · ONE WORD · 49,931 VIEWS · 981 LIKES"
+        },
+        "footer_rows": [
+          [
+            "August pulled feed",
+            "1 post on 1 active day"
+          ],
+          [
+            "August bookmarks",
+            "3 bookmarks on the one-word post"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [],
+        "days": {
+          "19": {
+            "has_post": true,
+            "media": "",
+            "note": "Ethereum."
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · 1 PULLED POST · HIS LAST OF THE YEAR",
+        "lines": [
+          "Polaris, once more,",
+          "ETH at the center,",
+          "one last note",
+          "for the ETH maxis."
+        ],
+        "detail_photo": "media/derived/sep_detail_indigo_bg.jpg",
+        "main_photo": "media/derived/sep_main_indigo_bg.jpg"
+      },
+      "calendar": {
+        "heroes": [],
+        "days": {
+          "3": {
+            "has_post": true,
+            "media": "",
+            "note": "Polaris, his one angel bet of 2026"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/oct_indigo_editorial_bg.jpg",
+        "search_text": "Sassal's 2026 Ethereum Route, Four Stops",
+        "stops": [
+          {
+            "num": "01",
+            "label": "Jan 7 · Second BPO fork live",
+            "photo": "media/derived/oct_stop01_indigo.jpg"
+          },
+          {
+            "num": "02",
+            "label": "Feb 19 · FOCIL headed to Hegota",
+            "photo": "media/derived/oct_stop02_indigo.jpg"
+          },
+          {
+            "num": "03",
+            "label": "Jul 19 · Lean Ethereum, 117.7K views",
+            "photo": "media/derived/oct_stop03_indigo.jpg"
+          },
+          {
+            "num": "04",
+            "label": "Sep 3 · Polaris, ETH at the center",
+            "photo": "media/derived/oct_stop04_indigo.jpg"
+          }
+        ],
+        "mantra_note": "October had 0 pulled original or quote posts, so the route follows four real stops from his 2026 archive."
+      },
+      "calendar": {
+        "heroes": [],
+        "days": {},
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/nov_indigo_editorial_bg.jpg",
+        "kicker": "NOVEMBER 2026 · 0 PULLED ORIGINAL OR QUOTE POSTS",
+        "title_html": "reasons to follow (or unfollow) anthony",
+        "notes": [
+          "He can post one word, \"Ethereum.\", and let 49,931 views do the rest.",
+          "He spent years championing FOCIL, then celebrated when it was headed for Hegota.",
+          "He will tell you the timeline stopped being fun, and then keep teaching anyway.",
+          "He waited since 2023 to angel invest in pure-play DeFi, and chose Polaris.",
+          "He believes Ethereum will be the global quantum-resistant settlement layer.",
+          "He ended his pulled year with a note to his fellow ETH maxis."
+        ]
+      },
+      "calendar": {
+        "heroes": [],
+        "days": {},
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "2026 in Letters & Numbers",
+        "rows": [
+          "K 2 0 2 6 E T H E R E U M",
+          "S O P O L A R I S B 4 0 D",
+          "A X R E F U E L H 1 . 2 M",
+          "S M Q U A N T U M J 1 3 K",
+          "S L G L A M S T E R D A M",
+          "A V F O C I L Y P 1 7 . 6",
+          "L C H E G O T A X K V W Q",
+          "Y R L E A N M 4 6 0 N P K",
+          "W G W E I Z 2 9 5 . 9 K P",
+          "K B L O B S H 1 5 1 . 1 K",
+          "P S O M E T H I N G 3 5 G"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 1,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 0,
+            "col": 5,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 10,
+            "len": 2,
+            "kind": "num"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 9,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 10,
+            "len": 2,
+            "kind": "num"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "len": 11,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 9,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 7,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 6,
+            "len": 6,
+            "kind": "num"
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 7,
+            "len": 6,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 1,
+            "len": 9,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 11,
+            "len": 2,
+            "kind": "num"
+          }
+        ],
+        "vertical": {
+          "row": 1,
+          "col": 0,
+          "len": 6
+        },
+        "legend_words": "ETHEREUM · REFUEL (13) · QUANTUM · POLARIS · GLAMSTERDAM · HEGOTA · FOCIL · LEAN · GWEI · BLOBS · SOMETHING · SASSAL",
+        "legend_numbers": "40 pulled posts · 35 active days · 1.20M views · 17.6K likes · 460 bookmarks · 295.9K followers · 151.1K top post · 13 Refuels · 2026",
+        "strip_left": "December had 0 pulled original or quote posts. His last pulled post, Sep 3 on Polaris, drew 48,551 views and 30 bookmarks.",
+        "strip_right": "0 posts<br/>pulled in Dec"
+      },
+      "calendar": {
+        "heroes": [],
+        "days": {},
+        "offline_notes": {}
+      }
+    }
+  ],
+  "closing": {
+    "headline_html": "still [[ethereum]] always",
+    "subhead": "Forty pulled posts, 1.20M views, and one word he never got tired of saying.",
+    "photos": [
+      "media/profile_pic.jpg",
+      "media/derived/closing_cp2_jan26_fit.jpg",
+      "media/2026-07/2026-07-19_2078789164313776415_0_photo.jpg",
+      "media/derived/closing_cp4_jan14_chart_fit.jpg",
+      "media/derived/closing_cp5_may22_fit.jpg"
+    ],
+    "stats": [
+      {
+        "value": "40",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "1.20M",
+        "label": "Views"
+      },
+      {
+        "value": "17.6K",
+        "label": "Likes"
+      },
+      {
+        "value": "460",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 5 TO SEP 3, 2026 · 1,836 REPLIES · HIGHLIGHTS PULL"
+  }
+}
