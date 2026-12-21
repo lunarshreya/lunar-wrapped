@@ -1,0 +1,832 @@
+{
+  "slug": "sergeynazarov",
+  "palette_id": "soft-indigo",
+  "identity": {
+    "display_name": "Sergey Nazarov",
+    "first_name": "Sergey",
+    "monogram": "SN",
+    "portrait": "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "chainlink": "Chainlink",
+    "Chainlink": "Chainlink",
+    "sixgroup": "SIX",
+    "chairmanselig": "Chairman Selig",
+    "ChairmanSelig": "Chairman Selig",
+    "senlummis": "Senator Lummis",
+    "SenLummis": "Senator Lummis"
+  },
+  "cover": {
+    "photo": "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg",
+    "photo_position": "58% 22%",
+    "headline_lines": [
+      "Quietly",
+      "Wiring the",
+      "New Standard"
+    ],
+    "callouts": [
+      "CO-FOUNDER OF CHAINLINK",
+      "ON-CHAIN DATA & CCIP 2.0",
+      "CFTC ADVISORY COMMITTEE",
+      "SIBOS, LINK:NYC & ALADDIN",
+      "POST-QUANTUM SECURITY NEXT",
+      "{posts} PULLED POSTS · {views} VIEWS"
+    ],
+    "edition_label": "Sergey Nazarov · (2026 Edition)"
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · ZERO PULLED POSTS ON THE FEED",
+        "blurb": "SERGEY OPENED 2026 THE WAY HE WORKS MOST WEEKS: OFF THE FEED, INSIDE DESIGN MEETINGS AND INSTITUTIONAL ROOMS. NO ORIGINAL POSTS LANDED IN JANUARY, YET BY EARLY FEBRUARY HE WOULD SURFACE WITH A LONG-FORM THESIS ON WHY THIS CYCLE HELD ITS GROUND AND A SEAT ON THE CFTC INNOVATION ADVISORY COMMITTEE.",
+        "script_left": "meet",
+        "script_right": "Sergey",
+        "photo": "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg",
+        "photo_position": "58% 20%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg"
+        ],
+        "offline_notes": {
+          "6": "quiet start to the year, zero original posts",
+          "15": "off the feed while markets churned",
+          "28": "building quietly before february's thesis"
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "this time held its ground",
+        "sub": "when his first posts of the year arrived, they read like a blueprint",
+        "hero_num": "{month_views:02}",
+        "hero_label": "views across two february posts, led by a thesis bookmarked 410 times",
+        "rows": [
+          {
+            "lead": "FEB 09",
+            "title": "No systemic blowups this time around",
+            "detail": "Compared the drawdown to the FTX era and noted that real-world assets kept migrating on-chain regardless of Bitcoin prices."
+          },
+          {
+            "lead": "FEB 09",
+            "title": "Three layers: data, connectivity, orchestration",
+            "detail": "Laid out Chainlink's 70%+ DeFi data share alongside S&P and ICE launches, CCIP bridging, and CRE workflows."
+          },
+          {
+            "lead": "FEB 12",
+            "title": "A seat at the CFTC advisory table",
+            "detail": "Joined the CFTC Innovation Advisory Committee to speak on oracles as critical market infrastructure, thanking Chairman Selig."
+          }
+        ],
+        "footer_rows": [
+          [
+            "Most bookmarked post of 2026",
+            "410 bookmarks on Feb 9"
+          ],
+          [
+            "Pulled posts in February",
+            "{month_posts:02} posts · {month_likes:02} likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "9": {
+            "note": "This time has been much better managed than last time.",
+            "sticky": true,
+            "media": "media/derived/oct21_interview_cal_fit.jpg",
+            "caption": "cycles thesis"
+          },
+          "12": {
+            "note": "Joined the CFTC Innovation Advisory Committee.",
+            "sticky": false,
+            "media": "media/derived/profile_pic_cal_fit.jpg",
+            "caption": "CFTC committee"
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "log",
+      "left": {
+        "tone": "paper",
+        "title": "between washington and zurich",
+        "sub": "not a single original post in march, just the quiet stretch before institutional data went live",
+        "hero_num": "0",
+        "hero_label": "pulled original posts in march, one of four off-feed months this year",
+        "rows": [
+          {
+            "lead": "THE PACE",
+            "title": "He posts when something ships, not to fill a feed",
+            "detail": "Across all of 2026, Sergey posted on only 16 distinct days, saving the timeline for milestones and long-form conviction."
+          },
+          {
+            "lead": "THE THESIS",
+            "title": "RWAs decoupled from crypto price cycles",
+            "detail": "The February essay he left hanging over March argued that 24/7 markets and on-chain collateral grow on their own merits."
+          },
+          {
+            "lead": "NEXT UP",
+            "title": "Switzerland's national exchange was weeks away",
+            "detail": "By mid-April, SIX would adopt Chainlink as its on-chain data standard alongside S&P, FTSE Russell, and ICE."
+          }
+        ],
+        "footer_rows": [
+          [
+            "March archive status",
+            "0 pulled original posts"
+          ],
+          [
+            "Quiet months in 2026",
+            "Jan, Mar, Jun, Jul"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg"
+        ],
+        "offline_notes": {
+          "5": "no original posts in march",
+          "18": "quiet month between cftc and six",
+          "29": "heads down on data standards"
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "switzerland's exchange goes on-chain",
+        "sub": "six adopted chainlink as its data standard, and he wanted every detail right",
+        "hero_num": "{month_views:04}",
+        "hero_label": "views across four rapid edits of the same april announcement",
+        "hits": [
+          {
+            "meta": "APR 16 · 48,852 VIEWS · TOP VERSION",
+            "text": "SIX, the exchange of Switzerland, adopted Chainlink as the data standard to bring critical market data on-chain.",
+            "stat": "1,030 likes · 4 near-identical posts within 12 minutes"
+          },
+          {
+            "meta": "THE INSTITUTIONAL ROSTER HE LISTED",
+            "text": "S&P, FTSE Russell, Tradeweb, Deutsche Borse Group, Intercontinental Exchange, and Coinbase.",
+            "stat": "Over 70% of DeFi data, now extending into TradFi RWAs"
+          }
+        ],
+        "mantra": {
+          "quote": "\"Once reliable on-chain data is combined with CCIP cross-chain and CRE chain abstraction, that becomes a whole different level of orchestration.\"",
+          "meta": "Sergey Nazarov · Apr 16, 2026"
+        },
+        "footer_rows": [
+          [
+            "Distinct milestones in April",
+            "1 (4 pulled repeat versions)"
+          ],
+          [
+            "April engagement",
+            "{month_likes:04} likes · {month_bookmarks:04} bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "15": {
+            "note": "SIX adopts Chainlink as its on-chain data standard.",
+            "sticky": true,
+            "media": "media/derived/profile_pic_cal_fit.jpg",
+            "caption": "SIX adopts LINK"
+          },
+          "16": {
+            "note": "S&P, FTSE Russell, Tradeweb, and ICE join the data layer.",
+            "sticky": false,
+            "media": "media/derived/oct21_interview_cal_fit.jpg",
+            "caption": "TradFi data roster"
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "log",
+      "left": {
+        "tone": "ink",
+        "title": "never cut corners on security",
+        "sub": "in may he wrote why down markets are when the best infrastructure gets built",
+        "hero_num": "{month_views:05}",
+        "hero_label": "views across two may milestones, anchored by his three-trends essay",
+        "rows": [
+          {
+            "lead": "MAY 07",
+            "title": "Security is what wins when value is on the line",
+            "detail": "Wrote that cutting corners with single-node bridges fails during one AWS outage, while protocols keep switching to Chainlink (106.2K views)."
+          },
+          {
+            "lead": "MAY 19",
+            "title": "Over $4B migrated to CCIP in a few weeks",
+            "detail": "Cited Kraken's security review, 16 independent nodes, and ISO 27001 and SOC 2 Type 2 certifications (136.9K views, 175 bookmarks)."
+          },
+          {
+            "lead": "MAY 19",
+            "title": "DTCC, SGX, State Street, and Fidelity International",
+            "detail": "Listed capital-markets production plans in motion and invited builders ready to spend late nights on the new financial system."
+          }
+        ],
+        "footer_rows": [
+          [
+            "Distinct May essays",
+            "2 (May 19 posted twice)"
+          ],
+          [
+            "May bookmarks",
+            "{month_bookmarks:05} saved for later"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg"
+        ],
+        "days": {
+          "7": {
+            "note": "Focusing on real security is what wins in this industry.",
+            "sticky": true,
+            "media": "media/derived/oct21_interview_cal_fit.jpg",
+            "caption": "security wins"
+          },
+          "19": {
+            "note": "Over $4B migrated to CCIP; best things get built in down markets.",
+            "sticky": false,
+            "media": "media/derived/profile_pic_cal_fit.jpg",
+            "caption": "$4B moved to CCIP"
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "log",
+      "left": {
+        "tone": "primary",
+        "title": "the quiet where real work happens",
+        "sub": "june brought zero original posts, living out his own belief in down-market focus",
+        "hero_num": "0",
+        "hero_label": "pulled posts in june while the team stayed heads-down on cre and ccip",
+        "rows": [
+          {
+            "lead": "HIS RULE",
+            "title": "Less noise means more room to build",
+            "detail": "Weeks earlier he wrote that Chainlink has always shipped its strongest primitives during quieter market stretches."
+          },
+          {
+            "lead": "THE WORK",
+            "title": "Confidential compute and collateral workflows",
+            "detail": "Behind the scenes, reusable CRE primitives and institutional security reviews were moving toward late-summer launches."
+          },
+          {
+            "lead": "MIDYEAR",
+            "title": "Nine pulled posts, 637.2K views by June",
+            "detail": "February, April, and May carried the first half of the year with five distinct essays and announcements."
+          }
+        ],
+        "footer_rows": [
+          [
+            "June archive status",
+            "0 pulled original posts"
+          ],
+          [
+            "First-half pulled total",
+            "9 posts · 637.2K views"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "offline_notes": {
+          "4": "no original posts in june",
+          "17": "building through the midyear lull",
+          "27": "off the feed, deep in engineering"
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the company he kept in 2026",
+        "sub": "july stayed off the feed, so here are the people and partners he credited all year",
+        "hero_num": "16",
+        "hero_label": "active days all year, yet his posts named an entire global ecosystem",
+        "rows": [
+          {
+            "lead": "RESEARCH",
+            "title": "Ari Juels and Dan Boneh",
+            "detail": "Security experts and cryptographers working with Chainlink Labs on post-quantum signatures and conservative security."
+          },
+          {
+            "lead": "POLICY",
+            "title": "Chairman Selig and Senator Lummis",
+            "detail": "Credited for CFTC advisory leadership and pivotal federal support for the blockchain industry in Washington."
+          },
+          {
+            "lead": "PARTNERS",
+            "title": "Price, Nadine, and the teams shipping with him",
+            "detail": "Thanked Nadine for moving digital assets forward and welcomed Price as markets move toward 24/7 on-chain finance."
+          },
+          {
+            "lead": "INSTITUTIONS",
+            "title": "SIX, DTCC, BlackRock, BitGo, and Wyoming",
+            "detail": "Exchanges, asset managers, custodians, and a state government that put Chainlink through rigorous security reviews."
+          }
+        ],
+        "footer_rows": [
+          [
+            "July archive status",
+            "0 pulled original posts"
+          ],
+          [
+            "Gratitude note",
+            "Thanked family, friends, and builders on Nov 27"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg"
+        ],
+        "offline_notes": {
+          "3": "no original posts in july",
+          "14": "summer silence before august's ccip wave",
+          "26": "two quiet months, then wbtc and wyoming"
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "seventy percent and yellowstone",
+        "sub": "august paired two major ccip security wins with a rare glimpse of personal warmth",
+        "hero_num": "{month_views:08}",
+        "hero_label": "views across two august wins, including his most liked post of 2026",
+        "rows": [
+          {
+            "lead": "AUG 04",
+            "title": "WBTC and BitGo chose CCIP",
+            "detail": "After a thorough security review by licensed custodian BitGo, CCIP moved to powering roughly 70% of all wrapped Bitcoin (66.1K views)."
+          },
+          {
+            "lead": "AUG 19",
+            "title": "Wyoming's security review picked Chainlink",
+            "detail": "A state government department switched to CCIP, drawing 1,883 likes, his highest like count of any pulled 2026 post."
+          },
+          {
+            "lead": "THE DETOUR",
+            "title": "A nod to Yellowstone and Senator Lummis",
+            "detail": "Between remarks on multi-node resilience, he paused to call Yellowstone one of his favorite national parks."
+          }
+        ],
+        "footer_rows": [
+          [
+            "Most liked post of 2026",
+            "1,883 likes on Aug 19"
+          ],
+          [
+            "August engagement",
+            "{month_posts:08} posts · {month_likes:08} likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "4": {
+            "note": "BitGo picks CCIP, powering roughly 70% of wrapped Bitcoin.",
+            "sticky": true,
+            "media": "media/derived/profile_pic_cal_fit.jpg",
+            "caption": "WBTC picks CCIP"
+          },
+          "19": {
+            "note": "Working with Wyoming, home to my favorite park, Yellowstone.",
+            "sticky": false,
+            "media": "media/derived/oct21_interview_cal_fit.jpg",
+            "caption": "Wyoming picks CCIP"
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "log",
+      "left": {
+        "tone": "secondary",
+        "title": "ccip 2.0 takes the stage at sibos",
+        "sub": "one post on the final day of september carried months of institutional feedback",
+        "hero_num": "{month_views:09}",
+        "hero_label": "views on a single september 30 launch post from sibos",
+        "rows": [
+          {
+            "lead": "SEP 30",
+            "title": "Built from global capital markets feedback",
+            "detail": "CCIP 2.0 launched with compliance, configurability, and network participation across both public and private chains."
+          },
+          {
+            "lead": "THE WARNING",
+            "title": "Unreliable bridges will cost assets their collateral value",
+            "detail": "Predicted that tokenized assets using fragile bridges or manipulable data will receive worse risk scores on balance sheets."
+          },
+          {
+            "lead": "THE ROOM",
+            "title": "FMIs, banks, asset managers, and GSIs",
+            "detail": "Reported a very positive response at Sibos as capital markets look to unlock public-chain liquidity safely."
+          }
+        ],
+        "footer_rows": [
+          [
+            "September bookmarks",
+            "71 saved on Sep 30"
+          ],
+          [
+            "September engagement",
+            "{month_posts:09} post · {month_likes:09} likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg"
+        ],
+        "days": {
+          "30": {
+            "note": "CCIP 2.0 launches at Sibos for public and private chains.",
+            "sticky": true,
+            "media": "media/derived/oct21_interview_cal_fit.jpg",
+            "caption": "CCIP 2.0 at Sibos"
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "log",
+      "left": {
+        "tone": "paper",
+        "title": "bringing both worlds to new york",
+        "sub": "october's lone post invited tradfi and defi leaders into the same room at link:nyc",
+        "hero_num": "{month_views:10}",
+        "hero_label": "views on the only pulled 2026 post with video, recorded ahead of link:nyc",
+        "rows": [
+          {
+            "lead": "OCT 21",
+            "title": "Link:NYC gathered senior leaders from both sides",
+            "detail": "Shared a video preview inviting top TradFi and DeFi teams to discuss the future of the global financial system."
+          },
+          {
+            "lead": "THE MAP",
+            "title": "Washington, Zurich, Wyoming, Sibos, New York",
+            "detail": "From CFTC advisory talks in February to Sibos in September and Link:NYC in October, his year moved room by room."
+          },
+          {
+            "lead": "THE FRAME",
+            "title": "One suit, one lapel pin, zero noise",
+            "detail": "His only visual post of the year was a calm interview clip rather than a chart, meme, or hype graphic."
+          }
+        ],
+        "footer_rows": [
+          [
+            "Visual posts in 2026 pull",
+            "1 video thumbnail (Oct 21)"
+          ],
+          [
+            "October engagement",
+            "{month_posts:10} post · {month_likes:10} likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "21": {
+            "caption": "Link:NYC in New York",
+            "note": "Link:NYC brings senior TradFi and DeFi leaders together.",
+            "media": "media/derived/oct21_interview_cal_fit.jpg"
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "log",
+      "left": {
+        "tone": "primary",
+        "title": "blackrock, jensen, and gratitude",
+        "sub": "november was his loudest month of the year, ending with a rare unguarded thank-you",
+        "hero_num": "{month_views:11}",
+        "hero_label": "views across five november posts, more than a third of his whole pulled year",
+        "rows": [
+          {
+            "lead": "NOV 11",
+            "title": "Speaking at BlackRock's Aladdin Client Forum",
+            "detail": "His most viewed post of 2026 (349.6K views) on tokenized funds, AI agent orchestration, and CRE meeting Aladdin."
+          },
+          {
+            "lead": "NOV 15",
+            "title": "Standing up for Jensen Huang",
+            "detail": "Shared how PC gaming, crypto, and AI shaped his life, drawing 1,849 likes in a rare departure from pure infrastructure."
+          },
+          {
+            "lead": "NOV 02 & 19",
+            "title": "Gratitude for the people beside him",
+            "detail": "Welcomed Price to 24/7 on-chain markets and thanked Nadine for moving the digital asset industry forward."
+          },
+          {
+            "lead": "NOV 27",
+            "title": "A quiet Thanksgiving note to those who stayed",
+            "detail": "Wrote that he does not say it often, but is deeply grateful to everyone who believed in and stood by him over the years."
+          }
+        ],
+        "footer_rows": [
+          [
+            "Most viewed post of 2026",
+            "349.6K views on Nov 11"
+          ],
+          [
+            "November engagement",
+            "{month_posts:11} posts · {month_likes:11} likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg"
+        ],
+        "days": {
+          "2": {
+            "note": "Glad to have Price working closely with us for 24/7 markets.",
+            "sticky": true,
+            "media": "media/derived/profile_pic_cal_fit.jpg",
+            "caption": "Price joins"
+          },
+          "11": {
+            "note": "Spoke at BlackRock's Aladdin Client Forum on CRE and AI.",
+            "sticky": false,
+            "media": "media/derived/oct21_interview_cal_fit.jpg",
+            "caption": "Aladdin forum"
+          },
+          "15": {
+            "note": "Gaming, crypto, and AI shaped my life: stand with Jensen.",
+            "sticky": true,
+            "media": "media/derived/profile_pic_cal_fit.jpg",
+            "caption": "stand with Jensen"
+          },
+          "19": {
+            "note": "Thank you Nadine for moving digital assets forward.",
+            "sticky": false,
+            "media": "media/derived/oct21_interview_cal_fit.jpg",
+            "caption": "thanks Nadine"
+          },
+          "27": {
+            "note": "Grateful for everyone who believed in and stood by me.",
+            "sticky": true,
+            "media": "media/derived/profile_pic_cal_fit.jpg",
+            "caption": "Thanksgiving note"
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "rows": [
+          "Q W 2 0 2 6 X M P 1 8 5 K",
+          "C X D A T A M 1 . 5 M V R",
+          "H P S E C U R I T Y K 1 9",
+          "A Q O N C H A I N W P Z R",
+          "I Z R W A S M C C I P Q W",
+          "N K T R A D F I P D E F I",
+          "L V C R E X 1 , 3 0 9 Q M",
+          "I W R E L I A B L E X P K",
+          "N M S T A N D A R D Q Z V",
+          "K P Q U A N T U M W P K Z",
+          "1 9 . 7 K X 2 0 2 7 M Q V"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 0,
+            "col": 9,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 7,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 11,
+            "len": 2,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 7,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 9,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "len": 3,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 6,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 0,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 6,
+            "len": 4,
+            "kind": "num"
+          }
+        ],
+        "vertical": {
+          "row": 1,
+          "col": 0,
+          "len": 9
+        },
+        "title": "the year, in his words",
+        "legend_words": "DATA (101) · CHAINLINK (95) · ON-CHAIN (73) · SECURITY (38) · DEFI (28) · RWAS (26) · CCIP (21) · TRADFI (21) · RELIABLE (21) · CRE (20) · STANDARD (16) · QUANTUM (5)",
+        "legend_numbers": "19 pulled posts · 1.5M views · 19.7K likes · 1,309 bookmarks · 185K followers · 2026 · 2027",
+        "strip_left": "Dec 8 closed the year looking ahead: post-quantum upgrades with Ari Juels and Dan Boneh, rolling out in 2027.",
+        "strip_right": "{month_posts:12} post<br/>{month_views:12} views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "8": {
+            "note": "Post-quantum upgrades moving from Q4 priority to 2027 rollout.",
+            "sticky": true,
+            "media": "media/derived/oct21_interview_cal_fit.jpg",
+            "caption": "post-quantum 2027"
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "photos": [
+      "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg",
+      "media/profile_pic.jpg",
+      "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg",
+      "media/profile_pic.jpg",
+      "media/2026-10/2026-10-21_2112987362301296787_0_video.jpg"
+    ],
+    "headline_html": "built for the [[long run]]",
+    "subhead": "Nineteen pulled posts, fourteen distinct moments, and one quiet conviction: security and reliability are what endure.",
+    "stats": [
+      {
+        "value": "{posts}",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "{views}",
+        "label": "Views"
+      },
+      {
+        "value": "{likes}",
+        "label": "Likes"
+      },
+      {
+        "value": "{bookmarks}",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "FEB 9 TO DEC 8, 2026 · {active_days} ACTIVE DAYS · 14 DISTINCT POSTS · HIGHLIGHTS PULL",
+    "photo_positions": [
+      "75% 22%",
+      "center 22%",
+      "center 22%",
+      "center 22%",
+      "center 22%"
+    ]
+  }
+}

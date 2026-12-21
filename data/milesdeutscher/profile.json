@@ -1,0 +1,48 @@
+{
+ "created_at": "2013-06-19T07:26:15.000Z",
+ "description": "Obsessed with AI. Tweets aren’t financial advice. Building @aiedge_ & @mileshighclub_.",
+ "entities": {
+  "description": {
+   "mentions": [
+    {
+     "end": 67,
+     "start": 59,
+     "username": "aiedge_"
+    },
+    {
+     "end": 85,
+     "start": 70,
+     "username": "mileshighclub_"
+    }
+   ]
+  },
+  "url": {
+   "urls": [
+    {
+     "display_url": "youtube.com/@AIEdgeHQ",
+     "end": 23,
+     "expanded_url": "https://www.youtube.com/@AIEdgeHQ",
+     "start": 0,
+     "url": "https://t.co/okQ7qcJJgB"
+    }
+   ]
+  }
+ },
+ "id": "1530033576",
+ "name": "Miles Deutscher",
+ "pinned_post_id": "2132852510109131039",
+ "profile_banner_url": "https://pbs.twimg.com/profile_banners/1530033576/1777573838",
+ "profile_image_url": "https://pbs.twimg.com/profile_images/2043255869513601025/wFHeLjZX_normal.jpg",
+ "protected": false,
+ "public_metrics": {
+  "followers_count": 680412,
+  "following_count": 2259,
+  "like_count": 23951,
+  "listed_count": 11630,
+  "media_count": 5467,
+  "post_count": 25621
+ },
+ "url": "https://t.co/okQ7qcJJgB",
+ "username": "milesdeutscher",
+ "verified": false
+}

@@ -1,0 +1,1950 @@
+{
+  "slug": "saylor",
+  "handle": "saylor",
+  "category": "founder_exec",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Michael Saylor",
+    "first_name": "Michael",
+    "monogram": "MS",
+    "portrait": "media/2026-01/2026-01-28_2016517772495179931_0_photo.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "Strategy": "Strategy",
+    "BTCPrague": "BTC Prague",
+    "natbrunell": "Natalie Brunell",
+    "TheBonnieChang": "Bonnie Chang",
+    "davidlin_TV": "David Lin",
+    "binance": "Binance",
+    "EricTrump": "Eric Trump",
+    "Blockworks": "Blockworks",
+    "PhongLe": "Phong Le",
+    "NathanMcCauley": "Nathan McCauley",
+    "elonmusk": "Elon Musk",
+    "BitcoinConner": "Bitcoin Conner",
+    "bitcoinpolicy": "Bitcoin Policy Institute",
+    "JimJustice_WV": "Jim Justice",
+    "_DannyKnowles": "Danny Knowles",
+    "Strive": "Strive",
+    "saylordotorg": "Saylor University",
+    "PresidioBitcoin": "Presidio Bitcoin",
+    "SullyCNBC": "Sully",
+    "PowerLunch": "Power Lunch",
+    "JoeSquawk": "Squawk Box",
+    "SchwabNetwork": "Schwab Network",
+    "LizClaman": "Liz Claman",
+    "ColeMacro": "Cole Macro",
+    "fundstrat": "Fundstrat",
+    "fintechthinksdc": "DC Fintech Week",
+    "TimSteno": "Tim Stenovec",
+    "CarolMassar": "Carol Massar",
+    "Official_Cantor": "Cantor",
+    "Cointelegraph": "Cointelegraph",
+    "Julian_Liniger": "Julian Liniger",
+    "kornelijalaura": "Kornelia",
+    "xapobankapp": "Xapo Bank",
+    "LynAldenContact": "Lyn Alden",
+    "Matt_Hougan": "Matt Hougan",
+    "Excellion": "Samson Mow",
+    "btcjvs": "James Van Straten",
+    "Trezor": "Trezor",
+    "Unchained": "Unchained",
+    "Fidelity": "Fidelity",
+    "cashapp": "Cash App",
+    "scottmelker": "Scott Melker",
+    "dgt10011": "Jeff Park"
+  },
+  "cover": {
+    "photo": "media/2026-02/2026-02-26_2027037317337412040_0_photo.jpg",
+    "photo_position": "center 20%",
+    "headline_lines": [
+      "Buy Bitcoin.",
+      "Don't Sell."
+    ],
+    "callouts": [
+      "FOUNDER & CHAIRMAN, STRATEGY",
+      "BITCOIN AS DIGITAL CAPITAL",
+      "DIGITAL CREDIT, STRC",
+      "MIAMI BEACH, FL",
+      "853,000 BTC HELD BY DEC 7",
+      "{posts} HIGHLIGHT POSTS · {views} VIEWS"
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · {month_posts:01} HIGHLIGHT POSTS",
+        "blurb": "JAN 2: \"BITCOIN MAKES MSTR LIQUID.\" JAN 3: \"HAPPY 17TH BIRTHDAY, BITCOIN.\" JAN 20: 22,305 BTC BOUGHT FOR ~$2.13 BILLION, 709,715 BTC HELD. PLUS DIGITAL CREDIT, ORANGE DOTS, AND ₿ULLISH IN DC.",
+        "script_left": "meet",
+        "script_right": "Michael",
+        "photo": "media/2026-01/2026-01-28_2016517772495179931_0_photo.jpg",
+        "photo_position": "center 30%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-28_2016517772495179931_0_photo.jpg",
+          "media/2026-01/2026-01-08_2009250511145312416_0_photo.jpg",
+          "media/2026-01/2026-01-07_2008949577940935036_0_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "note": "Bitcoin makes MSTR liquid.",
+            "media": ""
+          },
+          "3": {
+            "note": "Happy 17th Birthday, Bitcoin.",
+            "media": "media/2026-01/2026-01-03_2007450409271525622_0_photo.jpg",
+            "caption": ""
+          },
+          "4": {
+            "note": "Orange or Green?",
+            "media": ""
+          },
+          "5": {
+            "note": "Acquired 1,287 BTC. Reserve: 673,783",
+            "media": ""
+          },
+          "6": {
+            "note": "MSTR will remain in MSCI indexes.",
+            "media": ""
+          },
+          "7": {
+            "note": "Bitcoin lets you keep your property.",
+            "media": ""
+          },
+          "8": {
+            "note": "The ₿ulldog Senator. Thank you.",
+            "media": "media/derived/cal_01_8_2026-01-08_2009250511145312416_0_photo_fit.jpg",
+            "caption": ""
+          },
+          "9": {
+            "note": "Bitcoin is the strategy.",
+            "media": ""
+          },
+          "10": {
+            "note": "Running bitcoin",
+            "media": ""
+          },
+          "11": {
+            "note": "₿ig Orange.",
+            "media": ""
+          },
+          "12": {
+            "note": "Acquired 13,627 BTC. 687,410 held",
+            "media": ""
+          },
+          "13": {
+            "note": "Eat Real Food",
+            "media": ""
+          },
+          "14": {
+            "note": "STRC: Volatility 7%. Yield 11%.",
+            "media": ""
+          },
+          "15": {
+            "note": "₿ears can't play chess.",
+            "media": "media/derived/cal_01_15_2026-01-15_2011807460974092640_0_photo_fit.jpg",
+            "caption": ""
+          },
+          "16": {
+            "note": "Engineering Credit into Bitcoin.",
+            "media": "media/derived/cal_01_16_2026-01-16_2012165804154868136_0_photo_fit.jpg",
+            "caption": ""
+          },
+          "17": {
+            "note": "BTC Rating added to our charts",
+            "media": ""
+          },
+          "18": {
+            "note": "₿igger Orange.",
+            "media": ""
+          },
+          "19": {
+            "note": "Bitcoin never takes holidays.",
+            "media": ""
+          },
+          "20": {
+            "note": "Acquired 22,305 BTC for ~$2.13B",
+            "media": ""
+          },
+          "21": {
+            "note": "Digital Credit. Real Yield.",
+            "media": ""
+          },
+          "22": {
+            "note": "Thinking about buying more bitcoin.",
+            "media": ""
+          },
+          "23": {
+            "note": "Zoom Out",
+            "media": ""
+          },
+          "24": {
+            "note": "How long are you willing to wait to get rich?",
+            "media": ""
+          },
+          "25": {
+            "note": "Unstoppable Orange.",
+            "media": ""
+          },
+          "26": {
+            "note": "Acquired 2,932 BTC. 712,647 held",
+            "media": ""
+          },
+          "27": {
+            "note": "₿e Cool",
+            "media": ""
+          },
+          "28": {
+            "note": "Bitcoin is the endgame.",
+            "media": "media/2026-01/2026-01-28_2016517772495179931_0_photo.jpg",
+            "caption": ""
+          },
+          "29": {
+            "note": "STRC: first 11% of BTC ARR",
+            "media": ""
+          },
+          "30": {
+            "note": "First pro-Bitcoin Fed Chair, soon",
+            "media": "media/derived/cal_01_30_2026-01-30_2017235357964599336_0_video_fit.jpg",
+            "caption": ""
+          },
+          "31": {
+            "note": "₿uilt for the Long Run.",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "log",
+      "tone": "primary",
+      "left": {
+        "title": "buy it, hold it, say it in one word",
+        "sub": "february, written in two lines and one word",
+        "hero_num": "62,471",
+        "hero_label": "likes on \"HODL\", Feb 5 · his most liked pulled post of 2026",
+        "rows": [
+          {
+            "lead": "Feb 3",
+            "title": "The Rules of Bitcoin",
+            "detail": "1. Buy Bitcoin 2. Don't Sell the Bitcoin (34,834 likes)"
+          },
+          {
+            "lead": "Feb 5",
+            "title": "HODL",
+            "detail": "One word, 8,480,471 views, the year's No. 2 post by views"
+          },
+          {
+            "lead": "Feb 20",
+            "title": "Zero or a million",
+            "detail": "\"If it's not going to zero, it's going to a million.\" (30,937 likes)"
+          },
+          {
+            "lead": "Feb 24",
+            "title": "Bitcoin. On sale.",
+            "detail": "Three words during the dip (2,428,288 views, 26,408 likes)"
+          }
+        ],
+        "footer_rows": [
+          [
+            "February views",
+            "{month_views:02} across {month_posts:02} highlight posts"
+          ],
+          [
+            "Q4 2025 results",
+            "713,502 BTC held · 22.8% BTC Yield in 2025"
+          ],
+          [
+            "Active days",
+            "{month_active_days:02} of 28 in the pull"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-04_2019043884152840596_0_photo.jpg",
+          "media/2026-02/2026-02-26_2027037317337412040_0_photo.jpg",
+          "media/2026-02/2026-02-13_2022385726286156077_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Stretch dividend rate up to 11.25%",
+            "media": ""
+          },
+          "2": {
+            "note": "Acquired 855 BTC. 4.9M views",
+            "media": ""
+          },
+          "3": {
+            "note": "The Rules of Bitcoin: 1. Buy 2. Don't sell",
+            "media": ""
+          },
+          "4": {
+            "note": "Birthday gift? Buy some bitcoin for yourself.",
+            "media": "media/2026-02/2026-02-04_2019043884152840596_0_photo.jpg",
+            "caption": ""
+          },
+          "5": {
+            "note": "HODL. 8.48M views, 62,471 likes",
+            "media": ""
+          },
+          "6": {
+            "note": "LFG",
+            "media": ""
+          },
+          "7": {
+            "note": "Digital Credit outperforms conventional credit",
+            "media": ""
+          },
+          "8": {
+            "note": "Orange Dots Matter.",
+            "media": ""
+          },
+          "9": {
+            "note": "Acquired 1,142 BTC. 714,644 held",
+            "media": ""
+          },
+          "10": {
+            "note": "The decade's best-performing assets",
+            "media": "media/derived/cal_02_10_2026-02-10_2021218290891153819_0_video_fit.jpg",
+            "caption": ""
+          },
+          "11": {
+            "note": "Stretch closes at $100, as engineered",
+            "media": ""
+          },
+          "12": {
+            "note": "₿y Design. STRC 11.25%",
+            "media": ""
+          },
+          "13": {
+            "note": "Bitcoin into the weekend.",
+            "media": "media/derived/cal_02_13_2026-02-13_2022385726286156077_0_photo_fit.jpg",
+            "caption": ""
+          },
+          "14": {
+            "note": "Happy Valentine's Day",
+            "media": "media/2026-02/2026-02-14_2022674656948531285_0_photo.png",
+            "caption": ""
+          },
+          "15": {
+            "note": "Plan: equitize convertible debt over 3 to 6 years",
+            "media": ""
+          },
+          "16": {
+            "note": "Markets closed. Bitcoin open. Happy Hodlday.",
+            "media": ""
+          },
+          "17": {
+            "note": "Acquired 2,486 BTC. 717,131 held",
+            "media": ""
+          },
+          "18": {
+            "note": "\"I've never been more bullish.\"",
+            "media": ""
+          },
+          "19": {
+            "note": "Never Been More ₿ullish.",
+            "media": ""
+          },
+          "20": {
+            "note": "Not going to zero? Going to a million.",
+            "media": ""
+          },
+          "21": {
+            "note": "Bitcoin for Corporations 2026 heads to Las Vegas",
+            "media": ""
+          },
+          "22": {
+            "note": "The Orange Century.",
+            "media": ""
+          },
+          "23": {
+            "note": "Acquired 592 BTC. 717,722 held",
+            "media": ""
+          },
+          "24": {
+            "note": "Bitcoin. On sale.",
+            "media": ""
+          },
+          "25": {
+            "note": "Conviction is contagious",
+            "media": ""
+          },
+          "26": {
+            "note": "Need a bigger orange bag.",
+            "media": "media/2026-02/2026-02-26_2027037317337412040_0_photo.jpg",
+            "caption": ""
+          },
+          "27": {
+            "note": "STRC closed at par, $100.00",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · ON STAGE FOR DIGITAL CREDIT",
+        "bot_label": "{month_posts:03} POSTS · {month_views:03} VIEWS",
+        "photo1": "media/2026-03/2026-03-10_2031437074184732793_0_video.jpg",
+        "tape1": "BLOCKWORKS",
+        "photo2": "media/2026-03/2026-03-26_2037270676529160436_0_video.jpg",
+        "tape2": "POWER LUNCH",
+        "notes": [
+          [
+            "MAR 09",
+            "ACQUIRED 17,994 BTC. HOLDINGS REACH 738,731 BTC."
+          ],
+          [
+            "MAR 17",
+            "SAYLOR ACADEMY BECOMES SAYLOR UNIVERSITY"
+          ],
+          [
+            "MAR 27",
+            "KEYNOTE: DIGITAL CAPITAL, CREDIT, MONEY, AND YIELD"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-27_2037529183421599770_0_video.jpg",
+          "media/2026-03/2026-03-26_2037270676529160436_0_video.jpg",
+          "media/2026-02/2026-02-14_2022674656948531285_0_photo.png"
+        ],
+        "days": {
+          "2": {
+            "note": "Acquired 3,015 BTC. 720,737 held",
+            "media": ""
+          },
+          "3": {
+            "note": "I'm buying bitcoin right now. Are you?",
+            "media": ""
+          },
+          "4": {
+            "note": "We can buy more Bitcoin than they can sell.",
+            "media": ""
+          },
+          "5": {
+            "note": "There isn't enough Bitcoin for everyone.",
+            "media": ""
+          },
+          "6": {
+            "note": "₿ulletproof Your Balance Sheet.",
+            "media": ""
+          },
+          "7": {
+            "note": "Try Something ₿etter.",
+            "media": ""
+          },
+          "8": {
+            "note": "The Second Century Begins.",
+            "media": ""
+          },
+          "9": {
+            "note": "Acquired 17,994 BTC. 738,731 held",
+            "media": ""
+          },
+          "10": {
+            "note": "BTC Yield 1.2% YTD",
+            "media": "media/derived/cal_03_10_2026-03-10_2031437074184732793_0_video_fit.jpg",
+            "caption": ""
+          },
+          "11": {
+            "note": "STRC Sharpe Ratio tops 3",
+            "media": ""
+          },
+          "12": {
+            "note": "A delay between buying Bitcoin and the moon",
+            "media": ""
+          },
+          "13": {
+            "note": "Tell only your best friends.",
+            "media": ""
+          },
+          "14": {
+            "note": "A Simple Theory of Digital Credit",
+            "media": ""
+          },
+          "15": {
+            "note": "Stretch the Orange Dots.",
+            "media": ""
+          },
+          "16": {
+            "note": "Acquired 22,337 BTC. 761,068 held",
+            "media": ""
+          },
+          "17": {
+            "note": "Saylor Academy is now Saylor University",
+            "media": ""
+          },
+          "18": {
+            "note": "STRC volatility at all-time low, 1.5%",
+            "media": ""
+          },
+          "19": {
+            "note": "Bitcoin is the ultimate hedge against chaos.",
+            "media": ""
+          },
+          "20": {
+            "note": "STRC: 11.5% yield, 1.7% volatility",
+            "media": ""
+          },
+          "22": {
+            "note": "The Orange March Continues.",
+            "media": ""
+          },
+          "23": {
+            "note": "New $21B STRC and $21B MSTR ATM programs",
+            "media": ""
+          },
+          "24": {
+            "note": "Hunting ₿ears.",
+            "media": ""
+          },
+          "25": {
+            "note": "71% to 2%. We engineer volatility.",
+            "media": ""
+          },
+          "26": {
+            "note": "Stretch on CNBC Power Lunch",
+            "media": "media/derived/cal_03_26_padded_fit.jpg",
+            "caption": ""
+          },
+          "27": {
+            "note": "Blockworks keynote on Digital Credit",
+            "media": "media/derived/cal_03_27_2026-03-27_2037529183421599770_0_video_fit.jpg",
+            "caption": ""
+          },
+          "28": {
+            "note": "Time to put the laser eyes back on.",
+            "media": ""
+          },
+          "29": {
+            "note": "STRC less volatile than every S&P 500 company",
+            "media": ""
+          },
+          "30": {
+            "note": "You weren't meant to live an uncomfortable life.",
+            "media": "media/derived/cal_03_30_2026-03-30_2038646796805632330_0_video_fit.jpg",
+            "caption": ""
+          },
+          "31": {
+            "note": "Stretch your income a little further.",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "the month he said bitcoin had won",
+        "sub": "april: the pinned thesis and the biggest buy of the year",
+        "hero_num": "34,164",
+        "hero_label": "BTC acquired for ~$2.54 billion, announced Apr 20",
+        "hits": [
+          {
+            "meta": "Apr 4 · pinned post",
+            "text": "\"Bitcoin has won. Global consensus is that BTC is digital capital.\"",
+            "stat": "6,890,246 views · 32,543 likes · 1,763 bookmarks"
+          },
+          {
+            "meta": "Apr 20 · purchase",
+            "text": "Holdings reach 815,061 BTC, BTC Yield 9.5% YTD 2026",
+            "stat": "4,149,012 views · 26,652 likes"
+          },
+          {
+            "meta": "Apr 13 · purchase",
+            "text": "Acquired 13,927 BTC for ~$1.00 billion",
+            "stat": "Holdings 780,897 BTC · BTC Yield 5.6% YTD"
+          }
+        ],
+        "mantra": {
+          "quote": "The four-year cycle is dead. Price is now driven by capital flows.",
+          "meta": "From the Apr 4 pinned post"
+        },
+        "footer_rows": [
+          [
+            "April likes",
+            "{month_likes:04} across {month_posts:04} highlight posts"
+          ],
+          [
+            "Active days",
+            "{month_active_days:04} of 30 in the pull"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-29_2049513354088382800_0_video.jpg",
+          "media/2026-01/2026-01-28_2016517772495179931_0_photo.jpg",
+          "media/2026-05/2026-05-09_2053225568871780548_0_video.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "It's a Good Friday to buy Bitcoin.",
+            "media": ""
+          },
+          "4": {
+            "note": "Bitcoin has won. 6.89M views",
+            "media": ""
+          },
+          "5": {
+            "note": "₿ack to Work.",
+            "media": ""
+          },
+          "6": {
+            "note": "Acquired 4,871 BTC. 766,970 held",
+            "media": ""
+          },
+          "7": {
+            "note": "Not perfect. Just better.",
+            "media": "media/2026-04/2026-04-07_2041491626514604133_0_video.jpg",
+            "caption": ""
+          },
+          "8": {
+            "note": "Time to silence the ₿ears.",
+            "media": ""
+          },
+          "9": {
+            "note": "Still stacking.",
+            "media": ""
+          },
+          "10": {
+            "note": "Higher.",
+            "media": "media/derived/cal_04_10_2026-04-10_2042590677725241661_0_video_fit.jpg",
+            "caption": ""
+          },
+          "11": {
+            "note": "Bitcoin works in space.",
+            "media": ""
+          },
+          "12": {
+            "note": "BTC Breakeven ARR ~2.05%",
+            "media": ""
+          },
+          "13": {
+            "note": "Acquired 13,927 BTC. BTC Yield 5.6% YTD",
+            "media": ""
+          },
+          "14": {
+            "note": "$1.56B of liquidity. Closed at par.",
+            "media": "media/2026-04/2026-04-14_2044093064273088554_0_video.jpg",
+            "caption": ""
+          },
+          "15": {
+            "note": "Millions of possibilities. One solution.",
+            "media": "media/2026-04/2026-04-15_2044386752123568557_0_photo.jpg",
+            "caption": ""
+          },
+          "16": {
+            "note": "Bitcoin Per Share now on our site: 205,812 sats",
+            "media": ""
+          },
+          "17": {
+            "note": "Semi-monthly STRC dividends proposed",
+            "media": ""
+          },
+          "18": {
+            "note": "Impossible to blockade Bitcoin.",
+            "media": ""
+          },
+          "19": {
+            "note": "Think Even ₿igger.",
+            "media": ""
+          },
+          "20": {
+            "note": "Acquired 34,164 BTC for ~$2.54B",
+            "media": ""
+          },
+          "21": {
+            "note": "₿47,079 BTC Gain in three April weeks",
+            "media": ""
+          },
+          "22": {
+            "note": "BTC powers STRC dividends",
+            "media": "media/derived/cal_04_22_2026-04-22_2046926071065407631_0_photo_fit.jpg",
+            "caption": ""
+          },
+          "23": {
+            "note": "Winter's Over",
+            "media": ""
+          },
+          "24": {
+            "note": "The Future is Orange",
+            "media": ""
+          },
+          "25": {
+            "note": "Just another day at the office",
+            "media": "media/2026-04/2026-04-25_2048012445134762094_0_video.jpg",
+            "caption": ""
+          },
+          "26": {
+            "note": "The ₿eat Goes On.",
+            "media": ""
+          },
+          "27": {
+            "note": "Acquired 3,273 BTC. 818,334 held",
+            "media": ""
+          },
+          "28": {
+            "note": "Vote opens on the STRC amendment",
+            "media": ""
+          },
+          "29": {
+            "note": "Keynote on capital, credit, money",
+            "media": "media/derived/cal_04_29_2026-04-29_2049513354088382800_0_video_fit.jpg",
+            "caption": ""
+          },
+          "30": {
+            "note": "~3% volatility. 11.5% yield.",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "MAY 2026 · HE RECAPPED THE EARNINGS CALL",
+        "top_right": "{month_posts:05} HIGHLIGHT POSTS",
+        "mid_caption": "Earnings recap, Consensus interviews, and a 24,869 BTC week",
+        "center_quote": "STRC is a passenger jet. BTC is a fighter jet. MSTR is a rocket ship.",
+        "photo": "media/2026-10/2026-10-07_2107920765609812136_0_video.jpg",
+        "bot_label": "MAY 8 · 11,166 LIKES"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-09_2053225568871780548_0_video.jpg",
+          "media/2026-05/2026-05-21_2057443055079182578_0_video.jpg",
+          "media/2026-05/2026-05-30_2060723145787453748_0_video.jpg"
+        ],
+        "days": {
+          "6": {
+            "note": "BTC capital gains fund STRC dividends",
+            "media": ""
+          },
+          "7": {
+            "note": "Buy more bitcoin than you sell.",
+            "media": ""
+          },
+          "8": {
+            "note": "STRC passenger jet. BTC fighter jet. MSTR rocket.",
+            "media": ""
+          },
+          "9": {
+            "note": "Consensus 2026 interview, 2,710 bookmarks",
+            "media": "media/derived/cal_05_9_2026-05-09_2053225568871780548_0_video_fit.jpg",
+            "caption": ""
+          },
+          "10": {
+            "note": "Let me recap the earnings call.",
+            "media": "",
+            "caption": ""
+          },
+          "11": {
+            "note": "Acquired 535 BTC. 818,869 held",
+            "media": ""
+          },
+          "12": {
+            "note": "CLARITY Act markup: next wave of digital capital",
+            "media": ""
+          },
+          "13": {
+            "note": "Two cents of volatility. Closed at par.",
+            "media": ""
+          },
+          "14": {
+            "note": "All-time high volume. $1.53B liquidity.",
+            "media": ""
+          },
+          "15": {
+            "note": "To repurchase $1.5B of 2029 convertible notes",
+            "media": ""
+          },
+          "16": {
+            "note": "WAGMI",
+            "media": "media/derived/cal_05_16_2026-05-16_2055679697896222821_0_video_fit.jpg",
+            "caption": ""
+          },
+          "17": {
+            "note": "₿ig Dot Energy.",
+            "media": ""
+          },
+          "18": {
+            "note": "Acquired 24,869 BTC for ~$2.01B",
+            "media": ""
+          },
+          "19": {
+            "note": "Probably nothing.",
+            "media": ""
+          },
+          "20": {
+            "note": "Retail investor Q&A with Phong Le",
+            "media": ""
+          },
+          "21": {
+            "note": "CNBC: the case for Digital Credit",
+            "media": ""
+          },
+          "22": {
+            "note": "Happy Bitcoin Pizza Day!",
+            "media": ""
+          },
+          "23": {
+            "note": "Volatility, conviction, no second best",
+            "media": ""
+          },
+          "24": {
+            "note": "Bought bonds, not bitcoin. ₿itVac charging.",
+            "media": ""
+          },
+          "25": {
+            "note": "Looking forward to Bitcoin Summer.",
+            "media": ""
+          },
+          "26": {
+            "note": "$1.5B notes repurchased at ~8% discount",
+            "media": ""
+          },
+          "27": {
+            "note": "Schwab Network: BTC pricing and Digital Credit",
+            "media": ""
+          },
+          "28": {
+            "note": "HODL",
+            "media": ""
+          },
+          "29": {
+            "note": "CFTC guidance advances Bitcoin capital markets",
+            "media": ""
+          },
+          "30": {
+            "note": "Vitamin ₿",
+            "media": "media/2026-05/2026-05-30_2060723145787453748_0_video.jpg",
+            "caption": ""
+          },
+          "31": {
+            "note": "Working ₿etter.",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/2026-06/2026-06-12_2065448767306776777_0_video.jpg",
+        "headline1": "a good time to add more dots",
+        "headline2": "june: BTC Prague, twice-monthly dividends, and \"32?\"",
+        "widget_title": "WHAT JUNE ADDED UP TO",
+        "big_stat": "{month_views:06}",
+        "rows": [
+          [
+            "Jun 7 · \"32?\"",
+            "6,702,063 views"
+          ],
+          [
+            "Jun 8 · BTC Reserve",
+            "845,256 BTC"
+          ],
+          [
+            "Jun 8 · STRC dividends",
+            "Approved: twice monthly"
+          ],
+          [
+            "Jun 15 · BTC Prague keynote",
+            "Bitcoin Capitalism"
+          ],
+          [
+            "Jun 29 · Capital Framework",
+            "4,022,867 views"
+          ]
+        ],
+        "bottom_note": "june was his biggest month by views in the pull"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-12_2065448767306776777_0_video.jpg",
+          "media/2026-06/2026-06-16_2066945726861492262_0_video.jpg",
+          "media/2026-06/2026-06-17_2067234930946408752_0_video.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Goal: make STRC the best credit instrument",
+            "media": ""
+          },
+          "2": {
+            "note": "Final week to vote for twice-monthly dividends",
+            "media": ""
+          },
+          "3": {
+            "note": "₿ack to Work",
+            "media": ""
+          },
+          "4": {
+            "note": "A capital rotation, not a Bitcoin impairment",
+            "media": ""
+          },
+          "5": {
+            "note": "Four ideologies shape the Bitcoin community",
+            "media": ""
+          },
+          "6": {
+            "note": "The AI buildout is absorbing capital",
+            "media": "media/derived/cal_06_6_2026-06-06_2063241214552420656_0_video_fit.jpg",
+            "caption": ""
+          },
+          "7": {
+            "note": "32? 6.7M views",
+            "media": ""
+          },
+          "8": {
+            "note": "BTC Reserve reaches 845,256",
+            "media": ""
+          },
+          "9": {
+            "note": "₿usiness is Good.",
+            "media": ""
+          },
+          "10": {
+            "note": "Retweets are notifications, not endorsements",
+            "media": ""
+          },
+          "11": {
+            "note": "No ₿rakes.",
+            "media": "media/derived/cal_06_11_2026-06-11_2065115304888353157_0_photo_fit.jpg",
+            "caption": ""
+          },
+          "12": {
+            "note": "I haven't sold a sat.",
+            "media": "",
+            "caption": ""
+          },
+          "13": {
+            "note": "25% of the Mag8 now holds Bitcoin",
+            "media": ""
+          },
+          "14": {
+            "note": "Still adding dots.",
+            "media": ""
+          },
+          "15": {
+            "note": "BTC Reserve reaches 846,842",
+            "media": ""
+          },
+          "16": {
+            "note": "₿uild them a product they're allowed to buy.",
+            "media": "media/derived/cal_06_16_2026-06-16_2066945726861492262_0_video_fit.jpg",
+            "caption": ""
+          },
+          "17": {
+            "note": "STRC now pays dividends twice per month",
+            "media": ""
+          },
+          "18": {
+            "note": "Building on ₿846,842.",
+            "media": ""
+          },
+          "19": {
+            "note": "Markets closed. Bitcoin keeps working.",
+            "media": ""
+          },
+          "20": {
+            "note": "Looking back at the October 2022 speech",
+            "media": ""
+          },
+          "21": {
+            "note": "Bitcoiners agree on the 99% that matters",
+            "media": ""
+          },
+          "22": {
+            "note": "USD Reserve up $300M to $1.4B",
+            "media": ""
+          },
+          "24": {
+            "note": "Digital Credit is income for Bitcoin believers",
+            "media": ""
+          },
+          "26": {
+            "note": "Volatility tests every capital structure",
+            "media": ""
+          },
+          "27": {
+            "note": "Bitcoin is working today. So are we.",
+            "media": ""
+          },
+          "28": {
+            "note": "We're gonna need more charts.",
+            "media": ""
+          },
+          "29": {
+            "note": "Digital Credit Capital Framework announced",
+            "media": ""
+          },
+          "30": {
+            "note": "Stronger credit. Stronger equity. More Bitcoin.",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "build_log",
+      "left": {
+        "title": "the month strategy sold, and explained why",
+        "sub": "a bitcoin sale, a bigger USD reserve, and a fight over BIP 110",
+        "hero_num": "9.0M",
+        "hero_label": "views on Jul 6: Strategy sold 3,588 BTC for $216M to fund Digital Credit dividends",
+        "rows": [
+          {
+            "lead": "Jul 13",
+            "title": "Bitcoin Banking Adoption Index",
+            "detail": "Major-bank adoption measured at 32% overall"
+          },
+          {
+            "lead": "Jul 23",
+            "title": "Bitcoin Security Consortium",
+            "detail": "Launched with $15 million in commitments"
+          },
+          {
+            "lead": "Jul 24",
+            "title": "STRC in preferred stock ETFs",
+            "detail": "Largest holding in three leading U.S. preferred ETFs, $756M combined"
+          },
+          {
+            "lead": "Jul 25",
+            "title": "A reading list of 38 works",
+            "detail": "History, war, liberty, capital, energy, Bitcoin · 5,212 bookmarks"
+          },
+          {
+            "lead": "Jul 27",
+            "title": "USD Reserve reaches $3.75B",
+            "detail": "2.1 years of dividend coverage, 843,775 BTC held"
+          }
+        ],
+        "footer_rows": [
+          [
+            "July bookmarks",
+            "{month_bookmarks:07}, his most of any month"
+          ],
+          [
+            "Active days",
+            "{month_active_days:07} of 31 in the pull"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-09_2075252410507768272_0_video.jpg",
+          "media/2026-03/2026-03-27_2037529183421599770_0_video.jpg",
+          "media/2026-04/2026-04-29_2049513354088382800_0_video.jpg"
+        ],
+        "days": {
+          "5": {
+            "note": "Bitcoin is Digital Energy.",
+            "media": ""
+          },
+          "6": {
+            "note": "Sold 3,588 BTC to fund dividends. 9.0M views",
+            "media": ""
+          },
+          "7": {
+            "note": "BTC Breakeven ARR, explained",
+            "media": ""
+          },
+          "8": {
+            "note": "Digital Capital. Digital Credit. Digital Equity.",
+            "media": ""
+          },
+          "9": {
+            "note": "London fireside: Fix the money, fix the world",
+            "media": "media/derived/cal_07_9_2026-07-09_2075252410507768272_0_video_fit.jpg",
+            "caption": ""
+          },
+          "10": {
+            "note": "The Right to ₿ear Arms.",
+            "media": ""
+          },
+          "11": {
+            "note": "110 things more dangerous than spam",
+            "media": ""
+          },
+          "12": {
+            "note": "Orange dots tell only part of the story.",
+            "media": ""
+          },
+          "13": {
+            "note": "Bitcoin Banking Adoption Index launched",
+            "media": ""
+          },
+          "14": {
+            "note": "Our goal is clear: return STRC to par.",
+            "media": ""
+          },
+          "15": {
+            "note": "BIP 110: Bitcoin Iatrogenic Proposal.",
+            "media": ""
+          },
+          "16": {
+            "note": "People keep giving me advice.",
+            "media": ""
+          },
+          "17": {
+            "note": "Fiat currency is the problem.",
+            "media": ""
+          },
+          "18": {
+            "note": "Corporate adoption is necessary and welcome",
+            "media": ""
+          },
+          "19": {
+            "note": "110 reasons Bitcoin needs guardians of neutrality",
+            "media": ""
+          },
+          "20": {
+            "note": "USD Reserve up $225M to $3.2B",
+            "media": ""
+          },
+          "21": {
+            "note": "Monetary purity by fiat? No.",
+            "media": ""
+          },
+          "23": {
+            "note": "Bitcoin Security Consortium launched",
+            "media": ""
+          },
+          "24": {
+            "note": "STRC largest holding in three preferred ETFs",
+            "media": ""
+          },
+          "25": {
+            "note": "Reading list of 38 works. 5,212 bookmarks",
+            "media": ""
+          },
+          "26": {
+            "note": "We're gonna need another color.",
+            "media": ""
+          },
+          "27": {
+            "note": "USD Reserve $3.75B, 2.1 years of dividends",
+            "media": ""
+          },
+          "28": {
+            "note": "Bitcoin has won. Now it must survive victory.",
+            "media": ""
+          },
+          "29": {
+            "note": "They cannot stop Bitcoin.",
+            "media": ""
+          },
+          "30": {
+            "note": "Q2: BTC holdings up 11%",
+            "media": ""
+          },
+          "31": {
+            "note": "America needs clarity for digital assets.",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "narratives",
+      "left": {
+        "title": "when the bears came, he sent for more",
+        "sub": "august: bears, beds, bulls and a monetary spectrum",
+        "hero_num": "41,227",
+        "hero_label": "likes on \"Send more ₿ears.\", Aug 25",
+        "rows": [
+          {
+            "lead": "Aug 25",
+            "title": "Get out of ₿ed.",
+            "detail": "4,756,548 views and 2,612 bookmarks"
+          },
+          {
+            "lead": "Aug 25",
+            "title": "Send more ₿ears.",
+            "detail": "3,697,632 views, his No. 3 post by likes"
+          },
+          {
+            "lead": "Aug 18",
+            "title": "The Physics of Money",
+            "detail": "Capital ~4 years, Credit ~4 months, Money ~4 days, Currency ~4 hours"
+          },
+          {
+            "lead": "Aug 31",
+            "title": "Back to buying",
+            "detail": "Acquired 4,603 BTC for $370M, net leverage 0.0%"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Coverage",
+            "Aug 1 to 10 may be under-covered in the pull"
+          ],
+          [
+            "August posts",
+            "{month_posts:08} highlight posts · {month_views:08} views"
+          ],
+          [
+            "Active days",
+            "{month_active_days:08} of 31 in the pull"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-21_2057443055079182578_0_video.jpg",
+          "media/2026-09/2026-09-23_2102731522935586988_0_video.jpg",
+          "media/2026-02/2026-02-13_2022385726286156077_0_photo.jpg"
+        ],
+        "days": {
+          "11": {
+            "note": "Against Bitcoin, before being for it",
+            "media": "media/derived/cal_08_11_2026-08-11_2087252266533175311_0_video_fit.jpg",
+            "caption": ""
+          },
+          "12": {
+            "note": "Bitcoin is for everyone.",
+            "media": ""
+          },
+          "13": {
+            "note": "Digital Credit goes global with DIGY11 in Brazil",
+            "media": ""
+          },
+          "14": {
+            "note": "Four markets: capital, credit, money, currency",
+            "media": "media/derived/cal_08_14_2026-08-14_2088307832290509049_0_video_fit.jpg",
+            "caption": ""
+          },
+          "15": {
+            "note": "Money is energy. Bitcoin is digital energy.",
+            "media": ""
+          },
+          "16": {
+            "note": "BTC fell 47%. STRC up 9%.",
+            "media": ""
+          },
+          "17": {
+            "note": "USD Duration extended to 2.8 years",
+            "media": ""
+          },
+          "18": {
+            "note": "Volatility is energy. Engineers harness it.",
+            "media": "media/derived/cal_08_18_2026-08-18_2089798858872099115_0_video_fit.jpg",
+            "caption": ""
+          },
+          "19": {
+            "note": "Bringing Bitcoin to billions",
+            "media": ""
+          },
+          "20": {
+            "note": "8 ₿illion to serve.",
+            "media": ""
+          },
+          "21": {
+            "note": "Take the orange pill.",
+            "media": "media/derived/cal_08_21_2026-08-21_2090799524612612282_0_video_fit.jpg",
+            "caption": ""
+          },
+          "22": {
+            "note": "Share the ₿ounty.",
+            "media": ""
+          },
+          "23": {
+            "note": "Convert economic energy into digital form",
+            "media": "media/derived/cal_08_23_fit.jpg",
+            "caption": ""
+          },
+          "24": {
+            "note": "~4% of total BTC supply, ~0% net leverage",
+            "media": "media/2026-08/2026-08-24_2091783503759224868_0_video.jpg",
+            "caption": ""
+          },
+          "25": {
+            "note": "Get out of ₿ed. Send more ₿ears.",
+            "media": "media/2026-08/2026-08-25_2092277359034458361_0_video.jpg",
+            "caption": ""
+          },
+          "26": {
+            "note": "Bitcoin is Digital Capital. Study it.",
+            "media": ""
+          },
+          "27": {
+            "note": "Ride the ₿ull.",
+            "media": ""
+          },
+          "28": {
+            "note": "There is no second best.",
+            "media": ""
+          },
+          "29": {
+            "note": "The signs are everywhere.",
+            "media": ""
+          },
+          "30": {
+            "note": "We're ₿ack.",
+            "media": ""
+          },
+          "31": {
+            "note": "Acquired 4,603 BTC. Net leverage 0.0%",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · {month_posts:09} HIGHLIGHT POSTS",
+        "lines": [
+          "Just buy",
+          "Bitcoin. Save",
+          "yourself",
+          "the trip."
+        ],
+        "detail_photo": "media/2026-09/2026-09-04_2095957375979003929_0_video.jpg",
+        "main_photo": "media/2026-02/2026-02-14_2022674656948531285_0_photo.png"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-23_2102731522935586988_0_video.jpg",
+          "media/2026-09/2026-09-25_2103542253780148610_0_video.jpg",
+          "media/2026-11/2026-11-09_2119864764167798873_0_video.jpg"
+        ],
+        "days": {
+          "4": {
+            "note": "Water under the ₿ridge.",
+            "media": "media/2026-09/2026-09-04_2095957375979003929_0_video.jpg",
+            "caption": ""
+          },
+          "5": {
+            "note": "Bye-bye, ₿ears.",
+            "media": "media/2026-09/2026-09-05_2096147642774437985_0_video.jpg",
+            "caption": ""
+          },
+          "6": {
+            "note": "Run like your money depends on it.",
+            "media": ""
+          },
+          "7": {
+            "note": "Capital gravitates toward Bitcoin.",
+            "media": "media/2026-09/2026-09-07_2096942497268166673_0_video.jpg",
+            "caption": ""
+          },
+          "8": {
+            "note": "STRC repurchase program doubled to $2.0B",
+            "media": ""
+          },
+          "9": {
+            "note": "₿uy Cyberspace.",
+            "media": ""
+          },
+          "10": {
+            "note": "Buy Bitcoin. Save yourself the trip.",
+            "media": ""
+          },
+          "11": {
+            "note": "Just buy Bitcoin.",
+            "media": ""
+          },
+          "12": {
+            "note": "Bitcoin Investor Guide published",
+            "media": "media/derived/cal_09_12_fit.jpg",
+            "caption": ""
+          },
+          "13": {
+            "note": "The next Renaissance is orange.",
+            "media": ""
+          },
+          "14": {
+            "note": "Repurchased $139M of STRC",
+            "media": ""
+          },
+          "15": {
+            "note": "The only clarity you need is Bitcoin.",
+            "media": ""
+          },
+          "16": {
+            "note": "Bitcoin is crystal clear.",
+            "media": ""
+          },
+          "17": {
+            "note": "SEC exemption: 24/7 tokenized STRC and MSTR",
+            "media": "media/derived/cal_09_17_2026-09-17_2100548699172520085_0_video_fit.jpg",
+            "caption": ""
+          },
+          "18": {
+            "note": "Bitcoin takes you higher.",
+            "media": "media/derived/cal_09_18_2026-09-18_2100987664849572071_0_video_fit.jpg",
+            "caption": ""
+          },
+          "19": {
+            "note": "Fetch Bitcoin.",
+            "media": ""
+          },
+          "20": {
+            "note": "A little more orange.",
+            "media": ""
+          },
+          "21": {
+            "note": "Acquired 950 BTC. 846,000 held",
+            "media": "media/derived/cal_09_21_fit.jpg",
+            "caption": ""
+          },
+          "22": {
+            "note": "Educate the ₿ears.",
+            "media": "media/2026-09/2026-09-22_2102365550529667347_0_video.jpg",
+            "caption": ""
+          },
+          "23": {
+            "note": "Friends don't let friends short Bitcoin.",
+            "media": ""
+          },
+          "24": {
+            "note": "Freedom Tech DC: a bill of digital rights",
+            "media": ""
+          },
+          "25": {
+            "note": "Daily dividends proposed on the preferreds",
+            "media": ""
+          },
+          "26": {
+            "note": "Prosperity begins with freedom.",
+            "media": ""
+          },
+          "27": {
+            "note": "Ciao, ₿ears.",
+            "media": ""
+          },
+          "28": {
+            "note": "Acquired 1,665 BTC. 847,666 held",
+            "media": ""
+          },
+          "29": {
+            "note": "Digital Credit. Transparent by design.",
+            "media": ""
+          },
+          "30": {
+            "note": "Make the ₿ears work for you.",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/2026-11/2026-11-09_2119864764167798873_0_video.jpg",
+        "search_text": "where the bitcoin case was made",
+        "stops": [
+          {
+            "num": "01",
+            "label": "DC Fintech Week",
+            "photo": "media/2026-07/2026-07-09_2075252410507768272_0_video.jpg"
+          },
+          {
+            "num": "02",
+            "label": "Bloomberg Crypto",
+            "photo": "media/2026-09/2026-09-25_2103542253780148610_0_video.jpg",
+            "fit": "contain"
+          },
+          {
+            "num": "03",
+            "label": "ParaFi Investor Day",
+            "photo": "media/derived/oct_stop03_parafi_trim_fit.jpg"
+          },
+          {
+            "num": "04",
+            "label": "Daily dividends vote",
+            "photo": "media/2026-10/2026-10-25_2114163106624508173_0_video.jpg"
+          }
+        ],
+        "leg_labels": [
+          "OCT 13",
+          "OCT 17"
+        ],
+        "mantra_note": "Oct 16: \"₿uy the Flying Car.\" 34,404 likes. Oct 28: daily dividends amendment approved, 99.3% in favor."
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-09_2119864764167798873_0_video.jpg",
+          "media/2026-07/2026-07-09_2075252410507768272_0_video.jpg",
+          "media/2026-06/2026-06-17_2067234930946408752_0_video.jpg"
+        ],
+        "days": {
+          "6": {
+            "note": "Since 2020: MSTR 52%, BTC 38% annualized",
+            "media": ""
+          },
+          "7": {
+            "note": "Bitcoin. Don't leave home without it.",
+            "media": "media/2026-10/2026-10-07_2107920765609812136_0_video.jpg",
+            "caption": ""
+          },
+          "8": {
+            "note": "Four top tokenized stocks built on MSTR, STRC",
+            "media": ""
+          },
+          "9": {
+            "note": "All signs point to Bitcoin.",
+            "media": ""
+          },
+          "11": {
+            "note": "There's always room for more orange.",
+            "media": ""
+          },
+          "12": {
+            "note": "Acquired 250 BTC. 848,250 held",
+            "media": ""
+          },
+          "13": {
+            "note": "World Bank fireside at DC Fintech Week",
+            "media": "media/derived/cal_10_13_2026-10-13_2110021321975308351_0_video_fit.jpg",
+            "caption": ""
+          },
+          "14": {
+            "note": "Just getting my steps in.",
+            "media": ""
+          },
+          "15": {
+            "note": "I've done the math.",
+            "media": "media/derived/cal_10_15_2026-10-15_2110784638310638037_0_video_fit.jpg",
+            "caption": ""
+          },
+          "16": {
+            "note": "₿uy the Flying Car. 34,404 likes",
+            "media": ""
+          },
+          "17": {
+            "note": "ParaFi Investor Day fireside",
+            "media": ""
+          },
+          "18": {
+            "note": "Plan ₿.",
+            "media": ""
+          },
+          "19": {
+            "note": "Repurchase program raised to $3.0B",
+            "media": ""
+          },
+          "20": {
+            "note": "It's going up forever, Laura.",
+            "media": ""
+          },
+          "21": {
+            "note": "The bull market is calling.",
+            "media": ""
+          },
+          "22": {
+            "note": "Corporate training.",
+            "media": ""
+          },
+          "23": {
+            "note": "Grow Bitcoin per share.",
+            "media": ""
+          },
+          "24": {
+            "note": "Digital Credit Capital Framework is delivering",
+            "media": ""
+          },
+          "25": {
+            "note": "A quiet word about Bitcoin.",
+            "media": "media/derived/cal_10_25_2026-10-25_2114163106624508173_0_video_fit.jpg",
+            "caption": ""
+          },
+          "26": {
+            "note": "Repurchased $205M of STRC",
+            "media": ""
+          },
+          "27": {
+            "note": "Anyone can invent a language. Learn English.",
+            "media": ""
+          },
+          "28": {
+            "note": "Daily Dividends amendment approved, 99.3%",
+            "media": ""
+          },
+          "29": {
+            "note": "Q3: $21B operating income, largest quarter",
+            "media": ""
+          },
+          "30": {
+            "note": "Q3 earnings call: record results",
+            "media": ""
+          },
+          "31": {
+            "note": "18 years ago, Satoshi lit a fire in cyberspace.",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/2026-02/2026-02-26_2027037317337412040_0_photo.jpg",
+        "kicker": "NOVEMBER 2026 · WHY THE FEED KEPT WATCHING",
+        "title_html": "sellers tire long before he does",
+        "notes": [
+          "Seller exhaustion will come long before Saylor exhaustion.",
+          "STRC traded over $600M in a day, Nov 19",
+          "Stretch returned 13% over the past year",
+          "AI can make me rap. It can't print Bitcoin.",
+          "Four weekly buys, 850,364 to 852,500 BTC",
+          "Remember why you ₿ought."
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-09_2119864764167798873_0_video.jpg",
+          "media/2026-06/2026-06-12_2065448767306776777_0_video.jpg",
+          "media/2026-06/2026-06-16_2066945726861492262_0_video.jpg"
+        ],
+        "days": {
+          "7": {
+            "note": "Four centuries of digital credit",
+            "media": "media/2026-11/2026-11-07_2119129992135397422_0_video.jpg",
+            "caption": ""
+          },
+          "8": {
+            "note": "AI can make me rap. It can't print Bitcoin.",
+            "media": ""
+          },
+          "9": {
+            "note": "Acquired 1,036 BTC. 850,364 held",
+            "media": "media/derived/cal_11_9_2026-11-09_2119864764167798873_0_video_fit.jpg",
+            "caption": ""
+          },
+          "10": {
+            "note": "₿aby Bear gets it.",
+            "media": ""
+          },
+          "11": {
+            "note": "Deutsche ₿ank.",
+            "media": ""
+          },
+          "12": {
+            "note": "Let STRC do the heavy lifting.",
+            "media": "media/derived/cal_11_12_2026-11-12_2120860530986336551_0_video_fit.jpg",
+            "caption": ""
+          },
+          "14": {
+            "note": "Cantor Convergence: bank adoption",
+            "media": ""
+          },
+          "15": {
+            "note": "This dip could use a little orange.",
+            "media": ""
+          },
+          "16": {
+            "note": "Stretch dividend rate held at 12.00%",
+            "media": ""
+          },
+          "17": {
+            "note": "Banks are bringing Bitcoin to their clients",
+            "media": ""
+          },
+          "18": {
+            "note": "Seller exhaustion before Saylor exhaustion",
+            "media": ""
+          },
+          "19": {
+            "note": "STRC traded over $600M in a day",
+            "media": ""
+          },
+          "20": {
+            "note": "Remember why you ₿ought.",
+            "media": "media/derived/cal_11_20_2026-11-20_2123577768914923974_0_video_fit.jpg",
+            "caption": ""
+          },
+          "21": {
+            "note": "Every day we Stretch.",
+            "media": ""
+          },
+          "22": {
+            "note": "The dots aren't done.",
+            "media": ""
+          },
+          "23": {
+            "note": "Acquired 457 BTC. 851,305 held",
+            "media": ""
+          },
+          "24": {
+            "note": "CFTC staff: Bitcoin can count toward reserves",
+            "media": ""
+          },
+          "25": {
+            "note": "STRC returned 13% over the past year",
+            "media": ""
+          },
+          "26": {
+            "note": "Fix the Money, Fix the World",
+            "media": ""
+          },
+          "27": {
+            "note": "STRC as the benchmark for Digital Credit",
+            "media": ""
+          },
+          "28": {
+            "note": "₿reak Free",
+            "media": ""
+          },
+          "29": {
+            "note": "The dots add up.",
+            "media": ""
+          },
+          "30": {
+            "note": "Acquired 1,195 BTC. 852,500 held",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "rows": [
+          "S B I T C O I N W E 5 5 0",
+          "A D I G I T A L Z X Y R K",
+          "Y S T R C P L M N O V B J",
+          "L C R E D I T A B C D E F",
+          "O C A P I T A L H J K L M",
+          "R H O D L Q R S T 3 0 6 U",
+          "O R A N G E Z A B C D E F",
+          "Y I E L D G H I J K L M N",
+          "Q U A N T U M O P Q 8 5 3",
+          "S T R E T C H U V W X Y Z",
+          "E Q U I T Y A B C D E F G"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 0,
+            "col": 10,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 9,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 6,
+            "col": 0,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 0,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 0,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 10,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 9,
+            "col": 0,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 0,
+            "len": 6,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 0,
+          "col": 0,
+          "len": 6
+        },
+        "title": "the words he kept coming back to",
+        "legend_words": "BITCOIN (210) · STRC (201) · DIGITAL (110) · CREDIT (107) · STRATEGY (95) · CAPITAL (77) · EQUITY (42) · YIELD (39) · STRETCH (29) · ORANGE (23) · HODL (23) · QUANTUM",
+        "legend_numbers": "{posts} highlight posts · {views} views · {likes} likes · {active_days} active days · 5,247,608 followers · 2026",
+        "strip_left": "December: post-quantum cryptography (Dec 3, 44,436 likes) · \"Bitcoin's quantum leap\" (Dec 4, 5,835,509 views) · \"Déjà FUD\" (Dec 5) · 853,000 BTC held (Dec 7)",
+        "strip_right": "{month_posts:12} posts<br/>{month_views:12} views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-28_2016517772495179931_0_photo.jpg",
+          "media/2026-02/2026-02-26_2027037317337412040_0_photo.jpg",
+          "media/2026-09/2026-09-23_2102731522935586988_0_video.jpg"
+        ],
+        "days": {
+          "2": {
+            "note": "STRC returned 14.4% over the past year",
+            "media": ""
+          },
+          "3": {
+            "note": "Prepared, not panicked. 44,436 likes",
+            "media": "media/derived/cal_12_3_padded_fit.jpg",
+            "caption": ""
+          },
+          "4": {
+            "note": "Bitcoin's quantum leap will harden the network",
+            "media": ""
+          },
+          "5": {
+            "note": "Déjà FUD. 4,116 bookmarks",
+            "media": ""
+          },
+          "6": {
+            "note": "One dot at a time.",
+            "media": ""
+          },
+          "7": {
+            "note": "Acquired 500 BTC. 853,000 held",
+            "media": ""
+          },
+          "8": {
+            "note": "We're living through the Quantum Panic",
+            "media": "media/derived/cal_12_8_2026-12-08_2130404956431651159_0_video_fit.jpg",
+            "caption": ""
+          },
+          "9": {
+            "note": "AI will take your job before your Bitcoin",
+            "media": ""
+          },
+          "10": {
+            "note": "Ride the rocket? Pull the Gs.",
+            "media": ""
+          },
+          "11": {
+            "note": "Bitcoin is secure. Worry about everything else.",
+            "media": ""
+          },
+          "12": {
+            "note": "Quantum Panic's legacy: stronger Bitcoin",
+            "media": ""
+          },
+          "15": {
+            "note": "Pizza for every skeptic.",
+            "media": "media/2026-12/2026-12-15_2132908607687872788_0_video.jpg",
+            "caption": ""
+          },
+          "16": {
+            "note": "The sky is not falling, Laura.",
+            "media": ""
+          },
+          "17": {
+            "note": "They'll remember who stayed.",
+            "media": "media/derived/cal_12_17_2026-12-17_2133578529522769931_0_video_fit.jpg",
+            "caption": ""
+          },
+          "19": {
+            "note": "STRC returned 9%, ahead of seven ETFs",
+            "media": ""
+          },
+          "20": {
+            "note": "An orange dot for Christmas.",
+            "media": ""
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "photos": [
+      "media/2026-01/2026-01-28_2016517772495179931_0_photo.jpg",
+      "media/2026-02/2026-02-04_2019043884152840596_0_photo.jpg",
+      "media/2026-06/2026-06-16_2066945726861492262_0_video.jpg",
+      "media/2026-09/2026-09-04_2095957375979003929_0_video.jpg",
+      "media/2026-04/2026-04-29_2049513354088382800_0_video.jpg"
+    ],
+    "headline_html": "never [[saylor]] exhaustion",
+    "subhead": "From 673,783 BTC in January to 853,000 in December. Same two rules, one more year of orange dots.",
+    "stats": [
+      {
+        "value": "{posts}",
+        "label": "Highlight Posts"
+      },
+      {
+        "value": "{views}",
+        "label": "Views"
+      },
+      {
+        "value": "{likes}",
+        "label": "Likes"
+      },
+      {
+        "value": "{bookmarks}",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 2 TO DEC 20, 2026 · {active_days} ACTIVE DAYS · {replies} REPLIES · HIGHLIGHTS PULL"
+  }
+}

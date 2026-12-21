@@ -1,0 +1,1742 @@
+{
+  "slug": "shannholmberg",
+  "handle": "shannholmberg",
+  "category": "founder_exec",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Shann³",
+    "first_name": "Shann",
+    "monogram": "SH",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "LunarStrategy": "Lunar Strategy",
+    "lunarstrategy": "Lunar Strategy",
+    "turtledotxyz": "Turtle",
+    "alturax": "Altura",
+    "blixteditor": "Blixt Editor",
+    "SentientAGI": "Sentient",
+    "mattpocockuk": "Matt Pocock",
+    "bot": "Grok Bot",
+    "Polymarket": "Polymarket",
+    "xeetdotai": "Xeet",
+    "creator_wire": "Creator Wire",
+    "creatorwire": "Creator Wire",
+    "trylimitless": "Limitless",
+    "LimitlessAGI": "Limitless",
+    "limitless": "Limitless",
+    "NousResearch": "Nous Research",
+    "paper": "Paper",
+    "cursor_ai": "Cursor",
+    "Jackhaldorsson": "Jack Haldorsson",
+    "TimHaldorsson": "Tim Haldorsson",
+    "xmaquina": "XMAQUINA",
+    "talentprotocol": "Talent Protocol",
+    "Nomina": "Nomina",
+    "mithril_money": "Mithril",
+    "sportfun": "Sport.fun",
+    "ethos_network": "Ethos",
+    "superformxyz": "Superform",
+    "Base": "Base",
+    "base": "Base",
+    "merkl_xyz": "Merkl",
+    "openclaw": "OpenClaw",
+    "twin_labs": "Twin Labs",
+    "happycapyai": "HappyCapy",
+    "useTria": "Tria",
+    "boringmarketer": "Boring Marketer",
+    "typefully": "Typefully",
+    "NotionHQ": "Notion",
+    "grvt_io": "Grvt",
+    "EXM7777": "EXM",
+    "thedankoe": "Dan Koe",
+    "EspressioAI": "Espressio",
+    "touchgrassklub": "Touch Grass Klub",
+    "OpenAI": "OpenAI",
+    "airtable": "Airtable",
+    "garrytan": "Garry Tan",
+    "flowstated": "Flowstated",
+    "XBusiness": "X Business",
+    "orca_build": "Orca",
+    "herdrdev": "Herdr",
+    "WisprFlow": "Wispr Flow",
+    "lisbonaiweek": "Lisbon AI Week",
+    "sirsamjenks": "Sam Jenks"
+  },
+  "cover": {
+    "photo": "media/derived/profile_pic_esrgan_x4.jpg",
+    "headline_lines": [
+      "Taste, Loops",
+      "& Distribution"
+    ],
+    "callouts": [
+      "GROWTH AT LUNAR STRATEGY & TURTLE",
+      "BUILDING SYSTEMS IN LISBON, PORTUGAL",
+      "AUTHOR OF MARKETING ENGINEERING",
+      "501 PULLED POSTS · 243 ACTIVE DAYS",
+      "22.78M VIEWS · 224.3K BOOKMARKS",
+      "SHARING EVERY FRAMEWORK AS HE BUILDS IT"
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · 42 PULLED POSTS · LISBON",
+        "blurb": "STARTED THE YEAR BY THE ATLANTIC IN LISBON: HOSTING BASE FOUNDERS AT LUNAR STRATEGY HQ, WATCHING INFOFI REWRITE ITSELF OVERNIGHT, AND PUBLISHING THE FIRST CLAUDE CODE GUIDE THAT OPENED HIS WHOLE 2026 ARC.",
+        "script_left": "meet",
+        "script_right": "Shann",
+        "photo": "media/derived/profile_pic_esrgan_x4.jpg",
+        "photo_position": "center 22%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/jan07_coast_fit.jpg",
+          "media/derived/jan08_base_fit.jpg",
+          "media/derived/jan09_blixt_fit.jpg"
+        ],
+        "days": {
+          "7": {
+            "media": "media/derived/jan07_coast_fit.jpg",
+            "caption": "Lisbon coast"
+          },
+          "8": {
+            "media": "media/derived/jan08_base_fit.jpg",
+            "caption": "Base Lisbon"
+          },
+          "9": {
+            "media": "media/derived/jan09_blixt_fit.jpg",
+            "note": "Called Blixt Editor top creator alpha.",
+            "caption": "Blixt creators"
+          },
+          "12": {
+            "media": "",
+            "note": "Recapped CT: X articles and algo talks."
+          },
+          "13": {
+            "media": "",
+            "note": "Became Verified Creator Curator for Xeet."
+          },
+          "14": {
+            "media": "media/derived/jan14_desk_fit.jpg",
+            "note": "Built an InfoFi tracker for creators.",
+            "caption": "Desk setup"
+          },
+          "15": {
+            "media": "",
+            "note": "X killed InfoFi apps; 11K views on take.",
+            "sticky": true
+          },
+          "17": {
+            "media": "",
+            "note": "Thanked creators backing Lunar since 2019."
+          },
+          "18": {
+            "media": "media/derived/jan18_view_fit.jpg",
+            "caption": "Lisbon view"
+          },
+          "20": {
+            "media": "media/derived/jan20_whatsnext_fit.jpg",
+            "note": "Mapped next moves for InfoFi campaigns.",
+            "caption": "Built for what's next"
+          },
+          "21": {
+            "media": "",
+            "note": "Tested pre-TGE markets ahead of Sentient."
+          },
+          "22": {
+            "media": "",
+            "note": "Highlighted Altura's USDT vault on Merkl."
+          },
+          "26": {
+            "media": "",
+            "note": "Stablecoins hit offline retail via Ingenico."
+          },
+          "27": {
+            "media": "",
+            "note": "Article: stop burning money in Claude Code.",
+            "sticky": true
+          },
+          "28": {
+            "media": "media/derived/jan28_gym_fit.jpg",
+            "caption": "Lunch gym"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "the four bets he made before everyone caught on",
+        "sub": "from Lisbon espresso tables to snowy slopes, fifty posts that set up the whole year",
+        "hero_num": "50",
+        "hero_label": "february pulled posts · 97.6K views · 2,008 likes",
+        "rows": [
+          {
+            "lead": "Feb 08",
+            "title": "Vibe marketing beats vibe coding",
+            "detail": "Everyone chased building apps while distribution stayed wide open"
+          },
+          {
+            "lead": "Feb 21",
+            "title": "Everyone will build AI skills in six months",
+            "detail": "His early X Article drew 9,295 views and set his teaching format"
+          },
+          {
+            "lead": "Feb 23",
+            "title": "Cut AI costs 77% with model routing",
+            "detail": "Sonnet for orchestration, Opus for deep work, zero wasted tokens"
+          },
+          {
+            "lead": "Feb 03",
+            "title": "First multi-agent team on OpenClaw",
+            "detail": "Started running dedicated writing and research agents out of Lisbon"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Top February post",
+            "AI Skills X Article (9,295 views · 50 saves)"
+          ],
+          [
+            "Offline recharge",
+            "Ski slopes Feb 13 & snowy drive back Feb 15"
+          ],
+          [
+            "Active cadence",
+            "17 active days · 266 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/feb03_coffee_fit.jpg",
+          "media/derived/feb08_cafe_fit.jpg",
+          "media/derived/feb09_bowl_fit.jpg"
+        ],
+        "days": {
+          "2": {
+            "media": "",
+            "note": "Pivoted his feed to AI and intelligence."
+          },
+          "3": {
+            "media": "media/derived/feb03_coffee_fit.jpg",
+            "caption": "Coffee run"
+          },
+          "4": {
+            "media": "",
+            "note": "AI agents now hire humans via OpenClaw."
+          },
+          "6": {
+            "media": "",
+            "note": "Earned WCT cashback at Lisbon cafes."
+          },
+          "8": {
+            "media": "media/derived/feb08_cafe_fit.jpg",
+            "caption": "Sunday desk"
+          },
+          "9": {
+            "media": "media/derived/feb09_bowl_fit.jpg",
+            "note": "Broke down the $70M ai.com Super Bowl play.",
+            "sticky": true,
+            "caption": "Lunch bowl"
+          },
+          "10": {
+            "media": "",
+            "note": "Vibe marketing started trending across X."
+          },
+          "13": {
+            "media": "media/derived/feb13_ski_fit.jpg",
+            "caption": "Ski slopes"
+          },
+          "15": {
+            "media": "media/derived/feb15_road_fit.jpg",
+            "caption": "Mountain road"
+          },
+          "20": {
+            "media": "",
+            "note": "Three-week agency work now takes an afternoon."
+          },
+          "21": {
+            "media": "media/derived/feb21_skills_fit.jpg",
+            "caption": "Claude skills guide"
+          },
+          "22": {
+            "media": "",
+            "note": "Vibe hackathon oversubscribed in 4 days."
+          },
+          "23": {
+            "media": "media/derived/feb23_lobster_fit.jpg",
+            "note": "Cut AI costs 77% with smart model routing.",
+            "sticky": true,
+            "caption": "Lobster dinner"
+          },
+          "24": {
+            "media": "media/derived/feb24_macmini_fit.jpg",
+            "note": "Notion dropped custom agents; VPS vs Mac Mini.",
+            "caption": "Mac Mini"
+          },
+          "25": {
+            "media": "",
+            "note": "Hummingbot brought AI agents to market making."
+          },
+          "27": {
+            "media": "",
+            "note": "Put out a call for a skill.md agent builder."
+          },
+          "28": {
+            "media": "",
+            "note": "Wrapped February with 50 pulled posts."
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 3,
+      "layout": "stat_hits",
+      "left": {
+        "title": "the month his frameworks crossed five million screens",
+        "sub": "5.52M views and 54.3K bookmarks in eighteen days of shipping in public",
+        "hero_num": "5.52M",
+        "hero_label": "views across 50 pulled posts · 26.3K likes",
+        "hits": [
+          {
+            "meta": "Breakout Thread · Mar 24",
+            "text": "Karpathy's AutoResearch applied to marketing skills and landing page copy",
+            "stat": "1,050,078 views · 3,769 likes · 10,158 bookmarks"
+          },
+          {
+            "meta": "Breakout Thread · Mar 13",
+            "text": "Anthropic's Claude Certified Architect exam and what it meant for builders",
+            "stat": "629,496 views · 3,194 likes · 5,710 bookmarks"
+          }
+        ],
+        "mantra": {
+          "quote": "\"Vibe coding solved building. It did not solve distribution.\"",
+          "meta": "Shann · Mar 4, 2026 · Lisbon"
+        },
+        "footer_rows": [
+          [
+            "Most bookmarked",
+            "AutoResearch (10,158) & Superpowers (7,241)"
+          ],
+          [
+            "In real life",
+            "Hosted Lisbon OpenClaw Afterwork on Mar 12"
+          ],
+          [
+            "March totals",
+            "18 active days · 54,337 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/mar04_panel_fit.jpg",
+          "media/derived/mar12_qa_fit.jpg",
+          "media/derived/mar24_runner_fit.jpg"
+        ],
+        "days": {
+          "4": {
+            "media": "media/derived/mar04_panel_fit.jpg",
+            "caption": "Lisbon panel"
+          },
+          "5": {
+            "media": "",
+            "note": "Google open-sourced CLI for Workspace agents."
+          },
+          "6": {
+            "media": "",
+            "note": "RevenueCat posted a $10K/mo job for an agent."
+          },
+          "8": {
+            "media": "",
+            "note": "One prompt to audit any Claude workflow."
+          },
+          "9": {
+            "media": "",
+            "note": "Article: 12 months to build 3 real AI moats.",
+            "sticky": true
+          },
+          "10": {
+            "media": "",
+            "note": "Quoted Paul Graham: taste wins in the AI age."
+          },
+          "12": {
+            "media": "media/derived/mar12_qa_fit.jpg",
+            "note": "Hosted OpenClaw afterwork in Lisbon.",
+            "caption": "OpenClaw Q&A"
+          },
+          "13": {
+            "media": "",
+            "note": "Claude Certified Architect hit 629.5K views.",
+            "sticky": true
+          },
+          "14": {
+            "media": "",
+            "note": "Claude Superpowers earned 7,241 bookmarks."
+          },
+          "15": {
+            "media": "",
+            "note": "Warned marketers how exposed routine work is."
+          },
+          "23": {
+            "media": "",
+            "note": "Developed AI taste past purple gradients."
+          },
+          "24": {
+            "media": "media/derived/mar24_runner_fit.jpg",
+            "caption": "Riverside run"
+          },
+          "25": {
+            "media": "media/derived/mar25_espresso_fit.jpg",
+            "note": "Imagined deploying a zero-human agent firm.",
+            "caption": "Espresso break"
+          },
+          "27": {
+            "media": "",
+            "note": "Applied AutoResearch to marketing skills."
+          },
+          "28": {
+            "media": "",
+            "note": "Simplified how AutoResearch runs experiments."
+          },
+          "29": {
+            "media": "",
+            "note": "Weighed OpenClaw against Hermes Agent."
+          },
+          "30": {
+            "media": "",
+            "note": "Article: Claude Code Superpowers (559.8K views)."
+          },
+          "31": {
+            "media": "",
+            "note": "LLM Council stopped Claude being a yes-man.",
+            "sticky": true
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 4,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "APRIL 2026 · WHEN CONTEXT BECAME THE REAL MOAT",
+        "bot_label": "50 PULLED POSTS · 2.88M VIEWS · 23.5K BOOKMARKS",
+        "photo1": "media/2026-04/2026-04-13_2043630276262432892_0_photo.jpg",
+        "tape1": "AUTOREASON",
+        "photo2": "media/derived/apr_left_snow_fit.jpg",
+        "tape2": "APRIL SNOW",
+        "notes": [
+          [
+            "APR 12",
+            "17 MARKDOWN FILES RUNNING 10 SOCIAL ACCOUNTS: 336.8K VIEWS & 4,502 SAVES"
+          ],
+          [
+            "APR 14",
+            "AI KNOWLEDGE LAYER ARTICLE HIT 603.8K VIEWS & 2,677 BOOKMARKS"
+          ],
+          [
+            "APR 27",
+            "HOSTED NOUS RESEARCH FOR A HERMES AGENT EVENING AT ESPRESSIO HQ"
+          ]
+        ],
+        "title": "context became the real moat"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/apr12_film_fit.jpg",
+          "media/derived/apr13_autoreason_fit.jpg",
+          "media/derived/apr15_snow_fit.jpg"
+        ],
+        "days": {
+          "8": {
+            "media": "",
+            "note": "Mapped Level 2 AI marketing knowledge bases."
+          },
+          "9": {
+            "media": "",
+            "note": "Tested Claude's managed agents for marketing."
+          },
+          "10": {
+            "media": "",
+            "note": "Shared his 4-step LLM Wiki workflow."
+          },
+          "11": {
+            "media": "",
+            "note": "Distilled AI marketing down to 60 seconds."
+          },
+          "12": {
+            "media": "media/derived/apr12_film_fit.jpg",
+            "note": "17 markdown files running 10 social accounts.",
+            "sticky": true,
+            "caption": "Film still"
+          },
+          "13": {
+            "media": "media/derived/apr13_autoreason_fit.jpg",
+            "caption": "Autoreason"
+          },
+          "14": {
+            "media": "",
+            "note": "Article: AI Knowledge Layer hit 603.8K views.",
+            "sticky": true
+          },
+          "15": {
+            "media": "media/derived/apr15_snow_fit.jpg",
+            "note": "Wired one knowledge base into every project.",
+            "caption": "April snow"
+          },
+          "20": {
+            "media": "",
+            "note": "Designed the AI knowledge layer for creators."
+          },
+          "21": {
+            "media": "",
+            "note": "Built a marketing knowledge layer for e-comm."
+          },
+          "22": {
+            "media": "media/derived/apr22_runner_fit.jpg",
+            "note": "Used AutoReason to lift on-page SEO and GEO.",
+            "caption": "Runner series"
+          },
+          "23": {
+            "media": "",
+            "note": "Shared honest notes on Stanley AI for X."
+          },
+          "24": {
+            "media": "",
+            "note": "Superpowers stayed his quickest project boost."
+          },
+          "25": {
+            "media": "media/derived/apr25_beach_fit.jpg",
+            "note": "Revisited the 5 levels of AI marketing map.",
+            "caption": "Beach day"
+          },
+          "26": {
+            "media": "",
+            "note": "Studied Gojiberry AI hitting $2M ARR with 5."
+          },
+          "27": {
+            "media": "media/derived/apr27_hermes_fit.jpg",
+            "note": "Hosted Nous Research for Hermes night in Lisbon.",
+            "sticky": true,
+            "caption": "Hermes evening"
+          },
+          "28": {
+            "media": "",
+            "note": "Applied AutoReason to B2B landing page CRO."
+          },
+          "29": {
+            "media": "",
+            "note": "Got AI SEO articles indexed in under 14 days."
+          },
+          "30": {
+            "media": "",
+            "note": "Optimized on-page GEO with zero prior traffic."
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "may 2026 · 50 pulled posts",
+        "top_right": "3.77M views · 29.1K bookmarks",
+        "mid_caption": "one VPS folder, four layers, and a post that reached 1.47M people.",
+        "center_quote": "a systems problem, not a prompt problem",
+        "bot_label": "the post that called AI slop a systems problem · may 31, 2026"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/may10_brand_fit.jpg",
+          "media/derived/may14_talk_fit.jpg",
+          "media/derived/may21_bundles_fit.jpg"
+        ],
+        "days": {
+          "6": {
+            "media": "",
+            "note": "Upgraded OpenAI to Max and tested hard."
+          },
+          "7": {
+            "media": "",
+            "note": "Playbook for agent staff in service businesses."
+          },
+          "8": {
+            "media": "",
+            "note": "Article: AI content system hit 618.4K views.",
+            "sticky": true
+          },
+          "9": {
+            "media": "",
+            "note": "Turned the content system into a setup guide."
+          },
+          "10": {
+            "media": "media/derived/may10_brand_fit.jpg",
+            "caption": "Brand system"
+          },
+          "11": {
+            "media": "",
+            "note": "Compared HTML against Markdown for agents."
+          },
+          "12": {
+            "media": "",
+            "note": "Hermes Agent changed how he worked (267K views).",
+            "sticky": true
+          },
+          "13": {
+            "media": "",
+            "note": "Mapped a 4-layer Hermes org chart on one VPS."
+          },
+          "14": {
+            "media": "media/derived/may14_talk_fit.jpg",
+            "note": "Migrated workflows into his Hermes company.",
+            "caption": "Lisbon talk"
+          },
+          "15": {
+            "media": "",
+            "note": "Hermes Operator hit 1.47M views (#1 post).",
+            "sticky": true
+          },
+          "20": {
+            "media": "",
+            "note": "Turned Hermes into a social manager via xurl."
+          },
+          "21": {
+            "media": "media/derived/may21_bundles_fit.jpg",
+            "note": "Visualized bundled skills inside Hermes Agent.",
+            "caption": "Skill bundles"
+          },
+          "22": {
+            "media": "",
+            "note": "Paired gBrain shared memory with Hermes."
+          },
+          "23": {
+            "media": "",
+            "note": "Explained how gBrain and gStack fit together."
+          },
+          "24": {
+            "media": "",
+            "note": "Called /goal the simplest autonomous loop."
+          },
+          "25": {
+            "media": "",
+            "note": "Shared real lessons from heavy /goal runs."
+          },
+          "26": {
+            "media": "",
+            "note": "Split Hermes into open and closed specialists."
+          },
+          "27": {
+            "media": "",
+            "note": "Went deeper on specialist agent boundaries."
+          },
+          "28": {
+            "media": "",
+            "note": "Published the open vs closed agent blueprint."
+          },
+          "29": {
+            "media": "",
+            "note": "Dropped the visual Hermes Operator Handbook."
+          },
+          "30": {
+            "media": "",
+            "note": "Built dedicated marketing specialists in Hermes."
+          },
+          "31": {
+            "media": "",
+            "note": "AI slop is a systems problem, not a prompt one.",
+            "sticky": true
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/2026-06/2026-06-13_2065896398890160310_1_photo.jpg",
+        "headline1": "even the agent builder touched grass",
+        "headline2": "santos populares nights, sintra cliffs, and his most-liked post of 2026",
+        "widget_title": "JUNE IN PORTUGAL & SWEDEN",
+        "big_stat": "2.17M views",
+        "rows": [
+          [
+            "Most-liked post",
+            "What is agent looping (5,917 likes · 10,114 saves)"
+          ],
+          [
+            "Jun 13 in Portugal",
+            "Santos Populares festival & Sintra coastline"
+          ],
+          [
+            "Jun 19 tradition",
+            "Celebrated Swedish Midsummer"
+          ],
+          [
+            "June totals",
+            "49 pulled posts · 26 active days · 24.0K saves"
+          ]
+        ],
+        "bottom_note": "stepped away from the terminal long enough for European summer"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/jun05_stage_fit.jpg",
+          "media/derived/jun13_santos_fit.jpg",
+          "media/derived/jun19_field_fit.jpg"
+        ],
+        "days": {
+          "3": {
+            "media": "",
+            "note": "Audited his Hermes Agent skills library."
+          },
+          "4": {
+            "media": "",
+            "note": "Built an agent company inside his own agency.",
+            "sticky": true
+          },
+          "5": {
+            "media": "media/derived/jun05_stage_fit.jpg",
+            "note": "Spoke on stage at a Hermes Agent event.",
+            "caption": "Stage session"
+          },
+          "6": {
+            "media": "",
+            "note": "Sketched gBrain as a shared company brain."
+          },
+          "7": {
+            "media": "",
+            "note": "Showed how to drop agents into any vertical."
+          },
+          "8": {
+            "media": "",
+            "note": "Agent looping hit 764.4K views and 5,917 likes.",
+            "sticky": true
+          },
+          "9": {
+            "media": "",
+            "note": "Named the role: marketing engineer."
+          },
+          "10": {
+            "media": "",
+            "note": "Contrasted agent loops in coding vs marketing."
+          },
+          "11": {
+            "media": "",
+            "note": "Built scoped agent profiles in Hermes Agent."
+          },
+          "12": {
+            "media": "",
+            "note": "Explained why marketing loops differ from code."
+          },
+          "13": {
+            "media": "media/derived/jun13_santos_fit.jpg",
+            "caption": "Santos night"
+          },
+          "14": {
+            "media": "",
+            "note": "Why open and closed profiles need separation."
+          },
+          "15": {
+            "media": "",
+            "note": "Tested video generation skills inside Hermes."
+          },
+          "16": {
+            "media": "",
+            "note": "Nous and Stripe let Hermes make purchases."
+          },
+          "17": {
+            "media": "",
+            "note": "Added an LLM council inside /goal workflows."
+          },
+          "18": {
+            "media": "",
+            "note": "Built an agent to audit rival products."
+          },
+          "19": {
+            "media": "media/derived/jun19_field_fit.jpg",
+            "caption": "Midsummer field"
+          },
+          "20": {
+            "media": "",
+            "note": "Let research agents buy and test competitors."
+          },
+          "21": {
+            "media": "",
+            "note": "Checklist to get a company ready for AI."
+          },
+          "22": {
+            "media": "",
+            "note": "Animated how Garry Tan's gBrain works."
+          },
+          "23": {
+            "media": "",
+            "note": "Design the loop before running /goal (207K).",
+            "sticky": true
+          },
+          "24": {
+            "media": "",
+            "note": "Separated agent loops from state machines."
+          },
+          "25": {
+            "media": "",
+            "note": "Mapped how to become a marketing engineer."
+          },
+          "26": {
+            "media": "",
+            "note": "Model routing for non-coding marketing work."
+          },
+          "29": {
+            "media": "",
+            "note": "Mapped distribution into agent verticals."
+          },
+          "30": {
+            "media": "",
+            "note": "Compared plain LLM wikis against gBrain."
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the builders and teams he kept pointing people toward",
+        "sub": "twenty-seven active days in july, his steadiest month of the entire year",
+        "hero_num": "27",
+        "hero_label": "active days in july · 42 pulled posts · 1.64M views",
+        "rows": [
+          {
+            "lead": "15 mentions",
+            "title": "Lunar Strategy",
+            "detail": "His home base in Lisbon, where every agency workflow got battle-tested first"
+          },
+          {
+            "lead": "5 mentions",
+            "title": "Altura",
+            "detail": "Early-year DeFi partner spotlighted through vault launches and updates"
+          },
+          {
+            "lead": "4 mentions",
+            "title": "Blixt Editor",
+            "detail": "Creator tool he backed from January onward for sharper visual workflows"
+          },
+          {
+            "lead": "All year",
+            "title": "Nous Research & Matt Pocock",
+            "detail": "Hermes Agent, context bundles, and open tooling he translated for marketers"
+          }
+        ],
+        "footer_rows": [
+          [
+            "July top post",
+            "Loops vs graphs for marketing (290.2K views)"
+          ],
+          [
+            "Most bookmarked",
+            "This is my AI marketing engine (4,411 saves)"
+          ],
+          [
+            "July totals",
+            "11,243 likes · 15,999 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/jul21_decks_fit.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "note": "Why embeddings make gBrain beat plain wikis."
+          },
+          "2": {
+            "media": "",
+            "note": "Six habits to run Fable 5 cheaper and cleaner."
+          },
+          "3": {
+            "media": "",
+            "note": "Explained Claude Ultracode paired with Fable 5."
+          },
+          "5": {
+            "media": "",
+            "note": "Broke down AI embedding models for marketers."
+          },
+          "6": {
+            "media": "",
+            "note": "Your agents are only as good as your context."
+          },
+          "7": {
+            "media": "media/derived/jul07_clean_fit.jpg",
+            "caption": "Deep research plan"
+          },
+          "8": {
+            "media": "",
+            "note": "Had Fable 5 audit whole projects into plans."
+          },
+          "9": {
+            "media": "",
+            "note": "Used Fable as orchestrator over subagents."
+          },
+          "10": {
+            "media": "",
+            "note": "Defined the marketing engineer role clearly.",
+            "sticky": true
+          },
+          "11": {
+            "media": "",
+            "note": "Three planning frameworks for every AI build."
+          },
+          "12": {
+            "media": "",
+            "note": "Ran Fable and GPT 5.6 without hitting limits."
+          },
+          "13": {
+            "media": "",
+            "note": "Eval loops are how you keep slop out."
+          },
+          "14": {
+            "media": "media/derived/jul14_features_fit.jpg",
+            "caption": "Portal features"
+          },
+          "15": {
+            "media": "",
+            "note": "One folder per marketing vertical for agents."
+          },
+          "16": {
+            "media": "",
+            "note": "Shared fast AI design edits for landing pages."
+          },
+          "17": {
+            "media": "",
+            "note": "Handed judgment to Fable, execution to subagents."
+          },
+          "19": {
+            "media": "media/derived/jul19_voice_fit.jpg",
+            "caption": "Voice profile"
+          },
+          "20": {
+            "media": "",
+            "note": "Loops vs graphs hit 290.2K views.",
+            "sticky": true
+          },
+          "21": {
+            "media": "media/derived/jul21_decks_fit.jpg",
+            "caption": "Claude decks"
+          },
+          "22": {
+            "media": "",
+            "note": "Explained graph engineering for marketers."
+          },
+          "23": {
+            "media": "media/derived/jul23_clean_fit.jpg",
+            "caption": "gStack roles"
+          },
+          "24": {
+            "media": "",
+            "note": "Tested Matt Pocock's 7-line context bundle."
+          },
+          "25": {
+            "media": "",
+            "note": "Opus 5 dropped for faster marketing builds."
+          },
+          "27": {
+            "media": "",
+            "note": "Why every channel needs a counter-metric."
+          },
+          "28": {
+            "media": "",
+            "note": "Specialized APIs are eating agent workflows."
+          },
+          "30": {
+            "media": "",
+            "note": "Unveiled his AI marketing engine (4,411 saves).",
+            "sticky": true
+          },
+          "31": {
+            "media": "",
+            "note": "Followed up on what specialized APIs return."
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "the month he declared war on AI copywriting slop",
+        "sub": "simplified technical english, zinsser's four rules, and a brand-new AI dock",
+        "hero_num": "2.51M",
+        "hero_label": "august views · 39 pulled posts · 21.8K bookmarks",
+        "rows": [
+          {
+            "lead": "Aug 08",
+            "title": "ASD-STE100 Simplified Technical English",
+            "detail": "361.7K views: one line in Claude.md that killed hedging and filler"
+          },
+          {
+            "lead": "Aug 10",
+            "title": "Hermes Agent Life OS & Zinsser's rules",
+            "detail": "5,302 bookmarks on second-brain prompts plus 196.0K views on clean prose"
+          },
+          {
+            "lead": "Aug 19",
+            "title": "Agent marketing teams in Hermes Bot Mode",
+            "detail": "Moved from single prompts to coordinated specialist bots"
+          },
+          {
+            "lead": "Aug 31",
+            "title": "My AI stack has changed over the past months",
+            "detail": "553.1K views and 2,446 likes showing the exact dock he ships from"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Active cadence",
+            "24 active days across August"
+          ],
+          [
+            "Total likes",
+            "14,163 likes in August"
+          ],
+          [
+            "Total bookmarks",
+            "21,780 bookmarks saved"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/aug11_road_fit.jpg",
+          "media/derived/aug31_stack_fit.jpg"
+        ],
+        "days": {
+          "2": {
+            "media": "",
+            "note": "How to make websites readable by AI agents."
+          },
+          "4": {
+            "media": "",
+            "note": "Called out Opus copywriting getting wordier."
+          },
+          "5": {
+            "media": "",
+            "note": "Asked where the multi-agent marketing IDE is."
+          },
+          "7": {
+            "media": "",
+            "note": "Five fixes for copywriting slop (191.9K views)."
+          },
+          "8": {
+            "media": "",
+            "note": "ASD-STE100 slop-killer hit 361.7K views.",
+            "sticky": true
+          },
+          "10": {
+            "media": "",
+            "note": "Hermes Life OS hit 5,302 saves; Zinsser rules.",
+            "sticky": true
+          },
+          "11": {
+            "media": "media/derived/aug11_road_fit.jpg",
+            "note": "Marketers are translating coding tools fast.",
+            "caption": "Hillside road"
+          },
+          "12": {
+            "media": "",
+            "note": "Planned full campaigns with Wayfinder skill."
+          },
+          "13": {
+            "media": "",
+            "note": "Visualized how an AI writing harness works."
+          },
+          "14": {
+            "media": "",
+            "note": "Automated marketing ops with Grok Bot."
+          },
+          "15": {
+            "media": "",
+            "note": "Pressure-tested ideas with grill-me skill."
+          },
+          "16": {
+            "media": "",
+            "note": "Mapped a full campaign using /wayfinder."
+          },
+          "17": {
+            "media": "",
+            "note": "Built a personal CRM from AI chat logs."
+          },
+          "19": {
+            "media": "",
+            "note": "Ran a marketing team in Hermes Bot Mode."
+          },
+          "20": {
+            "media": "",
+            "note": "Fundamentals of building Hermes bots."
+          },
+          "22": {
+            "media": "",
+            "note": "Controlled X ads via the new Ads MCP."
+          },
+          "23": {
+            "media": "",
+            "note": "Made sites discoverable to browsing agents."
+          },
+          "24": {
+            "media": "",
+            "note": "Organized GTM context as a knowledge graph."
+          },
+          "25": {
+            "media": "",
+            "note": "How to maintain a company-wide skills library."
+          },
+          "26": {
+            "media": "",
+            "note": "Outlined 5 layers of a team skill library."
+          },
+          "27": {
+            "media": "",
+            "note": "Managed live campaigns with Hermes and Grok."
+          },
+          "28": {
+            "media": "",
+            "note": "Agent tools need an OpenRouter-style layer."
+          },
+          "30": {
+            "media": "",
+            "note": "How marketing engineers juggle complex builds."
+          },
+          "31": {
+            "media": "media/derived/aug31_stack_fit.jpg",
+            "caption": "New AI stack"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · PINNED ARTICLE · 519.6K VIEWS",
+        "lines": [
+          "one",
+          "domain expert",
+          "plus agents",
+          "ten times output"
+        ],
+        "detail_photo": "media/derived/sep_left_detail_fit.jpg",
+        "main_photo": "media/derived/sep_left_main_fit.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/sep01_stack_fit.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "media/derived/sep01_stack_fit.jpg",
+            "caption": "Stack summary"
+          },
+          "2": {
+            "media": "",
+            "note": "Mini launches stood out as top GTM tactic."
+          },
+          "3": {
+            "media": "",
+            "note": "GitHub unified whole marketing teams on agents."
+          },
+          "4": {
+            "media": "",
+            "note": "First 3 tests to run on GPT-6 Astra (182.9K)."
+          },
+          "7": {
+            "media": "",
+            "note": "Shared his full AI model stack for marketing."
+          },
+          "8": {
+            "media": "",
+            "note": "Listed what GPT-6 Astra nails in copywriting."
+          },
+          "10": {
+            "media": "",
+            "note": "Pinned article: Marketing Engineer (519.6K).",
+            "sticky": true
+          },
+          "11": {
+            "media": "",
+            "note": "Wrapped the DeFi cohort and shared the vault GTM guide."
+          },
+          "12": {
+            "media": "",
+            "note": "Every marketing engineer needs a second brain.",
+            "sticky": true
+          },
+          "13": {
+            "media": "",
+            "note": "Named context management a core growth skill."
+          },
+          "14": {
+            "media": "",
+            "note": "Fed external research into agent memory."
+          },
+          "16": {
+            "media": "",
+            "note": "Built agents that fetch their own context."
+          },
+          "17": {
+            "media": "",
+            "note": "Used JEV to QA agent work before review."
+          },
+          "18": {
+            "media": "media/derived/sep18_clean_fit.jpg",
+            "caption": "How JEV works"
+          },
+          "19": {
+            "media": "",
+            "note": "Showed founders how to use Grok Bot for GTM."
+          },
+          "20": {
+            "media": "",
+            "note": "Audited workspaces for JEV improvements."
+          },
+          "21": {
+            "media": "media/derived/sep21_clean_fit.jpg",
+            "caption": "JEV use cases"
+          },
+          "22": {
+            "media": "",
+            "note": "Put the new Opus 5.5 straight to work."
+          },
+          "23": {
+            "media": "",
+            "note": "Built animations in an hour with Opus 5.5."
+          },
+          "24": {
+            "media": "media/derived/sep24_clean_fit.jpg",
+            "caption": "Motion workflow"
+          },
+          "25": {
+            "media": "",
+            "note": "Noted motion design shifting fast on Opus 5.5."
+          },
+          "27": {
+            "media": "",
+            "note": "Motion got solved; taste stayed the edge."
+          },
+          "28": {
+            "media": "",
+            "note": "Called agent infra a core business priority."
+          },
+          "29": {
+            "media": "",
+            "note": "Pushed for easier sharing of AI marketing apps."
+          },
+          "30": {
+            "media": "",
+            "note": "Explored how team bots support marketing."
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/indigo_editorial_bg.jpg",
+        "search_text": "from Lisbon coffee runs to 22.78M views",
+        "leg_labels": [
+          "October diagrams",
+          "October guides"
+        ],
+        "stops": [
+          {
+            "num": "01",
+            "label": "Frame review",
+            "photo": "media/derived/oct_stop_review_fit.jpg"
+          },
+          {
+            "num": "02",
+            "label": "Annotate",
+            "photo": "media/derived/oct_stop_annotate_fit.jpg"
+          },
+          {
+            "num": "03",
+            "label": "JEV audit",
+            "photo": "media/derived/oct_stop_jev_fit.jpg"
+          },
+          {
+            "num": "04",
+            "label": "Content loop",
+            "photo": "media/derived/oct_stop_oct22_fit.jpg"
+          }
+        ],
+        "mantra_note": "October 26: his breakdown of how X ranks posts reached 619.3K views and 1,937 bookmarks."
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/oct22_highlights_fit.jpg",
+          "media/derived/oct25_review_fit.jpg",
+          "media/derived/oct27_annotate_fit.jpg"
+        ],
+        "days": {
+          "13": {
+            "media": "",
+            "note": "Flagged agent-first newsletters as distribution."
+          },
+          "14": {
+            "media": "",
+            "note": "Added a decision model for 1,000 yes/no checks."
+          },
+          "15": {
+            "media": "",
+            "note": "Why spotting AI design patterns matters now."
+          },
+          "16": {
+            "media": "",
+            "note": "Crash course on entering marketing engineering."
+          },
+          "19": {
+            "media": "",
+            "note": "Cut Opus 5.5 video review costs by 90%.",
+            "sticky": true
+          },
+          "20": {
+            "media": "",
+            "note": "Best distribution wins still come from creativity."
+          },
+          "22": {
+            "media": "media/derived/oct22_highlights_fit.jpg",
+            "note": "Paired Hermes Agent with Claude for SEO.",
+            "caption": "Recent highlights"
+          },
+          "23": {
+            "media": "",
+            "note": "Kimi K3.1 Pro joined Opus 5.5 and GPT-6."
+          },
+          "25": {
+            "media": "media/derived/oct25_review_fit.jpg",
+            "caption": "Frame review"
+          },
+          "26": {
+            "media": "",
+            "note": "X algo breakdown hit 619.3K views.",
+            "sticky": true
+          },
+          "27": {
+            "media": "media/derived/oct27_annotate_fit.jpg",
+            "note": "TLDR: mutual replies count 4x in the new algo.",
+            "caption": "Annotate workflow"
+          },
+          "28": {
+            "media": "",
+            "note": "Asked followers if they follow reply guys back."
+          },
+          "30": {
+            "media": "",
+            "note": "Reverse-engineered growth playbooks under $1.",
+            "sticky": true
+          },
+          "31": {
+            "media": "",
+            "note": "Flagged Google AI Mode and Gemini as huge."
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/indigo_editorial_bg.jpg",
+        "kicker": "NOVEMBER 2026 · 44 PULLED POSTS · 25.3K BOOKMARKS",
+        "title_html": "reasons to follow (or unfollow) shann",
+        "notes": [
+          "turns 40-tab agent experiments into one-page playbooks",
+          "will rewrite your whole stack before breakfast",
+          "writes lowercase threads that earn 10,000 bookmarks",
+          "treats AI copywriting slop like a personal insult",
+          "still takes Sunday coffee runs in Lisbon seriously",
+          "ships every framework in public while it is still hot"
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/nov10_portrait_fit.jpg",
+          "media/derived/nov19_rebrand_fit.jpg",
+          "media/derived/nov23_factory_fit.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "note": "X Design Head's taste skill hit 6,434 saves.",
+            "sticky": true
+          },
+          "2": {
+            "media": "",
+            "note": "Article: Distribution when apps get cloned.",
+            "sticky": true
+          },
+          "3": {
+            "media": "",
+            "note": "Mapped 24 distribution channels by funnel."
+          },
+          "5": {
+            "media": "",
+            "note": "Crash course on scaling channels with agents."
+          },
+          "6": {
+            "media": "",
+            "note": "Top 1% marketers study how to win attention."
+          },
+          "7": {
+            "media": "",
+            "note": "Tracked X's 6th ranking shift since August."
+          },
+          "8": {
+            "media": "",
+            "note": "Best time to learn marketing engineering (85.8K)."
+          },
+          "9": {
+            "media": "",
+            "note": "Audited his stack the day Fable 5.2 dropped."
+          },
+          "10": {
+            "media": "media/derived/nov10_portrait_fit.jpg",
+            "note": "Showed how to audit Claude runs with Fable 5.2.",
+            "caption": "Studio talk"
+          },
+          "12": {
+            "media": "",
+            "note": "Spotted a missed detail in X algo source."
+          },
+          "13": {
+            "media": "",
+            "note": "Cracked marketers see everything as funnels."
+          },
+          "14": {
+            "media": "",
+            "note": "What every company needs for agent quality."
+          },
+          "15": {
+            "media": "",
+            "note": "Leveraged agents across every growth channel."
+          },
+          "16": {
+            "media": "",
+            "note": "Predicted marketing engineer tops 2027 demand."
+          },
+          "17": {
+            "media": "",
+            "note": "Turned everyone at Lunar into engineers.",
+            "sticky": true
+          },
+          "19": {
+            "media": "media/derived/nov19_rebrand_fit.jpg",
+            "caption": "Lunar rebrand"
+          },
+          "20": {
+            "media": "",
+            "note": "Shared 2027 AI marketing predictions."
+          },
+          "21": {
+            "media": "",
+            "note": "Dropped the multi-agent engineer framework."
+          },
+          "22": {
+            "media": "",
+            "note": "Knowledge factories hit 101.5K views.",
+            "sticky": true
+          },
+          "23": {
+            "media": "media/derived/nov23_factory_fit.jpg",
+            "note": "Pointed builders to learn marketing engineering.",
+            "caption": "Content factory"
+          },
+          "24": {
+            "media": "",
+            "note": "Published a hands-on content engineering guide."
+          },
+          "25": {
+            "media": "",
+            "note": "Another case for owning distribution early."
+          },
+          "27": {
+            "media": "",
+            "note": "Start giving your agents whole funnels to build."
+          },
+          "29": {
+            "media": "",
+            "note": "Built a 21-step SEO engine with agents."
+          },
+          "30": {
+            "media": "",
+            "note": "Set up a Grok Bot manager and specialist team."
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "the words that defined his 2026",
+        "rows": [
+          "M A R K E T I N G S 5 0 1",
+          "H C O N T E X T A N A I N",
+          "A G E N T H 2 2 . 7 8 M L",
+          "C O N T E N T O 2 4 3 L I",
+          "C L A U D E M L O O P B S",
+          "H E R M E S E T A S T E B",
+          "S K I L L S R B R A N D O",
+          "G 2 2 4 . 3 K L U N A R N",
+          "1 3 1 . 6 K S S Y S T E M",
+          "W O R K F L O W T C O D E",
+          "D I S T R I B U T I O N R"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 0,
+            "len": 9,
+            "kind": "word"
+          },
+          {
+            "row": 0,
+            "col": 10,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 10,
+            "len": 2,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 6,
+            "len": 6,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 0,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 8,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 4,
+            "col": 0,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 7,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 0,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 7,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 0,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 7,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "len": 6,
+            "kind": "num"
+          },
+          {
+            "row": 8,
+            "col": 0,
+            "len": 6,
+            "kind": "num"
+          },
+          {
+            "row": 8,
+            "col": 7,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 0,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 9,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 0,
+            "len": 12,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 2,
+          "col": 12,
+          "len": 6
+        },
+        "legend_words": "AGENT (861) · AI (358) · MARKETING (309) · CONTEXT (287) · CONTENT (205) · CLAUDE (185) · LOOP (152) · SKILLS (146) · BRAND (144) · CODE (122) · HERMES (116) · WORKFLOW (95) · SYSTEM (83) · DISTRIBUTION (64) · TASTE (50)",
+        "legend_numbers": "501 PULLED POSTS · 22.78M VIEWS · 224.3K BOOKMARKS · 131.6K LIKES · 243 ACTIVE DAYS · VERTICAL: LISBON",
+        "strip_left": "2026 PULLED HIGHLIGHTS · JAN 7 TO DEC 20",
+        "strip_right": "SHANN³ · LISBON"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/dec08_nano_fit.jpg",
+          "media/derived/dec11_astra_fit.jpg",
+          "media/derived/dec16_chart_fit.jpg"
+        ],
+        "days": {
+          "8": {
+            "media": "media/derived/dec08_nano_fit.jpg",
+            "note": "Hermes Agent officially graduated out of beta.",
+            "caption": "Nano Banana 3"
+          },
+          "9": {
+            "media": "",
+            "note": "2027 AEO and SEO checklist hit 26.1K views.",
+            "sticky": true
+          },
+          "10": {
+            "media": "",
+            "note": "Reverse-engineered the most viral teams on X."
+          },
+          "11": {
+            "media": "media/derived/dec11_astra_fit.jpg",
+            "note": "Built a context layer for marketing agents.",
+            "caption": "GPT-6.3 Astra"
+          },
+          "12": {
+            "media": "",
+            "note": "How to stay ready for GPT-6.3 Astra drops."
+          },
+          "14": {
+            "media": "",
+            "note": "Mapped the sharpest YC 25/26 marketing teams."
+          },
+          "15": {
+            "media": "",
+            "note": "Turned YC startup funnels into blueprints."
+          },
+          "16": {
+            "media": "media/derived/dec16_chart_fit.jpg",
+            "note": "Anthropic's 43,000 agents org chart for growth.",
+            "sticky": true,
+            "caption": "Marketing map"
+          },
+          "17": {
+            "media": "",
+            "note": "Went live showing Lunar's agent GTM channels."
+          },
+          "18": {
+            "media": "",
+            "note": "Compiled 2027 AI marketing predictions (21.4K)."
+          },
+          "19": {
+            "media": "media/derived/dec19_chatgpt_fit.jpg",
+            "note": "Covered OpenAI launching ChatGPT for Marketing.",
+            "sticky": true,
+            "caption": "ChatGPT for Marketing"
+          }
+        },
+        "offline_notes": {}
+      }
+    }
+  ],
+  "closing": {
+    "headline_html": "keep the [[taste]], automate the rest",
+    "subhead": "From Lisbon coffee runs to marketing engineering, every framework shipped in the open.",
+    "bottom_left": "501 pulled original & quote posts · Jan 7 to Dec 20, 2026",
+    "photos": [
+      "media/derived/profile_pic_esrgan_x4.jpg",
+      "media/2026-06/2026-06-13_2065896398890160310_0_photo.jpg",
+      "media/2026-06/2026-06-13_2065896398890160310_1_photo.jpg",
+      "media/2026-02/2026-02-13_2022274786911531114_0_photo.jpg",
+      "media/2026-02/2026-02-08_2020486546194051097_0_photo.jpg"
+    ],
+    "stats": [
+      {
+        "value": "501",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "22.78M",
+        "label": "Views"
+      },
+      {
+        "value": "131.6K",
+        "label": "Likes"
+      },
+      {
+        "value": "224.3K",
+        "label": "Bookmarks"
+      }
+    ]
+  }
+}

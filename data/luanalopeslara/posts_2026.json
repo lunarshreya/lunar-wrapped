@@ -1,0 +1,4106 @@
+{
+ "user": {
+  "created_at": "2021-02-19T04:30:39.000Z",
+  "description": "Founder @kalshi  \n\nLet the people trade",
+  "entities": {
+   "description": {
+    "mentions": [
+     {
+      "end": 15,
+      "start": 8,
+      "username": "kalshi"
+     }
+    ]
+   },
+   "url": {
+    "urls": [
+     {
+      "display_url": "kalshi.com",
+      "end": 23,
+      "expanded_url": "http://www.kalshi.com",
+      "start": 0,
+      "url": "https://t.co/AExy9UNSgJ"
+     }
+    ]
+   }
+  },
+  "id": "1362620534576607232",
+  "location": "New York, USA",
+  "name": "Luana Lopes Lara",
+  "pinned_tweet_id": "2118441899971276877",
+  "profile_banner_url": "https://pbs.twimg.com/profile_banners/1362620534576607232/1783039984",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/1977817908555202560/ddO7lvf6_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+   "followers_count": 123656,
+   "following_count": 796,
+   "like_count": 19406,
+   "listed_count": 376,
+   "media_count": 232,
+   "tweet_count": 2321
+  },
+  "url": "https://t.co/AExy9UNSgJ",
+  "username": "luanalopeslara",
+  "verified": true,
+  "verified_type": "blue"
+ },
+ "total_posts": 135,
+ "pull_mode": "highlights",
+ "posts": [
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2007255379403583488"
+    ]
+   },
+   "created_at": "2026-01-03T00:59:11.000Z",
+   "edit_history_tweet_ids": [
+    "2007255384453722558"
+   ],
+   "id": "2007255384453722558",
+   "public_metrics": {
+    "bookmark_count": 18,
+    "impression_count": 25860,
+    "like_count": 406,
+    "quote_count": 1,
+    "reply_count": 41,
+    "retweet_count": 7
+   },
+   "text": "Pretty cool that me and one of my oldest friends are sitting next to each other at dinner and our apps are sitting next to each other in the App Store. https://t.co/OMl1i2RhNY",
+   "url": "https://x.com/i/status/2007255384453722558",
+   "full_text": "Pretty cool that me and one of my oldest friends are sitting next to each other at dinner and our apps are sitting next to each other in the App Store. https://t.co/OMl1i2RhNY"
+  },
+  {
+   "created_at": "2026-01-06T17:20:34.000Z",
+   "edit_history_tweet_ids": [
+    "2008589523320803740"
+   ],
+   "id": "2008589523320803740",
+   "public_metrics": {
+    "bookmark_count": 33,
+    "impression_count": 36399,
+    "like_count": 652,
+    "quote_count": 2,
+    "reply_count": 87,
+    "retweet_count": 12
+   },
+   "referenced_tweets": [
+    {
+     "id": "2008568936804270329",
+     "type": "quoted"
+    }
+   ],
+   "text": "lots of work to do 🫡🫡 https://t.co/NwJTS5FoHP",
+   "url": "https://x.com/i/status/2008589523320803740",
+   "full_text": "lots of work to do 🫡🫡 https://t.co/NwJTS5FoHP"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2009073300786331649"
+    ]
+   },
+   "created_at": "2026-01-08T01:23:32.000Z",
+   "edit_history_tweet_ids": [
+    "2009073452800786659"
+   ],
+   "id": "2009073452800786659",
+   "public_metrics": {
+    "bookmark_count": 9,
+    "impression_count": 12135,
+    "like_count": 144,
+    "quote_count": 1,
+    "reply_count": 21,
+    "retweet_count": 2
+   },
+   "text": "some crazy takes on kalshi rn https://t.co/3iMjVLe5Ru",
+   "url": "https://x.com/i/status/2009073452800786659",
+   "full_text": "some crazy takes on kalshi rn https://t.co/3iMjVLe5Ru"
+  },
+  {
+   "created_at": "2026-01-15T17:14:26.000Z",
+   "edit_history_tweet_ids": [
+    "2011849469994647828"
+   ],
+   "id": "2011849469994647828",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 22376,
+    "like_count": 128,
+    "quote_count": 0,
+    "reply_count": 19,
+    "retweet_count": 2
+   },
+   "referenced_tweets": [
+    {
+     "id": "2011846619994734605",
+     "type": "quoted"
+    }
+   ],
+   "text": "I’m panicking https://t.co/YeIDkxhZ0Y",
+   "url": "https://x.com/i/status/2011849469994647828",
+   "full_text": "I’m panicking https://t.co/YeIDkxhZ0Y"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2012146475493646336"
+    ]
+   },
+   "created_at": "2026-01-16T12:54:39.000Z",
+   "edit_history_tweet_ids": [
+    "2012146481000751350"
+   ],
+   "id": "2012146481000751350",
+   "public_metrics": {
+    "bookmark_count": 37,
+    "impression_count": 160724,
+    "like_count": 876,
+    "quote_count": 8,
+    "reply_count": 79,
+    "retweet_count": 15
+   },
+   "text": "I’m on at @CBSMornings at around 8am today, tune in :) https://t.co/tgnM4OWr2M",
+   "url": "https://x.com/i/status/2012146481000751350",
+   "full_text": "I’m on at @CBSMornings at around 8am today, tune in :) https://t.co/tgnM4OWr2M"
+  },
+  {
+   "created_at": "2026-01-16T17:42:02.000Z",
+   "edit_history_tweet_ids": [
+    "2012218802134483119"
+   ],
+   "id": "2012218802134483119",
+   "public_metrics": {
+    "bookmark_count": 38,
+    "impression_count": 42364,
+    "like_count": 390,
+    "quote_count": 3,
+    "reply_count": 53,
+    "retweet_count": 16
+   },
+   "referenced_tweets": [
+    {
+     "id": "2012200146147082583",
+     "type": "quoted"
+    }
+   ],
+   "text": "Thank you so much for having me and for turning the studio fully green 💚 @CBSMornings https://t.co/vxMClWt9s3",
+   "url": "https://x.com/i/status/2012218802134483119",
+   "full_text": "Thank you so much for having me and for turning the studio fully green 💚 @CBSMornings https://t.co/vxMClWt9s3"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2014497563504738304"
+    ]
+   },
+   "created_at": "2026-01-23T00:37:09.000Z",
+   "edit_history_tweet_ids": [
+    "2014497598409728470"
+   ],
+   "id": "2014497598409728470",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 10631,
+    "like_count": 90,
+    "quote_count": 0,
+    "reply_count": 14,
+    "retweet_count": 3
+   },
+   "text": "I guess I'm not alone :( https://t.co/gWVwE2UZKY",
+   "url": "https://x.com/i/status/2014497598409728470",
+   "full_text": "I guess I'm not alone :( https://t.co/gWVwE2UZKY"
+  },
+  {
+   "created_at": "2026-02-02T18:41:05.000Z",
+   "edit_history_tweet_ids": [
+    "2018394256000291020"
+   ],
+   "id": "2018394256000291020",
+   "public_metrics": {
+    "bookmark_count": 14,
+    "impression_count": 30764,
+    "like_count": 174,
+    "quote_count": 2,
+    "reply_count": 22,
+    "retweet_count": 15
+   },
+   "referenced_tweets": [
+    {
+     "id": "2018393155373072538",
+     "type": "quoted"
+    }
+   ],
+   "text": "free markets https://t.co/higdo4XEpa",
+   "url": "https://x.com/i/status/2018394256000291020",
+   "full_text": "free markets https://t.co/higdo4XEpa"
+  },
+  {
+   "created_at": "2026-02-05T14:28:49.000Z",
+   "edit_history_tweet_ids": [
+    "2019417935966793750"
+   ],
+   "id": "2019417935966793750",
+   "public_metrics": {
+    "bookmark_count": 84,
+    "impression_count": 158186,
+    "like_count": 445,
+    "quote_count": 3,
+    "reply_count": 33,
+    "retweet_count": 21
+   },
+   "referenced_tweets": [
+    {
+     "id": "2019415911040454932",
+     "type": "quoted"
+    }
+   ],
+   "text": "TLDR: fuck around and find out. https://t.co/432YWFy60L",
+   "url": "https://x.com/i/status/2019417935966793750",
+   "full_text": "TLDR: fuck around and find out. https://t.co/432YWFy60L"
+  },
+  {
+   "created_at": "2026-02-06T21:28:50.000Z",
+   "edit_history_tweet_ids": [
+    "2019886025045311958"
+   ],
+   "id": "2019886025045311958",
+   "public_metrics": {
+    "bookmark_count": 9,
+    "impression_count": 39012,
+    "like_count": 273,
+    "quote_count": 2,
+    "reply_count": 28,
+    "retweet_count": 12
+   },
+   "referenced_tweets": [
+    {
+     "id": "2019885144358678610",
+     "type": "quoted"
+    }
+   ],
+   "text": "GAME RECOGNIZES GAME https://t.co/VeuFxSW2KH",
+   "url": "https://x.com/i/status/2019886025045311958",
+   "full_text": "GAME RECOGNIZES GAME https://t.co/VeuFxSW2KH"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2020607346393968641"
+    ]
+   },
+   "created_at": "2026-02-08T21:15:07.000Z",
+   "edit_history_tweet_ids": [
+    "2020607349145420060"
+   ],
+   "id": "2020607349145420060",
+   "public_metrics": {
+    "bookmark_count": 12,
+    "impression_count": 28663,
+    "like_count": 526,
+    "quote_count": 0,
+    "reply_count": 48,
+    "retweet_count": 18
+   },
+   "text": "Super Bowl looking beautiful today https://t.co/fGyjOJ3YVs",
+   "url": "https://x.com/i/status/2020607349145420060",
+   "full_text": "Super Bowl looking beautiful today https://t.co/fGyjOJ3YVs"
+  },
+  {
+   "created_at": "2026-02-09T00:04:42.000Z",
+   "edit_history_tweet_ids": [
+    "2020650027149115604"
+   ],
+   "id": "2020650027149115604",
+   "public_metrics": {
+    "bookmark_count": 34,
+    "impression_count": 206817,
+    "like_count": 514,
+    "quote_count": 24,
+    "reply_count": 244,
+    "retweet_count": 26
+   },
+   "text": "Some deposits are delayed because of the amount of traffic and deposits we’re getting. Your money is safe and on the way, it will just take longer to land.",
+   "url": "https://x.com/i/status/2020650027149115604",
+   "full_text": "Some deposits are delayed because of the amount of traffic and deposits we’re getting. Your money is safe and on the way, it will just take longer to land."
+  },
+  {
+   "created_at": "2026-02-10T04:07:06.000Z",
+   "edit_history_tweet_ids": [
+    "2021073416040894859"
+   ],
+   "id": "2021073416040894859",
+   "public_metrics": {
+    "bookmark_count": 12,
+    "impression_count": 78364,
+    "like_count": 309,
+    "quote_count": 3,
+    "reply_count": 57,
+    "retweet_count": 33
+   },
+   "referenced_tweets": [
+    {
+     "id": "2020650027149115604",
+     "type": "quoted"
+    }
+   ],
+   "text": "Thank you all for your patience yesterday.\n\nThe traffic spike was way bigger than our most optimistic forecasts, so a portion of deposits got delayed.\n\nWe want to make it right: we’ve reimbursed processing fees on those deposits and added credits to those who experienced delays. https://t.co/fbawfnljgD",
+   "url": "https://x.com/i/status/2021073416040894859",
+   "full_text": "Thank you all for your patience yesterday.\n\nThe traffic spike was way bigger than our most optimistic forecasts, so a portion of deposits got delayed.\n\nWe want to make it right: we’ve reimbursed processing fees on those deposits and added credits to those who experienced delays. https://t.co/fbawfnljgD"
+  },
+  {
+   "created_at": "2026-02-18T20:51:29.000Z",
+   "edit_history_tweet_ids": [
+    "2024225278495514888"
+   ],
+   "id": "2024225278495514888",
+   "public_metrics": {
+    "bookmark_count": 312,
+    "impression_count": 46724,
+    "like_count": 627,
+    "quote_count": 10,
+    "reply_count": 29,
+    "retweet_count": 73
+   },
+   "text": "Fantastic paper by the Fed about Kalshi's data 🤝🤝\n\nhttps://t.co/mSuknYOLGc",
+   "url": "https://x.com/i/status/2024225278495514888",
+   "full_text": "Fantastic paper by the Fed about Kalshi's data 🤝🤝\n\nhttps://t.co/mSuknYOLGc"
+  },
+  {
+   "created_at": "2026-02-19T16:04:47.000Z",
+   "edit_history_tweet_ids": [
+    "2024515516526690432"
+   ],
+   "id": "2024515516526690432",
+   "public_metrics": {
+    "bookmark_count": 13,
+    "impression_count": 13035,
+    "like_count": 121,
+    "quote_count": 0,
+    "reply_count": 14,
+    "retweet_count": 6
+   },
+   "referenced_tweets": [
+    {
+     "id": "2024510860144615723",
+     "type": "quoted"
+    }
+   ],
+   "text": "Tradeweb 🤝 Kalshi https://t.co/RRRY6QafNO",
+   "url": "https://x.com/i/status/2024515516526690432",
+   "full_text": "Tradeweb 🤝 Kalshi https://t.co/RRRY6QafNO"
+  },
+  {
+   "created_at": "2026-02-25T16:37:05.000Z",
+   "edit_history_tweet_ids": [
+    "2026697971153162623"
+   ],
+   "id": "2026697971153162623",
+   "public_metrics": {
+    "bookmark_count": 51,
+    "impression_count": 120098,
+    "like_count": 498,
+    "quote_count": 1,
+    "reply_count": 37,
+    "retweet_count": 17
+   },
+   "referenced_tweets": [
+    {
+     "id": "2026694452991938958",
+     "type": "quoted"
+    }
+   ],
+   "text": "fucked around, found out https://t.co/w4suxjAXxw",
+   "url": "https://x.com/i/status/2026697971153162623",
+   "full_text": "fucked around, found out https://t.co/w4suxjAXxw"
+  },
+  {
+   "conversation_id": "2029240362238394620",
+   "created_at": "2026-03-04T16:59:38.000Z",
+   "edit_history_tweet_ids": [
+    "2029240362238394620"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/opinion/status…",
+      "end": 304,
+      "expanded_url": "https://twitter.com/opinion/status/2029157460146024647",
+      "start": 281,
+      "url": "https://t.co/IVLLCFv2QL"
+     }
+    ]
+   },
+   "id": "2029240362238394620",
+   "lang": "en",
+   "note_tweet": {
+    "text": "Bloomberg praises the “consumer protections” of the... gaming industry where companies like BetMGM have been accused of sending marketing emails to entice 14-year-olds.\n\nEvery gambling operator limits winners while preying on losers, their KPI is simple: make customers lose more.\n\nMeanwhile Kalshi welcomes winners: has nationwide self-limits, self-exclusion, responsible trading tools - and no house targeting consumer losses.\n\nBloomberg you're one of the must trusted source of news that I read, please do better research."
+   },
+   "public_metrics": {
+    "bookmark_count": 81,
+    "impression_count": 685062,
+    "like_count": 462,
+    "quote_count": 23,
+    "reply_count": 103,
+    "retweet_count": 75
+   },
+   "text": "Bloomberg praises the “consumer protections” of the... gaming industry where companies like BetMGM have been accused of sending marketing emails to entice 14-year-olds.\n\nEvery gambling operator limits winners while preying on losers, their KPI is simple: make customers lose more. https://t.co/IVLLCFv2QL",
+   "url": "https://x.com/i/status/2029240362238394620",
+   "full_text": "Bloomberg praises the “consumer protections” of the... gaming industry where companies like BetMGM have been accused of sending marketing emails to entice 14-year-olds.\n\nEvery gambling operator limits winners while preying on losers, their KPI is simple: make customers lose more.\n\nMeanwhile Kalshi welcomes winners: has nationwide self-limits, self-exclusion, responsible trading tools - and no house targeting consumer losses.\n\nBloomberg you're one of the must trusted source of news that I read, please do better research."
+  },
+  {
+   "conversation_id": "2030995474019152194",
+   "created_at": "2026-03-09T13:13:49.000Z",
+   "edit_history_tweet_ids": [
+    "2030995474019152194"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/business/statu…",
+      "end": 40,
+      "expanded_url": "https://twitter.com/business/status/2030858855404482664",
+      "start": 17,
+      "url": "https://t.co/AAuPIx1R0Q"
+     }
+    ]
+   },
+   "id": "2030995474019152194",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 40,
+    "impression_count": 91808,
+    "like_count": 1346,
+    "quote_count": 7,
+    "reply_count": 106,
+    "retweet_count": 44
+   },
+   "text": "Coming home 🇧🇷🇧🇷 https://t.co/AAuPIx1R0Q",
+   "url": "https://x.com/i/status/2030995474019152194",
+   "full_text": "Coming home 🇧🇷🇧🇷 https://t.co/AAuPIx1R0Q"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2031388963982712832"
+    ]
+   },
+   "conversation_id": "2031389025026666758",
+   "created_at": "2026-03-10T15:17:39.000Z",
+   "edit_history_tweet_ids": [
+    "2031389025026666758"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 36,
+      "id": "16896485",
+      "start": 32,
+      "username": "Inc"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/qMkmwdLVpr",
+      "end": 157,
+      "expanded_url": "https://x.com/luanalopeslara/status/2031389025026666758/photo/1",
+      "media_key": "3_2031388963982712832",
+      "start": 134,
+      "url": "https://t.co/qMkmwdLVpr"
+     }
+    ]
+   },
+   "id": "2031389025026666758",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 112,
+    "impression_count": 76688,
+    "like_count": 1165,
+    "quote_count": 18,
+    "reply_count": 99,
+    "retweet_count": 52
+   },
+   "text": "ahhh so cool! thank you so much @Inc for featuring me, and the amazing kalshi team that makes it all possible! very very grateful! 🥹🥹 https://t.co/qMkmwdLVpr",
+   "url": "https://x.com/i/status/2031389025026666758",
+   "full_text": "ahhh so cool! thank you so much @Inc for featuring me, and the amazing kalshi team that makes it all possible! very very grateful! 🥹🥹 https://t.co/qMkmwdLVpr"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2032100076055597056"
+    ]
+   },
+   "conversation_id": "2032100180980613370",
+   "created_at": "2026-03-12T14:23:32.000Z",
+   "edit_history_tweet_ids": [
+    "2032100180980613370"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "description": "Stripe Sessions is a 3-day, in-person conference covering internet economy trends, the future of commerce, AI, agentic commerce, and Stripe product updates. Register now to secure your spot.",
+      "display_url": "stripesessions.com",
+      "end": 106,
+      "expanded_url": "http://stripesessions.com",
+      "images": [
+       {
+        "height": 627,
+        "url": "https://pbs.twimg.com/news_img/2132886360558284800/enUjww7u?format=jpg&name=orig",
+        "width": 1200
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2132886360558284800/enUjww7u?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 83,
+      "status": 200,
+      "title": "Stripe Sessions 2027 | The global internet economy conference",
+      "unwound_url": "https://stripesessions.com/",
+      "url": "https://t.co/j8GY4NsFzh"
+     },
+     {
+      "display_url": "pic.x.com/OcinN5n1bT",
+      "end": 130,
+      "expanded_url": "https://x.com/luanalopeslara/status/2032100180980613370/photo/1",
+      "media_key": "3_2032100076055597056",
+      "start": 107,
+      "url": "https://t.co/OcinN5n1bT"
+     }
+    ]
+   },
+   "id": "2032100180980613370",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 41,
+    "impression_count": 19680,
+    "like_count": 431,
+    "quote_count": 2,
+    "reply_count": 21,
+    "retweet_count": 11
+   },
+   "text": "Excited to speak at Stripe Sessions, April 29–30, in San Francisco. Come hang out! https://t.co/j8GY4NsFzh https://t.co/OcinN5n1bT",
+   "url": "https://x.com/i/status/2032100180980613370",
+   "full_text": "Excited to speak at Stripe Sessions, April 29–30, in San Francisco. Come hang out! https://t.co/j8GY4NsFzh https://t.co/OcinN5n1bT"
+  },
+  {
+   "conversation_id": "2032170760987361769",
+   "created_at": "2026-03-12T19:03:59.000Z",
+   "edit_history_tweet_ids": [
+    "2032170760987361769"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/WSJ/status/203…",
+      "end": 53,
+      "expanded_url": "https://twitter.com/WSJ/status/2032155561488232474",
+      "start": 30,
+      "url": "https://t.co/Al7B6k6uvl"
+     }
+    ]
+   },
+   "id": "2032170760987361769",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 34935,
+    "like_count": 136,
+    "quote_count": 1,
+    "reply_count": 12,
+    "retweet_count": 7
+   },
+   "text": "Some of my favorite markets 💚 https://t.co/Al7B6k6uvl",
+   "url": "https://x.com/i/status/2032170760987361769",
+   "full_text": "Some of my favorite markets 💚 https://t.co/Al7B6k6uvl"
+  },
+  {
+   "conversation_id": "2032194067199607083",
+   "created_at": "2026-03-12T20:36:36.000Z",
+   "edit_history_tweet_ids": [
+    "2032194067199607083"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/JBSDC/status/2…",
+      "end": 53,
+      "expanded_url": "https://twitter.com/JBSDC/status/2032106953305178619",
+      "start": 30,
+      "url": "https://t.co/WrgKWDzwrZ"
+     }
+    ]
+   },
+   "id": "2032194067199607083",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 10619,
+    "like_count": 98,
+    "quote_count": 0,
+    "reply_count": 7,
+    "retweet_count": 4
+   },
+   "text": "Time to get the other 2/3s :) https://t.co/WrgKWDzwrZ",
+   "url": "https://x.com/i/status/2032194067199607083",
+   "full_text": "Time to get the other 2/3s :) https://t.co/WrgKWDzwrZ"
+  },
+  {
+   "conversation_id": "2032838810162053509",
+   "created_at": "2026-03-14T15:18:35.000Z",
+   "edit_history_tweet_ids": [
+    "2032838810162053509"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/cnbc/status/20…",
+      "end": 107,
+      "expanded_url": "https://twitter.com/cnbc/status/2032817240798531725",
+      "start": 84,
+      "url": "https://t.co/dGuQPp03Hp"
+     }
+    ]
+   },
+   "id": "2032838810162053509",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 12,
+    "impression_count": 26225,
+    "like_count": 176,
+    "quote_count": 0,
+    "reply_count": 16,
+    "retweet_count": 4
+   },
+   "text": "Thank you Julia Boorstin for sitting down with me to talk about building Kalshi! 🫶🏻 https://t.co/dGuQPp03Hp",
+   "url": "https://x.com/i/status/2032838810162053509",
+   "full_text": "Thank you Julia Boorstin for sitting down with me to talk about building Kalshi! 🫶🏻 https://t.co/dGuQPp03Hp"
+  },
+  {
+   "conversation_id": "2032901263105413583",
+   "created_at": "2026-03-14T19:26:45.000Z",
+   "edit_history_tweet_ids": [
+    "2032901263105413583"
+   ],
+   "id": "2032901263105413583",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 44,
+    "impression_count": 42822,
+    "like_count": 971,
+    "quote_count": 3,
+    "reply_count": 42,
+    "retweet_count": 19
+   },
+   "text": "Happy Pi Day! 12 years ago today, I found out I was accepted to MIT, and my life completely changed. Time flies!",
+   "url": "https://x.com/i/status/2032901263105413583",
+   "full_text": "Happy Pi Day! 12 years ago today, I found out I was accepted to MIT, and my life completely changed. Time flies!"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2033620257554739200"
+    ]
+   },
+   "conversation_id": "2033620282431148354",
+   "created_at": "2026-03-16T19:03:52.000Z",
+   "edit_history_tweet_ids": [
+    "2033620282431148354"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/AwrBKgfxhZ",
+      "end": 47,
+      "expanded_url": "https://x.com/luanalopeslara/status/2033620282431148354/photo/1",
+      "media_key": "3_2033620257554739200",
+      "start": 24,
+      "url": "https://t.co/AwrBKgfxhZ"
+     },
+     {
+      "display_url": "x.com/Kalshi/status/…",
+      "end": 71,
+      "expanded_url": "https://twitter.com/Kalshi/status/2033620115594293528",
+      "start": 48,
+      "url": "https://t.co/CIcCUU2q99"
+     }
+    ]
+   },
+   "id": "2033620282431148354",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 10,
+    "impression_count": 25271,
+    "like_count": 212,
+    "quote_count": 1,
+    "reply_count": 20,
+    "retweet_count": 8
+   },
+   "text": "you're one bracket away https://t.co/AwrBKgfxhZ https://t.co/CIcCUU2q99",
+   "url": "https://x.com/i/status/2033620282431148354",
+   "full_text": "you're one bracket away https://t.co/AwrBKgfxhZ https://t.co/CIcCUU2q99"
+  },
+  {
+   "conversation_id": "2033648241988788397",
+   "created_at": "2026-03-16T20:54:58.000Z",
+   "edit_history_tweet_ids": [
+    "2033648241988788397"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/collision/stat…",
+      "end": 104,
+      "expanded_url": "https://twitter.com/collision/status/2033641655824175499",
+      "start": 81,
+      "url": "https://t.co/4DW5Jse74R"
+     }
+    ]
+   },
+   "id": "2033648241988788397",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 104,
+    "impression_count": 58355,
+    "like_count": 619,
+    "quote_count": 4,
+    "reply_count": 59,
+    "retweet_count": 20
+   },
+   "text": "glad we broke the protocol and drank some brazilian beers. Brahma &gt; Guinness? https://t.co/4DW5Jse74R",
+   "url": "https://x.com/i/status/2033648241988788397",
+   "full_text": "glad we broke the protocol and drank some brazilian beers. Brahma &gt; Guinness? https://t.co/4DW5Jse74R"
+  },
+  {
+   "conversation_id": "2033661028274254219",
+   "created_at": "2026-03-16T21:45:47.000Z",
+   "edit_history_tweet_ids": [
+    "2033661028274254219"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 67,
+      "id": "237073728",
+      "start": 57,
+      "username": "DevinBook"
+     },
+     {
+      "end": 89,
+      "id": "2279776304",
+      "start": 76,
+      "username": "Giannis_An34"
+     },
+     {
+      "end": 101,
+      "id": "272616327",
+      "start": 91,
+      "username": "kylekuzma"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/DevinBook/stat…",
+      "end": 125,
+      "expanded_url": "https://twitter.com/DevinBook/status/2033660131196473626",
+      "start": 102,
+      "url": "https://t.co/xpAGZY4Trz"
+     }
+    ]
+   },
+   "id": "2033661028274254219",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 9,
+    "impression_count": 66899,
+    "like_count": 211,
+    "quote_count": 5,
+    "reply_count": 10,
+    "retweet_count": 7
+   },
+   "text": "Kalshi starting five is coming together nicely. Welcome, @DevinBook ❤️\n\nCC: @Giannis_An34, @kylekuzma https://t.co/xpAGZY4Trz",
+   "url": "https://x.com/i/status/2033661028274254219",
+   "full_text": "Kalshi starting five is coming together nicely. Welcome, @DevinBook ❤️\n\nCC: @Giannis_An34, @kylekuzma https://t.co/xpAGZY4Trz"
+  },
+  {
+   "conversation_id": "2033916571991539813",
+   "created_at": "2026-03-17T14:41:13.000Z",
+   "edit_history_tweet_ids": [
+    "2033916571991539813"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 59,
+      "id": "5418912",
+      "start": 49,
+      "username": "collision"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/collision/stat…",
+      "end": 86,
+      "expanded_url": "https://twitter.com/collision/status/2033913244373418249",
+      "start": 63,
+      "url": "https://t.co/E321WVFTUo"
+     }
+    ]
+   },
+   "id": "2033916571991539813",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 44,
+    "impression_count": 21848,
+    "like_count": 247,
+    "quote_count": 0,
+    "reply_count": 10,
+    "retweet_count": 4
+   },
+   "text": "This was so fun! Thank you so much for having us @collision 🫶🫶 https://t.co/E321WVFTUo",
+   "url": "https://x.com/i/status/2033916571991539813",
+   "full_text": "This was so fun! Thank you so much for having us @collision 🫶🫶 https://t.co/E321WVFTUo"
+  },
+  {
+   "conversation_id": "2034435272071315635",
+   "created_at": "2026-03-19T01:02:21.000Z",
+   "edit_history_tweet_ids": [
+    "2034435272071315635"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/mansourtarek_/…",
+      "end": 65,
+      "expanded_url": "https://twitter.com/mansourtarek_/status/2034433689585672566",
+      "start": 42,
+      "url": "https://t.co/bPoQ2dNGVt"
+     }
+    ]
+   },
+   "id": "2034435272071315635",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 13,
+    "impression_count": 48890,
+    "like_count": 255,
+    "quote_count": 1,
+    "reply_count": 26,
+    "retweet_count": 5
+   },
+   "text": "If you squint you can still not see Tarek https://t.co/bPoQ2dNGVt",
+   "url": "https://x.com/i/status/2034435272071315635",
+   "full_text": "If you squint you can still not see Tarek https://t.co/bPoQ2dNGVt"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2036904543645294593"
+    ]
+   },
+   "conversation_id": "2036904551157023070",
+   "created_at": "2026-03-25T20:34:23.000Z",
+   "edit_history_tweet_ids": [
+    "2036904551157023070"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 44,
+      "id": "14780915",
+      "start": 31,
+      "username": "RollingStone"
+     },
+     {
+      "end": 75,
+      "id": "3304116598",
+      "start": 60,
+      "username": "TheGrandeTop10"
+     }
+    ],
+    "urls": [
+     {
+      "description": "Markets like Kalshi and Polymarket are full of superfans willing to put their money where their fandom is, and music execs are paying attention.",
+      "display_url": "rollingstone.com/music/music-fe…",
+      "end": 141,
+      "expanded_url": "https://www.rollingstone.com/music/music-features/kalshi-prediction-markets-music-industry-1235535735/",
+      "images": [
+       {
+        "height": 900,
+        "url": "https://pbs.twimg.com/news_img/2072894210429046786/63V7oz-L?format=jpg&name=orig",
+        "width": 1600
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2072894210429046786/63V7oz-L?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 118,
+      "status": 200,
+      "title": "How Prediction Markets Are Changing the Music Industry",
+      "unwound_url": "https://www.rollingstone.com/music/music-features/kalshi-prediction-markets-music-industry-1235535735/",
+      "url": "https://t.co/Ho8MYECWCR"
+     },
+     {
+      "display_url": "pic.x.com/eL4cvbR0P0",
+      "end": 165,
+      "expanded_url": "https://x.com/luanalopeslara/status/2036904551157023070/photo/1",
+      "media_key": "3_2036904543645294593",
+      "start": 142,
+      "url": "https://t.co/eL4cvbR0P0"
+     }
+    ]
+   },
+   "id": "2036904551157023070",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 63,
+    "impression_count": 29534,
+    "like_count": 221,
+    "quote_count": 5,
+    "reply_count": 16,
+    "retweet_count": 23
+   },
+   "text": "I love this so much! Thank you @RollingStone  and of course @TheGrandeTop10 - music’s very own forecasting genius ♥️\n\nhttps://t.co/Ho8MYECWCR https://t.co/eL4cvbR0P0",
+   "url": "https://x.com/i/status/2036904551157023070",
+   "full_text": "I love this so much! Thank you @RollingStone  and of course @TheGrandeTop10 - music’s very own forecasting genius ♥️\n\nhttps://t.co/Ho8MYECWCR https://t.co/eL4cvbR0P0"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2037516877921165312"
+    ]
+   },
+   "conversation_id": "2037516884845719769",
+   "created_at": "2026-03-27T13:07:35.000Z",
+   "edit_history_tweet_ids": [
+    "2037516884845719769"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/dvd9OF9GUy",
+      "end": 81,
+      "expanded_url": "https://x.com/luanalopeslara/status/2037516884845719769/photo/1",
+      "media_key": "3_2037516877921165312",
+      "start": 58,
+      "url": "https://t.co/dvd9OF9GUy"
+     }
+    ]
+   },
+   "id": "2037516884845719769",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 9,
+    "impression_count": 12637,
+    "like_count": 241,
+    "quote_count": 2,
+    "reply_count": 26,
+    "retweet_count": 6
+   },
+   "text": "Kalshi Research Conference checked off the bucket list 🚀🚀 https://t.co/dvd9OF9GUy",
+   "url": "https://x.com/i/status/2037516884845719769",
+   "full_text": "Kalshi Research Conference checked off the bucket list 🚀🚀 https://t.co/dvd9OF9GUy"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2037614932624363520"
+    ]
+   },
+   "conversation_id": "2037614938621972597",
+   "created_at": "2026-03-27T19:37:13.000Z",
+   "edit_history_tweet_ids": [
+    "2037614938621972597"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/ZBSCXDnZNL",
+      "end": 61,
+      "expanded_url": "https://x.com/luanalopeslara/status/2037614938621972597/photo/1",
+      "media_key": "3_2037614932624363520",
+      "start": 38,
+      "url": "https://t.co/ZBSCXDnZNL"
+     }
+    ]
+   },
+   "id": "2037614938621972597",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 13,
+    "impression_count": 21236,
+    "like_count": 154,
+    "quote_count": 2,
+    "reply_count": 13,
+    "retweet_count": 5
+   },
+   "text": "The people behind the markets indeed! https://t.co/ZBSCXDnZNL",
+   "url": "https://x.com/i/status/2037614938621972597",
+   "full_text": "The people behind the markets indeed! https://t.co/ZBSCXDnZNL"
+  },
+  {
+   "conversation_id": "2041175242584863099",
+   "created_at": "2026-04-06T15:24:35.000Z",
+   "edit_history_tweet_ids": [
+    "2041175242584863099"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/mansourtarek_/…",
+      "end": 72,
+      "expanded_url": "https://twitter.com/mansourtarek_/status/2041174495742836979",
+      "start": 49,
+      "url": "https://t.co/ZV6i2wQo9o"
+     }
+    ]
+   },
+   "id": "2041175242584863099",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 21795,
+    "like_count": 187,
+    "quote_count": 1,
+    "reply_count": 22,
+    "retweet_count": 2
+   },
+   "text": "I might go for a ride at the jersey shore today. https://t.co/ZV6i2wQo9o",
+   "url": "https://x.com/i/status/2041175242584863099",
+   "full_text": "I might go for a ride at the jersey shore today. https://t.co/ZV6i2wQo9o"
+  },
+  {
+   "conversation_id": "2043745684319268945",
+   "created_at": "2026-04-13T17:38:36.000Z",
+   "edit_history_tweet_ids": [
+    "2043745684319268945"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/Kalshi/status/…",
+      "end": 27,
+      "expanded_url": "https://twitter.com/Kalshi/status/2043745200212754477",
+      "start": 4,
+      "url": "https://t.co/pHkoxiOd9C"
+     }
+    ]
+   },
+   "id": "2043745684319268945",
+   "lang": "art",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 29212,
+    "like_count": 198,
+    "quote_count": 3,
+    "reply_count": 24,
+    "retweet_count": 5
+   },
+   "text": "👀👀👀 https://t.co/pHkoxiOd9C",
+   "url": "https://x.com/i/status/2043745684319268945",
+   "full_text": "👀👀👀 https://t.co/pHkoxiOd9C"
+  },
+  {
+   "conversation_id": "2044421400019017893",
+   "created_at": "2026-04-15T14:23:39.000Z",
+   "edit_history_tweet_ids": [
+    "2044421400019017893"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/barronsonline/…",
+      "end": 168,
+      "expanded_url": "https://twitter.com/barronsonline/status/2044401342576222371",
+      "start": 145,
+      "url": "https://t.co/MTTaiYbwRV"
+     }
+    ]
+   },
+   "id": "2044421400019017893",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 18,
+    "impression_count": 32143,
+    "like_count": 211,
+    "quote_count": 5,
+    "reply_count": 14,
+    "retweet_count": 15
+   },
+   "text": "Very excited to bring these products to Kalshi! In volatile times, we can turn to prediction markets to decrease uncertainty about the future :) https://t.co/MTTaiYbwRV",
+   "url": "https://x.com/i/status/2044421400019017893",
+   "full_text": "Very excited to bring these products to Kalshi! In volatile times, we can turn to prediction markets to decrease uncertainty about the future :) https://t.co/MTTaiYbwRV"
+  },
+  {
+   "conversation_id": "2047724747270521236",
+   "created_at": "2026-04-24T17:09:59.000Z",
+   "edit_history_tweet_ids": [
+    "2047724747270521236"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/kalshi/status/…",
+      "end": 39,
+      "expanded_url": "https://twitter.com/kalshi/status/2047720520137809979",
+      "start": 16,
+      "url": "https://t.co/MoOBUpfYex"
+     }
+    ]
+   },
+   "id": "2047724747270521236",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 11,
+    "impression_count": 19429,
+    "like_count": 171,
+    "quote_count": 0,
+    "reply_count": 16,
+    "retweet_count": 4
+   },
+   "text": "beautiful stuff https://t.co/MoOBUpfYex",
+   "url": "https://x.com/i/status/2047724747270521236",
+   "full_text": "beautiful stuff https://t.co/MoOBUpfYex"
+  },
+  {
+   "conversation_id": "2048251668702072963",
+   "created_at": "2026-04-26T04:03:47.000Z",
+   "edit_history_tweet_ids": [
+    "2048251668702072963"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 28,
+      "id": "1362103982089531392",
+      "start": 14,
+      "username": "mansourtarek_"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/mansourtarek_/…",
+      "end": 197,
+      "expanded_url": "https://twitter.com/mansourtarek_/status/2048250159155249496",
+      "start": 174,
+      "url": "https://t.co/n2Mx7jgmjm"
+     }
+    ]
+   },
+   "id": "2048251668702072963",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 44,
+    "impression_count": 102171,
+    "like_count": 535,
+    "quote_count": 5,
+    "reply_count": 33,
+    "retweet_count": 15
+   },
+   "text": "And thank you @mansourtarek_  for pulling me under the table so quickly to keep me safe. If your co-founder isn’t protecting you in a shooting situation, find another one 🫶🏻 https://t.co/n2Mx7jgmjm",
+   "url": "https://x.com/i/status/2048251668702072963",
+   "full_text": "And thank you @mansourtarek_  for pulling me under the table so quickly to keep me safe. If your co-founder isn’t protecting you in a shooting situation, find another one 🫶🏻 https://t.co/n2Mx7jgmjm"
+  },
+  {
+   "conversation_id": "2049161596509843848",
+   "created_at": "2026-04-28T16:19:30.000Z",
+   "edit_history_tweet_ids": [
+    "2049161596509843848"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 43,
+      "id": "543483223",
+      "start": 32,
+      "username": "natbrunell"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/natbrunell/sta…",
+      "end": 91,
+      "expanded_url": "https://twitter.com/natbrunell/status/2049154249851048250",
+      "start": 68,
+      "url": "https://t.co/q6zZHJeAxu"
+     }
+    ]
+   },
+   "id": "2049161596509843848",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 80,
+    "impression_count": 29145,
+    "like_count": 272,
+    "quote_count": 2,
+    "reply_count": 14,
+    "retweet_count": 22
+   },
+   "text": "Thank you so much for having me @natbrunell ! I had so much fun 🫶🫶🫶 https://t.co/q6zZHJeAxu",
+   "url": "https://x.com/i/status/2049161596509843848",
+   "full_text": "Thank you so much for having me @natbrunell ! I had so much fun 🫶🫶🫶 https://t.co/q6zZHJeAxu"
+  },
+  {
+   "conversation_id": "2049901488785272846",
+   "created_at": "2026-04-30T17:19:34.000Z",
+   "edit_history_tweet_ids": [
+    "2049901488785272846"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/SenatePPG/stat…",
+      "end": 48,
+      "expanded_url": "https://twitter.com/SenatePPG/status/2049896377438625833",
+      "start": 25,
+      "url": "https://t.co/OQFXTfUPDo"
+     }
+    ]
+   },
+   "id": "2049901488785272846",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 4,
+    "impression_count": 12827,
+    "like_count": 89,
+    "quote_count": 0,
+    "reply_count": 9,
+    "retweet_count": 7
+   },
+   "text": "That’s my government 🥹♥️ https://t.co/OQFXTfUPDo",
+   "url": "https://x.com/i/status/2049901488785272846",
+   "full_text": "That’s my government 🥹♥️ https://t.co/OQFXTfUPDo"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2049903501262696448"
+    ]
+   },
+   "conversation_id": "2049904225526694319",
+   "created_at": "2026-04-30T17:30:27.000Z",
+   "edit_history_tweet_ids": [
+    "2049904225526694319"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/b8xjKKR0MD",
+      "end": 115,
+      "expanded_url": "https://x.com/luanalopeslara/status/2049904225526694319/photo/1",
+      "media_key": "3_2049903501262696448",
+      "start": 92,
+      "url": "https://t.co/b8xjKKR0MD"
+     },
+     {
+      "display_url": "x.com/mansourtarek_/…",
+      "end": 139,
+      "expanded_url": "https://twitter.com/mansourtarek_/status/2049902987426894143",
+      "start": 116,
+      "url": "https://t.co/qX5QWn77IV"
+     }
+    ]
+   },
+   "id": "2049904225526694319",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 9,
+    "impression_count": 24829,
+    "like_count": 198,
+    "quote_count": 1,
+    "reply_count": 12,
+    "retweet_count": 12
+   },
+   "text": "Great step taken by the senate today. \n\nIt'd only be cooler if they were dressed like this. https://t.co/b8xjKKR0MD https://t.co/qX5QWn77IV",
+   "url": "https://x.com/i/status/2049904225526694319",
+   "full_text": "Great step taken by the senate today. \n\nIt'd only be cooler if they were dressed like this. https://t.co/b8xjKKR0MD https://t.co/qX5QWn77IV"
+  },
+  {
+   "created_at": "2026-05-04T13:05:17.000Z",
+   "edit_history_tweet_ids": [
+    "2051287044853293507"
+   ],
+   "id": "2051287044853293507",
+   "public_metrics": {
+    "bookmark_count": 69,
+    "impression_count": 197934,
+    "like_count": 946,
+    "quote_count": 11,
+    "reply_count": 53,
+    "retweet_count": 41
+   },
+   "referenced_tweets": [
+    {
+     "id": "2051121338253754495",
+     "type": "quoted"
+    }
+   ],
+   "text": "Here I rewrote the headline to match the article data: “people win more on prediction markets than sportsbooks and equities” 👍 https://t.co/9SMrsaOD2E",
+   "url": "https://x.com/i/status/2051287044853293507",
+   "full_text": "Here I rewrote the headline to match the article data: “people win more on prediction markets than sportsbooks and equities” 👍 https://t.co/9SMrsaOD2E"
+  },
+  {
+   "created_at": "2026-05-04T22:38:13.000Z",
+   "edit_history_tweet_ids": [
+    "2051431230445367326"
+   ],
+   "id": "2051431230445367326",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 15790,
+    "like_count": 90,
+    "quote_count": 1,
+    "reply_count": 5,
+    "retweet_count": 7
+   },
+   "referenced_tweets": [
+    {
+     "id": "2051422787038785739",
+     "type": "quoted"
+    }
+   ],
+   "text": "very excited for this! https://t.co/3gEmVd3nGX",
+   "url": "https://x.com/i/status/2051431230445367326",
+   "full_text": "very excited for this! https://t.co/3gEmVd3nGX"
+  },
+  {
+   "created_at": "2026-05-05T14:11:36.000Z",
+   "edit_history_tweet_ids": [
+    "2051666123670606111"
+   ],
+   "id": "2051666123670606111",
+   "public_metrics": {
+    "bookmark_count": 15,
+    "impression_count": 28851,
+    "like_count": 202,
+    "quote_count": 2,
+    "reply_count": 22,
+    "retweet_count": 5
+   },
+   "referenced_tweets": [
+    {
+     "id": "2051664831376236803",
+     "type": "quoted"
+    }
+   ],
+   "text": "markets for everyone https://t.co/qoFJRK8WIL",
+   "url": "https://x.com/i/status/2051666123670606111",
+   "full_text": "markets for everyone https://t.co/qoFJRK8WIL"
+  },
+  {
+   "created_at": "2026-05-07T10:32:22.000Z",
+   "edit_history_tweet_ids": [
+    "2052335725736088036"
+   ],
+   "id": "2052335725736088036",
+   "public_metrics": {
+    "bookmark_count": 13,
+    "impression_count": 53396,
+    "like_count": 401,
+    "quote_count": 1,
+    "reply_count": 26,
+    "retweet_count": 8
+   },
+   "text": "happy birthday @mansourtarek_ !!! You don’t look a day over 40",
+   "url": "https://x.com/i/status/2052335725736088036",
+   "full_text": "happy birthday @mansourtarek_ !!! You don’t look a day over 40"
+  },
+  {
+   "created_at": "2026-05-07T13:04:00.000Z",
+   "edit_history_tweet_ids": [
+    "2052373885593502120"
+   ],
+   "id": "2052373885593502120",
+   "public_metrics": {
+    "bookmark_count": 67,
+    "impression_count": 132297,
+    "like_count": 968,
+    "quote_count": 1,
+    "reply_count": 63,
+    "retweet_count": 28
+   },
+   "referenced_tweets": [
+    {
+     "id": "2052373007939567953",
+     "type": "quoted"
+    }
+   ],
+   "text": "IDK ABOUT YOU, BUT I’M FEELING 22 https://t.co/R73pcROEo6",
+   "url": "https://x.com/i/status/2052373885593502120",
+   "full_text": "IDK ABOUT YOU, BUT I’M FEELING 22 https://t.co/R73pcROEo6"
+  },
+  {
+   "created_at": "2026-05-07T17:20:13.000Z",
+   "edit_history_tweet_ids": [
+    "2052438365627138343"
+   ],
+   "id": "2052438365627138343",
+   "public_metrics": {
+    "bookmark_count": 31,
+    "impression_count": 81493,
+    "like_count": 248,
+    "quote_count": 2,
+    "reply_count": 24,
+    "retweet_count": 14
+   },
+   "referenced_tweets": [
+    {
+     "id": "2052433289609429488",
+     "type": "quoted"
+    }
+   ],
+   "text": "thank you for the idea @FallonTonight ! \n\ni'm talking to the team about how feasible it is to add the Kalshi Cringe Adult to our new safety features.\n\nPS: you should check out our new safety features here, they're awesome https://t.co/IhupzTJYvx https://t.co/5zRlq2yh6y",
+   "url": "https://x.com/i/status/2052438365627138343",
+   "full_text": "thank you for the idea @FallonTonight ! \n\ni'm talking to the team about how feasible it is to add the Kalshi Cringe Adult to our new safety features.\n\nPS: you should check out our new safety features here, they're awesome https://t.co/IhupzTJYvx https://t.co/5zRlq2yh6y"
+  },
+  {
+   "created_at": "2026-05-08T17:39:38.000Z",
+   "edit_history_tweet_ids": [
+    "2052805641803088167"
+   ],
+   "id": "2052805641803088167",
+   "public_metrics": {
+    "bookmark_count": 249,
+    "impression_count": 502741,
+    "like_count": 4712,
+    "quote_count": 44,
+    "reply_count": 521,
+    "retweet_count": 45
+   },
+   "text": "Life update - Married the love of my life today ♥️",
+   "url": "https://x.com/i/status/2052805641803088167",
+   "full_text": "Life update - Married the love of my life today ♥️"
+  },
+  {
+   "created_at": "2026-05-19T23:49:58.000Z",
+   "edit_history_tweet_ids": [
+    "2056885104031531486"
+   ],
+   "id": "2056885104031531486",
+   "public_metrics": {
+    "bookmark_count": 85,
+    "impression_count": 157624,
+    "like_count": 2191,
+    "quote_count": 12,
+    "reply_count": 431,
+    "retweet_count": 37
+   },
+   "text": "Damn, I’m 30!!!",
+   "url": "https://x.com/i/status/2056885104031531486",
+   "full_text": "Damn, I’m 30!!!"
+  },
+  {
+   "created_at": "2026-05-21T00:45:36.000Z",
+   "edit_history_tweet_ids": [
+    "2057261491674345554"
+   ],
+   "id": "2057261491674345554",
+   "public_metrics": {
+    "bookmark_count": 24,
+    "impression_count": 30847,
+    "like_count": 620,
+    "quote_count": 6,
+    "reply_count": 59,
+    "retweet_count": 21
+   },
+   "text": "blessed blessed blessed blessed blessed blessed blessed blessed",
+   "url": "https://x.com/i/status/2057261491674345554",
+   "full_text": "blessed blessed blessed blessed blessed blessed blessed blessed"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2059348860657455104"
+    ]
+   },
+   "created_at": "2026-05-26T19:00:10.000Z",
+   "edit_history_tweet_ids": [
+    "2059348886603415579"
+   ],
+   "id": "2059348886603415579",
+   "public_metrics": {
+    "bookmark_count": 11,
+    "impression_count": 19932,
+    "like_count": 129,
+    "quote_count": 0,
+    "reply_count": 8,
+    "retweet_count": 9
+   },
+   "referenced_tweets": [
+    {
+     "id": "2059316112953639240",
+     "type": "quoted"
+    }
+   ],
+   "text": "https://t.co/7tn52sdjUm https://t.co/hd39M5jIFB",
+   "url": "https://x.com/i/status/2059348886603415579",
+   "full_text": "https://t.co/7tn52sdjUm https://t.co/hd39M5jIFB"
+  },
+  {
+   "created_at": "2026-05-28T16:45:58.000Z",
+   "edit_history_tweet_ids": [
+    "2060039890784407567"
+   ],
+   "id": "2060039890784407567",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 26390,
+    "like_count": 234,
+    "quote_count": 2,
+    "reply_count": 33,
+    "retweet_count": 10
+   },
+   "text": "pumped for the next few days 🙏",
+   "url": "https://x.com/i/status/2060039890784407567",
+   "full_text": "pumped for the next few days 🙏"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2060067755022225417"
+    ]
+   },
+   "created_at": "2026-05-28T18:36:43.000Z",
+   "edit_history_tweet_ids": [
+    "2060067763243168221"
+   ],
+   "id": "2060067763243168221",
+   "public_metrics": {
+    "bookmark_count": 8,
+    "impression_count": 23749,
+    "like_count": 146,
+    "quote_count": 0,
+    "reply_count": 10,
+    "retweet_count": 14
+   },
+   "referenced_tweets": [
+    {
+     "id": "2060067203186045381",
+     "type": "quoted"
+    }
+   ],
+   "text": "https://t.co/COt8Fv6F9n https://t.co/TzXjaMUtV7",
+   "url": "https://x.com/i/status/2060067763243168221",
+   "full_text": "https://t.co/COt8Fv6F9n https://t.co/TzXjaMUtV7"
+  },
+  {
+   "created_at": "2026-05-29T14:11:56.000Z",
+   "edit_history_tweet_ids": [
+    "2060363515248918607"
+   ],
+   "id": "2060363515248918607",
+   "public_metrics": {
+    "bookmark_count": 36,
+    "impression_count": 67483,
+    "like_count": 347,
+    "quote_count": 7,
+    "reply_count": 42,
+    "retweet_count": 27
+   },
+   "referenced_tweets": [
+    {
+     "id": "2060363285979939165",
+     "type": "quoted"
+    }
+   ],
+   "text": "I started working on perps in December 2024 with some of my favorite people at Kalshi. A year and a half later, and with some more amazing people joining the company and helping make this a reality, we’re finally launching the first perpetual futures product in the US.\n\nKalshi is https://t.co/yjEXr14je9",
+   "url": "https://x.com/i/status/2060363515248918607",
+   "note_tweet": {
+    "text": "I started working on perps in December 2024 with some of my favorite people at Kalshi. A year and a half later, and with some more amazing people joining the company and helping make this a reality, we’re finally launching the first perpetual futures product in the US.\n\nKalshi is about expanding what people can trade on: every thesis or view about the future should have an instrument that perfectly mimics and isolates it. This is our first step outside of binary yes/no prediction markets. Margin, perp futures, and launching our FCM. Wow, I couldn’t be prouder of this team 💚 So so so much more to come 💚"
+   },
+   "full_text": "I started working on perps in December 2024 with some of my favorite people at Kalshi. A year and a half later, and with some more amazing people joining the company and helping make this a reality, we’re finally launching the first perpetual futures product in the US.\n\nKalshi is about expanding what people can trade on: every thesis or view about the future should have an instrument that perfectly mimics and isolates it. This is our first step outside of binary yes/no prediction markets. Margin, perp futures, and launching our FCM. Wow, I couldn’t be prouder of this team 💚 So so so much more to come 💚"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2060501687463211008"
+    ]
+   },
+   "created_at": "2026-05-29T23:20:59.000Z",
+   "edit_history_tweet_ids": [
+    "2060501689593905198"
+   ],
+   "id": "2060501689593905198",
+   "public_metrics": {
+    "bookmark_count": 24,
+    "impression_count": 56432,
+    "like_count": 468,
+    "quote_count": 2,
+    "reply_count": 39,
+    "retweet_count": 7
+   },
+   "text": "summer notice. https://t.co/fqFN7lRw4I",
+   "url": "https://x.com/i/status/2060501689593905198",
+   "full_text": "summer notice. https://t.co/fqFN7lRw4I"
+  },
+  {
+   "conversation_id": "2061486508637364724",
+   "created_at": "2026-06-01T16:34:18.000Z",
+   "edit_history_tweet_ids": [
+    "2061486508637364724"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/SaraEisen/stat…",
+      "end": 49,
+      "expanded_url": "https://twitter.com/SaraEisen/status/2061482580092821827",
+      "start": 26,
+      "url": "https://t.co/FeJFFVLcGh"
+     }
+    ]
+   },
+   "id": "2061486508637364724",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 11817,
+    "like_count": 56,
+    "quote_count": 0,
+    "reply_count": 6,
+    "retweet_count": 1
+   },
+   "text": "just a regular week at HQ https://t.co/FeJFFVLcGh",
+   "url": "https://x.com/i/status/2061486508637364724",
+   "full_text": "just a regular week at HQ https://t.co/FeJFFVLcGh"
+  },
+  {
+   "conversation_id": "2061531643542745501",
+   "created_at": "2026-06-01T19:33:39.000Z",
+   "edit_history_tweet_ids": [
+    "2061531643542745501"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/Kalshi/status/…",
+      "end": 78,
+      "expanded_url": "https://twitter.com/Kalshi/status/2061504423692554684",
+      "start": 55,
+      "url": "https://t.co/IpnTRqB90R"
+     }
+    ]
+   },
+   "id": "2061531643542745501",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 13,
+    "impression_count": 21756,
+    "like_count": 102,
+    "quote_count": 0,
+    "reply_count": 6,
+    "retweet_count": 9
+   },
+   "text": "yet another example of ariana grande changing lives ✨✨ https://t.co/IpnTRqB90R",
+   "url": "https://x.com/i/status/2061531643542745501",
+   "full_text": "yet another example of ariana grande changing lives ✨✨ https://t.co/IpnTRqB90R"
+  },
+  {
+   "conversation_id": "2061532876659642735",
+   "created_at": "2026-06-01T19:38:33.000Z",
+   "edit_history_tweet_ids": [
+    "2061532876659642735"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/TheJeffreyNYC/…",
+      "end": 41,
+      "expanded_url": "https://twitter.com/TheJeffreyNYC/status/2061527023642632609",
+      "start": 18,
+      "url": "https://t.co/Py1RiKUsJI"
+     }
+    ]
+   },
+   "id": "2061532876659642735",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 33,
+    "impression_count": 90693,
+    "like_count": 205,
+    "quote_count": 4,
+    "reply_count": 13,
+    "retweet_count": 8
+   },
+   "text": "sports hedging 🫡🫡 https://t.co/Py1RiKUsJI",
+   "url": "https://x.com/i/status/2061532876659642735",
+   "full_text": "sports hedging 🫡🫡 https://t.co/Py1RiKUsJI"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2061889850794561536"
+    ]
+   },
+   "conversation_id": "2061889853004890278",
+   "created_at": "2026-06-02T19:17:03.000Z",
+   "edit_history_tweet_ids": [
+    "2061889853004890278"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/Unz7DYKqQZ",
+      "end": 29,
+      "expanded_url": "https://x.com/luanalopeslara/status/2061889853004890278/photo/1",
+      "media_key": "3_2061889850794561536",
+      "start": 6,
+      "url": "https://t.co/Unz7DYKqQZ"
+     }
+    ]
+   },
+   "id": "2061889853004890278",
+   "lang": "pl",
+   "public_metrics": {
+    "bookmark_count": 4,
+    "impression_count": 10907,
+    "like_count": 119,
+    "quote_count": 2,
+    "reply_count": 22,
+    "retweet_count": 12
+   },
+   "text": "KOBRA https://t.co/Unz7DYKqQZ",
+   "url": "https://x.com/i/status/2061889853004890278",
+   "full_text": "KOBRA https://t.co/Unz7DYKqQZ"
+  },
+  {
+   "conversation_id": "2062175650044088691",
+   "created_at": "2026-06-03T14:12:42.000Z",
+   "edit_history_tweet_ids": [
+    "2062175650044088691"
+   ],
+   "id": "2062175650044088691",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 2,
+    "impression_count": 12023,
+    "like_count": 96,
+    "quote_count": 2,
+    "reply_count": 9,
+    "retweet_count": 12
+   },
+   "text": "American Perps have been achieved internally (and externally) 😉",
+   "url": "https://x.com/i/status/2062175650044088691",
+   "full_text": "American Perps have been achieved internally (and externally) 😉"
+  },
+  {
+   "conversation_id": "2062187933235331265",
+   "created_at": "2026-06-03T15:01:31.000Z",
+   "edit_history_tweet_ids": [
+    "2062187933235331265"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/Kalshi/status/…",
+      "end": 26,
+      "expanded_url": "https://twitter.com/Kalshi/status/2062186455896666620",
+      "start": 3,
+      "url": "https://t.co/i4yTiEZzVB"
+     }
+    ]
+   },
+   "id": "2062187933235331265",
+   "lang": "art",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 7184,
+    "like_count": 71,
+    "quote_count": 0,
+    "reply_count": 8,
+    "retweet_count": 2
+   },
+   "text": "🧡💚 https://t.co/i4yTiEZzVB",
+   "url": "https://x.com/i/status/2062187933235331265",
+   "full_text": "🧡💚 https://t.co/i4yTiEZzVB"
+  },
+  {
+   "conversation_id": "2062206896770097467",
+   "created_at": "2026-06-03T16:16:52.000Z",
+   "edit_history_tweet_ids": [
+    "2062206896770097467"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/Giannis_An34/s…",
+      "end": 47,
+      "expanded_url": "https://twitter.com/Giannis_An34/status/2062204344531919358",
+      "start": 24,
+      "url": "https://t.co/OustU0DBF1"
+     }
+    ]
+   },
+   "id": "2062206896770097467",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 11,
+    "impression_count": 25579,
+    "like_count": 125,
+    "quote_count": 1,
+    "reply_count": 9,
+    "retweet_count": 5
+   },
+   "text": "Tell me about it, stud. https://t.co/OustU0DBF1",
+   "url": "https://x.com/i/status/2062206896770097467",
+   "full_text": "Tell me about it, stud. https://t.co/OustU0DBF1"
+  },
+  {
+   "conversation_id": "2062566552352743458",
+   "created_at": "2026-06-04T16:06:01.000Z",
+   "edit_history_tweet_ids": [
+    "2062566552352743458"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "youtube.com/watch?v=jJPS9R…",
+      "end": 97,
+      "expanded_url": "https://www.youtube.com/watch?v=jJPS9RWqIfs",
+      "start": 74,
+      "status": 429,
+      "unwound_url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DjJPS9RWqIfs&q=EgTAhU0RGLX859QGIjD0Ok17Vnx3l_ab1aVi3lRDk3LrY9JYVa9XwSiqAXIy0CGzsu0M9WP5DGnb2vElS6gyAnJSWgFD",
+      "url": "https://t.co/xWdTbsha1n"
+     },
+     {
+      "display_url": "x.com/KalshiFC/statu…",
+      "end": 121,
+      "expanded_url": "https://twitter.com/KalshiFC/status/2062565220694798420",
+      "start": 98,
+      "url": "https://t.co/5is0ZsWXHa"
+     }
+    ]
+   },
+   "id": "2062566552352743458",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 26,
+    "impression_count": 59239,
+    "like_count": 184,
+    "quote_count": 0,
+    "reply_count": 23,
+    "retweet_count": 10
+   },
+   "text": "our ad is the 2nd best mourinho video of all time. The first is this one.\nhttps://t.co/xWdTbsha1n https://t.co/5is0ZsWXHa",
+   "url": "https://x.com/i/status/2062566552352743458",
+   "full_text": "our ad is the 2nd best mourinho video of all time. The first is this one.\nhttps://t.co/xWdTbsha1n https://t.co/5is0ZsWXHa"
+  },
+  {
+   "conversation_id": "2062695321348563167",
+   "created_at": "2026-06-05T00:37:42.000Z",
+   "edit_history_tweet_ids": [
+    "2062695321348563167"
+   ],
+   "id": "2062695321348563167",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 20,
+    "impression_count": 132943,
+    "like_count": 288,
+    "quote_count": 20,
+    "reply_count": 45,
+    "retweet_count": 31
+   },
+   "text": "$100m traded in perps in the first 24 hours!!!\n\nLess than 1% of our waitlist is in, WE PROMISE TO LET YOU IN SOON!!! 💚💚",
+   "url": "https://x.com/i/status/2062695321348563167",
+   "full_text": "$100m traded in perps in the first 24 hours!!!\n\nLess than 1% of our waitlist is in, WE PROMISE TO LET YOU IN SOON!!! 💚💚"
+  },
+  {
+   "conversation_id": "2062929806413451585",
+   "created_at": "2026-06-05T16:09:27.000Z",
+   "edit_history_tweet_ids": [
+    "2062929806413451585"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/Kalshi/status/…",
+      "end": 57,
+      "expanded_url": "https://twitter.com/Kalshi/status/2062927808817418289",
+      "start": 34,
+      "url": "https://t.co/yzuYBxitqS"
+     }
+    ]
+   },
+   "id": "2062929806413451585",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 11,
+    "impression_count": 52386,
+    "like_count": 324,
+    "quote_count": 0,
+    "reply_count": 22,
+    "retweet_count": 10
+   },
+   "text": "Can't wait for Brazil's 6th star. https://t.co/yzuYBxitqS",
+   "url": "https://x.com/i/status/2062929806413451585",
+   "full_text": "Can't wait for Brazil's 6th star. https://t.co/yzuYBxitqS"
+  },
+  {
+   "conversation_id": "2064734491118072313",
+   "created_at": "2026-06-10T15:40:38.000Z",
+   "edit_history_tweet_ids": [
+    "2064734491118072313"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/j0hnwang/statu…",
+      "end": 53,
+      "expanded_url": "https://twitter.com/j0hnwang/status/2064433860390093154",
+      "start": 30,
+      "url": "https://t.co/wsg1iCAebP"
+     }
+    ]
+   },
+   "id": "2064734491118072313",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 14,
+    "impression_count": 60682,
+    "like_count": 216,
+    "quote_count": 4,
+    "reply_count": 43,
+    "retweet_count": 16
+   },
+   "text": "Actually, $1b in 24h volume 😉 https://t.co/wsg1iCAebP",
+   "url": "https://x.com/i/status/2064734491118072313",
+   "full_text": "Actually, $1b in 24h volume 😉 https://t.co/wsg1iCAebP"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2064864042750005251"
+    ]
+   },
+   "conversation_id": "2064864049783787886",
+   "created_at": "2026-06-11T00:15:27.000Z",
+   "edit_history_tweet_ids": [
+    "2064864049783787886"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/9DJ9VdMM5N",
+      "end": 50,
+      "expanded_url": "https://x.com/luanalopeslara/status/2064864049783787886/photo/1",
+      "media_key": "3_2064864042750005251",
+      "start": 27,
+      "url": "https://t.co/9DJ9VdMM5N"
+     }
+    ]
+   },
+   "id": "2064864049783787886",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 52,
+    "impression_count": 63648,
+    "like_count": 1038,
+    "quote_count": 8,
+    "reply_count": 49,
+    "retweet_count": 26
+   },
+   "text": "KNICKS IN 5\nKALSHI FOREVER https://t.co/9DJ9VdMM5N",
+   "url": "https://x.com/i/status/2064864049783787886",
+   "full_text": "KNICKS IN 5\nKALSHI FOREVER https://t.co/9DJ9VdMM5N"
+  },
+  {
+   "conversation_id": "2064916509164515587",
+   "created_at": "2026-06-11T03:43:54.000Z",
+   "edit_history_tweet_ids": [
+    "2064916509164515587"
+   ],
+   "id": "2064916509164515587",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 35,
+    "impression_count": 71661,
+    "like_count": 692,
+    "quote_count": 4,
+    "reply_count": 34,
+    "retweet_count": 24
+   },
+   "text": "Jalen Brunson is the most competent person in the history of mankind.",
+   "url": "https://x.com/i/status/2064916509164515587",
+   "full_text": "Jalen Brunson is the most competent person in the history of mankind."
+  },
+  {
+   "conversation_id": "2065170167089217971",
+   "created_at": "2026-06-11T20:31:51.000Z",
+   "edit_history_tweet_ids": [
+    "2065170167089217971"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/RealChalamet/s…",
+      "end": 32,
+      "expanded_url": "https://twitter.com/RealChalamet/status/2065168862942048379",
+      "start": 9,
+      "url": "https://t.co/GNHl9RGfKb"
+     }
+    ]
+   },
+   "id": "2065170167089217971",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 55,
+    "impression_count": 203398,
+    "like_count": 357,
+    "quote_count": 3,
+    "reply_count": 81,
+    "retweet_count": 6
+   },
+   "text": "TIMOTHEE https://t.co/GNHl9RGfKb",
+   "url": "https://x.com/i/status/2065170167089217971",
+   "full_text": "TIMOTHEE https://t.co/GNHl9RGfKb"
+  },
+  {
+   "conversation_id": "2065805807808123075",
+   "created_at": "2026-06-13T14:37:40.000Z",
+   "edit_history_tweet_ids": [
+    "2065805807808123075"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/business/statu…",
+      "end": 143,
+      "expanded_url": "https://twitter.com/business/status/2065796876880748828",
+      "start": 120,
+      "url": "https://t.co/beFXc9nAfu"
+     }
+    ]
+   },
+   "id": "2065805807808123075",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 30,
+    "impression_count": 112898,
+    "like_count": 253,
+    "quote_count": 1,
+    "reply_count": 7,
+    "retweet_count": 10
+   },
+   "text": "Glad one of my biggest life achievements, the perfect chipotle order, has finally gotten the attention it deserves 🙏🏻🙏🏻 https://t.co/beFXc9nAfu",
+   "url": "https://x.com/i/status/2065805807808123075",
+   "full_text": "Glad one of my biggest life achievements, the perfect chipotle order, has finally gotten the attention it deserves 🙏🏻🙏🏻 https://t.co/beFXc9nAfu"
+  },
+  {
+   "conversation_id": "2066000917875286272",
+   "created_at": "2026-06-14T03:32:57.000Z",
+   "edit_history_tweet_ids": [
+    "2066000917875286272"
+   ],
+   "id": "2066000917875286272",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 10813,
+    "like_count": 196,
+    "quote_count": 1,
+    "reply_count": 12,
+    "retweet_count": 10
+   },
+   "text": "Best city and team in the world 💙🧡",
+   "url": "https://x.com/i/status/2066000917875286272",
+   "full_text": "Best city and team in the world 💙🧡"
+  },
+  {
+   "conversation_id": "2066001204446974147",
+   "created_at": "2026-06-14T03:34:06.000Z",
+   "edit_history_tweet_ids": [
+    "2066001204446974147"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/luanalopeslara…",
+      "end": 48,
+      "expanded_url": "https://twitter.com/luanalopeslara/status/2064916509164515587",
+      "start": 25,
+      "url": "https://t.co/2WjAX4RrsO"
+     }
+    ]
+   },
+   "id": "2066001204446974147",
+   "lang": "ro",
+   "public_metrics": {
+    "bookmark_count": 8,
+    "impression_count": 32817,
+    "like_count": 320,
+    "quote_count": 3,
+    "reply_count": 8,
+    "retweet_count": 14
+   },
+   "text": "AN ABSOLUTE MASTERPIECE. https://t.co/2WjAX4RrsO",
+   "url": "https://x.com/i/status/2066001204446974147",
+   "full_text": "AN ABSOLUTE MASTERPIECE. https://t.co/2WjAX4RrsO"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2066182332374020096"
+    ]
+   },
+   "conversation_id": "2066182336924786945",
+   "created_at": "2026-06-14T15:33:51.000Z",
+   "edit_history_tweet_ids": [
+    "2066182336924786945"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/J7T0ndN2MR",
+      "end": 37,
+      "expanded_url": "https://x.com/luanalopeslara/status/2066182336924786945/photo/1",
+      "media_key": "3_2066182332374020096",
+      "start": 14,
+      "url": "https://t.co/J7T0ndN2MR"
+     },
+     {
+      "display_url": "x.com/luanalopeslara…",
+      "end": 61,
+      "expanded_url": "https://twitter.com/luanalopeslara/status/2065805807808123075",
+      "start": 38,
+      "url": "https://t.co/7aKMnWPKvf"
+     }
+    ]
+   },
+   "id": "2066182336924786945",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 9,
+    "impression_count": 52598,
+    "like_count": 234,
+    "quote_count": 1,
+    "reply_count": 34,
+    "retweet_count": 3
+   },
+   "text": "Sunday brunch https://t.co/J7T0ndN2MR https://t.co/7aKMnWPKvf",
+   "url": "https://x.com/i/status/2066182336924786945",
+   "full_text": "Sunday brunch https://t.co/J7T0ndN2MR https://t.co/7aKMnWPKvf"
+  },
+  {
+   "conversation_id": "2066511003634835679",
+   "created_at": "2026-06-15T13:19:51.000Z",
+   "edit_history_tweet_ids": [
+    "2066511003634835679"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/emilyjnicolle/…",
+      "end": 226,
+      "expanded_url": "https://twitter.com/emilyjnicolle/status/2066496110517006839",
+      "start": 203,
+      "url": "https://t.co/fJFR2J7kHl"
+     }
+    ]
+   },
+   "id": "2066511003634835679",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 21,
+    "impression_count": 56280,
+    "like_count": 161,
+    "quote_count": 1,
+    "reply_count": 20,
+    "retweet_count": 5
+   },
+   "text": "In a recent employee survey, 98% of Kalshians said Harrison was their best friend. \n\nThe exception was Tarek and I who named each other just out of respect for the 8 years we spent building the company. https://t.co/fJFR2J7kHl",
+   "url": "https://x.com/i/status/2066511003634835679",
+   "full_text": "In a recent employee survey, 98% of Kalshians said Harrison was their best friend. \n\nThe exception was Tarek and I who named each other just out of respect for the 8 years we spent building the company. https://t.co/fJFR2J7kHl"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2066586246025977856"
+    ]
+   },
+   "conversation_id": "2066586300669444336",
+   "created_at": "2026-06-15T18:19:04.000Z",
+   "edit_history_tweet_ids": [
+    "2066586300669444336"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/0Aw26KzTfx",
+      "end": 33,
+      "expanded_url": "https://x.com/luanalopeslara/status/2066586300669444336/photo/1",
+      "media_key": "3_2066586246025977856",
+      "start": 10,
+      "url": "https://t.co/0Aw26KzTfx"
+     },
+     {
+      "display_url": "x.com/lukamodric10/s…",
+      "end": 57,
+      "expanded_url": "https://twitter.com/lukamodric10/status/2066584531080024334",
+      "start": 34,
+      "url": "https://t.co/Dw5gdRyAMq"
+     }
+    ]
+   },
+   "id": "2066586300669444336",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 4,
+    "impression_count": 38139,
+    "like_count": 180,
+    "quote_count": 1,
+    "reply_count": 20,
+    "retweet_count": 7
+   },
+   "text": "killed it https://t.co/0Aw26KzTfx https://t.co/Dw5gdRyAMq",
+   "url": "https://x.com/i/status/2066586300669444336",
+   "full_text": "killed it https://t.co/0Aw26KzTfx https://t.co/Dw5gdRyAMq"
+  },
+  {
+   "conversation_id": "2068007461525631226",
+   "created_at": "2026-06-19T16:26:15.000Z",
+   "edit_history_tweet_ids": [
+    "2068007461525631226"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/allanmaman/sta…",
+      "end": 39,
+      "expanded_url": "https://twitter.com/allanmaman/status/2068004451789525139",
+      "start": 16,
+      "url": "https://t.co/1F1XTMmPxO"
+     }
+    ]
+   },
+   "id": "2068007461525631226",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 7,
+    "impression_count": 28585,
+    "like_count": 161,
+    "quote_count": 0,
+    "reply_count": 12,
+    "retweet_count": 9
+   },
+   "text": "*allan effect 🐐 https://t.co/1F1XTMmPxO",
+   "url": "https://x.com/i/status/2068007461525631226",
+   "full_text": "*allan effect 🐐 https://t.co/1F1XTMmPxO"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2069532405690478592"
+    ]
+   },
+   "conversation_id": "2069532420248883696",
+   "created_at": "2026-06-23T21:25:53.000Z",
+   "edit_history_tweet_ids": [
+    "2069532420248883696"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/NrrIVTHRPk",
+      "end": 23,
+      "expanded_url": "https://x.com/luanalopeslara/status/2069532420248883696/photo/1",
+      "media_key": "3_2069532405690478592",
+      "start": 0,
+      "url": "https://t.co/NrrIVTHRPk"
+     },
+     {
+      "display_url": "x.com/mansourtarek_/…",
+      "end": 47,
+      "expanded_url": "https://twitter.com/mansourtarek_/status/2069449777553584428",
+      "start": 24,
+      "url": "https://t.co/sdQC4qTLPB"
+     }
+    ]
+   },
+   "id": "2069532420248883696",
+   "lang": "zxx",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 23337,
+    "like_count": 87,
+    "quote_count": 0,
+    "reply_count": 4,
+    "retweet_count": 8
+   },
+   "text": "https://t.co/NrrIVTHRPk https://t.co/sdQC4qTLPB",
+   "url": "https://x.com/i/status/2069532420248883696",
+   "full_text": "https://t.co/NrrIVTHRPk https://t.co/sdQC4qTLPB"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2070510618894045184"
+    ]
+   },
+   "conversation_id": "2070510623180677426",
+   "created_at": "2026-06-26T14:12:55.000Z",
+   "edit_history_tweet_ids": [
+    "2070510623180677426",
+    "2070517247492395359"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/eyq0TICq6f",
+      "end": 297,
+      "expanded_url": "https://x.com/luanalopeslara/status/2070510623180677426/photo/1",
+      "media_key": "3_2070510618894045184",
+      "start": 274,
+      "url": "https://t.co/eyq0TICq6f"
+     },
+     {
+      "display_url": "x.com/Kalshi/status/…",
+      "end": 321,
+      "expanded_url": "https://twitter.com/Kalshi/status/2070502693584462011",
+      "start": 298,
+      "url": "https://t.co/7YCR19I8PH"
+     }
+    ]
+   },
+   "id": "2070510623180677426",
+   "lang": "en",
+   "note_tweet": {
+    "text": "Absolute dream come true for Kalshi to be an official FIFA world cup partner. As a Brazilian, soccer is the only sport that really matters to us and the world cup is the biggest event in our lives every 4 years. The first world cup I remember is the Japan 2002 one, when my parents would wake me and my sister up in the middle of the night to watch the Brazil games. We ended up winning our 5th star, and at the time I didn’t evern understand how important that trophy was.\n\nHere is a picture of me and my sister in the 1998 one. We lost to France in the finals, but as every world cup, I’m sure it was fucking awesome."
+   },
+   "public_metrics": {
+    "bookmark_count": 2,
+    "impression_count": 3236,
+    "like_count": 64,
+    "quote_count": 2,
+    "reply_count": 8,
+    "retweet_count": 2
+   },
+   "text": "Absolute dream come true for Kalshi to be an official FIFA world cup partner. As a Brazilian, soccer is the only sport that really matters to us and the world cup is the biggest event in our lives every 4 years. The first world cup I remember is the Japan 2002 one, when my https://t.co/eyq0TICq6f https://t.co/7YCR19I8PH",
+   "url": "https://x.com/i/status/2070510623180677426",
+   "full_text": "Absolute dream come true for Kalshi to be an official FIFA world cup partner. As a Brazilian, soccer is the only sport that really matters to us and the world cup is the biggest event in our lives every 4 years. The first world cup I remember is the Japan 2002 one, when my parents would wake me and my sister up in the middle of the night to watch the Brazil games. We ended up winning our 5th star, and at the time I didn’t evern understand how important that trophy was.\n\nHere is a picture of me and my sister in the 1998 one. We lost to France in the finals, but as every world cup, I’m sure it was fucking awesome."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2070510618894045184"
+    ]
+   },
+   "conversation_id": "2070517247492395359",
+   "created_at": "2026-06-26T14:39:14.000Z",
+   "edit_history_tweet_ids": [
+    "2070510623180677426",
+    "2070517247492395359"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/bKj7jJrPxD",
+      "end": 300,
+      "expanded_url": "https://x.com/luanalopeslara/status/2070517247492395359/photo/1",
+      "media_key": "3_2070510618894045184",
+      "start": 277,
+      "url": "https://t.co/bKj7jJrPxD"
+     },
+     {
+      "display_url": "x.com/Kalshi/status/…",
+      "end": 324,
+      "expanded_url": "https://twitter.com/Kalshi/status/2070502693584462011",
+      "start": 301,
+      "url": "https://t.co/7YCR19I8PH"
+     }
+    ]
+   },
+   "id": "2070517247492395359",
+   "lang": "en",
+   "note_tweet": {
+    "text": "Absolute dream come true for Kalshi to have a partnership with the FIFA World Cup and ADI Predictstreet. As a Brazilian, soccer is the only sport that really matters to us and the world cup is the biggest event in our lives every 4 years. The first world cup I remember is the Japan 2002 one, when my parents would wake me and my sister up in the middle of the night to watch the Brazil games. We ended up winning our 5th star, and at the time I didn’t evern understand how important that trophy was.\n\nHere is a picture of me and my sister in the 1998 one. We lost to France in the finals, but as every world cup, I’m sure it was fucking awesome."
+   },
+   "public_metrics": {
+    "bookmark_count": 16,
+    "impression_count": 41670,
+    "like_count": 199,
+    "quote_count": 4,
+    "reply_count": 25,
+    "retweet_count": 11
+   },
+   "text": "Absolute dream come true for Kalshi to have a partnership with the FIFA World Cup and ADI Predictstreet. As a Brazilian, soccer is the only sport that really matters to us and the world cup is the biggest event in our lives every 4 years. The first world cup I remember is the https://t.co/bKj7jJrPxD https://t.co/7YCR19I8PH",
+   "url": "https://x.com/i/status/2070517247492395359",
+   "full_text": "Absolute dream come true for Kalshi to have a partnership with the FIFA World Cup and ADI Predictstreet. As a Brazilian, soccer is the only sport that really matters to us and the world cup is the biggest event in our lives every 4 years. The first world cup I remember is the Japan 2002 one, when my parents would wake me and my sister up in the middle of the night to watch the Brazil games. We ended up winning our 5th star, and at the time I didn’t evern understand how important that trophy was.\n\nHere is a picture of me and my sister in the 1998 one. We lost to France in the finals, but as every world cup, I’m sure it was fucking awesome."
+  },
+  {
+   "conversation_id": "2071673548687470745",
+   "created_at": "2026-06-29T19:13:58.000Z",
+   "edit_history_tweet_ids": [
+    "2071673548687470745"
+   ],
+   "id": "2071673548687470745",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 21,
+    "impression_count": 56063,
+    "like_count": 820,
+    "quote_count": 3,
+    "reply_count": 77,
+    "retweet_count": 16
+   },
+   "text": "I don't have the mental strength to watch world cup games. I'm weak.",
+   "url": "https://x.com/i/status/2071673548687470745",
+   "full_text": "I don't have the mental strength to watch world cup games. I'm weak."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2072844207514116096"
+    ]
+   },
+   "created_at": "2026-07-03T00:45:46.000Z",
+   "edit_history_tweet_ids": [
+    "2072844211976880255"
+   ],
+   "id": "2072844211976880255",
+   "public_metrics": {
+    "bookmark_count": 109,
+    "impression_count": 3526023,
+    "like_count": 2356,
+    "quote_count": 105,
+    "reply_count": 145,
+    "retweet_count": 103
+   },
+   "text": "Kalshi. https://t.co/41Y5msdtjq",
+   "url": "https://x.com/i/status/2072844211976880255",
+   "full_text": "Kalshi. https://t.co/41Y5msdtjq"
+  },
+  {
+   "created_at": "2026-07-04T00:56:04.000Z",
+   "edit_history_tweet_ids": [
+    "2073209191964217400"
+   ],
+   "id": "2073209191964217400",
+   "public_metrics": {
+    "bookmark_count": 235,
+    "impression_count": 444477,
+    "like_count": 3884,
+    "quote_count": 36,
+    "reply_count": 183,
+    "retweet_count": 143
+   },
+   "text": "I want to hire Vozinha. Pls hit me up.",
+   "url": "https://x.com/i/status/2073209191964217400",
+   "full_text": "I want to hire Vozinha. Pls hit me up."
+  },
+  {
+   "created_at": "2026-07-04T00:58:37.000Z",
+   "edit_history_tweet_ids": [
+    "2073209835328590218"
+   ],
+   "id": "2073209835328590218",
+   "public_metrics": {
+    "bookmark_count": 28,
+    "impression_count": 46814,
+    "like_count": 806,
+    "quote_count": 1,
+    "reply_count": 52,
+    "retweet_count": 22
+   },
+   "text": "I do deeply love Messi though.",
+   "url": "https://x.com/i/status/2073209835328590218",
+   "full_text": "I do deeply love Messi though."
+  },
+  {
+   "created_at": "2026-07-04T04:42:44.000Z",
+   "edit_history_tweet_ids": [
+    "2073266234389639236"
+   ],
+   "id": "2073266234389639236",
+   "public_metrics": {
+    "bookmark_count": 24,
+    "impression_count": 27778,
+    "like_count": 751,
+    "quote_count": 1,
+    "reply_count": 25,
+    "retweet_count": 18
+   },
+   "text": "Happy birthday, America - I love you deeply. Thank you for everything. ♥️🤍💙",
+   "url": "https://x.com/i/status/2073266234389639236",
+   "full_text": "Happy birthday, America - I love you deeply. Thank you for everything. ♥️🤍💙"
+  },
+  {
+   "created_at": "2026-07-04T15:17:07.000Z",
+   "edit_history_tweet_ids": [
+    "2073425884581904838"
+   ],
+   "id": "2073425884581904838",
+   "public_metrics": {
+    "bookmark_count": 23,
+    "impression_count": 31981,
+    "like_count": 309,
+    "quote_count": 0,
+    "reply_count": 18,
+    "retweet_count": 25
+   },
+   "referenced_tweets": [
+    {
+     "id": "2073410381016416283",
+     "type": "quoted"
+    }
+   ],
+   "text": "My favorite campaign we’ve ever done. 17 original works by 17 different artists showcasing America’s defining moments: from the Declaration of Independence to women getting the right to vote (my favorite amendment).\n\nAmerica is bold, entrepreneurial, but ultimately a nation of https://t.co/vVrrEXTBDQ",
+   "url": "https://x.com/i/status/2073425884581904838",
+   "note_tweet": {
+    "text": "My favorite campaign we’ve ever done. 17 original works by 17 different artists showcasing America’s defining moments: from the Declaration of Independence to women getting the right to vote (my favorite amendment).\n\nAmerica is bold, entrepreneurial, but ultimately a nation of dreamers. Happy 250 years of bold predictions, and of redefining what a country and a people can be. I’m so privileged and grateful to spend my life here, and hope to one day contribute to this country as much as it’s contributed to my life."
+   },
+   "full_text": "My favorite campaign we’ve ever done. 17 original works by 17 different artists showcasing America’s defining moments: from the Declaration of Independence to women getting the right to vote (my favorite amendment).\n\nAmerica is bold, entrepreneurial, but ultimately a nation of dreamers. Happy 250 years of bold predictions, and of redefining what a country and a people can be. I’m so privileged and grateful to spend my life here, and hope to one day contribute to this country as much as it’s contributed to my life."
+  },
+  {
+   "created_at": "2026-07-04T21:37:23.000Z",
+   "edit_history_tweet_ids": [
+    "2073521581767491883"
+   ],
+   "id": "2073521581767491883",
+   "public_metrics": {
+    "bookmark_count": 4,
+    "impression_count": 10603,
+    "like_count": 71,
+    "quote_count": 0,
+    "reply_count": 7,
+    "retweet_count": 1
+   },
+   "text": "https://t.co/2AqwwkS2kn",
+   "url": "https://x.com/i/status/2073521581767491883",
+   "full_text": "https://t.co/2AqwwkS2kn"
+  },
+  {
+   "created_at": "2026-07-05T21:58:02.000Z",
+   "edit_history_tweet_ids": [
+    "2073889163053584575"
+   ],
+   "id": "2073889163053584575",
+   "public_metrics": {
+    "bookmark_count": 13,
+    "impression_count": 46028,
+    "like_count": 554,
+    "quote_count": 2,
+    "reply_count": 52,
+    "retweet_count": 0
+   },
+   "text": "😢",
+   "url": "https://x.com/i/status/2073889163053584575",
+   "full_text": "😢"
+  },
+  {
+   "created_at": "2026-07-07T15:36:46.000Z",
+   "edit_history_tweet_ids": [
+    "2074517989416685601"
+   ],
+   "id": "2074517989416685601",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 47142,
+    "like_count": 332,
+    "quote_count": 0,
+    "reply_count": 23,
+    "retweet_count": 4
+   },
+   "referenced_tweets": [
+    {
+     "id": "2074512841592185083",
+     "type": "quoted"
+    }
+   ],
+   "text": "encara messi https://t.co/BvFrShke2D",
+   "url": "https://x.com/i/status/2074517989416685601",
+   "full_text": "encara messi https://t.co/BvFrShke2D"
+  },
+  {
+   "created_at": "2026-07-08T15:53:23.000Z",
+   "edit_history_tweet_ids": [
+    "2074884562937659790"
+   ],
+   "id": "2074884562937659790",
+   "public_metrics": {
+    "bookmark_count": 14,
+    "impression_count": 33970,
+    "like_count": 179,
+    "quote_count": 0,
+    "reply_count": 17,
+    "retweet_count": 5
+   },
+   "referenced_tweets": [
+    {
+     "id": "2074873573983035801",
+     "type": "quoted"
+    }
+   ],
+   "text": "We 💚 the paradigm team https://t.co/yOU1FdP43w",
+   "url": "https://x.com/i/status/2074884562937659790",
+   "full_text": "We 💚 the paradigm team https://t.co/yOU1FdP43w"
+  },
+  {
+   "created_at": "2026-07-12T00:01:39.000Z",
+   "edit_history_tweet_ids": [
+    "2076094602407247956"
+   ],
+   "id": "2076094602407247956",
+   "public_metrics": {
+    "bookmark_count": 31,
+    "impression_count": 63983,
+    "like_count": 645,
+    "quote_count": 2,
+    "reply_count": 19,
+    "retweet_count": 8
+   },
+   "text": "hey Jude ♥️",
+   "url": "https://x.com/i/status/2076094602407247956",
+   "full_text": "hey Jude ♥️"
+  },
+  {
+   "created_at": "2026-07-13T14:58:13.000Z",
+   "edit_history_tweet_ids": [
+    "2076682618393743600"
+   ],
+   "id": "2076682618393743600",
+   "public_metrics": {
+    "bookmark_count": 28,
+    "impression_count": 50137,
+    "like_count": 216,
+    "quote_count": 0,
+    "reply_count": 24,
+    "retweet_count": 6
+   },
+   "referenced_tweets": [
+    {
+     "id": "2076677437761462383",
+     "type": "quoted"
+    }
+   ],
+   "text": "Kalshi Pro changed the way I interact with our markets.\n\nFor all advanced traders out there, please let us know if you have any feedback or requests - this tool is 100% for you :) https://t.co/LKwXynf0oC",
+   "url": "https://x.com/i/status/2076682618393743600",
+   "full_text": "Kalshi Pro changed the way I interact with our markets.\n\nFor all advanced traders out there, please let us know if you have any feedback or requests - this tool is 100% for you :) https://t.co/LKwXynf0oC"
+  },
+  {
+   "created_at": "2026-07-14T15:50:50.000Z",
+   "edit_history_tweet_ids": [
+    "2077058248092557388"
+   ],
+   "id": "2077058248092557388",
+   "public_metrics": {
+    "bookmark_count": 13,
+    "impression_count": 44691,
+    "like_count": 188,
+    "quote_count": 1,
+    "reply_count": 22,
+    "retweet_count": 4
+   },
+   "referenced_tweets": [
+    {
+     "id": "2077052350171136272",
+     "type": "quoted"
+    }
+   ],
+   "text": "uno dos tres cuatro https://t.co/LCDTOpsbkz",
+   "url": "https://x.com/i/status/2077058248092557388",
+   "full_text": "uno dos tres cuatro https://t.co/LCDTOpsbkz"
+  },
+  {
+   "created_at": "2026-07-14T17:55:42.000Z",
+   "edit_history_tweet_ids": [
+    "2077089668248605113"
+   ],
+   "id": "2077089668248605113",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 20038,
+    "like_count": 67,
+    "quote_count": 0,
+    "reply_count": 11,
+    "retweet_count": 2
+   },
+   "referenced_tweets": [
+    {
+     "id": "2077084733083677112",
+     "type": "quoted"
+    }
+   ],
+   "text": "Seth and the greylock team are great!! https://t.co/rexGLDUCJP",
+   "url": "https://x.com/i/status/2077089668248605113",
+   "full_text": "Seth and the greylock team are great!! https://t.co/rexGLDUCJP"
+  },
+  {
+   "created_at": "2026-07-15T23:43:18.000Z",
+   "edit_history_tweet_ids": [
+    "2077539535026634891"
+   ],
+   "id": "2077539535026634891",
+   "public_metrics": {
+    "bookmark_count": 11,
+    "impression_count": 28321,
+    "like_count": 426,
+    "quote_count": 4,
+    "reply_count": 33,
+    "retweet_count": 12
+   },
+   "text": "the move for sunday is a messi barcelona jersey",
+   "url": "https://x.com/i/status/2077539535026634891",
+   "full_text": "the move for sunday is a messi barcelona jersey"
+  },
+  {
+   "created_at": "2026-07-19T22:03:11.000Z",
+   "edit_history_tweet_ids": [
+    "2078963892802232720"
+   ],
+   "id": "2078963892802232720",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 12461,
+    "like_count": 200,
+    "quote_count": 1,
+    "reply_count": 18,
+    "retweet_count": 5
+   },
+   "text": "LA ROJA LETS GOOOOOOOOO",
+   "url": "https://x.com/i/status/2078963892802232720",
+   "full_text": "LA ROJA LETS GOOOOOOOOO"
+  },
+  {
+   "created_at": "2026-07-21T14:52:14.000Z",
+   "edit_history_tweet_ids": [
+    "2079580214728736859"
+   ],
+   "id": "2079580214728736859",
+   "public_metrics": {
+    "bookmark_count": 12,
+    "impression_count": 33296,
+    "like_count": 100,
+    "quote_count": 0,
+    "reply_count": 9,
+    "retweet_count": 3
+   },
+   "referenced_tweets": [
+    {
+     "id": "2079578227601719686",
+     "type": "quoted"
+    }
+   ],
+   "text": "working with @KeatonInglis is fucking awesome 🧠 https://t.co/7wLQ4MLEW6",
+   "url": "https://x.com/i/status/2079580214728736859",
+   "full_text": "working with @KeatonInglis is fucking awesome 🧠 https://t.co/7wLQ4MLEW6"
+  },
+  {
+   "created_at": "2026-07-22T16:52:11.000Z",
+   "edit_history_tweet_ids": [
+    "2079972790262714850"
+   ],
+   "id": "2079972790262714850",
+   "public_metrics": {
+    "bookmark_count": 8,
+    "impression_count": 25514,
+    "like_count": 100,
+    "quote_count": 0,
+    "reply_count": 5,
+    "retweet_count": 3
+   },
+   "referenced_tweets": [
+    {
+     "id": "2079971813744947359",
+     "type": "quoted"
+    }
+   ],
+   "text": "best engineering, arts and crafts team in the world. the kalshi app V2 is a true delight 💚 https://t.co/1Ex5gMJbhz",
+   "url": "https://x.com/i/status/2079972790262714850",
+   "full_text": "best engineering, arts and crafts team in the world. the kalshi app V2 is a true delight 💚 https://t.co/1Ex5gMJbhz"
+  },
+  {
+   "created_at": "2026-07-22T17:10:03.000Z",
+   "edit_history_tweet_ids": [
+    "2079977286476910654"
+   ],
+   "id": "2079977286476910654",
+   "public_metrics": {
+    "bookmark_count": 13,
+    "impression_count": 30659,
+    "like_count": 177,
+    "quote_count": 2,
+    "reply_count": 13,
+    "retweet_count": 12
+   },
+   "referenced_tweets": [
+    {
+     "id": "2079975033351659897",
+     "type": "quoted"
+    }
+   ],
+   "text": "Election markets have been my dream since the start of Kalshi. The holy grail of prediction markets, they shed light on some of the most consequential, decentralized and human processes in the world, where good data is crucial and hard to find.\n\nWorking on the midterms hub was https://t.co/EE1rceirOL",
+   "url": "https://x.com/i/status/2079977286476910654",
+   "note_tweet": {
+    "text": "Election markets have been my dream since the start of Kalshi. The holy grail of prediction markets, they shed light on some of the most consequential, decentralized and human processes in the world, where good data is crucial and hard to find.\n\nWorking on the midterms hub was awesome - it’s a massive responsibility bringing this to the world. It’s changed the way I interacted with the electoral process and made me smarter - I hope it does the same to you :)"
+   },
+   "full_text": "Election markets have been my dream since the start of Kalshi. The holy grail of prediction markets, they shed light on some of the most consequential, decentralized and human processes in the world, where good data is crucial and hard to find.\n\nWorking on the midterms hub was awesome - it’s a massive responsibility bringing this to the world. It’s changed the way I interacted with the electoral process and made me smarter - I hope it does the same to you :)"
+  },
+  {
+   "created_at": "2026-07-24T20:47:26.000Z",
+   "edit_history_tweet_ids": [
+    "2080756765969224128"
+   ],
+   "id": "2080756765969224128",
+   "public_metrics": {
+    "bookmark_count": 155,
+    "impression_count": 177897,
+    "like_count": 1326,
+    "quote_count": 3,
+    "reply_count": 62,
+    "retweet_count": 15
+   },
+   "text": "6 years with the love of my life today. I truly believe the most important thing in life is finding your soulmate. Once you do, everything else falls into place.\n\nI’m obsessed with you, meu amor. Here’s to the next 6! (factorial, not exclamation) ♥️",
+   "url": "https://x.com/i/status/2080756765969224128",
+   "full_text": "6 years with the love of my life today. I truly believe the most important thing in life is finding your soulmate. Once you do, everything else falls into place.\n\nI’m obsessed with you, meu amor. Here’s to the next 6! (factorial, not exclamation) ♥️"
+  },
+  {
+   "created_at": "2026-07-27T18:25:00.000Z",
+   "edit_history_tweet_ids": [
+    "2081808086495383912"
+   ],
+   "id": "2081808086495383912",
+   "public_metrics": {
+    "bookmark_count": 8,
+    "impression_count": 28668,
+    "like_count": 144,
+    "quote_count": 0,
+    "reply_count": 13,
+    "retweet_count": 4
+   },
+   "referenced_tweets": [
+    {
+     "id": "2081803200047223236",
+     "type": "quoted"
+    }
+   ],
+   "text": "💚🥹 https://t.co/LtsHU8Y6hc",
+   "url": "https://x.com/i/status/2081808086495383912",
+   "full_text": "💚🥹 https://t.co/LtsHU8Y6hc"
+  },
+  {
+   "conversation_id": "2087568745984061624",
+   "created_at": "2026-08-12T15:55:48.000Z",
+   "edit_history_tweet_ids": [
+    "2087568745984061624"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/mansourtarek_/…",
+      "end": 36,
+      "expanded_url": "https://twitter.com/mansourtarek_/status/2087567229399269605",
+      "start": 13,
+      "url": "https://t.co/xReIfsPhe6"
+     }
+    ]
+   },
+   "id": "2087568745984061624",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 25,
+    "impression_count": 111819,
+    "like_count": 296,
+    "quote_count": 6,
+    "reply_count": 28,
+    "retweet_count": 8
+   },
+   "text": "5% is not 0% https://t.co/xReIfsPhe6",
+   "url": "https://x.com/i/status/2087568745984061624",
+   "full_text": "5% is not 0% https://t.co/xReIfsPhe6"
+  },
+  {
+   "conversation_id": "2087897940635324716",
+   "created_at": "2026-08-13T13:43:54.000Z",
+   "edit_history_tweet_ids": [
+    "2087897940635324716"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/Nhull28/status…",
+      "end": 25,
+      "expanded_url": "https://twitter.com/Nhull28/status/2087876088336670767",
+      "start": 2,
+      "url": "https://t.co/NUHmW5t6lB"
+     }
+    ]
+   },
+   "id": "2087897940635324716",
+   "lang": "art",
+   "public_metrics": {
+    "bookmark_count": 2,
+    "impression_count": 22643,
+    "like_count": 72,
+    "quote_count": 0,
+    "reply_count": 14,
+    "retweet_count": 3
+   },
+   "text": "🐐 https://t.co/NUHmW5t6lB",
+   "url": "https://x.com/i/status/2087897940635324716",
+   "full_text": "🐐 https://t.co/NUHmW5t6lB"
+  },
+  {
+   "conversation_id": "2091924397518897418",
+   "created_at": "2026-08-24T16:23:37.000Z",
+   "edit_history_tweet_ids": [
+    "2091924397518897418"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 51,
+      "id": "637148230",
+      "start": 38,
+      "username": "KeatonInglis"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/Kalshi/status/…",
+      "end": 84,
+      "expanded_url": "https://twitter.com/Kalshi/status/2091922230842130747",
+      "start": 61,
+      "url": "https://t.co/a3rkJDlVBY"
+     }
+    ]
+   },
+   "id": "2091924397518897418",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 20,
+    "impression_count": 67906,
+    "like_count": 212,
+    "quote_count": 2,
+    "reply_count": 28,
+    "retweet_count": 7
+   },
+   "text": "our entire tennis campaign is insane\n\n@KeatonInglis is a 🧑‍🍳 https://t.co/a3rkJDlVBY",
+   "url": "https://x.com/i/status/2091924397518897418",
+   "full_text": "our entire tennis campaign is insane\n\n@KeatonInglis is a 🧑‍🍳 https://t.co/a3rkJDlVBY"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2095171195645947904"
+    ]
+   },
+   "created_at": "2026-09-02T15:25:17.000Z",
+   "edit_history_tweet_ids": [
+    "2095171209549746307"
+   ],
+   "id": "2095171209549746307",
+   "public_metrics": {
+    "bookmark_count": 36,
+    "impression_count": 218345,
+    "like_count": 666,
+    "quote_count": 8,
+    "reply_count": 118,
+    "retweet_count": 59
+   },
+   "text": "Kalshi ya está totalmente disponible en español.\n\nEsta era una de las funciones que más nos pedían nuestros usuarios. Pasamos semanas trabajando con hablantes nativos de nuestro propio equipo para asegurarnos de que cada palabra estuviera bien.\n\nEn Texas, Arizona, Florida, https://t.co/UjlOkM2PRa",
+   "url": "https://x.com/i/status/2095171209549746307",
+   "note_tweet": {
+    "text": "Kalshi ya está totalmente disponible en español.\n\nEsta era una de las funciones que más nos pedían nuestros usuarios. Pasamos semanas trabajando con hablantes nativos de nuestro propio equipo para asegurarnos de que cada palabra estuviera bien.\n\nEn Texas, Arizona, Florida, California y muchos otros estados, Kalshi ya cuenta con millones de usuarios hispanohablantes, que representan alrededor del 12% de toda la plataforma.\n\nLa mayor parte de este crecimiento es bastante reciente. A principios de año, los usuarios hispanohablantes representaban apenas el 2% de la plataforma.\n\nAl igual que la mayoría de nuestros usuarios, cerca del 68% de los usuarios hispanohablantes no operan. Simplemente usan Kalshi para mantenerse al día con lo que pasa en el mundo. \n\nAhora que toda la aplicación está disponible en español, hacerlo será mucho más fácil.\n\nPS the comms team asked me to post this cause I'm Brazilian, and I had to explain that in Brazil we speak Portuguese, not Spanish."
+   },
+   "full_text": "Kalshi ya está totalmente disponible en español.\n\nEsta era una de las funciones que más nos pedían nuestros usuarios. Pasamos semanas trabajando con hablantes nativos de nuestro propio equipo para asegurarnos de que cada palabra estuviera bien.\n\nEn Texas, Arizona, Florida, California y muchos otros estados, Kalshi ya cuenta con millones de usuarios hispanohablantes, que representan alrededor del 12% de toda la plataforma.\n\nLa mayor parte de este crecimiento es bastante reciente. A principios de año, los usuarios hispanohablantes representaban apenas el 2% de la plataforma.\n\nAl igual que la mayoría de nuestros usuarios, cerca del 68% de los usuarios hispanohablantes no operan. Simplemente usan Kalshi para mantenerse al día con lo que pasa en el mundo. \n\nAhora que toda la aplicación está disponible en español, hacerlo será mucho más fácil.\n\nPS the comms team asked me to post this cause I'm Brazilian, and I had to explain that in Brazil we speak Portuguese, not Spanish."
+  },
+  {
+   "created_at": "2026-09-13T17:31:24.000Z",
+   "edit_history_tweet_ids": [
+    "2099189214239662516"
+   ],
+   "id": "2099189214239662516",
+   "public_metrics": {
+    "bookmark_count": 40,
+    "impression_count": 53147,
+    "like_count": 201,
+    "quote_count": 2,
+    "reply_count": 15,
+    "retweet_count": 10
+   },
+   "referenced_tweets": [
+    {
+     "id": "2099188372157661659",
+     "type": "quoted"
+    }
+   ],
+   "text": "In life and order books, if you're not first you're last. https://t.co/FZWysnqxJN",
+   "url": "https://x.com/i/status/2099189214239662516",
+   "full_text": "In life and order books, if you're not first you're last. https://t.co/FZWysnqxJN"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2100296261337243649",
+     "3_2100296261328879616",
+     "3_2100296261324734464"
+    ]
+   },
+   "created_at": "2026-09-16T18:50:26.000Z",
+   "edit_history_tweet_ids": [
+    "2100296268081689036"
+   ],
+   "id": "2100296268081689036",
+   "public_metrics": {
+    "bookmark_count": 49,
+    "impression_count": 93255,
+    "like_count": 751,
+    "quote_count": 7,
+    "reply_count": 51,
+    "retweet_count": 32
+   },
+   "text": "I grew up in Brazil dreaming about what I might build one day.\n\nI came to the US for college, fell in love with this country, and eventually built Kalshi here.\n\nToday I had the honor to be on stage at the @USHCC conference where I met so many Latino entrepreneurs who took a https://t.co/Bmx9prVyny",
+   "url": "https://x.com/i/status/2100296268081689036",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 211,
+       "id": "74588583",
+       "start": 205,
+       "username": "USHCC"
+      }
+     ]
+    },
+    "text": "I grew up in Brazil dreaming about what I might build one day.\n\nI came to the US for college, fell in love with this country, and eventually built Kalshi here.\n\nToday I had the honor to be on stage at the @USHCC conference where I met so many Latino entrepreneurs who took a chance on themselves and built something of their own.\n\nThat’s why I’m so proud Kalshi is partnering with USHCC to help more business owners protect what they’ve worked so hard to build: whether they face inflation, seasonal swings, or fluctuating costs, they deserve access to financial tools to protect against the future. \n\nThis one means a lot to me❤️\n\nPS: I promise I had ironed my clothes :("
+   },
+   "full_text": "I grew up in Brazil dreaming about what I might build one day.\n\nI came to the US for college, fell in love with this country, and eventually built Kalshi here.\n\nToday I had the honor to be on stage at the @USHCC conference where I met so many Latino entrepreneurs who took a chance on themselves and built something of their own.\n\nThat’s why I’m so proud Kalshi is partnering with USHCC to help more business owners protect what they’ve worked so hard to build: whether they face inflation, seasonal swings, or fluctuating costs, they deserve access to financial tools to protect against the future. \n\nThis one means a lot to me❤️\n\nPS: I promise I had ironed my clothes :("
+  },
+  {
+   "created_at": "2026-09-29T15:36:44.000Z",
+   "edit_history_tweet_ids": [
+    "2104958563621708165"
+   ],
+   "id": "2104958563621708165",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 7839,
+    "like_count": 65,
+    "quote_count": 0,
+    "reply_count": 4,
+    "retweet_count": 8
+   },
+   "text": "https://t.co/gofuSOgAZR",
+   "url": "https://x.com/i/status/2104958563621708165",
+   "full_text": "https://t.co/gofuSOgAZR"
+  },
+  {
+   "created_at": "2026-09-29T19:56:17.000Z",
+   "edit_history_tweet_ids": [
+    "2105023880956191013"
+   ],
+   "id": "2105023880956191013",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 23555,
+    "like_count": 87,
+    "quote_count": 0,
+    "reply_count": 7,
+    "retweet_count": 5
+   },
+   "referenced_tweets": [
+    {
+     "id": "2105023116456198603",
+     "type": "quoted"
+    }
+   ],
+   "text": "Nico is the 🐐 https://t.co/UTq3hMF3Ho",
+   "url": "https://x.com/i/status/2105023880956191013",
+   "full_text": "Nico is the 🐐 https://t.co/UTq3hMF3Ho"
+  },
+  {
+   "created_at": "2026-10-01T15:28:19.000Z",
+   "edit_history_tweet_ids": [
+    "2105681222815060330"
+   ],
+   "id": "2105681222815060330",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 18407,
+    "like_count": 111,
+    "quote_count": 0,
+    "reply_count": 12,
+    "retweet_count": 7
+   },
+   "referenced_tweets": [
+    {
+     "id": "2105675806400000124",
+     "type": "quoted"
+    }
+   ],
+   "text": "The core of futures markets is hedging risk and decreasing uncertainty and volatility on the future. https://t.co/BODADaJCQa",
+   "url": "https://x.com/i/status/2105681222815060330",
+   "full_text": "The core of futures markets is hedging risk and decreasing uncertainty and volatility on the future. https://t.co/BODADaJCQa"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2106154366738575360"
+    ]
+   },
+   "created_at": "2026-10-02T22:48:27.000Z",
+   "edit_history_tweet_ids": [
+    "2106154372409270754"
+   ],
+   "id": "2106154372409270754",
+   "public_metrics": {
+    "bookmark_count": 66,
+    "impression_count": 69230,
+    "like_count": 401,
+    "quote_count": 10,
+    "reply_count": 34,
+    "retweet_count": 32
+   },
+   "text": "Beautiful. https://t.co/8qFF0LGP9Q",
+   "url": "https://x.com/i/status/2106154372409270754",
+   "full_text": "Beautiful. https://t.co/8qFF0LGP9Q"
+  },
+  {
+   "created_at": "2026-10-15T18:13:52.000Z",
+   "edit_history_tweet_ids": [
+    "2110796313214251253"
+   ],
+   "id": "2110796313214251253",
+   "public_metrics": {
+    "bookmark_count": 9,
+    "impression_count": 12721,
+    "like_count": 83,
+    "quote_count": 0,
+    "reply_count": 13,
+    "retweet_count": 6
+   },
+   "referenced_tweets": [
+    {
+     "id": "2110794636939952354",
+     "type": "quoted"
+    }
+   ],
+   "text": "so cool https://t.co/fzMuP4F3rH",
+   "url": "https://x.com/i/status/2110796313214251253",
+   "full_text": "so cool https://t.co/fzMuP4F3rH"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2112630757373980673"
+    ]
+   },
+   "created_at": "2026-10-20T19:44:30.000Z",
+   "edit_history_tweet_ids": [
+    "2112631063222886838"
+   ],
+   "id": "2112631063222886838",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 13461,
+    "like_count": 103,
+    "quote_count": 0,
+    "reply_count": 8,
+    "retweet_count": 10
+   },
+   "text": "this might be our most beautiful ad to date. \n\nGraphic design is our passion. https://t.co/o6Etfi2484",
+   "url": "https://x.com/i/status/2112631063222886838",
+   "full_text": "this might be our most beautiful ad to date. \n\nGraphic design is our passion. https://t.co/o6Etfi2484"
+  },
+  {
+   "created_at": "2026-10-21T18:39:01.000Z",
+   "edit_history_tweet_ids": [
+    "2112976968463667265"
+   ],
+   "id": "2112976968463667265",
+   "public_metrics": {
+    "bookmark_count": 10,
+    "impression_count": 8584,
+    "like_count": 46,
+    "quote_count": 0,
+    "reply_count": 3,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2112892169618857992",
+     "type": "quoted"
+    }
+   ],
+   "text": "thank you @apartovi ! this was really fun :) https://t.co/jeR3CzYuAh",
+   "url": "https://x.com/i/status/2112976968463667265",
+   "full_text": "thank you @apartovi ! this was really fun :) https://t.co/jeR3CzYuAh"
+  },
+  {
+   "created_at": "2026-10-23T18:44:03.000Z",
+   "edit_history_tweet_ids": [
+    "2113703014070657302"
+   ],
+   "id": "2113703014070657302",
+   "public_metrics": {
+    "bookmark_count": 20,
+    "impression_count": 21148,
+    "like_count": 152,
+    "quote_count": 0,
+    "reply_count": 5,
+    "retweet_count": 6
+   },
+   "referenced_tweets": [
+    {
+     "id": "2113696003069280585",
+     "type": "quoted"
+    }
+   ],
+   "text": "not to brag, but i heard i’m right about the weather 50% of the time. https://t.co/0eiABbhWOj",
+   "url": "https://x.com/i/status/2113703014070657302",
+   "full_text": "not to brag, but i heard i’m right about the weather 50% of the time. https://t.co/0eiABbhWOj"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2113726126287650816"
+    ]
+   },
+   "created_at": "2026-10-23T20:16:20.000Z",
+   "edit_history_tweet_ids": [
+    "2113726237445345466"
+   ],
+   "id": "2113726237445345466",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 14383,
+    "like_count": 129,
+    "quote_count": 0,
+    "reply_count": 15,
+    "retweet_count": 3
+   },
+   "text": "new kalshi meal plan https://t.co/ENk0u2bxjt",
+   "url": "https://x.com/i/status/2113726237445345466",
+   "full_text": "new kalshi meal plan https://t.co/ENk0u2bxjt"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2114728334189879296"
+    ]
+   },
+   "created_at": "2026-10-26T14:38:20.000Z",
+   "edit_history_tweet_ids": [
+    "2114728337960529946"
+   ],
+   "id": "2114728337960529946",
+   "public_metrics": {
+    "bookmark_count": 47,
+    "impression_count": 59437,
+    "like_count": 594,
+    "quote_count": 6,
+    "reply_count": 49,
+    "retweet_count": 23
+   },
+   "referenced_tweets": [
+    {
+     "id": "2114721419263173025",
+     "type": "quoted"
+    }
+   ],
+   "text": "Kalshi 🤝 NBA https://t.co/tmdihvUmUk https://t.co/FZO4G1zAFR",
+   "url": "https://x.com/i/status/2114728337960529946",
+   "full_text": "Kalshi 🤝 NBA https://t.co/tmdihvUmUk https://t.co/FZO4G1zAFR"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2114846564824891392"
+    ]
+   },
+   "created_at": "2026-10-26T22:29:27.000Z",
+   "edit_history_tweet_ids": [
+    "2114846900520411517"
+   ],
+   "id": "2114846900520411517",
+   "public_metrics": {
+    "bookmark_count": 23,
+    "impression_count": 32834,
+    "like_count": 280,
+    "quote_count": 2,
+    "reply_count": 17,
+    "retweet_count": 8
+   },
+   "text": "when my friends and I finally decide the dinner spot https://t.co/Vyq9oroQFO",
+   "url": "https://x.com/i/status/2114846900520411517",
+   "full_text": "when my friends and I finally decide the dinner spot https://t.co/Vyq9oroQFO"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2115072778122522625"
+    ]
+   },
+   "created_at": "2026-10-27T13:27:02.000Z",
+   "edit_history_tweet_ids": [
+    "2115072785030783329"
+   ],
+   "id": "2115072785030783329",
+   "public_metrics": {
+    "bookmark_count": 59,
+    "impression_count": 52983,
+    "like_count": 587,
+    "quote_count": 5,
+    "reply_count": 27,
+    "retweet_count": 24
+   },
+   "referenced_tweets": [
+    {
+     "id": "2115072132480651733",
+     "type": "quoted"
+    }
+   ],
+   "text": "Kalshi 🤝 S&amp;P https://t.co/XMahQqpk3g https://t.co/DqjrzV5h4v",
+   "url": "https://x.com/i/status/2115072785030783329",
+   "full_text": "Kalshi 🤝 S&amp;P https://t.co/XMahQqpk3g https://t.co/DqjrzV5h4v"
+  },
+  {
+   "created_at": "2026-10-30T17:51:30.000Z",
+   "edit_history_tweet_ids": [
+    "2116226503457276412"
+   ],
+   "id": "2116226503457276412",
+   "public_metrics": {
+    "bookmark_count": 17,
+    "impression_count": 32680,
+    "like_count": 555,
+    "quote_count": 2,
+    "reply_count": 33,
+    "retweet_count": 16
+   },
+   "referenced_tweets": [
+    {
+     "id": "2116224412101828748",
+     "type": "quoted"
+    }
+   ],
+   "text": "grateful for the team that got us here, and for the users for making our dreams come true. to infinity and beyond 💚💚 https://t.co/7GGPKVGRI1",
+   "url": "https://x.com/i/status/2116226503457276412",
+   "full_text": "grateful for the team that got us here, and for the users for making our dreams come true. to infinity and beyond 💚💚 https://t.co/7GGPKVGRI1"
+  },
+  {
+   "created_at": "2026-11-01T16:54:28.000Z",
+   "edit_history_tweet_ids": [
+    "2116936926473396290"
+   ],
+   "id": "2116936926473396290",
+   "public_metrics": {
+    "bookmark_count": 780,
+    "impression_count": 116316,
+    "like_count": 1133,
+    "quote_count": 2,
+    "reply_count": 47,
+    "retweet_count": 23
+   },
+   "referenced_tweets": [
+    {
+     "id": "2116924431960535365",
+     "type": "quoted"
+    }
+   ],
+   "text": "PTSD from looking at this deck and all the sleepless night trying to get it to look professionally designed lol https://t.co/czbKWo18F7",
+   "url": "https://x.com/i/status/2116936926473396290",
+   "full_text": "PTSD from looking at this deck and all the sleepless night trying to get it to look professionally designed lol https://t.co/czbKWo18F7"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2117761729954185218"
+    ]
+   },
+   "created_at": "2026-11-03T23:31:58.000Z",
+   "edit_history_tweet_ids": [
+    "2117761735616827632"
+   ],
+   "id": "2117761735616827632",
+   "public_metrics": {
+    "bookmark_count": 159,
+    "impression_count": 203954,
+    "like_count": 2223,
+    "quote_count": 12,
+    "reply_count": 58,
+    "retweet_count": 54
+   },
+   "text": "ELECTION NIGHT AT THE KALSHI HQ. https://t.co/hroXoIsCDw",
+   "url": "https://x.com/i/status/2117761735616827632",
+   "full_text": "ELECTION NIGHT AT THE KALSHI HQ. https://t.co/hroXoIsCDw"
+  },
+  {
+   "created_at": "2026-11-03T23:43:39.000Z",
+   "edit_history_tweet_ids": [
+    "2117764676347887762"
+   ],
+   "id": "2117764676347887762",
+   "public_metrics": {
+    "bookmark_count": 17,
+    "impression_count": 36796,
+    "like_count": 833,
+    "quote_count": 8,
+    "reply_count": 39,
+    "retweet_count": 36
+   },
+   "text": "election night is my superbowl.",
+   "url": "https://x.com/i/status/2117764676347887762",
+   "full_text": "election night is my superbowl."
+  },
+  {
+   "created_at": "2026-11-04T02:01:24.000Z",
+   "edit_history_tweet_ids": [
+    "2117799340882206780"
+   ],
+   "id": "2117799340882206780",
+   "public_metrics": {
+    "bookmark_count": 123,
+    "impression_count": 657993,
+    "like_count": 2273,
+    "quote_count": 68,
+    "reply_count": 110,
+    "retweet_count": 108
+   },
+   "text": "The NYT STARTED their needle at 8:37pm\n\nKalshi was already at 99% house, 98% Senate\n\nThe future of news is real time and markets based 💚",
+   "url": "https://x.com/i/status/2117799340882206780",
+   "full_text": "The NYT STARTED their needle at 8:37pm\n\nKalshi was already at 99% house, 98% Senate\n\nThe future of news is real time and markets based 💚"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2117817519360598016",
+     "3_2117817623039688704"
+    ]
+   },
+   "created_at": "2026-11-04T03:15:14.000Z",
+   "edit_history_tweet_ids": [
+    "2117817920503894394"
+   ],
+   "id": "2117817920503894394",
+   "public_metrics": {
+    "bookmark_count": 19,
+    "impression_count": 102359,
+    "like_count": 304,
+    "quote_count": 3,
+    "reply_count": 19,
+    "retweet_count": 11
+   },
+   "text": "tracking in real time how the midterms impact the 2028 odds is magical ✨✨🥹🥹 https://t.co/eDVV8C8YJa",
+   "url": "https://x.com/i/status/2117817920503894394",
+   "full_text": "tracking in real time how the midterms impact the 2028 odds is magical ✨✨🥹🥹 https://t.co/eDVV8C8YJa"
+  },
+  {
+   "created_at": "2026-11-04T20:30:34.000Z",
+   "edit_history_tweet_ids": [
+    "2118078471733919750"
+   ],
+   "id": "2118078471733919750",
+   "public_metrics": {
+    "bookmark_count": 7,
+    "impression_count": 35208,
+    "like_count": 201,
+    "quote_count": 4,
+    "reply_count": 24,
+    "retweet_count": 0
+   },
+   "text": "DC chipotle &gt;&gt;&gt;&gt;&gt;&gt; NY chipotle",
+   "url": "https://x.com/i/status/2118078471733919750",
+   "full_text": "DC chipotle &gt;&gt;&gt;&gt;&gt;&gt; NY chipotle"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2118441108514451456"
+    ]
+   },
+   "created_at": "2026-11-05T20:34:42.000Z",
+   "edit_history_tweet_ids": [
+    "2118441899971276877"
+   ],
+   "id": "2118441899971276877",
+   "public_metrics": {
+    "bookmark_count": 252,
+    "impression_count": 660795,
+    "like_count": 3326,
+    "quote_count": 82,
+    "reply_count": 122,
+    "retweet_count": 116
+   },
+   "text": "Single stock perps (SSPs) are here. And they're a truly great product. You don’t need to pay rollover fees like with futures, they’re simpler to trade than options, and you can go short just as easy as you can go long.\n\nThis is one of the most consequential products we’ve https://t.co/raeCJyI9VC",
+   "url": "https://x.com/i/status/2118441899971276877",
+   "note_tweet": {
+    "text": "Single stock perps (SSPs) are here. And they're a truly great product. You don’t need to pay rollover fees like with futures, they’re simpler to trade than options, and you can go short just as easy as you can go long.\n\nThis is one of the most consequential products we’ve launched and I couldn’t be more proud of the team that worked for over a year to bring them to life. Just this morning, since the stealth launch, our users traded over $300m.\n\nGrateful to be the ones bringing these to America in a regulated way 💚"
+   },
+   "full_text": "Single stock perps (SSPs) are here. And they're a truly great product. You don’t need to pay rollover fees like with futures, they’re simpler to trade than options, and you can go short just as easy as you can go long.\n\nThis is one of the most consequential products we’ve launched and I couldn’t be more proud of the team that worked for over a year to bring them to life. Just this morning, since the stealth launch, our users traded over $300m.\n\nGrateful to be the ones bringing these to America in a regulated way 💚"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2118513324488839168"
+    ]
+   },
+   "created_at": "2026-11-06T01:24:36.000Z",
+   "edit_history_tweet_ids": [
+    "2118514857221710042"
+   ],
+   "id": "2118514857221710042",
+   "public_metrics": {
+    "bookmark_count": 43,
+    "impression_count": 49675,
+    "like_count": 286,
+    "quote_count": 3,
+    "reply_count": 19,
+    "retweet_count": 13
+   },
+   "referenced_tweets": [
+    {
+     "id": "2118441899971276877",
+     "type": "quoted"
+    }
+   ],
+   "text": "For those who don't know @kalshimarketman , he’s behind all the great regulatory work that we’ve done. He’s been with us over 5 years and, like an owl, he’s a nocturnal animal. You can find him in the Kalshi office between 5pm and 8am, feet on his desk, with War and Peace on his https://t.co/xpG6i3uRqA https://t.co/GEumL5X7lC",
+   "url": "https://x.com/i/status/2118514857221710042",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 41,
+       "id": "1516107826615263244",
+       "start": 25,
+       "username": "kalshimarketman"
+      }
+     ]
+    },
+    "text": "For those who don't know @kalshimarketman , he’s behind all the great regulatory work that we’ve done. He’s been with us over 5 years and, like an owl, he’s a nocturnal animal. You can find him in the Kalshi office between 5pm and 8am, feet on his desk, with War and Peace on his table, and the bookmark on the same page for the past many years.\n\nI sent Xavier this message in early 2025. As always, he  delivered on yet another insane goal. Thank you, sir 🫡"
+   },
+   "full_text": "For those who don't know @kalshimarketman , he’s behind all the great regulatory work that we’ve done. He’s been with us over 5 years and, like an owl, he’s a nocturnal animal. You can find him in the Kalshi office between 5pm and 8am, feet on his desk, with War and Peace on his table, and the bookmark on the same page for the past many years.\n\nI sent Xavier this message in early 2025. As always, he  delivered on yet another insane goal. Thank you, sir 🫡"
+  },
+  {
+   "created_at": "2026-11-11T17:36:36.000Z",
+   "edit_history_tweet_ids": [
+    "2120571407155569058"
+   ],
+   "id": "2120571407155569058",
+   "public_metrics": {
+    "bookmark_count": 36,
+    "impression_count": 45349,
+    "like_count": 251,
+    "quote_count": 2,
+    "reply_count": 26,
+    "retweet_count": 5
+   },
+   "text": "goop kitchen is the best healthy lunch in NYC. especially the miso salmon bento box.",
+   "url": "https://x.com/i/status/2120571407155569058",
+   "full_text": "goop kitchen is the best healthy lunch in NYC. especially the miso salmon bento box."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2120645447605723136"
+    ]
+   },
+   "created_at": "2026-11-11T22:30:50.000Z",
+   "edit_history_tweet_ids": [
+    "2120645455147348046"
+   ],
+   "id": "2120645455147348046",
+   "public_metrics": {
+    "bookmark_count": 125,
+    "impression_count": 352989,
+    "like_count": 1650,
+    "quote_count": 17,
+    "reply_count": 130,
+    "retweet_count": 68
+   },
+   "text": "dude wtf!!! https://t.co/MWZNZiIZrC",
+   "url": "https://x.com/i/status/2120645455147348046",
+   "full_text": "dude wtf!!! https://t.co/MWZNZiIZrC"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2120702104356388864"
+    ]
+   },
+   "created_at": "2026-11-12T02:16:14.000Z",
+   "edit_history_tweet_ids": [
+    "2120702175446000045"
+   ],
+   "id": "2120702175446000045",
+   "public_metrics": {
+    "bookmark_count": 17,
+    "impression_count": 30135,
+    "like_count": 269,
+    "quote_count": 1,
+    "reply_count": 19,
+    "retweet_count": 11
+   },
+   "text": "best way to follow the news 🫡🫡 https://t.co/4SISjB7C7g",
+   "url": "https://x.com/i/status/2120702175446000045",
+   "full_text": "best way to follow the news 🫡🫡 https://t.co/4SISjB7C7g"
+  },
+  {
+   "created_at": "2026-11-13T15:20:12.000Z",
+   "edit_history_tweet_ids": [
+    "2121261857440686432"
+   ],
+   "id": "2121261857440686432",
+   "public_metrics": {
+    "bookmark_count": 22,
+    "impression_count": 18819,
+    "like_count": 167,
+    "quote_count": 2,
+    "reply_count": 15,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2120571407155569058",
+     "type": "quoted"
+    }
+   ],
+   "text": "i even eat the turkey meatballs for breakfast now, so good 😭😭 https://t.co/k8wLAqhEdC",
+   "url": "https://x.com/i/status/2121261857440686432",
+   "full_text": "i even eat the turkey meatballs for breakfast now, so good 😭😭 https://t.co/k8wLAqhEdC"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2121264973288488960"
+    ]
+   },
+   "created_at": "2026-11-13T15:32:36.000Z",
+   "edit_history_tweet_ids": [
+    "2121264978686779812"
+   ],
+   "id": "2121264978686779812",
+   "public_metrics": {
+    "bookmark_count": 4,
+    "impression_count": 9545,
+    "like_count": 98,
+    "quote_count": 1,
+    "reply_count": 10,
+    "retweet_count": 0
+   },
+   "text": "Special delivery from @jnethana https://t.co/kRVFTMT0MA",
+   "url": "https://x.com/i/status/2121264978686779812",
+   "full_text": "Special delivery from @jnethana https://t.co/kRVFTMT0MA"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2122725693813383168"
+    ]
+   },
+   "created_at": "2026-11-17T16:16:59.000Z",
+   "edit_history_tweet_ids": [
+    "2122725697038786756"
+   ],
+   "id": "2122725697038786756",
+   "public_metrics": {
+    "bookmark_count": 102,
+    "impression_count": 120776,
+    "like_count": 1481,
+    "quote_count": 7,
+    "reply_count": 46,
+    "retweet_count": 25
+   },
+   "referenced_tweets": [
+    {
+     "id": "2122706864710291934",
+     "type": "quoted"
+    }
+   ],
+   "text": "Martha is iconic and an absolute angel. At the world cup i was dying in the heat and sun (embarrassing for a brazilian i know) and she gave me her hat to help me out, we started talking, and the rest is history. This is one of my favorite ads we’ve ever done. The more important https://t.co/Mwt1tnKcjY https://t.co/alRUMloHC5",
+   "url": "https://x.com/i/status/2122725697038786756",
+   "note_tweet": {
+    "text": "Martha is iconic and an absolute angel. At the world cup i was dying in the heat and sun (embarrassing for a brazilian i know) and she gave me her hat to help me out, we started talking, and the rest is history. This is one of my favorite ads we’ve ever done. The more important the topic, the more important it is to explain it in simple terms.\n\nListen to Martha, don’t be stupid and don’t insider trade!"
+   },
+   "full_text": "Martha is iconic and an absolute angel. At the world cup i was dying in the heat and sun (embarrassing for a brazilian i know) and she gave me her hat to help me out, we started talking, and the rest is history. This is one of my favorite ads we’ve ever done. The more important the topic, the more important it is to explain it in simple terms.\n\nListen to Martha, don’t be stupid and don’t insider trade!"
+  },
+  {
+   "created_at": "2026-11-18T20:30:13.000Z",
+   "edit_history_tweet_ids": [
+    "2123151813520347293"
+   ],
+   "id": "2123151813520347293",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 16103,
+    "like_count": 157,
+    "quote_count": 0,
+    "reply_count": 29,
+    "retweet_count": 3
+   },
+   "referenced_tweets": [
+    {
+     "id": "2118078471733919750",
+     "type": "quoted"
+    }
+   ],
+   "text": "I lied https://t.co/38S5tmDEcB",
+   "url": "https://x.com/i/status/2123151813520347293",
+   "full_text": "I lied https://t.co/38S5tmDEcB"
+  },
+  {
+   "conversation_id": "2127821007323009070",
+   "created_at": "2026-12-01T17:43:55.000Z",
+   "edit_history_tweet_ids": [
+    "2127821007323009070"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 38,
+      "id": "827537225562873862",
+      "start": 28,
+      "username": "EmmaGrede"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/EmmaGrede/stat…",
+      "end": 62,
+      "expanded_url": "https://twitter.com/EmmaGrede/status/2127814304733008148",
+      "start": 39,
+      "url": "https://t.co/nqa5HLMFaa"
+     }
+    ]
+   },
+   "id": "2127821007323009070",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 42,
+    "impression_count": 31710,
+    "like_count": 758,
+    "quote_count": 1,
+    "reply_count": 29,
+    "retweet_count": 9
+   },
+   "text": "thank you for having me 💚💚💚 @EmmaGrede https://t.co/nqa5HLMFaa",
+   "url": "https://x.com/i/status/2127821007323009070",
+   "full_text": "thank you for having me 💚💚💚 @EmmaGrede https://t.co/nqa5HLMFaa"
+  },
+  {
+   "conversation_id": "2130325675257254136",
+   "created_at": "2026-12-08T15:36:35.000Z",
+   "edit_history_tweet_ids": [
+    "2130325675257254136"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/spglobal/statu…",
+      "end": 53,
+      "expanded_url": "https://twitter.com/spglobal/status/2130320260343411166",
+      "start": 30,
+      "url": "https://t.co/FdN8rBncAg"
+     }
+    ]
+   },
+   "id": "2130325675257254136",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 81,
+    "impression_count": 117438,
+    "like_count": 591,
+    "quote_count": 10,
+    "reply_count": 52,
+    "retweet_count": 13
+   },
+   "text": "Kalshi 🤝 S&amp;P 🤝 Basketball https://t.co/FdN8rBncAg",
+   "url": "https://x.com/i/status/2130325675257254136",
+   "full_text": "Kalshi 🤝 S&amp;P 🤝 Basketball https://t.co/FdN8rBncAg"
+  }
+ ],
+ "media": {
+  "3_2014497563504738304": {
+   "height": 930,
+   "media_key": "3_2014497563504738304",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G_Tu3FmXAAAcj7o.jpg",
+   "width": 1820
+  },
+  "3_2012146475493646336": {
+   "height": 1080,
+   "media_key": "3_2012146475493646336",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G-yUjwPaYAAteVa.jpg",
+   "width": 1080
+  },
+  "3_2009073300786331649": {
+   "height": 465,
+   "media_key": "3_2009073300786331649",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G-GphcUXQAEr0Zg.png",
+   "width": 720
+  },
+  "3_2007255379403583488": {
+   "height": 900,
+   "media_key": "3_2007255379403583488",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G9s0IfbXsAAqota.jpg",
+   "width": 1320
+  },
+  "3_2020607346393968641": {
+   "height": 2048,
+   "media_key": "3_2020607346393968641",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HAqjrQhbcAE-C6H.jpg",
+   "width": 1536
+  },
+  "3_2037614932624363520": {
+   "height": 1536,
+   "media_key": "3_2037614932624363520",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HEcP_EgbUAANx-x.jpg",
+   "width": 2048
+  },
+  "3_2037516877921165312": {
+   "height": 1536,
+   "media_key": "3_2037516877921165312",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HEa2ziRaoAALnNW.jpg",
+   "width": 2048
+  },
+  "3_2036904543645294593": {
+   "height": 1200,
+   "media_key": "3_2036904543645294593",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HESJ4_VbYAEtCMo.jpg",
+   "width": 1243
+  },
+  "3_2033620257554739200": {
+   "height": 1200,
+   "media_key": "3_2033620257554739200",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HDje2YOWsAA6uaU.jpg",
+   "width": 1200
+  },
+  "3_2032100076055597056": {
+   "height": 2160,
+   "media_key": "3_2032100076055597056",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HDN4QK1WkAAV8_V.jpg",
+   "width": 2160
+  },
+  "3_2031388963982712832": {
+   "height": 1838,
+   "media_key": "3_2031388963982712832",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HDDxf_7WoAAMwp4.jpg",
+   "width": 1400
+  },
+  "3_2049903501262696448": {
+   "height": 614,
+   "media_key": "3_2049903501262696448",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HHK4X6CXsAAsb0j.jpg",
+   "width": 1024
+  },
+  "3_2060501687463211008": {
+   "height": 611,
+   "media_key": "3_2060501687463211008",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HJhfXiRWcAAJGUi.jpg",
+   "width": 1214
+  },
+  "3_2060067755022225417": {
+   "height": 1086,
+   "media_key": "3_2060067755022225417",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HJbUtV9WEAk3Ksh.jpg",
+   "width": 1448
+  },
+  "3_2059348860657455104": {
+   "height": 1196,
+   "media_key": "3_2059348860657455104",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HJRG4LwX0AAQ14b.jpg",
+   "width": 958
+  },
+  "3_2070510618894045184": {
+   "height": 1651,
+   "media_key": "3_2070510618894045184",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HLvucBbakAAJH-O.jpg",
+   "width": 1236
+  },
+  "3_2069532405690478592": {
+   "height": 609,
+   "media_key": "3_2069532405690478592",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HLh0whRXMAACtD2.png",
+   "width": 659
+  },
+  "3_2066586246025977856": {
+   "height": 268,
+   "media_key": "3_2066586246025977856",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HK39PdQWIAArSjh.png",
+   "width": 292
+  },
+  "3_2066182332374020096": {
+   "height": 2048,
+   "media_key": "3_2066182332374020096",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HKyN4lpXcAAtmcB.jpg",
+   "width": 1536
+  },
+  "3_2064864042750005251": {
+   "height": 1912,
+   "media_key": "3_2064864042750005251",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HKfe6CGXUAMlFJD.jpg",
+   "width": 2048
+  },
+  "3_2061889850794561536": {
+   "height": 612,
+   "media_key": "3_2061889850794561536",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HJ1N5RqX0AAdtUh.jpg",
+   "width": 489
+  },
+  "3_2072844207514116096": {
+   "height": 688,
+   "media_key": "3_2072844207514116096",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HMQ40wea4AAZLez.jpg",
+   "width": 1024
+  },
+  "3_2100296261337243649": {
+   "height": 1536,
+   "media_key": "3_2100296261337243649",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HSXAUmQWYAEzubA.jpg",
+   "width": 2048
+  },
+  "3_2100296261328879616": {
+   "height": 2048,
+   "media_key": "3_2100296261328879616",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HSXAUmOWwAA-oZZ.jpg",
+   "width": 1536
+  },
+  "3_2100296261324734464": {
+   "height": 2048,
+   "media_key": "3_2100296261324734464",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HSXAUmNXgAAWi_f.jpg",
+   "width": 1536
+  },
+  "3_2095171195645947904": {
+   "height": 1152,
+   "media_key": "3_2095171195645947904",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HROLGgwbcAANIpU.jpg",
+   "width": 2048
+  },
+  "3_2115072778122522625": {
+   "height": 532,
+   "media_key": "3_2115072778122522625",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HVo_fE4XcAE_Oxy.jpg",
+   "width": 1320
+  },
+  "3_2114846564824891392": {
+   "height": 1012,
+   "media_key": "3_2114846564824891392",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HVlxvurXwAAahU7.jpg",
+   "width": 1206
+  },
+  "3_2114728334189879296": {
+   "height": 295,
+   "media_key": "3_2114728334189879296",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HVkGNzPXYAAgKZI.jpg",
+   "width": 1144
+  },
+  "3_2113726126287650816": {
+   "height": 4096,
+   "media_key": "3_2113726126287650816",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HVV2tn3WgAAp0XY.jpg",
+   "width": 3072
+  },
+  "3_2112630757373980673": {
+   "height": 1558,
+   "media_key": "3_2112630757373980673",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HVGSewrXMAEW5ms.jpg",
+   "width": 1996
+  },
+  "3_2106154366738575360": {
+   "height": 146,
+   "media_key": "3_2106154366738575360",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HTqQPNeXMAAqpia.jpg",
+   "width": 806
+  },
+  "3_2122725693813383168": {
+   "height": 974,
+   "media_key": "3_2122725693813383168",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HXVvxZdXYAAXJUP.jpg",
+   "width": 1273
+  },
+  "3_2121264973288488960": {
+   "height": 2048,
+   "media_key": "3_2121264973288488960",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HXA_QRdWwAAr3ZZ.jpg",
+   "width": 1536
+  },
+  "3_2120702104356388864": {
+   "height": 1386,
+   "media_key": "3_2120702104356388864",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HW4_U_SWAAAiWaR.jpg",
+   "width": 1844
+  },
+  "3_2120645447605723136": {
+   "height": 854,
+   "media_key": "3_2120645447605723136",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HW4LzIcWoAA4cQ6.jpg",
+   "width": 2224
+  },
+  "3_2118513324488839168": {
+   "height": 354,
+   "media_key": "3_2118513324488839168",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HWZ4pO4W0AAj6ft.jpg",
+   "width": 1074
+  },
+  "3_2118441108514451456": {
+   "height": 1080,
+   "media_key": "3_2118441108514451456",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HWY29taWsAA1SxA.jpg",
+   "width": 1920
+  },
+  "3_2117817519360598016": {
+   "height": 1316,
+   "media_key": "3_2117817519360598016",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HWP_0CyWYAAZFhd.jpg",
+   "width": 1806
+  },
+  "3_2117817623039688704": {
+   "height": 1318,
+   "media_key": "3_2117817623039688704",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HWP_6FBXwAApbLb.jpg",
+   "width": 1800
+  },
+  "3_2117761729954185218": {
+   "height": 1536,
+   "media_key": "3_2117761729954185218",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HWPNErDWAAIU9xn.jpg",
+   "width": 2048
+  }
+ },
+ "pull_notes": "Highlights pull: monthly search windows (plus backfill windows where needed), query from:luanalopeslara -is:retweet -is:reply, up to 25 most recent posts per window. Original posts and quotes only. Not a complete archive."
+}

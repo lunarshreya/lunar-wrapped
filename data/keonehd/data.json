@@ -1,0 +1,1550 @@
+{
+  "slug": "keonehd",
+  "handle": "keoneHD",
+  "category": "founder_exec",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Keone Hon",
+    "first_name": "Keone",
+    "monogram": "KH",
+    "portrait": "media/2026-11/2026-11-10_2120261839749828967_1_photo.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "category_xyz": "Category Labs",
+    "monad": "Monad",
+    "aviggiano": "Aviggiano",
+    "port_dev": "Port",
+    "0xhaythem": "Haythem",
+    "kushalbabel": "Kushal Babel",
+    "komasito55": "Komas",
+    "withausd": "AUSD",
+    "liobaheimbach": "Lioba Heimbach",
+    "rparekh": "Raj Parekh",
+    "thestudio_xyz": "The Studio",
+    "mijovic988": "Mijovic",
+    "0x_eunice": "Eunice",
+    "upshift_fi": "Upshift",
+    "hanjiprotocol": "Hanji",
+    "iamvukasin": "Vukasin",
+    "camillebzd": "Camille",
+    "mariashen": "Maria Shen",
+    "kvncnls": "Kevin",
+    "danielvf": "Daniel",
+    "kyscott18": "Kyle Scott",
+    "elodinstorm": "Elodin",
+    "r3tardsnft": "r3tards",
+    "pendle_fi": "Pendle",
+    "aave": "Aave",
+    "ethena": "Ethena",
+    "saturn_credit": "Saturn",
+    "deltav_xyz": "DeltaV",
+    "accountabledata": "Accountable",
+    "etherfuse": "Etherfuse",
+    "shinhanbankeng": "Shinhan Bank",
+    "kuruexchange": "Kuru",
+    "zkp2p": "zkp2p",
+    "kimi_moonshot": "Kimi",
+    "derek_hsue": "Derek Hsue",
+    "archive_pod": "Archive",
+    "austingriffith": "Austin Griffith",
+    "clawdbotatg": "ClawdBot",
+    "pareen": "Pareen",
+    "magedmmichael": "Maged Michael",
+    "loganjastremski": "Logan Jastremski",
+    "0xnock": "Nock",
+    "kkuehlz": "kkuehlz",
+    "jarrodwatts": "Jarrod Watts",
+    "banteg": "banteg",
+    "stabledash": "StableDash",
+    "echoprotocol_": "Echo Protocol",
+    "ittaia": "Ittai",
+    "neverland_money": "Neverland",
+    "wormhole": "Wormhole",
+    "axelar": "Axelar",
+    "token_logic": "Token Logic",
+    "stanikulechov": "Stani Kulechov",
+    "ibkr": "IBKR",
+    "blinkcashx": "Blink",
+    "kevtanggg": "Kevin Tang",
+    "hellotradeapp": "Hello Trade",
+    "monorail_xyz": "Monorail",
+    "centrifuge": "Centrifuge",
+    "spicytaco": "SpicyTaco",
+    "jusup11": "Jusup",
+    "kbwofficial": "KBW",
+    "plumenetwork": "Plume",
+    "infinifi": "infiniFi",
+    "fasanaracap": "Fasanara",
+    "llamarisk": "LlamaRisk",
+    "definedfi": "Defined",
+    "drakeexchange": "Drake",
+    "rocketmarketsfi": "Rocket Markets",
+    "cobie": "Cobie",
+    "crshmarket": "CRSH",
+    "_jhunsaker": "Jhunsaker",
+    "jason_of_cs": "Jason",
+    "jancamenisch": "Jan Camenisch",
+    "andreacanidio": "Andrea Canidio",
+    "harryalford3": "Harry Alford",
+    "taceo_io": "TACEO",
+    "efdevcon": "Devcon",
+    "hosseeb": "Haseeb",
+    "elonmusk": "Elon",
+    "blockworksdas": "DAS",
+    "fintechtvglobal": "Fintech TV",
+    "metamask": "MetaMask",
+    "backpack": "Backpack",
+    "rabby_io": "Rabby",
+    "metricxyz": "Metric",
+    "tori_finance": "Tori",
+    "sharpbytexyz": "Sharpbyte",
+    "podsfinance": "Pods",
+    "nitrodotacc": "Nitro",
+    "pipeline_xyz": "Pipeline",
+    "userocket_app": "Rocket",
+    "lc": "Lens",
+    "__inshorts": "inshorts",
+    "zeroxflashboy": "Flashboy",
+    "im_madhur_gupta": "Madhur Gupta",
+    "tiagothecreat0r": "Tiago",
+    "novee_veenox": "Novee",
+    "sotoalt_": "Soto",
+    "0xwenhaowang": "Wenhao Wang",
+    "0xfanzhang": "Fan Zhang",
+    "fourpillarsfp": "Four Pillars",
+    "buildanythingso": "Build Anything",
+    "tian_wei": "Tian Wei",
+    "ananyaappan": "Ananya Appan",
+    "fasanaracapital": "Fasanara",
+    "midasrwa": "Midas",
+    "straitsx": "StraitsX",
+    "ambire": "Ambire",
+    "andrthesnek": "andrthesnek",
+    "gdog97_": "gdog97",
+    "infinex": "Infinex",
+    "n2ckchong": "n2ckchong",
+    "rainbowdotme": "Rainbow",
+    "sourav1547": "Sourav",
+    "typedarray": "TypedArray",
+    "eaudoon": "Eau Doon"
+  },
+  "cover": {
+    "photo": "media/2026-11/2026-11-10_2120261839749828967_1_photo.jpg",
+    "photo_position": "center 30%",
+    "headline_lines": [
+      "Just Getting",
+      "Started"
+    ],
+    "callouts": [
+      "COFOUNDER / GM, MONAD",
+      "300 MS BLOCKS (MIP-12)",
+      "MONTE, OPEN-SOURCED DEC 9",
+      "TPS RECORD: 133.75",
+      "491 PULLED POSTS · 9.15M VIEWS",
+      "138K FOLLOWERS"
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · {month_posts:01} PULLED POSTS",
+        "blurb": "OPENED THE YEAR ASKING WHO WANTED TO START A MONAD-NATIVE TRADING FIRM. THEN CAME MIP-3 AND MIP-4, THE VALIDATOR DELEGATION PROGRAM, AND A RECORD VOLUME DAY FOR KURU AND HANJI. KEEP BLITZING.",
+        "script_left": "meet",
+        "script_right": "Keone",
+        "photo": "media/2026-03/2026-03-04_2029321383772086600_0_photo.jpg",
+        "photo_position": "center 25%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-04_2029321383772086600_0_photo.jpg",
+          "media/2026-01/2026-01-17_2012618392012796315_0_photo.jpg",
+          "media/2026-11/2026-11-10_2120261839749828967_1_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Monad-native trading firm?",
+            "sticky": true
+          },
+          "17": {
+            "media": "media/2026-01/2026-01-17_2012618392012796315_0_photo.jpg",
+            "caption": "gm"
+          },
+          "20": {
+            "note": "v0.12.6 live on mainnet",
+            "media": "media/derived/jan20_fit.png",
+            "caption": "v0.12.6 notes"
+          },
+          "21": {
+            "note": "MIP-3: linear memory",
+            "sticky": true
+          },
+          "22": {
+            "media": "",
+            "note": "MIP-4: Reserve Balance Introspection proposed"
+          },
+          "24": {
+            "media": ""
+          },
+          "26": {
+            "note": "known for Figuring It Out",
+            "sticky": true
+          },
+          "27": {
+            "media": "",
+            "note": "If you are working in crypto, you are working at a startup"
+          },
+          "28": {
+            "note": "Kuru and Hanji record volume",
+            "sticky": false,
+            "media": ""
+          },
+          "31": {
+            "note": "v0.12.7 live on mainnet",
+            "media": "media/derived/jan31a_fit.png",
+            "caption": "v0.12.7 notes"
+          },
+          "13": {
+            "media": "",
+            "note": "Vitalik's walkaway test is a wishlist for future-proofing Ethereum"
+          },
+          "29": {
+            "media": ""
+          },
+          "15": {
+            "note": "Tokenizing future earnings will be a big breakout app"
+          },
+          "30": {
+            "note": "Thanks for having me on the Archive podcast!"
+          },
+          "2": {
+            "note": "Level 20 Charmeleon, en route to Mt Moon"
+          },
+          "3": {
+            "note": "Design campaigns that are loss-leader but not farmable"
+          },
+          "25": {
+            "media": "media/derived/jan31b_fit.png",
+            "caption": "weekly volume growth"
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "the monad way",
+        "sub": "four threads running through his february feed",
+        "hero_num": "{month_posts:02}",
+        "hero_label": "february pulled posts · {month_views:02} views · {month_likes:02} likes",
+        "rows": [
+          {
+            "lead": "Feb 05",
+            "title": "No shortcuts",
+            "detail": "Just keep powering through. The Monad Way"
+          },
+          {
+            "lead": "Feb 15",
+            "title": "DEEP conviction",
+            "detail": "Crypto is lacking a few folks with deep conviction (48.0K views)"
+          },
+          {
+            "lead": "Feb 19",
+            "title": "Blitz Denver",
+            "detail": "The 30th Monad Blitz in 9 months: hustle, speed, consistency"
+          },
+          {
+            "lead": "Feb 24",
+            "title": "Perpl private mainnet",
+            "detail": "Fully on-chain perps, uniquely enabled on a fast L1"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Feb top post",
+            "DEEP conviction call (47,994 views)"
+          ],
+          [
+            "Also in Feb",
+            "EthDenver, Blitz CDMX, Foundry fork"
+          ],
+          [
+            "Active days",
+            "{month_active_days:02} of 28"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-10_2120261839749828967_1_photo.jpg",
+          "media/2026-03/2026-03-04_2029321383772086600_0_photo.jpg",
+          "media/2026-09/2026-09-07_2096998347248734517_0_photo.png"
+        ],
+        "days": {
+          "5": {
+            "note": "The Monad Way",
+            "sticky": true
+          },
+          "9": {
+            "media": "",
+            "note": "Renewed interest in improving state access"
+          },
+          "11": {
+            "note": "Zerohash live on Monad",
+            "sticky": false,
+            "media": ""
+          },
+          "12": {
+            "note": "Foundry fork for Monad",
+            "sticky": false
+          },
+          "15": {
+            "note": "folks with DEEP conviction",
+            "sticky": true
+          },
+          "17": {
+            "note": "welcome Kevin, Kyle and Jay",
+            "sticky": false
+          },
+          "19": {
+            "media": ""
+          },
+          "20": {
+            "note": "EthDenver. Vibes immaculate",
+            "sticky": true
+          },
+          "24": {
+            "note": "Perpl private mainnet",
+            "sticky": false
+          },
+          "25": {
+            "media": ""
+          },
+          "8": {
+            "media": "media/derived/feb11_fit.png",
+            "caption": "block data art"
+          },
+          "18": {
+            "media": ""
+          },
+          "27": {
+            "media": ""
+          },
+          "10": {
+            "note": "The only way to solve your problems is to tackle them faster"
+          },
+          "28": {
+            "note": "Monad, plain and simple"
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026",
+        "bot_label": "{month_posts:03} PULLED POSTS · {month_views:03} VIEWS",
+        "photo1": "media/2026-03/2026-03-04_2029321383772086600_0_photo.jpg",
+        "tape1": "GMONAD",
+        "photo2": "media/2026-06/2026-06-17_2067248698606641393_0_photo.jpg",
+        "tape2": "50+ BLITZES",
+        "notes": [
+          {
+            "title": "MAR 05",
+            "body": "BASS DENVER TALK: FIVE PROBLEMS BLOCKING CRYPTOECONOMIC ACCELERATION"
+          },
+          {
+            "title": "MAR 19",
+            "body": "MONAD_NINE HARDFORK ON MAINNET, BRINGING MIP-3, MIP-4 AND MIP-5"
+          },
+          {
+            "title": "MAR 24",
+            "body": "EVM STORAGE EXPLAINED: 32-BYTE SLOTS VS 4 KB DISK PAGES (40.1K VIEWS)"
+          },
+          {
+            "title": "MAR 25",
+            "body": "MONAD JOINS THE BLOCKCHAIN PAYMENTS CONSORTIUM AS A FOUNDING MEMBER"
+          }
+        ],
+        "title": "march field notes"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-04_2029321383772086600_0_photo.jpg",
+          "media/2026-11/2026-11-10_2120261839749828967_1_photo.jpg",
+          "media/2026-06/2026-06-17_2067248698606641393_0_photo.jpg"
+        ],
+        "days": {
+          "4": {
+            "media": "media/2026-03/2026-03-04_2029321383772086600_0_photo.jpg",
+            "caption": "gmonad",
+            "position": "center 20%"
+          },
+          "5": {
+            "note": "creatine bull case, 53.5K views",
+            "sticky": true
+          },
+          "11": {
+            "note": "testnet upgrades to MONAD_NINE",
+            "media": "media/derived/mar11_fit.png",
+            "caption": "MONAD_NINE hardfork"
+          },
+          "13": {
+            "note": "250g or 500g of creatine?",
+            "sticky": false,
+            "media": "media/2026-03/2026-03-13_2032267859347362170_0_photo.png",
+            "caption": "creatine math"
+          },
+          "19": {
+            "media": ""
+          },
+          "23": {
+            "note": "OKX adds MON. Money moves on Monad",
+            "sticky": true
+          },
+          "25": {
+            "media": ""
+          },
+          "28": {
+            "note": "Monad Foundry v1.5.0",
+            "sticky": false
+          },
+          "18": {
+            "media": "",
+            "note": "Marc Andreessen is right that introspection is overrated"
+          },
+          "26": {
+            "media": ""
+          },
+          "6": {
+            "note": "Monad Foundry v1.5.0-monad.0.2.0 released"
+          },
+          "22": {
+            "note": "The Resolv hack: get the oracle mechanic exactly right"
+          },
+          "27": {
+            "note": "Fortytwo Prime gets the best answer from a swarm of models"
+          },
+          "12": {
+            "note": "Maged Michael explains Monad's caching mechanism"
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "april, suspended and freed",
+        "sub": "his #2 month by pulled views: 1.13M",
+        "hero_num": "{month_views:04}",
+        "hero_label": "views across {month_posts:04} pulled posts · {month_likes:04} likes",
+        "hits": [
+          {
+            "meta": "Top hit · Apr 19",
+            "text": "A rate limit on collateral deposits for pooled lending protocols",
+            "stat": "177,320 views · 807 likes · 107 bookmarks"
+          },
+          {
+            "meta": "Security · Apr 03",
+            "text": "Admin Audit: a new kind of audit for multisigs and timelocks",
+            "stat": "83,567 views · 93 bookmarks"
+          }
+        ],
+        "mantra": {
+          "quote": "\"We are so back!\"",
+          "meta": "Apr 29 · after the Monad account was restored · 1,145 likes"
+        },
+        "footer_rows": [
+          [
+            "Apr 28",
+            "Monad account suspended (1,269 likes)"
+          ],
+          [
+            "Apr 09",
+            "200 validators on Monad Mainnet"
+          ],
+          [
+            "Also in April",
+            "Monad Solonet, MIPs hub, Mu Shanghai"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-10_2120261839749828967_1_photo.jpg",
+          "media/2026-03/2026-03-04_2029321383772086600_0_photo.jpg",
+          "media/2026-01/2026-01-17_2012618392012796315_0_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "note": "client v0.14.0 released",
+            "media": "media/derived/apr02_fit.png",
+            "caption": "v0.14.0 release"
+          },
+          "3": {
+            "note": "Admin Audit, 83.6K views",
+            "sticky": true
+          },
+          "7": {
+            "note": "MIP Land visual explainer",
+            "media": "media/derived/apr07_fit.png",
+            "caption": "MIP Land explainer"
+          },
+          "9": {
+            "media": ""
+          },
+          "15": {
+            "media": ""
+          },
+          "17": {
+            "note": "MIPs hub is live",
+            "sticky": false
+          },
+          "19": {
+            "note": "pooled lending rate limit idea",
+            "sticky": true
+          },
+          "21": {
+            "media": "",
+            "note": "The BTX paper: a building block for encrypted mempools"
+          },
+          "28": {
+            "note": "the Monad account suspended",
+            "sticky": true
+          },
+          "29": {
+            "note": "We are so back!",
+            "sticky": false
+          },
+          "8": {
+            "media": "",
+            "note": "Use dedicated computers for multisig operations"
+          },
+          "22": {
+            "media": ""
+          },
+          "30": {
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "may 2026 · {month_posts:05} pulled posts",
+        "top_right": "{month_views:05} views · {month_likes:05} likes",
+        "mid_caption": "v0.14.4 released to mainnet, may 30",
+        "center_quote": "just ship it",
+        "photo": "media/2026-11/2026-11-10_2120261839749828967_0_photo.jpg",
+        "bot_label": "keone, day one at DAS, nov 10",
+        "photo_position": "center 30%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-10_2120261839749828967_1_photo.jpg",
+          "media/2026-03/2026-03-04_2029321383772086600_0_photo.jpg",
+          "media/2026-09/2026-09-07_2096998347248734517_0_photo.png"
+        ],
+        "days": {
+          "7": {
+            "media": ""
+          },
+          "8": {
+            "note": "banteg, a real hero",
+            "sticky": false
+          },
+          "13": {
+            "note": "just ship it",
+            "sticky": true
+          },
+          "15": {
+            "note": "v0.14.3: Authenticated UDP",
+            "media": "media/derived/may15_fit.png",
+            "caption": "v0.14.3 release"
+          },
+          "19": {
+            "note": "formal verification mini-update",
+            "sticky": false,
+            "media": ""
+          },
+          "23": {
+            "media": ""
+          },
+          "26": {
+            "note": "using AI to secure Monad",
+            "sticky": false
+          },
+          "28": {
+            "note": "Category Labs talent density",
+            "sticky": true,
+            "media": "media/2026-05/2026-05-28_2059869222092656717_0_photo.png",
+            "caption": ""
+          },
+          "30": {
+            "note": "v0.14.4 on mainnet",
+            "media": "media/derived/may30_fit.png",
+            "caption": "v0.14.4 notes"
+          },
+          "9": {
+            "media": ""
+          },
+          "21": {
+            "media": "",
+            "note": "Eyes on the prize: a borderless, permissionless financial system"
+          },
+          "24": {
+            "media": ""
+          },
+          "14": {
+            "note": "Raj (Raj Parekh) live on StableDash"
+          },
+          "27": {
+            "note": "Before the internet, information meant your local library"
+          },
+          "22": {
+            "note": "Censorship resistance costs 2 extra rounds of latency"
+          },
+          "29": {
+            "media": "media/derived/may28b_fit.png",
+            "caption": "the unlock"
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "log",
+      "left": {
+        "tone": "primary",
+        "title": "june shipping log",
+        "sub": "proposals, releases and fifty blitzes",
+        "hero_num": "300ms",
+        "hero_label": "MIP-12 target block time, published jun 6 · 133.3K views",
+        "rows": [
+          {
+            "lead": "Jun 06",
+            "title": "MIP-12 published",
+            "detail": "Vote pacing from 400ms to 300ms (133,322 views)"
+          },
+          {
+            "lead": "Jun 11",
+            "title": "Client v0.14.5",
+            "detail": "Perf improvements and staged deterministic RaptorCast"
+          },
+          {
+            "lead": "Jun 16",
+            "title": "MRC-13 published",
+            "detail": "Validator metadata registry moves on chain"
+          },
+          {
+            "lead": "Jun 17",
+            "title": "50 Monad Blitzes",
+            "detail": "Fifty events in the past year. Consistency compounds!"
+          }
+        ],
+        "footer_rows": [
+          [
+            "June pulled posts",
+            "{month_posts:06} · {month_views:06} views"
+          ],
+          [
+            "Jun 24",
+            "Skrumpey nominations (70.6K views)"
+          ],
+          [
+            "Active days",
+            "{month_active_days:06} of 30"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-17_2067248698606641393_0_photo.jpg",
+          "media/2026-03/2026-03-04_2029321383772086600_0_photo.jpg",
+          "media/2026-11/2026-11-10_2120261839749828967_1_photo.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "Run don't walk",
+            "sticky": true
+          },
+          "6": {
+            "media": "",
+            "note": "MIP-12: reduce block times by faster vote pacing"
+          },
+          "10": {
+            "note": "Monad Bugfinder explained",
+            "sticky": false
+          },
+          "11": {
+            "note": "v0.14.5 on mainnet",
+            "sticky": false,
+            "media": ""
+          },
+          "16": {
+            "note": "seven months after mainnet",
+            "sticky": true
+          },
+          "17": {
+            "media": "",
+            "note": "50 Monad Blitzes in the past year"
+          },
+          "19": {
+            "note": "Pendle joins the ecosystem",
+            "sticky": false,
+            "media": ""
+          },
+          "24": {
+            "media": ""
+          },
+          "25": {
+            "note": "printer: airport or new paper",
+            "sticky": false
+          },
+          "29": {
+            "media": ""
+          },
+          "9": {
+            "media": ""
+          },
+          "23": {
+            "media": "",
+            "note": "Market data nerds: fun to write your own parser"
+          },
+          "26": {
+            "media": ""
+          },
+          "2": {
+            "note": "Excited to collaborate with Kevin Tang and the hellotrade team"
+          },
+          "22": {
+            "note": "AI executes, you make sure the work is productive"
+          },
+          "18": {
+            "note": "Just finished recording a super podcast with Jusup"
+          },
+          "12": {
+            "media": "media/derived/jun11_fit.png",
+            "caption": "v0.14.5 highlights"
+          },
+          "14": {
+            "media": "media/derived/jun19a_fit.png",
+            "caption": "DEX volume leaders"
+          },
+          "15": {
+            "media": "media/derived/jun19b_fit.png",
+            "caption": "DEX volume chart"
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the builders he cheered",
+        "sub": "ecosystem teams and researchers he shouted out",
+        "hero_num": "{month_views:07}",
+        "hero_label": "july views, his highest pulled month · {month_posts:07} posts",
+        "rows": [
+          {
+            "lead": "Jul 15",
+            "title": "Aave",
+            "detail": "Growing quickly on Monad. Just getting started"
+          },
+          {
+            "lead": "Jul 16",
+            "title": "Ethena",
+            "detail": "Welcomed to the Monad ecosystem"
+          },
+          {
+            "lead": "Jul 16",
+            "title": "Haythem's Prop AMM visualizer",
+            "detail": "Realtime Prop AMM pricing, quoting tighter than CEXes"
+          },
+          {
+            "lead": "Jul 07",
+            "title": "Category Labs research",
+            "detail": "Cadence, the MCP protocol, announced"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Jul 23",
+            "Upgrade successful. Block times now 300 ms"
+          ],
+          [
+            "Jul 28",
+            "Monad will win (211,760 views)"
+          ],
+          [
+            "Jul 26",
+            "Phantom removing Monad (125.6K views)"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-04_2029321383772086600_0_photo.jpg",
+          "media/2026-11/2026-11-10_2120261839749828967_1_photo.jpg",
+          "media/2026-06/2026-06-17_2067248698606641393_0_photo.jpg"
+        ],
+        "days": {
+          "7": {
+            "note": "Cadence announced",
+            "sticky": true
+          },
+          "9": {
+            "note": "testnet on 300 ms blocks",
+            "sticky": false
+          },
+          "10": {
+            "note": "link drop",
+            "sticky": false,
+            "media": "media/2026-07/2026-07-10_2075396009358770454_0_photo.png",
+            "caption": "busy, busy town"
+          },
+          "15": {
+            "media": ""
+          },
+          "16": {
+            "note": "Prop AMMs quoting tighter",
+            "media": "media/derived/jul16_fit.png",
+            "caption": "prop AMM quotes"
+          },
+          "17": {
+            "note": "300 ms upgrade set for Jul 23",
+            "sticky": false
+          },
+          "20": {
+            "note": "Perpl: $300M 7d volume",
+            "sticky": true
+          },
+          "23": {
+            "note": "block times now 300 ms",
+            "sticky": true
+          },
+          "24": {
+            "note": "Growth > starting point",
+            "media": "media/derived/jul24_fit.png",
+            "caption": "spot volume table"
+          },
+          "26": {
+            "note": "Phantom removing Monad",
+            "sticky": false
+          },
+          "27": {
+            "media": "",
+            "note": "Launching MOST: AI tokens for indie open-source devs"
+          },
+          "28": {
+            "note": "Monad will win",
+            "sticky": true
+          },
+          "14": {
+            "media": ""
+          },
+          "21": {
+            "media": "",
+            "note": "Aave Monad supply caps raised for USDC and WETH"
+          },
+          "30": {
+            "media": ""
+          },
+          "6": {
+            "note": "Crazy that there is frontrunning and sandwiching on every blockchain"
+          },
+          "31": {
+            "note": "Crypto's founding promise: open access to fair, public finance"
+          },
+          "8": {
+            "note": "The single-leader monopoly was a debt blockchains had to settle"
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "august build log",
+        "sub": "page-aware storage, quantum plans, record volume",
+        "hero_num": "$310m",
+        "hero_label": "record spot volume on Monad, aug 25 · still just getting started",
+        "rows": [
+          {
+            "lead": "Aug 12",
+            "title": "MIP-8 live on testnet",
+            "detail": "Testnet hardfork complete: page-aware storage and pricing"
+          },
+          {
+            "lead": "Aug 13",
+            "title": "The Last General-Purpose L1",
+            "detail": "4.5 years in the making, and still just getting started"
+          },
+          {
+            "lead": "Aug 24",
+            "title": "Post-quantum roadmap, step one",
+            "detail": "Signature upgrades without changing the public address"
+          },
+          {
+            "lead": "Aug 28",
+            "title": "Foundry v1.8",
+            "detail": "First-class Monad support across Forge, Anvil and Cast"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Aug 13",
+            "build your way out of any problem"
+          ],
+          [
+            "Aug 21",
+            "Spot DEX volume: $263m"
+          ],
+          [
+            "Active days",
+            "{month_active_days:08} of 31"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-10_2120261839749828967_1_photo.jpg",
+          "media/2026-09/2026-09-07_2096998347248734517_0_photo.png",
+          "media/2026-03/2026-03-04_2029321383772086600_0_photo.jpg"
+        ],
+        "days": {
+          "10": {
+            "media": "media/derived/aug10_fit.png",
+            "caption": "MIP-8 rollout phases"
+          },
+          "11": {
+            "note": "spot volumes",
+            "sticky": false,
+            "media": ""
+          },
+          "12": {
+            "note": "MIP-8 live on testnet",
+            "sticky": true,
+            "media": ""
+          },
+          "13": {
+            "note": "The Last General-Purpose L1",
+            "sticky": false
+          },
+          "19": {
+            "note": "Hear me out: GPU NFTs",
+            "sticky": true
+          },
+          "21": {
+            "note": "Spot DEX volumes: $263m",
+            "sticky": false,
+            "media": ""
+          },
+          "24": {
+            "media": ""
+          },
+          "25": {
+            "note": "record spot volume: $310m",
+            "sticky": true,
+            "media": ""
+          },
+          "27": {
+            "note": "agentic smart contract dev",
+            "sticky": false,
+            "media": ""
+          },
+          "28": {
+            "note": "quantum risk underestimated",
+            "sticky": true
+          },
+          "3": {
+            "media": ""
+          },
+          "14": {
+            "media": ""
+          },
+          "20": {
+            "media": ""
+          },
+          "18": {
+            "note": "CRSH just getting started"
+          },
+          "9": {
+            "media": "media/derived/aug11_fit.png",
+            "caption": "spot volumes"
+          },
+          "15": {
+            "media": "media/derived/aug12_fit.png",
+            "caption": "daily TPS"
+          },
+          "22": {
+            "media": "media/derived/aug21_fit.png",
+            "caption": "spot DEX volumes"
+          },
+          "23": {
+            "media": "media/derived/aug25_fit.png",
+            "caption": "record spot volume"
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · {month_posts:09} PULLED POSTS · {month_views:09} VIEWS",
+        "lines": [
+          "record tps.",
+          "built to",
+          "scale.",
+          "82."
+        ],
+        "detail_photo": "media/2026-09/2026-09-07_2096998347248734517_0_photo.png",
+        "main_photo": "media/2026-09/2026-09-30_2105171809016676685_0_photo.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-30_2105171809016676685_0_photo.jpg",
+          "media/2026-09/2026-09-30_2105171809016676685_3_photo.jpg",
+          "media/2026-09/2026-09-30_2105171809016676685_3_photo.jpg"
+        ],
+        "days": {
+          "5": {
+            "note": "memes need community trust",
+            "sticky": true
+          },
+          "7": {
+            "media": "media/2026-09/2026-09-07_2096998347248734517_0_photo.png",
+            "caption": "bullish on NFTs"
+          },
+          "8": {
+            "note": "3 friends 1 goal 0 funding",
+            "sticky": false
+          },
+          "11": {
+            "note": "Ultrafuzz open-sourced",
+            "sticky": false
+          },
+          "14": {
+            "media": "",
+            "note": "0x on makers alternating tight and wide quotes"
+          },
+          "17": {
+            "note": "NFTs, on Monad",
+            "sticky": true
+          },
+          "21": {
+            "note": "Ethereum: 12s to 10s blocks",
+            "sticky": false
+          },
+          "22": {
+            "note": "record high tps (82)",
+            "sticky": true,
+            "media": ""
+          },
+          "23": {
+            "note": "中文感觉是需要学学了",
+            "sticky": false,
+            "media": ""
+          },
+          "24": {
+            "note": "time to bust the MEV cartel",
+            "sticky": false
+          },
+          "30": {
+            "media": "media/2026-09/2026-09-30_2105171809016676685_0_photo.jpg",
+            "caption": "behind the scenes at KBW",
+            "position": "15% 30%"
+          },
+          "3": {
+            "media": "media/derived/sep03_metropolis_fit.png",
+            "caption": ""
+          },
+          "16": {
+            "media": "media/2026-09/2026-09-30_2105171809016676685_3_photo.jpg",
+            "caption": "with the mask",
+            "position": "62% 30%"
+          },
+          "28": {
+            "media": "",
+            "note": "Drinks with a Category Labs researcher, 8 papers submitted"
+          },
+          "10": {
+            "note": "Cobie and Coinbase moved fast to rename the Base App"
+          },
+          "15": {
+            "note": "Bringing equities on chain is legitimately very exciting"
+          },
+          "27": {
+            "note": "Jev in algo trading: pathfinding toward useful signals"
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/2026-11/2026-11-10_2120261839749828967_1_photo.jpg",
+        "search_text": "monad roadmap stops, 2026",
+        "stops": [
+          {
+            "num": "01",
+            "label": "private settlement",
+            "date": "oct 6",
+            "title": "private settlement",
+            "detail": "sovereign execution environments with privacy and compliance by default",
+            "photo": "media/2026-11/2026-11-10_2120261839749828967_0_photo.jpg",
+            "position": "30% 30%"
+          },
+          {
+            "num": "02",
+            "label": "typewriter",
+            "date": "oct 9",
+            "title": "typewriter",
+            "detail": "a framework for app-controlled sequencing",
+            "photo": "media/2026-03/2026-03-04_2029321383772086600_0_photo.jpg",
+            "position": "center 20%"
+          },
+          {
+            "num": "03",
+            "label": "visa settlement",
+            "date": "nov 10",
+            "title": "visa settlement",
+            "detail": "Visa expands its stablecoin settlement to Monad",
+            "photo": "media/2026-09/2026-09-30_2105171809016676685_3_photo.jpg",
+            "position": "62% 30%"
+          },
+          {
+            "num": "04",
+            "label": "ultrafuzz push",
+            "date": "oct 30",
+            "title": "ultrafuzz push",
+            "detail": "run Ultrafuzz on your contracts, open source for anyone",
+            "photo": "media/2026-11/2026-11-10_2120261839749828967_1_photo.jpg",
+            "position": "center 15%"
+          }
+        ],
+        "leg_labels": [
+          "Oct 6",
+          "Oct 30"
+        ],
+        "mantra_note": "Oct 30: \"Security should be every team's top focus.\"",
+        "search_query": "october roadmap stops"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-10_2120261839749828967_1_photo.jpg",
+          "media/2026-11/2026-11-10_2120261839749828967_0_photo.jpg",
+          "media/2026-03/2026-03-04_2029321383772086600_0_photo.jpg"
+        ],
+        "days": {
+          "6": {
+            "note": "Monad Private Settlement",
+            "sticky": true
+          },
+          "8": {
+            "note": "quantum security plan",
+            "sticky": false
+          },
+          "9": {
+            "note": "Typewriter: app sequencing",
+            "sticky": false
+          },
+          "13": {
+            "media": ""
+          },
+          "14": {
+            "note": "OnRe's ONyc coming to Monad",
+            "sticky": false
+          },
+          "20": {
+            "note": "bullish on NFTs",
+            "sticky": false
+          },
+          "21": {
+            "note": "railway envvar compromise",
+            "media": "media/derived/oct21_fit.png",
+            "caption": "this is fine"
+          },
+          "22": {
+            "note": "cloud incidents and cron jobs",
+            "sticky": false,
+            "media": "media/derived/oct22_xkcd_fit.png",
+            "caption": ""
+          },
+          "24": {
+            "note": "Monad is now on Pumpfun",
+            "sticky": true
+          },
+          "27": {
+            "note": "formal verification, hot in 2027",
+            "sticky": false
+          },
+          "30": {
+            "note": "run Ultrafuzz, 223 bookmarks",
+            "sticky": true
+          },
+          "31": {
+            "note": "War mode, but for an industry",
+            "sticky": false
+          },
+          "5": {
+            "media": ""
+          },
+          "15": {
+            "media": "",
+            "note": "Plume Vaults bring OnRe's ONyc to Monad"
+          },
+          "23": {
+            "media": ""
+          },
+          "29": {
+            "media": "",
+            "note": "The best entrepreneur of the next decade is out there raising"
+          },
+          "1": {
+            "note": "Blockchain can push the frontier of hardware kernel optimization"
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "kicker": "NOVEMBER 2026 · {month_posts:11} PULLED POSTS · {month_views:11} VIEWS",
+        "title_html": "reasons to follow | keone",
+        "notes": [
+          "posts client releases like other people post selfies",
+          "keeps a running list of MIPs worth reading",
+          "turned 133.75 tps into a thesis update",
+          "tells every team security comes first",
+          "writes Year Two goals in public",
+          "reminds you to take your creatine"
+        ],
+        "bg_photo": "media/2026-11/2026-11-10_2120261839749828967_1_photo.jpg",
+        "bg_position": "center 62%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-10_2120261839749828967_0_photo.jpg",
+          "media/2026-11/2026-11-10_2120261839749828967_1_photo.jpg",
+          "media/2026-09/2026-09-30_2105171809016676685_0_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "note": "Quantum Cadence published",
+            "sticky": true
+          },
+          "3": {
+            "note": "Private Settlement Domains paper",
+            "sticky": false
+          },
+          "10": {
+            "media": "media/2026-11/2026-11-10_2120261839749828967_0_photo.jpg",
+            "caption": "day one at DAS",
+            "position": "30% 30%"
+          },
+          "11": {
+            "note": "MIP-21: 256 kb contracts",
+            "sticky": false
+          },
+          "14": {
+            "note": "the Big Four properties",
+            "sticky": true
+          },
+          "17": {
+            "media": ""
+          },
+          "19": {
+            "note": "APES: app-designed ordering",
+            "sticky": false
+          },
+          "21": {
+            "note": "new TPS record: 133.75",
+            "sticky": true,
+            "media": ""
+          },
+          "25": {
+            "note": "Year Two goals, 65.4K views",
+            "sticky": true,
+            "media": ""
+          },
+          "26": {
+            "note": "equities cracking the top 10",
+            "sticky": false,
+            "media": ""
+          },
+          "30": {
+            "media": ""
+          },
+          "6": {
+            "media": "media/2026-11/2026-11-10_2120261839749828967_1_photo.jpg",
+            "caption": "interview day",
+            "position": "center 15%"
+          },
+          "18": {
+            "media": ""
+          },
+          "28": {
+            "media": ""
+          },
+          "20": {
+            "note": "Haseeb advised founders to write their company.md"
+          },
+          "27": {
+            "note": "North Korean actors and the Kim Jong Un test"
+          },
+          "29": {
+            "note": "A few ways to see what's new in the Monad ecosystem"
+          },
+          "16": {
+            "note": "The winning blockchain: MEV-resistance, scale, quantum safety, privacy"
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "rows": [
+          "Q W 2 0 2 6 X M P R K V A",
+          "Z M O N A D T E A M B L D",
+          "M C A T E G O R Y 4 9 1 P",
+          "O S E C U R I T Y W J Q P",
+          "N Q U A N T U M 9 . 1 M Z",
+          "A M A I N N E T Y P O X W",
+          "D M I P E X E C U T I O N",
+          "G A S B L O C K J 1 5 3 K",
+          "W C R Y P T O Q Z X B N P",
+          "K M E V P R I V A C Y D F",
+          "P C A D E N C E S T R A T"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 6,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 9,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 8,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "len": 3,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 4,
+            "len": 9,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 0,
+            "len": 3,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 3,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 9,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "len": 3,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 4,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 2,
+          "col": 0,
+          "len": 5
+        },
+        "legend_words": "MONAD (163) · TEAM (40) · CRYPTO (37) · QUANTUM (28) · SECURITY (23) · EXECUTION (23) · MIP (23) · MAINNET · ECOSYSTEM · CATEGORY · PRIVACY · MEV · CADENCE · GAS · BLOCK",
+        "legend_numbers": "491 pulled posts · 9.15M views · 153.7K likes · 9,495 bookmarks · 138K followers · 2026",
+        "strip_left": "December: monte open-sourced (294.7K views), Reg NMS primer",
+        "strip_right": "{month_posts:12} posts<br/>{month_views:12} views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-10_2120261839749828967_1_photo.jpg",
+          "media/2026-03/2026-03-04_2029321383772086600_0_photo.jpg",
+          "media/2026-09/2026-09-07_2096998347248734517_0_photo.png"
+        ],
+        "days": {
+          "3": {
+            "note": "Quantum Cadence live",
+            "sticky": true
+          },
+          "4": {
+            "note": "MIP-24: SLH-DSA precompile",
+            "sticky": false
+          },
+          "5": {
+            "note": "qmonad",
+            "sticky": false,
+            "media": ""
+          },
+          "9": {
+            "media": "",
+            "note": "Open-sourcing monte, a framework for algo trading strategies"
+          },
+          "11": {
+            "note": "training my whole life for this",
+            "sticky": false
+          },
+          "14": {
+            "media": ""
+          },
+          "16": {
+            "note": "Do it anyway!",
+            "sticky": true
+          },
+          "19": {
+            "media": "",
+            "note": "SEC rescinding Reg NMS rules 611 and 610e is a big deal"
+          },
+          "10": {
+            "media": "",
+            "note": "Going live on crypto becoming quantum-resilient"
+          },
+          "18": {
+            "media": ""
+          }
+        },
+        "offline_notes": {
+          "21": "year two continues"
+        }
+      }
+    }
+  ],
+  "closing": {
+    "photos": [
+      "media/2026-03/2026-03-04_2029321383772086600_0_photo.jpg",
+      "media/2026-11/2026-11-10_2120261839749828967_1_photo.jpg",
+      "media/2026-11/2026-11-10_2120261839749828967_0_photo.jpg",
+      "media/2026-09/2026-09-30_2105171809016676685_0_photo.jpg",
+      "media/2026-09/2026-09-30_2105171809016676685_3_photo.jpg"
+    ],
+    "headline_html": "still just [[getting started]]",
+    "subhead": "300 ms blocks, a TPS record, and monte open-sourced. Year two starts now.",
+    "stats": [
+      {
+        "value": "491",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "9.15M",
+        "label": "Views"
+      },
+      {
+        "value": "153,744",
+        "label": "Likes"
+      },
+      {
+        "value": "9,495",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 1 TO DEC 20, 2026 · 491 PULLED POSTS · 226 ACTIVE DAYS",
+    "photo_positions": [
+      "",
+      "",
+      "",
+      "15% 30%",
+      "62% 30%"
+    ]
+  }
+}

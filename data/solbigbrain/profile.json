@@ -1,0 +1,48 @@
+{
+  "created_at": "2021-08-10T01:31:28.000Z",
+  "description": "PFP: @SolanaMBS (join @MonkeDAO) Investment: @BigBrainVC  Advisor: @AzraGames",
+  "entities": {
+    "description": {
+      "mentions": [
+        {
+          "end": 15,
+          "start": 5,
+          "username": "SolanaMBS"
+        },
+        {
+          "end": 31,
+          "start": 22,
+          "username": "MonkeDAO"
+        },
+        {
+          "end": 56,
+          "start": 45,
+          "username": "BigBrainVC"
+        },
+        {
+          "end": 77,
+          "start": 67,
+          "username": "AzraGames"
+        }
+      ]
+    }
+  },
+  "id": "1424905944857722887",
+  "location": "Big Brain",
+  "name": "S◎L Big Brain",
+  "pinned_post_id": "1701298383967642089",
+  "profile_banner_url": "https://pbs.twimg.com/profile_banners/1424905944857722887/1715093299",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/1873772860566638592/cTfnGR67_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+    "followers_count": 307840,
+    "following_count": 10588,
+    "like_count": 59071,
+    "listed_count": 3449,
+    "media_count": 893,
+    "post_count": 10407
+  },
+  "url": "",
+  "username": "SOLBigBrain",
+  "verified": false
+}

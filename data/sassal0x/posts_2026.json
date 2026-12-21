@@ -1,0 +1,1388 @@
+{
+ "user": {
+  "created_at": "2011-06-09T03:29:39.000Z",
+  "description": "Independent Ethereum educator, angel investor and advisor. \n\nFounder of @thedailygwei ⛽ (on hiatus)\n\nhttps://t.co/S3SA5U4uTE",
+  "entities": {
+   "description": {
+    "mentions": [
+     {
+      "end": 85,
+      "start": 72,
+      "username": "thedailygwei"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "productivemoney.org",
+      "end": 124,
+      "expanded_url": "https://www.productivemoney.org/",
+      "start": 101,
+      "url": "https://t.co/S3SA5U4uTE"
+     }
+    ]
+   },
+   "url": {
+    "urls": [
+     {
+      "display_url": "youtube.com/c/TheDailyGwei",
+      "end": 23,
+      "expanded_url": "https://www.youtube.com/c/TheDailyGwei",
+      "start": 0,
+      "url": "https://t.co/Gis4kLjj0s"
+     }
+    ]
+   }
+  },
+  "id": "313724502",
+  "location": "Ethereum",
+  "name": "sassal.eth/acc 🦇🔊",
+  "pinned_post_id": "1679777748884262912",
+  "profile_banner_url": "https://pbs.twimg.com/profile_banners/313724502/1605653693",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/2078790985698725888/GvDDS4Vo_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+   "followers_count": 295890,
+   "following_count": 1251,
+   "like_count": 136528,
+   "listed_count": 4900,
+   "media_count": 4957,
+   "post_count": 72990
+  },
+  "url": "https://t.co/Gis4kLjj0s",
+  "username": "sassal0x",
+  "verified": false
+ },
+ "total_posts": 40,
+ "pull_mode": "highlights",
+ "posts": [
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2008096168195346433"
+    ]
+   },
+   "created_at": "2026-01-05T10:06:39.000Z",
+   "edit_history_tweet_ids": [
+    "2008117935861371275"
+   ],
+   "id": "2008117935861371275",
+   "public_metrics": {
+    "bookmark_count": 4,
+    "impression_count": 6836,
+    "like_count": 163,
+    "quote_count": 1,
+    "reply_count": 36,
+    "retweet_count": 18
+   },
+   "text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- Core protocol chat 🤓\n- ETHval website 📈\n- zkEVM's coming fast 👀\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/dMiHkKIQaq https://t.co/kpOPv5URAr",
+   "url": "https://x.com/i/status/2008117935861371275",
+   "full_text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- Core protocol chat 🤓\n- ETHval website 📈\n- zkEVM's coming fast 👀\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/dMiHkKIQaq https://t.co/kpOPv5URAr"
+  },
+  {
+   "created_at": "2026-01-05T20:30:52.000Z",
+   "edit_history_tweet_ids": [
+    "2008275025560994213"
+   ],
+   "id": "2008275025560994213",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 13113,
+    "like_count": 533,
+    "quote_count": 3,
+    "reply_count": 63,
+    "retweet_count": 30
+   },
+   "text": "Ethereum.",
+   "url": "https://x.com/i/status/2008275025560994213",
+   "full_text": "Ethereum."
+  },
+  {
+   "created_at": "2026-01-06T01:15:37.000Z",
+   "edit_history_tweet_ids": [
+    "2008346683382354388"
+   ],
+   "id": "2008346683382354388",
+   "public_metrics": {
+    "bookmark_count": 2,
+    "impression_count": 12687,
+    "like_count": 269,
+    "quote_count": 0,
+    "reply_count": 34,
+    "retweet_count": 13
+   },
+   "referenced_tweets": [
+    {
+     "id": "2008174642066845778",
+     "type": "quoted"
+    }
+   ],
+   "text": "\"Blockspace is abundant. Decentralized, permissionless and resilient blockspace is not. Ethereum must first and foremost be decentralized, permissionless and resilient blockspace - and then make that abundant.\"\n\nEthereum. https://t.co/2KXya4AQ1q",
+   "url": "https://x.com/i/status/2008346683382354388",
+   "full_text": "\"Blockspace is abundant. Decentralized, permissionless and resilient blockspace is not. Ethereum must first and foremost be decentralized, permissionless and resilient blockspace - and then make that abundant.\"\n\nEthereum. https://t.co/2KXya4AQ1q"
+  },
+  {
+   "created_at": "2026-01-07T01:28:14.000Z",
+   "edit_history_tweet_ids": [
+    "2008712248546783459"
+   ],
+   "id": "2008712248546783459",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 30850,
+    "like_count": 359,
+    "quote_count": 5,
+    "reply_count": 51,
+    "retweet_count": 38
+   },
+   "text": "The second scheduled 'Blob Parameter Only (BPO)' fork is now live on Ethereum mainnet!\n\nThis has increased the Ethereum networks blob target from 10 to 14 and increased the blob limit from 15 to 21.\n\nThis upgrade allows for even greater scalability for layer 2's!",
+   "url": "https://x.com/i/status/2008712248546783459",
+   "full_text": "The second scheduled 'Blob Parameter Only (BPO)' fork is now live on Ethereum mainnet!\n\nThis has increased the Ethereum networks blob target from 10 to 14 and increased the blob limit from 15 to 21.\n\nThis upgrade allows for even greater scalability for layer 2's!"
+  },
+  {
+   "created_at": "2026-01-08T21:01:12.000Z",
+   "edit_history_tweet_ids": [
+    "2009369821763293319"
+   ],
+   "id": "2009369821763293319",
+   "public_metrics": {
+    "bookmark_count": 12,
+    "impression_count": 20592,
+    "like_count": 314,
+    "quote_count": 10,
+    "reply_count": 44,
+    "retweet_count": 36
+   },
+   "text": "Last year, the Ethereum network had 2 major upgrades go live: Pectra and Fusaka.\n\nThe next big upgrade for Ethereum is Glamsterdam which introduces ePBS and BALs as major features with a long list of other EIPs.\n\nTo learn all about Glamsterdam, head here: https://t.co/bPnGHaQcjH",
+   "url": "https://x.com/i/status/2009369821763293319",
+   "full_text": "Last year, the Ethereum network had 2 major upgrades go live: Pectra and Fusaka.\n\nThe next big upgrade for Ethereum is Glamsterdam which introduces ePBS and BALs as major features with a long list of other EIPs.\n\nTo learn all about Glamsterdam, head here: https://t.co/bPnGHaQcjH"
+  },
+  {
+   "created_at": "2026-01-10T20:46:52.000Z",
+   "edit_history_tweet_ids": [
+    "2010090991630614578"
+   ],
+   "id": "2010090991630614578",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 14868,
+    "like_count": 344,
+    "quote_count": 3,
+    "reply_count": 52,
+    "retweet_count": 11
+   },
+   "text": "I'd really love to be more active on here but between the endless AI slop and the algorithm constantly pushing engagement/rage bait into my feed, it's just not fun on here at all anymore.",
+   "url": "https://x.com/i/status/2010090991630614578",
+   "full_text": "I'd really love to be more active on here but between the endless AI slop and the algorithm constantly pushing engagement/rage bait into my feed, it's just not fun on here at all anymore."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2010656318403813376"
+    ]
+   },
+   "created_at": "2026-01-12T10:14:02.000Z",
+   "edit_history_tweet_ids": [
+    "2010656507248214202"
+   ],
+   "id": "2010656507248214202",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 22230,
+    "like_count": 176,
+    "quote_count": 0,
+    "reply_count": 32,
+    "retweet_count": 34
+   },
+   "text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- Ethereum principles 🤔\n- ethPandaOps in 2026 🤓\n- Blob count increased 📈\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/jEDtZeVWr6 https://t.co/DsMMnfOcoS",
+   "url": "https://x.com/i/status/2010656507248214202",
+   "full_text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- Ethereum principles 🤔\n- ethPandaOps in 2026 🤓\n- Blob count increased 📈\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/jEDtZeVWr6 https://t.co/DsMMnfOcoS"
+  },
+  {
+   "created_at": "2026-01-14T08:24:14.000Z",
+   "edit_history_tweet_ids": [
+    "2011353651613470882"
+   ],
+   "id": "2011353651613470882",
+   "public_metrics": {
+    "bookmark_count": 10,
+    "impression_count": 16761,
+    "like_count": 790,
+    "quote_count": 2,
+    "reply_count": 56,
+    "retweet_count": 46
+   },
+   "text": "Vitalik's posting spree on here over the last couple of weeks has been so inspiring and energizing.\n\nI hope he keeps it up!",
+   "url": "https://x.com/i/status/2011353651613470882",
+   "full_text": "Vitalik's posting spree on here over the last couple of weeks has been so inspiring and energizing.\n\nI hope he keeps it up!"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2011355787948646401"
+    ]
+   },
+   "created_at": "2026-01-14T08:34:06.000Z",
+   "edit_history_tweet_ids": [
+    "2011356133790032131"
+   ],
+   "id": "2011356133790032131",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 12382,
+    "like_count": 311,
+    "quote_count": 1,
+    "reply_count": 42,
+    "retweet_count": 23
+   },
+   "text": "I hadn't noticed this until today but there is more ETH held by ETH treasuries (mostly the DATs) than there is ETH held by the ETH ETFs.\n\nI wonder what this will look like at the end of this year. https://t.co/6JPKsHQt1x",
+   "url": "https://x.com/i/status/2011356133790032131",
+   "full_text": "I hadn't noticed this until today but there is more ETH held by ETH treasuries (mostly the DATs) than there is ETH held by the ETH ETFs.\n\nI wonder what this will look like at the end of this year. https://t.co/6JPKsHQt1x"
+  },
+  {
+   "created_at": "2026-01-14T20:41:09.000Z",
+   "edit_history_tweet_ids": [
+    "2011539101607215209"
+   ],
+   "id": "2011539101607215209",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 10777,
+    "like_count": 250,
+    "quote_count": 1,
+    "reply_count": 40,
+    "retweet_count": 25
+   },
+   "text": "I've been a FOCIL champion for a very long time now and strongly believe that it should be a headliner in Hegota (the Ethereum network upgrading coming after Glamsterdam).\n\nCensorship-resistant is the *entire* point of blockchains - let's harden this on Ethereum!",
+   "url": "https://x.com/i/status/2011539101607215209",
+   "full_text": "I've been a FOCIL champion for a very long time now and strongly believe that it should be a headliner in Hegota (the Ethereum network upgrading coming after Glamsterdam).\n\nCensorship-resistant is the *entire* point of blockchains - let's harden this on Ethereum!"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2013173446142808064"
+    ]
+   },
+   "created_at": "2026-01-19T10:44:38.000Z",
+   "edit_history_tweet_ids": [
+    "2013200925091848508"
+   ],
+   "id": "2013200925091848508",
+   "public_metrics": {
+    "bookmark_count": 12,
+    "impression_count": 32239,
+    "like_count": 228,
+    "quote_count": 4,
+    "reply_count": 30,
+    "retweet_count": 48
+   },
+   "text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- Core dev updates 🤓\n- ETFs and DATs buying ETH 💰\n- Simplifying Ethereum 🤔\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/6xgxHaXFAF https://t.co/p7AR4TP3vz",
+   "url": "https://x.com/i/status/2013200925091848508",
+   "full_text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- Core dev updates 🤓\n- ETFs and DATs buying ETH 💰\n- Simplifying Ethereum 🤔\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/6xgxHaXFAF https://t.co/p7AR4TP3vz"
+  },
+  {
+   "created_at": "2026-01-23T20:08:13.000Z",
+   "edit_history_tweet_ids": [
+    "2014792306457788675"
+   ],
+   "id": "2014792306457788675",
+   "public_metrics": {
+    "bookmark_count": 22,
+    "impression_count": 30729,
+    "like_count": 717,
+    "quote_count": 5,
+    "reply_count": 48,
+    "retweet_count": 55
+   },
+   "referenced_tweets": [
+    {
+     "id": "2014791629408784816",
+     "type": "quoted"
+    }
+   ],
+   "text": "Quantum is a very real threat for blockchains and it's coming sooner than most people think.\n\nThe EF's new 'Post Quantum' team will ensure that Ethereum is able to defend itself against any and all quantum threats.\n\nBelieve in somETHing. https://t.co/HRbHgQxtAW",
+   "url": "https://x.com/i/status/2014792306457788675",
+   "full_text": "Quantum is a very real threat for blockchains and it's coming sooner than most people think.\n\nThe EF's new 'Post Quantum' team will ensure that Ethereum is able to defend itself against any and all quantum threats.\n\nBelieve in somETHing. https://t.co/HRbHgQxtAW"
+  },
+  {
+   "created_at": "2026-01-24T22:35:02.000Z",
+   "edit_history_tweet_ids": [
+    "2015191640345047480"
+   ],
+   "id": "2015191640345047480",
+   "public_metrics": {
+    "bookmark_count": 18,
+    "impression_count": 19291,
+    "like_count": 749,
+    "quote_count": 8,
+    "reply_count": 52,
+    "retweet_count": 64
+   },
+   "text": "There is a very possible timeline where Ethereum becomes quantum resistant before the centralised financial system does.\n\nEthereum will be the global quantum-resistant settlement layer for all types of value.",
+   "url": "https://x.com/i/status/2015191640345047480",
+   "full_text": "There is a very possible timeline where Ethereum becomes quantum resistant before the centralised financial system does.\n\nEthereum will be the global quantum-resistant settlement layer for all types of value."
+  },
+  {
+   "created_at": "2026-01-25T22:41:14.000Z",
+   "edit_history_tweet_ids": [
+    "2015555587921375681"
+   ],
+   "id": "2015555587921375681",
+   "public_metrics": {
+    "bookmark_count": 2,
+    "impression_count": 19828,
+    "like_count": 320,
+    "quote_count": 0,
+    "reply_count": 26,
+    "retweet_count": 18
+   },
+   "referenced_tweets": [
+    {
+     "id": "2014049045593940285",
+     "type": "quoted"
+    }
+   ],
+   "text": "1559 https://t.co/b1Z9i1EKMh",
+   "url": "https://x.com/i/status/2015555587921375681",
+   "full_text": "1559 https://t.co/b1Z9i1EKMh"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2015681965685661696"
+    ]
+   },
+   "created_at": "2026-01-26T10:27:04.000Z",
+   "edit_history_tweet_ids": [
+    "2015733217928925544"
+   ],
+   "id": "2015733217928925544",
+   "public_metrics": {
+    "bookmark_count": 8,
+    "impression_count": 7555,
+    "like_count": 174,
+    "quote_count": 0,
+    "reply_count": 16,
+    "retweet_count": 25
+   },
+   "text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- Post-quantum Ethereum 🤔\n- Glamsterdam is coming 🤓\n- Market chat 💸\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/r0aNVDioRb https://t.co/eDZpjhwQxp",
+   "url": "https://x.com/i/status/2015733217928925544",
+   "full_text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- Post-quantum Ethereum 🤔\n- Glamsterdam is coming 🤓\n- Market chat 💸\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/r0aNVDioRb https://t.co/eDZpjhwQxp"
+  },
+  {
+   "created_at": "2026-01-27T23:06:57.000Z",
+   "edit_history_tweet_ids": [
+    "2016286838055723121"
+   ],
+   "id": "2016286838055723121",
+   "public_metrics": {
+    "bookmark_count": 108,
+    "impression_count": 49047,
+    "like_count": 296,
+    "quote_count": 2,
+    "reply_count": 32,
+    "retweet_count": 8
+   },
+   "referenced_tweets": [
+    {
+     "id": "2016180350087549420",
+     "type": "quoted"
+    }
+   ],
+   "text": "I haven't angel invested in any pure-play DeFi projects since 2023 but Polaris will be my first since then!\n\nI think it's neat and you should check it out :) https://t.co/Z294XPdSL8",
+   "url": "https://x.com/i/status/2016286838055723121",
+   "full_text": "I haven't angel invested in any pure-play DeFi projects since 2023 but Polaris will be my first since then!\n\nI think it's neat and you should check it out :) https://t.co/Z294XPdSL8"
+  },
+  {
+   "created_at": "2026-01-28T20:03:38.000Z",
+   "edit_history_tweet_ids": [
+    "2016603093648232626"
+   ],
+   "id": "2016603093648232626",
+   "public_metrics": {
+    "bookmark_count": 17,
+    "impression_count": 60248,
+    "like_count": 900,
+    "quote_count": 1,
+    "reply_count": 66,
+    "retweet_count": 55
+   },
+   "text": "Fidelity is launching a stablecoin on Ethereum.\n\nProbably something.",
+   "url": "https://x.com/i/status/2016603093648232626",
+   "full_text": "Fidelity is launching a stablecoin on Ethereum.\n\nProbably something."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2018251807957606400"
+    ]
+   },
+   "created_at": "2026-02-02T10:09:36.000Z",
+   "edit_history_tweet_ids": [
+    "2018265540016603386"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 24,
+      "id": "1330139289418690560",
+      "start": 11,
+      "username": "thedailygwei"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "youtu.be/YVWUhFIlIfs",
+      "end": 199,
+      "expanded_url": "https://youtu.be/YVWUhFIlIfs",
+      "start": 176,
+      "status": 200,
+      "unwound_url": "https://www.youtube.com/watch?v=YVWUhFIlIfs&feature=youtu.be",
+      "url": "https://t.co/ZCOjxvyqZh"
+     },
+     {
+      "display_url": "pic.x.com/HE5p5dIitG",
+      "end": 223,
+      "expanded_url": "https://x.com/sassal0x/status/2018265540016603386/photo/1",
+      "media_key": "3_2018251807957606400",
+      "start": 200,
+      "url": "https://t.co/HE5p5dIitG"
+     }
+    ]
+   },
+   "id": "2018265540016603386",
+   "public_metrics": {
+    "bookmark_count": 8,
+    "impression_count": 26398,
+    "like_count": 187,
+    "quote_count": 2,
+    "reply_count": 29,
+    "retweet_count": 36
+   },
+   "text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- TheDAO is back 🤔\n- AI Agents on Ethereum 🤖\n- Core Dev updates 🤓\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/ZCOjxvyqZh https://t.co/HE5p5dIitG",
+   "url": "https://x.com/i/status/2018265540016603386",
+   "full_text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- TheDAO is back 🤔\n- AI Agents on Ethereum 🤖\n- Core Dev updates 🤓\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/ZCOjxvyqZh https://t.co/HE5p5dIitG"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2018980728537812992"
+    ]
+   },
+   "created_at": "2026-02-04T09:39:18.000Z",
+   "edit_history_tweet_ids": [
+    "2018982686774411318"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 23,
+      "id": "1330139289418690560",
+      "start": 10,
+      "username": "thedailygwei"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "youtu.be/_f81nPn-pGU",
+      "end": 185,
+      "expanded_url": "https://youtu.be/_f81nPn-pGU",
+      "start": 162,
+      "status": 200,
+      "unwound_url": "https://www.youtube.com/watch?v=_f81nPn-pGU&feature=youtu.be",
+      "url": "https://t.co/XSqXkrMTw5"
+     },
+     {
+      "display_url": "pic.x.com/zeVRt6gp7X",
+      "end": 209,
+      "expanded_url": "https://x.com/sassal0x/status/2018982686774411318/photo/1",
+      "media_key": "3_2018980728537812992",
+      "start": 186,
+      "url": "https://t.co/zeVRt6gp7X"
+     }
+    ]
+   },
+   "id": "2018982686774411318",
+   "public_metrics": {
+    "bookmark_count": 11,
+    "impression_count": 9780,
+    "like_count": 152,
+    "quote_count": 2,
+    "reply_count": 24,
+    "retweet_count": 15
+   },
+   "text": "A special @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's episode only has one topic - what the future of Ethereum layer 2's looks like!\n\nWatch 👇\n\nhttps://t.co/XSqXkrMTw5 https://t.co/zeVRt6gp7X",
+   "url": "https://x.com/i/status/2018982686774411318",
+   "full_text": "A special @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's episode only has one topic - what the future of Ethereum layer 2's looks like!\n\nWatch 👇\n\nhttps://t.co/XSqXkrMTw5 https://t.co/zeVRt6gp7X"
+  },
+  {
+   "created_at": "2026-02-05T00:13:58.000Z",
+   "edit_history_tweet_ids": [
+    "2019202804720759107"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/DigitalAssets/…",
+      "end": 42,
+      "expanded_url": "https://twitter.com/DigitalAssets/status/2019040196214329826",
+      "start": 19,
+      "url": "https://t.co/zgFPg1ajVj"
+     }
+    ]
+   },
+   "id": "2019202804720759107",
+   "public_metrics": {
+    "bookmark_count": 16,
+    "impression_count": 27772,
+    "like_count": 525,
+    "quote_count": 11,
+    "reply_count": 21,
+    "retweet_count": 46
+   },
+   "referenced_tweets": [
+    {
+     "id": "2019040196214329826",
+     "type": "quoted"
+    }
+   ],
+   "text": "Built on Ethereum. https://t.co/zgFPg1ajVj",
+   "url": "https://x.com/i/status/2019202804720759107",
+   "full_text": "Built on Ethereum. https://t.co/zgFPg1ajVj"
+  },
+  {
+   "created_at": "2026-02-07T00:52:00.000Z",
+   "edit_history_tweet_ids": [
+    "2019937152973603160"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/VitalikButerin…",
+      "end": 39,
+      "expanded_url": "https://twitter.com/VitalikButerin/status/2019814868140933287",
+      "start": 16,
+      "url": "https://t.co/DwGAWIrvyS"
+     }
+    ]
+   },
+   "id": "2019937152973603160",
+   "public_metrics": {
+    "bookmark_count": 7,
+    "impression_count": 22161,
+    "like_count": 557,
+    "quote_count": 0,
+    "reply_count": 28,
+    "retweet_count": 20
+   },
+   "referenced_tweets": [
+    {
+     "id": "2019814868140933287",
+     "type": "quoted"
+    }
+   ],
+   "text": "That's my quant https://t.co/DwGAWIrvyS",
+   "url": "https://x.com/i/status/2019937152973603160",
+   "full_text": "That's my quant https://t.co/DwGAWIrvyS"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2021157689385156610"
+    ]
+   },
+   "created_at": "2026-02-10T09:43:02.000Z",
+   "edit_history_tweet_ids": [
+    "2021157956486680718"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 24,
+      "id": "1330139289418690560",
+      "start": 11,
+      "username": "thedailygwei"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "youtu.be/llLbaLPj4vE",
+      "end": 210,
+      "expanded_url": "https://youtu.be/llLbaLPj4vE",
+      "start": 187,
+      "status": 200,
+      "unwound_url": "https://www.youtube.com/watch?v=llLbaLPj4vE&feature=youtu.be",
+      "url": "https://t.co/4nKDREvALO"
+     },
+     {
+      "display_url": "pic.x.com/hZ063IU6NI",
+      "end": 234,
+      "expanded_url": "https://x.com/sassal0x/status/2021157956486680718/photo/1",
+      "media_key": "3_2021157689385156610",
+      "start": 211,
+      "url": "https://t.co/hZ063IU6NI"
+     }
+    ]
+   },
+   "id": "2021157956486680718",
+   "public_metrics": {
+    "bookmark_count": 2,
+    "impression_count": 4287,
+    "like_count": 84,
+    "quote_count": 2,
+    "reply_count": 13,
+    "retweet_count": 12
+   },
+   "text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- Trillion Dollar Security Dashboard 🔐\n- Layer 2 chat 🤔\n- Core dev updates 🤓\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/4nKDREvALO https://t.co/hZ063IU6NI",
+   "url": "https://x.com/i/status/2021157956486680718",
+   "full_text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- Trillion Dollar Security Dashboard 🔐\n- Layer 2 chat 🤔\n- Core dev updates 🤓\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/4nKDREvALO https://t.co/hZ063IU6NI"
+  },
+  {
+   "created_at": "2026-02-10T22:10:54.000Z",
+   "edit_history_tweet_ids": [
+    "2021346160515088640"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/zoomerfied/sta…",
+      "end": 78,
+      "expanded_url": "https://twitter.com/zoomerfied/status/2021323039502213302",
+      "start": 55,
+      "url": "https://t.co/D12Ou90bc3"
+     }
+    ]
+   },
+   "id": "2021346160515088640",
+   "public_metrics": {
+    "bookmark_count": 12,
+    "impression_count": 36173,
+    "like_count": 663,
+    "quote_count": 1,
+    "reply_count": 48,
+    "retweet_count": 36
+   },
+   "referenced_tweets": [
+    {
+     "id": "2021323039502213302",
+     "type": "quoted"
+    }
+   ],
+   "text": "Interesting that they hold almost as much ETH as BTC 👀 https://t.co/D12Ou90bc3",
+   "url": "https://x.com/i/status/2021346160515088640",
+   "full_text": "Interesting that they hold almost as much ETH as BTC 👀 https://t.co/D12Ou90bc3"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2023326856368586752"
+    ]
+   },
+   "created_at": "2026-02-16T09:49:43.000Z",
+   "edit_history_tweet_ids": [
+    "2023333966452019222"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 24,
+      "id": "1330139289418690560",
+      "start": 11,
+      "username": "thedailygwei"
+     }
+    ],
+    "urls": [
+     {
+      "description": "Subscribe to the newsletter: https://thedailygwei.substack.comFoll...",
+      "display_url": "youtu.be/aLMd0txYOMY",
+      "end": 232,
+      "expanded_url": "https://youtu.be/aLMd0txYOMY",
+      "images": [
+       {
+        "height": 360,
+        "url": "https://pbs.twimg.com/news_img/2101303130784727040/3mGq7diA?format=jpg&name=orig",
+        "width": 480
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2101303130784727040/3mGq7diA?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 209,
+      "status": 200,
+      "title": "Tomasz steps down from EF, Robinhood Chain testnet - The Daily Gwei Refuel #858 - Ethereum Updates",
+      "unwound_url": "https://www.youtube.com/watch?v=aLMd0txYOMY&feature=youtu.be",
+      "url": "https://t.co/U6B5mbqbrw"
+     },
+     {
+      "display_url": "pic.x.com/sEzxZ7X7PW",
+      "end": 256,
+      "expanded_url": "https://x.com/sassal0x/status/2023333966452019222/photo/1",
+      "media_key": "3_2023326856368586752",
+      "start": 233,
+      "url": "https://t.co/sEzxZ7X7PW"
+     }
+    ]
+   },
+   "id": "2023333966452019222",
+   "public_metrics": {
+    "bookmark_count": 2,
+    "impression_count": 25240,
+    "like_count": 152,
+    "quote_count": 3,
+    "reply_count": 20,
+    "retweet_count": 24
+   },
+   "text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- Tomasz steps down from the EF 🤔\n- Robinhood chain public testnet now live 👍\n- Core dev updates 🤓\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/U6B5mbqbrw https://t.co/sEzxZ7X7PW",
+   "url": "https://x.com/i/status/2023333966452019222",
+   "full_text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- Tomasz steps down from the EF 🤔\n- Robinhood chain public testnet now live 👍\n- Core dev updates 🤓\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/U6B5mbqbrw https://t.co/sEzxZ7X7PW"
+  },
+  {
+   "created_at": "2026-02-19T22:41:43.000Z",
+   "edit_history_tweet_ids": [
+    "2024615406280007959"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/soispoke/statu…",
+      "end": 248,
+      "expanded_url": "https://twitter.com/soispoke/status/2024487767871299767",
+      "start": 225,
+      "url": "https://t.co/75KPugpjGF"
+     }
+    ]
+   },
+   "id": "2024615406280007959",
+   "public_metrics": {
+    "bookmark_count": 7,
+    "impression_count": 14247,
+    "like_count": 268,
+    "quote_count": 0,
+    "reply_count": 32,
+    "retweet_count": 13
+   },
+   "referenced_tweets": [
+    {
+     "id": "2024487767871299767",
+     "type": "quoted"
+    }
+   ],
+   "text": "After being an avid supporter of FOCIL (and earlier iterations) for years, I'm extremely happy to see that it's going to go live in Hegota (the Ethereum network upgrade coming after Glamsterdam).\n\nHuge win for the ecosystem! https://t.co/75KPugpjGF",
+   "url": "https://x.com/i/status/2024615406280007959",
+   "full_text": "After being an avid supporter of FOCIL (and earlier iterations) for years, I'm extremely happy to see that it's going to go live in Hegota (the Ethereum network upgrade coming after Glamsterdam).\n\nHuge win for the ecosystem! https://t.co/75KPugpjGF"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2025865338089525248"
+    ]
+   },
+   "created_at": "2026-02-23T09:33:22.000Z",
+   "edit_history_tweet_ids": [
+    "2025866563556081841"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 24,
+      "id": "1330139289418690560",
+      "start": 11,
+      "username": "thedailygwei"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "youtu.be/sPN0lV0HFik",
+      "end": 204,
+      "expanded_url": "https://youtu.be/sPN0lV0HFik",
+      "start": 181,
+      "status": 429,
+      "unwound_url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DsPN0lV0HFik%26feature%3Dyoutu.be&q=EgTAhU0QGI7LqNcGIjBQuG2OcVxP01BjATqvJ-QMQ0ligVy6uFrB_XLW5bEKj99_mv3Pr4yJjU2LrAtaMukyAnJSWgFDYJK15ejvtIjR5wE",
+      "url": "https://t.co/vhhfsra3fs"
+     },
+     {
+      "display_url": "pic.x.com/i9uNQulZ5K",
+      "end": 228,
+      "expanded_url": "https://x.com/sassal0x/status/2025866563556081841/photo/1",
+      "media_key": "3_2025865338089525248",
+      "start": 205,
+      "url": "https://t.co/i9uNQulZ5K"
+     }
+    ]
+   },
+   "id": "2025866563556081841",
+   "public_metrics": {
+    "bookmark_count": 4,
+    "impression_count": 21341,
+    "like_count": 116,
+    "quote_count": 0,
+    "reply_count": 28,
+    "retweet_count": 33
+   },
+   "text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- FOCIL in Hegota 🎉\n- Core dev 2026 priorities 🤓\n- Major Base update 🤔\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/vhhfsra3fs https://t.co/i9uNQulZ5K",
+   "url": "https://x.com/i/status/2025866563556081841",
+   "full_text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- FOCIL in Hegota 🎉\n- Core dev 2026 priorities 🤓\n- Major Base update 🤔\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/vhhfsra3fs https://t.co/i9uNQulZ5K"
+  },
+  {
+   "created_at": "2026-02-23T21:31:19.000Z",
+   "edit_history_tweet_ids": [
+    "2026047241555955845"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/zachxbt/status…",
+      "end": 86,
+      "expanded_url": "https://twitter.com/zachxbt/status/2025917891678523644",
+      "start": 63,
+      "url": "https://t.co/Kg94QND2IJ"
+     }
+    ]
+   },
+   "id": "2026047241555955845",
+   "public_metrics": {
+    "bookmark_count": 2,
+    "impression_count": 15624,
+    "like_count": 148,
+    "quote_count": 2,
+    "reply_count": 25,
+    "retweet_count": 3
+   },
+   "referenced_tweets": [
+    {
+     "id": "2025917891678523644",
+     "type": "quoted"
+    }
+   ],
+   "text": "It's sad that this could be about so many businesses in crypto https://t.co/Kg94QND2IJ",
+   "url": "https://x.com/i/status/2026047241555955845",
+   "full_text": "It's sad that this could be about so many businesses in crypto https://t.co/Kg94QND2IJ"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2026156104875667456"
+    ]
+   },
+   "created_at": "2026-02-24T04:44:43.000Z",
+   "edit_history_tweet_ids": [
+    "2026156310593671588"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/4boLaNp4wh",
+      "end": 276,
+      "expanded_url": "https://x.com/sassal0x/status/2026156310593671588/photo/1",
+      "media_key": "3_2026156104875667456",
+      "start": 253,
+      "url": "https://t.co/4boLaNp4wh"
+     }
+    ]
+   },
+   "id": "2026156310593671588",
+   "public_metrics": {
+    "bookmark_count": 8,
+    "impression_count": 11085,
+    "like_count": 213,
+    "quote_count": 2,
+    "reply_count": 25,
+    "retweet_count": 13
+   },
+   "text": "Friendly reminder that there are still a lot of people in crypto, many of them \"well-liked\", that were heavily invested in the entire Terra ecosystem and would repeatedly call you a \"fudster\" if you ever called Terra what it was - a very obvious ponzi. https://t.co/4boLaNp4wh",
+   "url": "https://x.com/i/status/2026156310593671588",
+   "full_text": "Friendly reminder that there are still a lot of people in crypto, many of them \"well-liked\", that were heavily invested in the entire Terra ecosystem and would repeatedly call you a \"fudster\" if you ever called Terra what it was - a very obvious ponzi. https://t.co/4boLaNp4wh"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2029130048595476481"
+    ]
+   },
+   "created_at": "2026-03-04T09:49:55.000Z",
+   "edit_history_tweet_ids": [
+    "2029132219072299470"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 24,
+      "id": "1330139289418690560",
+      "start": 11,
+      "username": "thedailygwei"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "youtu.be/KuN85aimxLk",
+      "end": 211,
+      "expanded_url": "https://youtu.be/KuN85aimxLk",
+      "start": 188,
+      "status": 200,
+      "unwound_url": "https://www.youtube.com/watch?v=KuN85aimxLk&feature=youtu.be",
+      "url": "https://t.co/8JwWqaNRFo"
+     },
+     {
+      "display_url": "pic.x.com/ztimk93tVg",
+      "end": 235,
+      "expanded_url": "https://x.com/sassal0x/status/2029132219072299470/photo/1",
+      "media_key": "3_2029130048595476481",
+      "start": 212,
+      "url": "https://t.co/ztimk93tVg"
+     }
+    ]
+   },
+   "id": "2029132219072299470",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 38778,
+    "like_count": 127,
+    "quote_count": 6,
+    "reply_count": 13,
+    "retweet_count": 32
+   },
+   "text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- Updated Ethereum roadmap 👀\n- EF stakes 70,000 ETH 👍\n- L2Beat interop page 🤓\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/8JwWqaNRFo https://t.co/ztimk93tVg",
+   "url": "https://x.com/i/status/2029132219072299470",
+   "full_text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- Updated Ethereum roadmap 👀\n- EF stakes 70,000 ETH 👍\n- L2Beat interop page 🤓\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/8JwWqaNRFo https://t.co/ztimk93tVg"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2033483976145551360"
+    ]
+   },
+   "created_at": "2026-03-16T10:03:59.000Z",
+   "edit_history_tweet_ids": [
+    "2033484415721263464"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 24,
+      "id": "1330139289418690560",
+      "start": 11,
+      "username": "thedailygwei"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "youtu.be/kJlfuYXewLs",
+      "end": 198,
+      "expanded_url": "https://youtu.be/kJlfuYXewLs",
+      "start": 175,
+      "status": 200,
+      "unwound_url": "https://www.youtube.com/watch?v=kJlfuYXewLs&feature=youtu.be",
+      "url": "https://t.co/g3s1SZmPt0"
+     },
+     {
+      "display_url": "pic.x.com/pgYbpr3wPe",
+      "end": 222,
+      "expanded_url": "https://x.com/sassal0x/status/2033484415721263464/photo/1",
+      "media_key": "3_2033483976145551360",
+      "start": 199,
+      "url": "https://t.co/pgYbpr3wPe"
+     }
+    ]
+   },
+   "id": "2033484415721263464",
+   "public_metrics": {
+    "bookmark_count": 9,
+    "impression_count": 58287,
+    "like_count": 112,
+    "quote_count": 0,
+    "reply_count": 19,
+    "retweet_count": 28
+   },
+   "text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- The EF Mandate 🤔\n- Staked ETH ETF live 👍\n- $50mil swap MEV'd 👀\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/g3s1SZmPt0 https://t.co/pgYbpr3wPe",
+   "url": "https://x.com/i/status/2033484415721263464",
+   "full_text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- The EF Mandate 🤔\n- Staked ETH ETF live 👍\n- $50mil swap MEV'd 👀\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/g3s1SZmPt0 https://t.co/pgYbpr3wPe"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2037093402739957760"
+    ]
+   },
+   "created_at": "2026-03-26T09:31:02.000Z",
+   "edit_history_tweet_ids": [
+    "2037099999398682886"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 24,
+      "id": "1330139289418690560",
+      "start": 11,
+      "username": "thedailygwei"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "youtu.be/1_iNz6xkkpM",
+      "end": 216,
+      "expanded_url": "https://youtu.be/1_iNz6xkkpM",
+      "start": 193,
+      "status": 200,
+      "unwound_url": "https://www.youtube.com/watch?v=1_iNz6xkkpM&feature=youtu.be",
+      "url": "https://t.co/fyR3I2f2MF"
+     },
+     {
+      "display_url": "pic.x.com/0os4Q5jMRa",
+      "end": 240,
+      "expanded_url": "https://x.com/sassal0x/status/2037099999398682886/photo/1",
+      "media_key": "3_2037093402739957760",
+      "start": 217,
+      "url": "https://t.co/0os4Q5jMRa"
+     }
+    ]
+   },
+   "id": "2037099999398682886",
+   "public_metrics": {
+    "bookmark_count": 4,
+    "impression_count": 8537,
+    "like_count": 98,
+    "quote_count": 0,
+    "reply_count": 28,
+    "retweet_count": 12
+   },
+   "text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- Post-quantum Ethereum 🔐\n- Fast confirmation rule 👍\n- L1&lt;&gt;L2 relationship 🤓\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/fyR3I2f2MF https://t.co/0os4Q5jMRa",
+   "url": "https://x.com/i/status/2037099999398682886",
+   "full_text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- Post-quantum Ethereum 🔐\n- Fast confirmation rule 👍\n- L1&lt;&gt;L2 relationship 🤓\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/fyR3I2f2MF https://t.co/0os4Q5jMRa"
+  },
+  {
+   "created_at": "2026-04-07T23:51:02.000Z",
+   "edit_history_tweet_ids": [
+    "2041665082573386067"
+   ],
+   "id": "2041665082573386067",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 15118,
+    "like_count": 461,
+    "quote_count": 4,
+    "reply_count": 37,
+    "retweet_count": 49
+   },
+   "text": "In a time of geopolitical instability (shifting world order) &amp; technological uncertainty (AI, quantum threat), Ethereum stands strong as a bastion of decentralization, security, reliability &amp; censorship-resistance.\n\nAnd powering it all is ETH - the worlds best store of value.",
+   "url": "https://x.com/i/status/2041665082573386067",
+   "full_text": "In a time of geopolitical instability (shifting world order) &amp; technological uncertainty (AI, quantum threat), Ethereum stands strong as a bastion of decentralization, security, reliability &amp; censorship-resistance.\n\nAnd powering it all is ETH - the worlds best store of value."
+  },
+  {
+   "created_at": "2026-05-21T21:15:18.000Z",
+   "edit_history_tweet_ids": [
+    "2057570954461765802"
+   ],
+   "id": "2057570954461765802",
+   "public_metrics": {
+    "bookmark_count": 8,
+    "impression_count": 38922,
+    "like_count": 1015,
+    "quote_count": 9,
+    "reply_count": 97,
+    "retweet_count": 66
+   },
+   "text": "Ethereum is the Ethereum of crypto.",
+   "url": "https://x.com/i/status/2057570954461765802",
+   "full_text": "Ethereum is the Ethereum of crypto."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2057728790508560384"
+    ]
+   },
+   "created_at": "2026-05-22T10:53:13.000Z",
+   "edit_history_tweet_ids": [
+    "2057776792266768595"
+   ],
+   "id": "2057776792266768595",
+   "public_metrics": {
+    "bookmark_count": 13,
+    "impression_count": 13686,
+    "like_count": 311,
+    "quote_count": 1,
+    "reply_count": 38,
+    "retweet_count": 24
+   },
+   "text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- Personal updates ❤️\n- Core protocol news 🤓\n- ETH stake shuffle 🥩\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/k0Ze1DYXu7 https://t.co/nyamaUYZUW",
+   "url": "https://x.com/i/status/2057776792266768595",
+   "full_text": "The latest @thedailygwei Refuel is ready for your consumption! ⛽\n\nToday's topics:\n- Personal updates ❤️\n- Core protocol news 🤓\n- ETH stake shuffle 🥩\n- and much more ➕\n\nWatch 👇\n\nhttps://t.co/k0Ze1DYXu7 https://t.co/nyamaUYZUW"
+  },
+  {
+   "created_at": "2026-05-24T23:25:35.000Z",
+   "edit_history_tweet_ids": [
+    "2058690906824511585"
+   ],
+   "id": "2058690906824511585",
+   "public_metrics": {
+    "bookmark_count": 12,
+    "impression_count": 26950,
+    "like_count": 688,
+    "quote_count": 1,
+    "reply_count": 51,
+    "retweet_count": 51
+   },
+   "referenced_tweets": [
+    {
+     "id": "2058583593102844111",
+     "type": "quoted"
+    }
+   ],
+   "text": "\"The most high-value \"product\" of the ethereum blockchain, financially speaking, is ETH the asset.\"\n\nThis is the gwei. https://t.co/s31VR9V6uw",
+   "url": "https://x.com/i/status/2058690906824511585",
+   "full_text": "\"The most high-value \"product\" of the ethereum blockchain, financially speaking, is ETH the asset.\"\n\nThis is the gwei. https://t.co/s31VR9V6uw"
+  },
+  {
+   "created_at": "2026-06-05T03:58:55.000Z",
+   "edit_history_tweet_ids": [
+    "2062745958233059613"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 4,
+      "start": 0,
+      "tag": "ZEC"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/TrustlessState…",
+      "end": 101,
+      "expanded_url": "https://twitter.com/TrustlessState/status/2062367239597117616",
+      "start": 78,
+      "url": "https://t.co/hCmSIDKj5Y"
+     }
+    ]
+   },
+   "id": "2062745958233059613",
+   "public_metrics": {
+    "bookmark_count": 41,
+    "impression_count": 151149,
+    "like_count": 1930,
+    "quote_count": 16,
+    "reply_count": 186,
+    "retweet_count": 119
+   },
+   "referenced_tweets": [
+    {
+     "id": "2062367239597117616",
+     "type": "quoted"
+    }
+   ],
+   "text": "$ZEC is down 30%+ in 24 hours\n\nBut thats okay, Zcash works great regardless 👍 https://t.co/hCmSIDKj5Y",
+   "url": "https://x.com/i/status/2062745958233059613",
+   "full_text": "$ZEC is down 30%+ in 24 hours\n\nBut thats okay, Zcash works great regardless 👍 https://t.co/hCmSIDKj5Y"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2078789156856381440"
+    ]
+   },
+   "created_at": "2026-07-19T10:28:53.000Z",
+   "edit_history_tweet_ids": [
+    "2078789164313776415"
+   ],
+   "id": "2078789164313776415",
+   "public_metrics": {
+    "bookmark_count": 16,
+    "impression_count": 117687,
+    "like_count": 1096,
+    "quote_count": 8,
+    "reply_count": 155,
+    "retweet_count": 33
+   },
+   "text": "Lean Ethereum. https://t.co/myeu2tz790",
+   "url": "https://x.com/i/status/2078789164313776415",
+   "full_text": "Lean Ethereum. https://t.co/myeu2tz790"
+  },
+  {
+   "created_at": "2026-07-30T21:16:03.000Z",
+   "edit_history_tweet_ids": [
+    "2082938295412273294"
+   ],
+   "id": "2082938295412273294",
+   "public_metrics": {
+    "bookmark_count": 2,
+    "impression_count": 42706,
+    "like_count": 533,
+    "quote_count": 1,
+    "reply_count": 42,
+    "retweet_count": 31
+   },
+   "text": "11 years of Ethereum 🥳",
+   "url": "https://x.com/i/status/2082938295412273294",
+   "full_text": "11 years of Ethereum 🥳"
+  },
+  {
+   "created_at": "2026-08-19T21:22:11.000Z",
+   "edit_history_tweet_ids": [
+    "2090187596458844389"
+   ],
+   "id": "2090187596458844389",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 49931,
+    "like_count": 981,
+    "quote_count": 8,
+    "reply_count": 73,
+    "retweet_count": 48
+   },
+   "text": "Ethereum.",
+   "url": "https://x.com/i/status/2090187596458844389",
+   "full_text": "Ethereum."
+  },
+  {
+   "created_at": "2026-09-03T22:39:37.000Z",
+   "edit_history_tweet_ids": [
+    "2095642899442790907"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/polarisfnd/sta…",
+      "end": 293,
+      "expanded_url": "https://twitter.com/polarisfnd/status/2095519686687354882",
+      "start": 270,
+      "url": "https://t.co/1lKDOKzMAq"
+     }
+    ]
+   },
+   "id": "2095642899442790907",
+   "public_metrics": {
+    "bookmark_count": 30,
+    "impression_count": 48551,
+    "like_count": 276,
+    "quote_count": 1,
+    "reply_count": 84,
+    "retweet_count": 25
+   },
+   "referenced_tweets": [
+    {
+     "id": "2095519686687354882",
+     "type": "quoted"
+    }
+   ],
+   "text": "Polaris will likely be my one and only angel investment in 2026.\n\nWhat they're building is exactly what I want to see more of in Ethereum: a bringing together of existing DeFi primitives that places ETH at the center of it all.\n\nMy fellow ETH maxis, Polaris is for you. https://t.co/1lKDOKzMAq",
+   "url": "https://x.com/i/status/2095642899442790907",
+   "full_text": "Polaris will likely be my one and only angel investment in 2026.\n\nWhat they're building is exactly what I want to see more of in Ethereum: a bringing together of existing DeFi primitives that places ETH at the center of it all.\n\nMy fellow ETH maxis, Polaris is for you. https://t.co/1lKDOKzMAq"
+  }
+ ],
+ "media": {
+  "3_2008096168195346433": {
+   "height": 445,
+   "media_key": "3_2008096168195346433",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G94w01wbUAEczBz.jpg",
+   "width": 792
+  },
+  "3_2010656318403813376": {
+   "height": 445,
+   "media_key": "3_2010656318403813376",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G-dJRMfaoAA_2pP.jpg",
+   "width": 792
+  },
+  "3_2011355787948646401": {
+   "height": 339,
+   "media_key": "3_2011355787948646401",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G-nFbrma4AE08tL.png",
+   "width": 548
+  },
+  "3_2013173446142808064": {
+   "height": 445,
+   "media_key": "3_2013173446142808064",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G_A6lUCXUAAjTH1.jpg",
+   "width": 792
+  },
+  "3_2015681965685661696": {
+   "height": 445,
+   "media_key": "3_2015681965685661696",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G_kkEXja4AAdW8U.jpg",
+   "width": 792
+  },
+  "3_2018251807957606400": {
+   "height": 445,
+   "media_key": "3_2018251807957606400",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HAJFU4CaYAABGZt.jpg",
+   "width": 792
+  },
+  "3_2018980728537812992": {
+   "height": 445,
+   "media_key": "3_2018980728537812992",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HATcRozbEAAVv0t.jpg",
+   "width": 792
+  },
+  "3_2021157689385156610": {
+   "height": 445,
+   "media_key": "3_2021157689385156610",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HAyYNb7aAAIeFtY.jpg",
+   "width": 792
+  },
+  "3_2023326856368586752": {
+   "height": 445,
+   "media_key": "3_2023326856368586752",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HBRNDkpbgAAngZ7.jpg",
+   "width": 792
+  },
+  "3_2025865338089525248": {
+   "height": 445,
+   "media_key": "3_2025865338089525248",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HB1Ryp-aUAAQQ3b.jpg",
+   "width": 792
+  },
+  "3_2026156104875667456": {
+   "height": 883,
+   "media_key": "3_2026156104875667456",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HB5aPgqacAAP4ik.png",
+   "width": 961
+  },
+  "3_2029130048595476481": {
+   "height": 445,
+   "media_key": "3_2029130048595476481",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HCjrB0WawAEifAC.jpg",
+   "width": 792
+  },
+  "3_2033483976145551360": {
+   "height": 445,
+   "media_key": "3_2033483976145551360",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HDhi5waawAAsHUy.jpg",
+   "width": 792
+  },
+  "3_2037093402739957760": {
+   "height": 445,
+   "media_key": "3_2037093402739957760",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HEU1qCSbYAAsti8.jpg",
+   "width": 792
+  },
+  "3_2057728790508560384": {
+   "height": 594,
+   "media_key": "3_2057728790508560384",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HI6FbsJbYAA2q29.jpg",
+   "width": 1056
+  },
+  "3_2078789156856381440": {
+   "height": 1523,
+   "media_key": "3_2078789156856381440",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HNlXuWlbwAAHWU1.jpg",
+   "width": 1536
+  }
+ },
+ "pull_notes": "Highlights pull: monthly search windows (plus backfill windows where needed), query from:sassal0x -is:retweet -is:reply, up to 25 most recent posts per window. Original posts and quotes only. Not a complete archive."
+}

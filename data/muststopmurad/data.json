@@ -1,0 +1,1668 @@
+{
+  "slug": "muststopmurad",
+  "handle": "MustStopMurad",
+  "category": "creator_analyst",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Murad",
+    "first_name": "Murad",
+    "monogram": "MU",
+    "portrait": "media/2026-05/2026-05-22_2057895170356518978_0_video.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "arcane_vault": "Arcane Vault",
+    "vasiliy_spx6900": "Vasiliy",
+    "STPC_Pro": "STPC Pro",
+    "Matthew_C_Beck": "Matthew C. Beck",
+    "LilTibetanFox": "Lil Tibetan Fox",
+    "heehah": "Heehah",
+    "tradfinightmare": "TradFi Nightmare",
+    "shambholotus": "Shambho Lotus",
+    "sebstrail": "Sebs Trail",
+    "rootsie143": "Rootsie",
+    "realcryptocow": "Real Crypto Cow",
+    "positivepaully": "Positive Paully",
+    "notjeyzzl": "Jeyzzl",
+    "n3nolit": "N3nolit",
+    "mikesemler": "Mike Semler",
+    "jesseshaw2175": "Jesse Shaw",
+    "fangiskhan": "Fangis Khan",
+    "don_ninguno": "Don Ninguno",
+    "cptnobvious212": "Captain Obvious",
+    "ayooocousin": "Cousin",
+    "audaciouslnvest": "Audacious Invest",
+    "_czarcan_": "Czarcan",
+    "SlowAeon": "Slow Aeon",
+    "SPX_FILMMAKER": "SPX Filmmaker",
+    "ProjectAeon3333": "Project Aeon",
+    "Plutermes": "Plutermes",
+    "MustStopMurad": "Murad",
+    "JordanRiz": "Jordan Riz",
+    "GrillapeTRW": "Grillape",
+    "DexterityShow": "Dexterity Show",
+    "Cryptic_Mang": "Cryptic Mang",
+    "CountryBitcoin": "Country Bitcoin",
+    "BloodFlesh6900": "Blood Flesh",
+    "BensOpps": "Bens Opps",
+    "AlamWarsi51843": "Alam Warsi",
+    "AeonDubbing": "Aeon Dubbing",
+    "Princeton": "Princeton",
+    "aeoncharlie": "Aeon Charlie",
+    "HormuzLetter": "Hormuz Letter",
+    "jxmie273": "Jxmie",
+    "altcoindaily": "Altcoin Daily",
+    "SuperWhale12": "Super Whale"
+  },
+  "cover": {
+    "photo": "media/2026-02/2026-02-02_2018412651681079648_0_video.jpg",
+    "photo_position": "center 30%",
+    "headline_lines": [
+      "Stop Trading,",
+      "Believe In",
+      "Something"
+    ],
+    "callouts": [
+      "CRYPTO INVESTOR SINCE 2013",
+      "THE SPX6900 MOVEMENT",
+      "DELUSIONAL BULLS WILL WIN IN THE END",
+      "FLIP THE STOCK MARKET",
+      "29.8M PULLED VIEWS",
+      "363 PULLED POSTS · 477.9K LIKES · 218 ACTIVE DAYS"
+    ],
+    "edition_label": "Murad · (2026 Pulled Highlights)"
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · 25 PULLED POSTS · 2.2M VIEWS",
+        "blurb": "MURAD OPENED 2026 FIFTY POUNDS LIGHTER AND MORE CONVINCED THAN EVER. WHILE THE TIMELINE CHASED CHARTS, HE WROTE ABOUT RENT, LONELINESS AND A GENERATION LOCKED OUT OF HOMES, AND KEPT POINTING TO SPX6900 AS THE WAY OUT. BY JAN 29 HE SAW GOLD AND SILVER GOING PARABOLIC AS A PRECURSOR TO A MASSIVE CRYPTO BULL RUN.",
+        "script_left": "meet",
+        "script_right": "Murad",
+        "photo": "media/2026-05/2026-05-22_2057895170356518978_0_video.jpg",
+        "photo_position": "center 30%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/2026-01-20_fit.jpg",
+          "media/derived/indigo_editorial_bg.jpg",
+          "media/derived/indigo_editorial_bg.jpg"
+        ],
+        "days": {
+          "13": {
+            "note": "SPX6900 is a magnet for good people",
+            "media": "",
+            "sticky": true
+          },
+          "14": {
+            "note": "One word said it all: Soon.",
+            "media": ""
+          },
+          "15": {
+            "note": "Said 225,000 people already found it",
+            "media": "",
+            "sticky": true
+          },
+          "16": {
+            "note": "Lost 50 pounds in five months",
+            "media": "",
+            "sticky": true
+          },
+          "17": {
+            "note": "Corporations went from serving to farming",
+            "media": ""
+          },
+          "18": {
+            "note": "The old social contract is breaking down",
+            "media": "",
+            "sticky": true
+          },
+          "19": {
+            "note": "Your father could afford a house. You cannot.",
+            "media": ""
+          },
+          "20": {
+            "note": "Median homebuyer age rose from 39 to 59",
+            "media": "media/derived/2026-01-20_fit.jpg",
+            "caption": "Homebuyer age"
+          },
+          "21": {
+            "note": "Warned AI will cost millions their meaning",
+            "media": "",
+            "sticky": true
+          },
+          "22": {
+            "note": "Asked about the top problems of 2026",
+            "media": ""
+          },
+          "23": {
+            "note": "Buy as much SPX6900 as you can",
+            "media": ""
+          },
+          "24": {
+            "note": "GDP grew with no new net jobs in Q3 2025",
+            "media": ""
+          },
+          "25": {
+            "note": "Called it a counter-cultural lifeboat",
+            "media": "",
+            "sticky": true
+          },
+          "26": {
+            "note": "If something feels wrong, look into SPX6900",
+            "media": ""
+          },
+          "27": {
+            "note": "Said it transforms only those who persist",
+            "media": "",
+            "sticky": true
+          },
+          "28": {
+            "note": "Wrote of the families people never started",
+            "media": ""
+          },
+          "29": {
+            "note": "Gold and silver parabolic before a bull run",
+            "media": ""
+          },
+          "30": {
+            "note": "Shared the most important read of the year",
+            "media": ""
+          },
+          "31": {
+            "note": "Times like this separate the winners",
+            "media": "",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "the month he bet everything on belief",
+        "sub": "a bitcoin call to $200,000+, a new video series, and one sentence that became a creed",
+        "hero_num": "309.9K",
+        "hero_label": "views on his feb 9 call that btc would soon begin a rapid ascent to $200,000+",
+        "rows": [
+          {
+            "lead": "FEB 05",
+            "title": "A creed was born",
+            "detail": "'Delusional Bulls Will Win in the End.' drew 3,888 likes and came back in March, April, July, August and November"
+          },
+          {
+            "lead": "FEB 02",
+            "title": "Every trend pointed one way",
+            "detail": "His video Why all current Trends will benefit SPX6900 reached 277.2K views and 235 bookmarks"
+          },
+          {
+            "lead": "FEB 16",
+            "title": "Investing 2.0 went live",
+            "detail": "A new YouTube video argued that belief, not trading, is how the modern world invests"
+          },
+          {
+            "lead": "FEB 25",
+            "title": "Traders lose, believers stay",
+            "detail": "He predicted AI would replace traders, leaving belief-driven investing as the last discipline standing"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Most liked pulled post of 2026",
+            "Feb 9 BTC to $200,000+ call (5,108 likes)"
+          ],
+          [
+            "February reach",
+            "2.6M views across 20 pulled posts"
+          ],
+          [
+            "February conviction",
+            "20 active days, one post almost every day"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/2026-02-01_fit.jpg",
+          "media/derived/2026-02-02_fit.jpg",
+          "media/derived/2026-02-16_fit.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Announced a new YouTube video",
+            "media": "media/derived/2026-02-01_fit.jpg",
+            "caption": "New video"
+          },
+          "2": {
+            "note": "Why all current Trends will benefit SPX6900",
+            "media": "media/derived/2026-02-02_fit.jpg",
+            "caption": "Trends video"
+          },
+          "4": {
+            "note": "Said bitcoin maximalists quietly support it",
+            "media": ""
+          },
+          "5": {
+            "note": "Delusional Bulls Will Win in the End.",
+            "media": "",
+            "sticky": true
+          },
+          "6": {
+            "note": "The market bends to those who persist forever",
+            "media": ""
+          },
+          "8": {
+            "note": "Our Community sells Cars to buy Coins.",
+            "media": "",
+            "sticky": true
+          },
+          "9": {
+            "note": "Called BTC for a rapid ascent to $200,000+",
+            "media": "",
+            "sticky": true
+          },
+          "10": {
+            "note": "More likely to pull a 1000x than peers",
+            "media": ""
+          },
+          "11": {
+            "note": "Pictured headlines of a $239 Billion cap",
+            "media": "",
+            "sticky": true
+          },
+          "14": {
+            "note": "Pointed followers to a must-read post",
+            "media": ""
+          },
+          "15": {
+            "note": "Saw investing becoming ideological",
+            "media": "",
+            "sticky": true
+          },
+          "16": {
+            "note": "Released the Investing 2.0 video",
+            "media": "media/derived/2026-02-16_fit.jpg",
+            "caption": "Investing 2.0"
+          },
+          "17": {
+            "note": "Shared a guide to modern investing",
+            "media": ""
+          },
+          "19": {
+            "note": "Warned AI could freeze social mobility",
+            "media": "",
+            "sticky": true
+          },
+          "21": {
+            "note": "Called belief one of the last ways out",
+            "media": ""
+          },
+          "22": {
+            "note": "Pointed to the next multi-trillion opportunity",
+            "media": "",
+            "sticky": true
+          },
+          "23": {
+            "note": "Asked what displaced workers will rally behind",
+            "media": ""
+          },
+          "24": {
+            "note": "Said the play is being given right now",
+            "media": "",
+            "sticky": true
+          },
+          "25": {
+            "note": "Saw belief-driven investing outlasting traders",
+            "media": ""
+          },
+          "27": {
+            "note": "Nothing is more powerful than an idea",
+            "media": "media/derived/2026-02-27_fit.jpg",
+            "caption": "Supply chart"
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · THE SUPPLY SQUEEZE HE CALLED HIS MOST IMPORTANT VIDEO",
+        "bot_label": "17 PULLED POSTS · 1.5M VIEWS · 28.4K LIKES",
+        "photo1": "media/derived/2026-03-03_left_fit.jpg",
+        "tape1": "supply squeeze",
+        "photo2": "media/2026-03/2026-03-11_2031838732983177701_0_photo.jpg",
+        "tape2": "flip the stock market",
+        "notes": [
+          [
+            "MAR 03",
+            "THIS IS THE MOST IMPORTANT VIDEO I HAVE EVER MADE. THE COMING SPX6900 SUPPLY SQUEEZE"
+          ],
+          [
+            "MAR 10",
+            "FORTUNES OF THE FUTURE COME FROM SPIRIT, NOT HARDWARE OR SOFTWARE. STOP TRADING AND BELIEVE IN SOMETHING."
+          ],
+          [
+            "MAR 30",
+            "THE MOST INSANE PARABOLA IS COMING. 249.0K VIEWS AND 3,585 LIKES"
+          ]
+        ],
+        "title": "the supply squeeze month"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/2026-03-03_fit.jpg",
+          "media/derived/2026-03-11_fit.jpg",
+          "media/derived/2026-03-17_fit.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Asked daily what today is like btc in 2011",
+            "media": ""
+          },
+          "2": {
+            "note": "Listed why degrees and houses stopped working",
+            "media": "",
+            "sticky": true
+          },
+          "3": {
+            "note": "Released The Coming SPX6900 Supply Squeeze",
+            "media": "media/derived/2026-03-03_fit.jpg",
+            "caption": "Supply squeeze"
+          },
+          "4": {
+            "note": "A Massive SPX6900 Supply Shock is Coming.",
+            "media": ""
+          },
+          "6": {
+            "note": "Said the token is a vessel that must exist",
+            "media": "",
+            "sticky": true
+          },
+          "8": {
+            "note": "People would rather flip the stock market",
+            "media": ""
+          },
+          "10": {
+            "note": "Stop Trading and Believe in Something.",
+            "media": "",
+            "sticky": true
+          },
+          "11": {
+            "note": "Called it the greatest product market fit",
+            "media": "media/derived/2026-03-11_fit.jpg",
+            "caption": "Flip market"
+          },
+          "13": {
+            "note": "Said traders will be hurt by AI, believers not",
+            "media": ""
+          },
+          "15": {
+            "note": "Delusional Bulls Will Win in the End.",
+            "media": "",
+            "sticky": true
+          },
+          "17": {
+            "note": "Shared his latest talk on SPX6900 and markets",
+            "media": "media/derived/2026-03-17_fit.jpg",
+            "caption": "Market talk"
+          },
+          "19": {
+            "note": "Doing in 2.5 years what took btc 4 to 5",
+            "media": ""
+          },
+          "22": {
+            "note": "Shared community art about the next dimension",
+            "media": ""
+          },
+          "25": {
+            "note": "Soon SPX6900 will be everywhere",
+            "media": "",
+            "sticky": true
+          },
+          "26": {
+            "note": "Called the sideways market boring, not bearish",
+            "media": ""
+          },
+          "27": {
+            "note": "2008 gave bitcoin, AI gives SPX6900",
+            "media": "",
+            "sticky": true
+          },
+          "30": {
+            "note": "The most insane parabola is coming.",
+            "media": "",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "april, when the movement stepped outside",
+        "sub": "irl events were announced, the creed came back louder, and the upside talk got serious",
+        "hero_num": "307.4K",
+        "hero_label": "views when Delusional Bulls Will Win in the End. returned on april 10",
+        "hits": [
+          {
+            "meta": "APR 07",
+            "text": "Announced a community-run Amsterdam conference with 85+ Aeons flying in",
+            "stat": "85+ aeons"
+          },
+          {
+            "meta": "APR 09",
+            "text": "SPX6900 expansion from Online to the Real World has begun.",
+            "stat": "5 events"
+          },
+          {
+            "meta": "APR 28",
+            "text": "SPX6900 has 1,000x-100,000x upside from here. I am stone cold serious.",
+            "stat": "286.7K views"
+          },
+          {
+            "meta": "APR 29",
+            "text": "Community is the only thing that matters in Crypto.",
+            "stat": "2,745 likes"
+          }
+        ],
+        "mantra": {
+          "quote": "Deep down, People want Belief, not Gambling.",
+          "meta": "APR 03 · 106.9K VIEWS"
+        },
+        "footer_rows": [
+          [
+            "April pulled posts",
+            "23 posts, 23 active days"
+          ],
+          [
+            "April reach",
+            "2.3M views and 44.3K likes"
+          ],
+          [
+            "April replies",
+            "6,840 replies from the community"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/2026-04-27_fit.jpg",
+          "media/derived/2026-04-30_fit.jpg",
+          "media/derived/indigo_editorial_bg.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Called the rise to $1T an epic story",
+            "media": "",
+            "sticky": true
+          },
+          "3": {
+            "note": "Deep down, People want Belief, not Gambling.",
+            "media": ""
+          },
+          "4": {
+            "note": "What's coming will be bigger than expected",
+            "media": "",
+            "sticky": true
+          },
+          "5": {
+            "note": "Compared its base to early DOGE and PEPE",
+            "media": ""
+          },
+          "6": {
+            "note": "Said altcoin season will be very concentrated",
+            "media": "",
+            "sticky": true
+          },
+          "7": {
+            "note": "Announced the Amsterdam conference for May 9",
+            "media": ""
+          },
+          "9": {
+            "note": "Expansion from online to the real world began",
+            "media": ""
+          },
+          "10": {
+            "note": "Delusional Bulls Will Win in the End.",
+            "media": "",
+            "sticky": true
+          },
+          "11": {
+            "note": "Called it the strongest narrative in crypto",
+            "media": ""
+          },
+          "12": {
+            "note": "The greatest Supply Squeeze is loading",
+            "media": "",
+            "sticky": true
+          },
+          "13": {
+            "note": "The best time to accumulate is now.",
+            "media": ""
+          },
+          "15": {
+            "note": "Said the highest impact thing is making videos",
+            "media": "",
+            "sticky": true
+          },
+          "16": {
+            "note": "Looked for the next passionate army",
+            "media": ""
+          },
+          "19": {
+            "note": "Predicted a swift move past $100B",
+            "media": "",
+            "sticky": true
+          },
+          "20": {
+            "note": "Best Performer of the Cycle, he wrote",
+            "media": ""
+          },
+          "21": {
+            "note": "Asked for the asset that still looks weird",
+            "media": "",
+            "sticky": true
+          },
+          "22": {
+            "note": "Told funds to buy 1% and hold cold",
+            "media": ""
+          },
+          "24": {
+            "note": "Repeated his warning about AI and worth",
+            "media": ""
+          },
+          "26": {
+            "note": "Argued movements need 2 to 3 years to form",
+            "media": "",
+            "sticky": true
+          },
+          "27": {
+            "note": "Said belief runs deeper than btc or eth did",
+            "media": "media/derived/2026-04-27_fit.jpg",
+            "caption": "Belief vs BTC"
+          },
+          "28": {
+            "note": "Claimed 1,000x to 100,000x upside, seriously",
+            "media": "",
+            "sticky": true
+          },
+          "29": {
+            "note": "Community is the only thing that matters",
+            "media": "",
+            "sticky": true
+          },
+          "30": {
+            "note": "Most people don't understand SPX6900 in 2026",
+            "media": "media/derived/2026-04-30_fit.jpg",
+            "caption": "Believe curve"
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "May 2026",
+        "top_right": "Amsterdam, and the community finally met in person",
+        "mid_caption": "125+ people flew in for the SPX6900 Amsterdam Conference on May 9",
+        "center_quote": "There will be nothing left except for Community.",
+        "photo": "media/2026-05/2026-05-10_2053572218894815402_1_photo.jpg",
+        "bot_label": "May 10, 2026 · the Aeons together after the Amsterdam Conference · 23 pulled posts · 3,507 bookmarks, his most saved month"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/2026-05-10_fit.jpg",
+          "media/derived/2026-05-12_fit.jpg",
+          "media/derived/2026-05-20_fit.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "Told the community to make videos",
+            "media": "",
+            "sticky": true
+          },
+          "4": {
+            "note": "Said one coin could be worth 37,500 dollars",
+            "media": ""
+          },
+          "5": {
+            "note": "Saw BTC quietly preparing for $222,000",
+            "media": "",
+            "sticky": true
+          },
+          "6": {
+            "note": "Spoke to the permanent underclass",
+            "media": ""
+          },
+          "7": {
+            "note": "Going to flip the entire stock market",
+            "media": "",
+            "sticky": true
+          },
+          "8": {
+            "note": "Called it the top crypto event",
+            "media": ""
+          },
+          "9": {
+            "note": "Amsterdam Conference went live, he presented",
+            "media": "",
+            "sticky": true
+          },
+          "10": {
+            "note": "Shared photos from the Amsterdam gathering",
+            "media": "media/derived/2026-05-10_fit.jpg",
+            "caption": "Amsterdam hall"
+          },
+          "12": {
+            "note": "Showed the community growing year by year",
+            "media": "media/derived/2026-05-12_fit.jpg",
+            "caption": "2024 to 2026"
+          },
+          "14": {
+            "note": "Belief-driven investing becomes the only path",
+            "media": "",
+            "sticky": true
+          },
+          "16": {
+            "note": "Everything so far was simply Training",
+            "media": "",
+            "sticky": true
+          },
+          "17": {
+            "note": "Cryptoassets are Communities, not Businesses",
+            "media": ""
+          },
+          "18": {
+            "note": "Announced a YouTube competition, 50,000 SPX",
+            "media": "",
+            "sticky": true
+          },
+          "20": {
+            "note": "Released his first $1 million video",
+            "media": "media/derived/2026-05-20_fit.jpg",
+            "caption": "$1,000,000 video"
+          },
+          "21": {
+            "note": "Announced a South Carolina conference June 27",
+            "media": ""
+          },
+          "22": {
+            "note": "How I would make my first $1,000,000",
+            "media": ""
+          },
+          "23": {
+            "note": "Praised a 33-page community thesis",
+            "media": "",
+            "sticky": true
+          },
+          "25": {
+            "note": "0 peptides, just beef, running and spx6900",
+            "media": "media/derived/2026-05-25_fit.jpg",
+            "caption": "Beef and running"
+          },
+          "26": {
+            "note": "Shared Dr. Jesse Shaw's Amsterdam talk",
+            "media": "media/derived/2026-05-26_fit.jpg",
+            "caption": "Jesse Shaw talk"
+          },
+          "28": {
+            "note": "Released This Crypto is the next Bitcoin",
+            "media": "media/derived/2026-05-28_fit.jpg",
+            "caption": "Next Bitcoin"
+          },
+          "29": {
+            "note": "The next Bitcoin is going to be an Idea",
+            "media": "",
+            "sticky": true
+          },
+          "31": {
+            "note": "Said future work looks like a community",
+            "media": "",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/derived/indigo_editorial_bg.jpg",
+        "headline1": "Re-Accumulation Summer",
+        "headline2": "Sunday Spaces came back, Korea listed the coin, and South Carolina gathered",
+        "widget_title": "June 2026 in his own words",
+        "big_stat": "23 active days",
+        "rows": [
+          [
+            "Jun 10",
+            "DCA slowly all summer"
+          ],
+          [
+            "Jun 14",
+            "Volleyball Practice returns"
+          ],
+          [
+            "Jun 16",
+            "Listed on UpBit and BitHumb"
+          ],
+          [
+            "Jun 27",
+            "South Carolina Conference"
+          ],
+          [
+            "Jun 30",
+            "SPX6900 is the new Bitcoin"
+          ]
+        ],
+        "bottom_note": "25 pulled posts · 1.6M views · 27.3K likes"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/2026-06-16_fit.jpg",
+          "media/derived/indigo_editorial_bg.jpg",
+          "media/derived/indigo_editorial_bg.jpg"
+        ],
+        "days": {
+          "6": {
+            "note": "Look for community, not utility",
+            "media": "",
+            "sticky": true
+          },
+          "7": {
+            "note": "Flipping the Stock Market is the biggest thing",
+            "media": ""
+          },
+          "8": {
+            "note": "The 1,000x opportunity lies with humans",
+            "media": "",
+            "sticky": true
+          },
+          "9": {
+            "note": "Reminded everyone of the video competition",
+            "media": ""
+          },
+          "10": {
+            "note": "Re-Accumulation Summer. DCA slowly.",
+            "media": "",
+            "sticky": true
+          },
+          "11": {
+            "note": "Revived the Sunday Spaces tradition",
+            "media": ""
+          },
+          "13": {
+            "note": "Volleyball Practice returns tomorrow",
+            "media": "",
+            "sticky": true
+          },
+          "14": {
+            "note": "Sunday Spaces back after a 2 year hiatus",
+            "media": ""
+          },
+          "15": {
+            "note": "Is the most Bitcoin-like thing Bitcoin?",
+            "media": "",
+            "sticky": true
+          },
+          "16": {
+            "note": "Listed on UpBit and BitHumb in South Korea",
+            "media": "media/derived/2026-06-16_fit.jpg",
+            "caption": "Korea listing"
+          },
+          "17": {
+            "note": "Walked downtown where nobody knew yet",
+            "media": "",
+            "sticky": true
+          },
+          "18": {
+            "note": "Said 99% made it by not trading",
+            "media": ""
+          },
+          "19": {
+            "note": "Listed a week of community-hosted events",
+            "media": ""
+          },
+          "20": {
+            "note": "Announced Volleyball Practice Vol 2",
+            "media": ""
+          },
+          "21": {
+            "note": "Shared the Sunday Spaces link",
+            "media": ""
+          },
+          "22": {
+            "note": "A butterfly's wings can turn into a storm",
+            "media": "",
+            "sticky": true
+          },
+          "23": {
+            "note": "Buy now while it is still undervalued",
+            "media": ""
+          },
+          "25": {
+            "note": "Placed inside a system never built for you",
+            "media": "",
+            "sticky": true
+          },
+          "26": {
+            "note": "South Carolina Conference starts tomorrow",
+            "media": ""
+          },
+          "27": {
+            "note": "South Carolina Conference started live",
+            "media": ""
+          },
+          "28": {
+            "note": "Shared the Sunday Spaces link",
+            "media": ""
+          },
+          "29": {
+            "note": "Called vibe coding study a waste of time",
+            "media": "",
+            "sticky": true
+          },
+          "30": {
+            "note": "Bitcoin is the new Gold, SPX the new Bitcoin",
+            "media": "",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "a movement is only as strong as its makers",
+        "sub": "july belonged to the aeons who made videos, hosted spaces and kept showing up",
+        "hero_num": "27",
+        "hero_label": "creators awarded when he raised the youtube competition prize pool on july 2",
+        "rows": [
+          {
+            "lead": "JUL 02",
+            "title": "The video makers",
+            "detail": "So many amazing videos came in that he awarded prizes to 27 people instead of the original 10"
+          },
+          {
+            "lead": "SUNDAYS",
+            "title": "The Volleyball Practice crew",
+            "detail": "Sunday Spaces ran week after week, from Vol 4 on July 5 through Vol 7 on July 26"
+          },
+          {
+            "lead": "JUL 09",
+            "title": "The community artists",
+            "detail": "He shared a community film with one line: Never be standard and poor."
+          },
+          {
+            "lead": "JUL 21",
+            "title": "The believers who wrote it down",
+            "detail": "Quoted a community line: the world needs spx6900 today as much as it needed bitcoin in 2009"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Most watched July post",
+            "6 Secrets to Get Rich in Crypto (241.5K views)"
+          ],
+          [
+            "Most liked July post",
+            "It always takes a little longer (3,957 likes)"
+          ],
+          [
+            "July activity",
+            "23 pulled posts · 2.2M views · 22 active days"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/2026-07-01_fit.jpg",
+          "media/derived/2026-07-03_fit.jpg",
+          "media/derived/2026-07-09_fit.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Announced 6 Secrets to Get Rich in Crypto",
+            "media": "media/derived/2026-07-01_fit.jpg",
+            "caption": "6 rules video"
+          },
+          "2": {
+            "note": "Named the YouTube competition winners",
+            "media": "",
+            "sticky": true
+          },
+          "3": {
+            "note": "6 Secrets to Get Rich in Crypto",
+            "media": "media/derived/2026-07-03_fit.jpg",
+            "caption": "706 saves"
+          },
+          "4": {
+            "note": "Announced Volleyball Practice Volume 4",
+            "media": ""
+          },
+          "5": {
+            "note": "Shared the Sunday Spaces link",
+            "media": "",
+            "sticky": true
+          },
+          "6": {
+            "note": "Normies didn't understand btc at first",
+            "media": "",
+            "sticky": true
+          },
+          "9": {
+            "note": "Never be standard and poor.",
+            "media": "media/derived/2026-07-09_fit.jpg",
+            "caption": "Community film"
+          },
+          "10": {
+            "note": "The bottom 99% want a new asset",
+            "media": ""
+          },
+          "11": {
+            "note": "Announced Volleyball Practice Vol 5",
+            "media": "",
+            "sticky": true
+          },
+          "12": {
+            "note": "Shared the Sunday Spaces link",
+            "media": ""
+          },
+          "14": {
+            "note": "It always takes a little longer",
+            "media": "",
+            "sticky": true
+          },
+          "16": {
+            "note": "Pointed to an article on securing your future",
+            "media": ""
+          },
+          "18": {
+            "note": "Announced Volleyball Practice Vol 6",
+            "media": "",
+            "sticky": true
+          },
+          "19": {
+            "note": "Shared the Sunday Spaces link",
+            "media": ""
+          },
+          "21": {
+            "note": "Shared a community quote about 2009 bitcoin",
+            "media": "",
+            "sticky": true
+          },
+          "22": {
+            "note": "The longer it takes, the higher it will go.",
+            "media": ""
+          },
+          "24": {
+            "note": "Delusional Bulls Will Win in the End.",
+            "media": "",
+            "sticky": true
+          },
+          "25": {
+            "note": "Announced Volleyball Practice Vol 7",
+            "media": ""
+          },
+          "26": {
+            "note": "Shared the Sunday Spaces link",
+            "media": "",
+            "sticky": true
+          },
+          "27": {
+            "note": "GDP up, median happiness down",
+            "media": "media/derived/2026-07-27_fit.jpg",
+            "caption": "GDP vs happiness"
+          },
+          "29": {
+            "note": "Shared a collage of the community together",
+            "media": "media/derived/2026-07-29_fit.jpg",
+            "caption": "Community collage"
+          },
+          "30": {
+            "note": "Hold the right asset for years",
+            "media": "",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "august, the loudest month of his year",
+        "sub": "one sentence became his most viewed post, and the last week turned into a daily sermon on holding",
+        "hero_num": "4.2M",
+        "hero_label": "views across 40 pulled posts in august, his biggest month by views",
+        "rows": [
+          {
+            "lead": "AUG 12",
+            "title": "Unite into one coin",
+            "detail": "The only way to win is to unite into one coin. It reached 325.7K views, his top pulled post of 2026"
+          },
+          {
+            "lead": "AUG 04",
+            "title": "Buying here felt like 2023",
+            "detail": "Buying crypto here is like buying crypto in 2023, and it drew 3,499 likes"
+          },
+          {
+            "lead": "AUG 28",
+            "title": "Seven posts in one day",
+            "detail": "He wrote that the #1 reason most people never make money in Crypto is that they can't hold"
+          },
+          {
+            "lead": "AUG 30",
+            "title": "One token, ten thousand times",
+            "detail": "Fear the man who shills one token 10,000 times, he posted to 169.7K views"
+          }
+        ],
+        "footer_rows": [
+          [
+            "August likes",
+            "57.1K likes across 40 pulled posts"
+          ],
+          [
+            "August replies",
+            "8,099 replies"
+          ],
+          [
+            "August active days",
+            "20 active days"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/2026-08-27_fit.jpg",
+          "media/derived/2026-08-28_fit.jpg",
+          "media/derived/indigo_editorial_bg.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Announced Volleyball Practice Vol 8",
+            "media": "",
+            "sticky": true
+          },
+          "2": {
+            "note": "Shared the Sunday Spaces link",
+            "media": ""
+          },
+          "3": {
+            "note": "Revealed a new profile picture: Aeon Online",
+            "media": "",
+            "sticky": true
+          },
+          "4": {
+            "note": "Buying crypto here feels like 2023",
+            "media": "",
+            "sticky": true
+          },
+          "5": {
+            "note": "The Next Crypto Bull Market is Coming.",
+            "media": ""
+          },
+          "6": {
+            "note": "What matters is multi-cycle belief",
+            "media": "",
+            "sticky": true
+          },
+          "7": {
+            "note": "Shared community art about lost humanity",
+            "media": ""
+          },
+          "8": {
+            "note": "Announced Volleyball Practice Vol 9",
+            "media": "",
+            "sticky": true
+          },
+          "9": {
+            "note": "Shared the Sunday Spaces link",
+            "media": ""
+          },
+          "10": {
+            "note": "All you have to do is Hold.",
+            "media": "",
+            "sticky": true
+          },
+          "11": {
+            "note": "Saw the cypherpunk ethos migrating",
+            "media": "",
+            "sticky": true
+          },
+          "12": {
+            "note": "The only way to win is to unite into one coin.",
+            "media": ""
+          },
+          "13": {
+            "note": "Saw bitcoin's secret ingredient again",
+            "media": ""
+          },
+          "14": {
+            "note": "Success is the consequence of the Flippening",
+            "media": "",
+            "sticky": true
+          },
+          "15": {
+            "note": "Announced Volleyball Practice Vol 10",
+            "media": ""
+          },
+          "27": {
+            "note": "The Memecoin Supercycle hasn't even begun.",
+            "media": "media/derived/2026-08-27_fit.jpg",
+            "sticky": true,
+            "caption": "MC targets"
+          },
+          "28": {
+            "note": "Most people never make money: they can't hold",
+            "media": "media/derived/2026-08-28_fit.jpg",
+            "caption": "Hope before euphoria"
+          },
+          "29": {
+            "note": "Grab at least 10,000 spx6900",
+            "media": ""
+          },
+          "30": {
+            "note": "Fear the man who shills one token 10,000 times",
+            "media": ""
+          },
+          "31": {
+            "note": "Your biggest enemy is your impatience.",
+            "media": "",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · 50 PULLED POSTS · 4.1M VIEWS · 58.8K LIKES",
+        "lines": [
+          "If you can't",
+          "hold,",
+          "you won't",
+          "be rich."
+        ],
+        "detail_photo": "media/2026-09/2026-09-21_2102056580090917096_1_photo.jpg",
+        "main_photo": "media/derived/2026-09-21_unemployment_main.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/2026-09-21_anxiety_fit.jpg",
+          "media/derived/indigo_editorial_bg.jpg",
+          "media/derived/indigo_editorial_bg.jpg"
+        ],
+        "days": {
+          "10": {
+            "note": "Believing will become the only way to win",
+            "media": "",
+            "sticky": true
+          },
+          "11": {
+            "note": "The 5+ year HODL coin goes above $1 Trillion",
+            "media": ""
+          },
+          "12": {
+            "note": "They want us to Trade. We will Diamond-hand.",
+            "media": "",
+            "sticky": true
+          },
+          "13": {
+            "note": "Who will Boomers sell their houses to?",
+            "media": "",
+            "sticky": true
+          },
+          "14": {
+            "note": "Memecoins are about Persistence, not Attention",
+            "media": ""
+          },
+          "15": {
+            "note": "If you can't hold - you won't be rich.",
+            "media": "",
+            "sticky": true
+          },
+          "20": {
+            "note": "Believing and diamondhanding is the only way",
+            "media": ""
+          },
+          "21": {
+            "note": "Wrote about a generation too anxious for kids",
+            "media": "media/derived/2026-09-21_anxiety_fit.jpg",
+            "caption": "Anxiety by age"
+          },
+          "22": {
+            "note": "SPX6900 is going to flip SPX500.",
+            "media": "",
+            "sticky": true
+          },
+          "23": {
+            "note": "Called SPX6900 to $69,000",
+            "media": "",
+            "sticky": true
+          },
+          "24": {
+            "note": "Coins are a social phenomenon, not tech",
+            "media": ""
+          },
+          "25": {
+            "note": "My parents paid $100k, I pay $800k",
+            "media": "",
+            "sticky": true
+          },
+          "26": {
+            "note": "find the hardest asset no one understands",
+            "media": ""
+          },
+          "27": {
+            "note": "Crypto is a People game, not charting",
+            "media": "",
+            "sticky": true
+          },
+          "28": {
+            "note": "Shared takeaways from his 4th cycle",
+            "media": ""
+          },
+          "29": {
+            "note": "Judge a coin by its social network",
+            "media": ""
+          },
+          "30": {
+            "note": "The speed ahead will shock even Aeons",
+            "media": "",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/indigo_editorial_bg.jpg",
+        "search_text": "Two stops on Murad's October road",
+        "stops": [
+          {
+            "num": "01",
+            "label": "Oct 27 · Biggest crypto asset",
+            "photo": "media/derived/2026-10-27_stop.jpg"
+          },
+          {
+            "num": "02",
+            "label": "Oct 30 · Film stills and the coin",
+            "photo": "media/derived/2026-10-30_stop.jpg"
+          }
+        ],
+        "leg_labels": [],
+        "mantra_note": "Oct 8: I have never felt this bullish in my entire life. 209.8K views · 42 pulled posts · 3.3M views in October"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/2026-10-28_fit.jpg",
+          "media/derived/2026-10-30_fit.jpg",
+          "media/derived/indigo_editorial_bg.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Stop Trading and Believe in Something",
+            "media": "",
+            "sticky": true
+          },
+          "2": {
+            "note": "Gradually, then suddenly.",
+            "media": "",
+            "sticky": true
+          },
+          "3": {
+            "note": "Announced the Sunday Spaces",
+            "media": "",
+            "sticky": true
+          },
+          "4": {
+            "note": "If only you knew how good things will be",
+            "media": ""
+          },
+          "5": {
+            "note": "SPX6900 is the next Bitcoin.",
+            "media": "",
+            "sticky": true
+          },
+          "6": {
+            "note": "It will all begin when you least expect it.",
+            "media": ""
+          },
+          "8": {
+            "note": "Never felt this bullish in my life",
+            "media": ""
+          },
+          "9": {
+            "note": "100,000x comes from seeing what few see",
+            "media": ""
+          },
+          "10": {
+            "note": "Announced the Sunday Spaces",
+            "media": "",
+            "sticky": true
+          },
+          "11": {
+            "note": "Shared the Sunday Spaces link",
+            "media": ""
+          },
+          "12": {
+            "note": "Stop trading, believe, diamondhand, persist",
+            "media": "",
+            "sticky": true
+          },
+          "13": {
+            "note": "Imagined managers rotating at $1 Trillion",
+            "media": ""
+          },
+          "14": {
+            "note": "Set a goal of 69K subreddit members",
+            "media": "",
+            "sticky": true
+          },
+          "15": {
+            "note": "One memecoin will Flip the Stock Market",
+            "media": ""
+          },
+          "27": {
+            "note": "It will become the biggest Crypto Asset",
+            "media": "",
+            "sticky": true
+          },
+          "28": {
+            "note": "Invited Aeons to start meetups in their cities",
+            "media": "media/derived/2026-10-28_fit.jpg",
+            "caption": "Meetup collage"
+          },
+          "29": {
+            "note": "This coming bull run will bring headlines",
+            "media": "",
+            "sticky": true
+          },
+          "30": {
+            "note": "Shared film stills beside the SPX6900 coin",
+            "media": "media/derived/2026-10-30_fit.jpg",
+            "caption": "Film stills"
+          },
+          "31": {
+            "note": "Something big is coming",
+            "media": "",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/indigo_editorial_bg.jpg",
+        "kicker": "NOVEMBER 2026 · 50 PULLED POSTS · 2.8M VIEWS · 47.9K LIKES",
+        "title_html": "reasons to follow (or unfollow) murad",
+        "notes": [
+          "will tell you to stop trading and believe in something",
+          "posts Delusional Bulls Will Win in the End again and again",
+          "gets more excited every time prices go down",
+          "calls patience your only real competition in crypto",
+          "sees the next trillion dollar asset as a tokenized movement",
+          "hosts Sunday Spaces he calls Volleyball Practice"
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/indigo_editorial_bg.jpg",
+          "media/derived/indigo_editorial_bg.jpg",
+          "media/derived/indigo_editorial_bg.jpg"
+        ],
+        "days": {
+          "11": {
+            "note": "Bullish.",
+            "media": "",
+            "sticky": true
+          },
+          "12": {
+            "note": "If you are patient, Crypto gives everything",
+            "media": "",
+            "sticky": true
+          },
+          "13": {
+            "note": "This is when most will get bearish",
+            "media": "",
+            "sticky": true
+          },
+          "14": {
+            "note": "Getting late 2022, early 2023 vibes",
+            "media": ""
+          },
+          "15": {
+            "note": "This is where dumb money sells",
+            "media": ""
+          },
+          "26": {
+            "note": "Now is when that Glory is earned.",
+            "media": "",
+            "sticky": true
+          },
+          "27": {
+            "note": "Strongest memes: Dollar, Bitcoin, SPX6900",
+            "media": ""
+          },
+          "28": {
+            "note": "The next Trillion Dollar Asset is a Movement",
+            "media": ""
+          },
+          "29": {
+            "note": "Watch communities still here and going harder",
+            "media": ""
+          },
+          "30": {
+            "note": "The market rewards patience more than anything",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "the words Murad held onto all year",
+        "rows": [
+          "Q K 2 0 2 6 M R T V P X N",
+          "W S P X 6 9 0 0 K Z R B J",
+          "L B E L I E V E Q 3 6 3 T",
+          "M P H O L D X 2 9 . 8 M D",
+          "U N M O V E M E N T K P F",
+          "R C O M M U N I T Y Z Q S",
+          "A V F L I P S T O C K H B",
+          "D T Q P E R S I S T V W X",
+          "K M 4 7 7 . 9 K P N D V B",
+          "J R W 2 1 8 X 2 2 . 4 K M",
+          "C F H A E O N S Z K V R X"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 9,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 7,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "len": 9,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 6,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 3,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "len": 6,
+            "kind": "num"
+          },
+          {
+            "row": 9,
+            "col": 3,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 9,
+            "col": 7,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 3,
+            "len": 5,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 3,
+          "col": 0,
+          "len": 5
+        },
+        "legend_words": "SPX6900 (169) · COMMUNITY (42) · STOCK MARKET (37) · MOVEMENT (32) · FLIP (30) · BITCOIN (24) · BELIEVE (17) · HOLD (17) · PERSIST · AEONS",
+        "legend_numbers": "2026 · 363 PULLED POSTS · 29.8M VIEWS · 477.9K LIKES · 218 ACTIVE DAYS · 22.4K BOOKMARKS",
+        "strip_left": "December closed with a promise to everyone still here: all your competitors have already quit.",
+        "strip_right": "25 pulled posts<br/>1.2M views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/indigo_editorial_bg.jpg",
+          "media/derived/indigo_editorial_bg.jpg",
+          "media/derived/indigo_editorial_bg.jpg"
+        ],
+        "days": {
+          "15": {
+            "note": "We are so early",
+            "media": "",
+            "sticky": true
+          },
+          "16": {
+            "note": "Called movement coins the outperformers",
+            "media": ""
+          },
+          "17": {
+            "note": "Everything is aligning for a bullish setup",
+            "media": "",
+            "sticky": true
+          },
+          "18": {
+            "note": "Congratulated everyone still standing",
+            "media": ""
+          },
+          "19": {
+            "note": "Shared his most important interview of 2026",
+            "media": ""
+          },
+          "20": {
+            "note": "On the precipice of the biggest bull run",
+            "media": "",
+            "sticky": true
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "photos": [
+      "media/2026-05/2026-05-22_2057895170356518978_0_video.jpg",
+      "media/2026-05/2026-05-10_2053572218894815402_1_photo.jpg",
+      "media/2026-02/2026-02-02_2018412651681079648_0_video.jpg",
+      "media/2026-10/2026-10-28_2115526254124523831_0_photo.jpg",
+      "media/2026-07/2026-07-29_2082564523827876240_0_photo.jpg"
+    ],
+    "headline_html": "persist forever, [[believe]] anyway",
+    "subhead": "363 pulled posts from Jan 13 to Dec 20, 2026: one coin, one community, and a year spent asking people to stop trading and believe in something.",
+    "stats": [
+      {
+        "value": "363",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "29.8M",
+        "label": "Pulled Views"
+      },
+      {
+        "value": "477.9K",
+        "label": "Likes"
+      },
+      {
+        "value": "22,356",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "Murad · Jan 13 to Dec 20, 2026 · 218 active days"
+  }
+}

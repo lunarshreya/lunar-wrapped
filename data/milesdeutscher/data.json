@@ -1,0 +1,1135 @@
+{
+  "slug": "milesdeutscher",
+  "handle": "milesdeutscher",
+  "category": "creator_analyst",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Miles Deutscher",
+    "first_name": "Miles",
+    "monogram": "MD",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "0xsammy": "Sammy",
+    "_fabianhd": "Fabian",
+    "abcampbell": "Campbell",
+    "aiedge_": "AI Edge",
+    "anatolikopadze": "Anatoli Kopadze",
+    "base": "Base",
+    "bot": "Bot",
+    "concordium": "Concordium",
+    "deutscherclips": "Deutscher Clips",
+    "dgt10011": "Jeff Park",
+    "firebase": "Firebase",
+    "genlayer": "GenLayer",
+    "gregisenberg": "Greg Isenberg",
+    "grok": "Grok",
+    "grvt_io": "GRVT",
+    "hosseeb": "Haseeb",
+    "mileshighclub_": "Miles High Club",
+    "minara": "Minara",
+    "openai": "OpenAI",
+    "paradisexbt_": "Paradise",
+    "rasmic": "Micky",
+    "sama": "Sam Altman",
+    "supabase": "Supabase",
+    "supermemory": "Supermemory",
+    "theunipcs": "Bonk Guy",
+    "tradermorin": "Morin",
+    "tradesdontlie": "Tradesdontlie",
+    "tradingview": "TradingView",
+    "vasuman": "Vasuman"
+  },
+  "cover": {
+    "photo": "media/2026-05/2026-05-28_2059831096481878246_0_photo.jpg",
+    "photo_position": "center 62%",
+    "headline_lines": [
+      "Bookmark This,",
+      "Then Build It"
+    ],
+    "callouts": [
+      "OBSESSED WITH AI",
+      "BUILDING AI EDGE",
+      "CLAUDE, GROK BOT, AGENTS",
+      "GUIDES PEOPLE SAVE FOR LATER",
+      "{bookmarks} BOOKMARKS ON HIGHLIGHTS",
+      "{posts} HIGHLIGHT POSTS · {views} VIEWS"
+    ],
+    "edition_label": "Miles Deutscher · (2026 EDITION)"
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · {month_posts:01} HIGHLIGHT POSTS",
+        "blurb": "OPENED THE YEAR TEACHING CLAUDE CODE TO PEOPLE WITH ZERO TECHNICAL BACKGROUND, THE WAY HE LEARNED IT HIMSELF. SHARED A LADDER OF VIBE CODING LEVELS, ADVICE FOR ANYONE IN THEIR 20S WHO HASN'T MADE IT YET, AND A MARKETPLACE OF 60,000+ CLAUDE SKILLS. BY MONTH'S END, THE TIMELINE HAD MOVED ON TO MOLTBOT AGENTS.",
+        "script_left": "meet",
+        "script_right": "Miles",
+        "photo": "media/derived/profile_pic_esrgan_x4.png",
+        "photo_position": "center 40%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-15_2011841117143384102_0_photo.jpg",
+          "media/2026-01/2026-01-30_2017274382163574802_0_photo.jpg",
+          "media/derived/profile_pic_esrgan_x4.png"
+        ],
+        "days": {
+          "13": {
+            "media": "",
+            "note": "Vibe coding levels for 2026",
+            "sticky": true
+          },
+          "14": {
+            "media": "media/derived/cal_01_14_fit.jpg",
+            "caption": "BTC short squeeze"
+          },
+          "15": {
+            "media": "media/derived/cal_01_15_fit.jpg",
+            "caption": "BTC reversal"
+          },
+          "29": {
+            "media": "",
+            "note": "Moltbot Skill cuts token use 95%+",
+            "sticky": false
+          },
+          "30": {
+            "media": "media/derived/cal_01_30_fit.jpg",
+            "caption": "Emergency"
+          },
+          "31": {
+            "media": "",
+            "note": "Moltbook: basically Reddit for agents",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "the month he said out loud what scared him",
+        "sub": "AI safety, the K-shaped economy, and the fear of falling behind",
+        "hero_num": "{month_views:02}",
+        "hero_label": "february views across {month_posts:02} highlight posts",
+        "rows": [
+          {
+            "lead": "Feb 12",
+            "title": "Reading every AI safety incident",
+            "detail": "\"I feel physically sick.\" His most liked pulled post of 2026 (28,529 likes)"
+          },
+          {
+            "lead": "Feb 12",
+            "title": "The anxiety nobody says aloud",
+            "detail": "\"I wake up every morning with my cortisol through the roof.\""
+          },
+          {
+            "lead": "Feb 14",
+            "title": "Two classes of people",
+            "detail": "The K-shaped economy post reached 1.71M views and 6,385 bookmarks"
+          },
+          {
+            "lead": "Feb 27",
+            "title": "Perplexity takes aim at OpenClaw",
+            "detail": "\"Perplexity just took its shot at killing OpenClaw\" (828,980 views)"
+          }
+        ],
+        "footer_rows": [
+          [
+            "February bookmarks",
+            "{month_bookmarks:02} across {month_active_days:02} active days"
+          ],
+          [
+            "February likes",
+            "{month_likes:02}"
+          ],
+          [
+            "Hiring for AI Edge",
+            "Feb 24: looking for an AI workflow builder"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-24_2026362251431784752_0_photo.jpg",
+          "media/2026-02/2026-02-26_2027098783318941784_0_video.jpg",
+          "media/2026-02/2026-02-14_2022556923955155362_0_photo.jpg"
+        ],
+        "days": {
+          "12": {
+            "media": "",
+            "note": "AI safety incidents, read slowly",
+            "sticky": true
+          },
+          "13": {
+            "media": "",
+            "note": "You literally CANT be lazy now"
+          },
+          "14": {
+            "media": "media/derived/cal_02_14_fit.jpg",
+            "caption": "K-shape"
+          },
+          "15": {
+            "media": "",
+            "note": "escaping the permanent underclass",
+            "sticky": true
+          },
+          "23": {
+            "media": "",
+            "note": "OpenClaw use cases you already have"
+          },
+          "24": {
+            "media": "media/derived/cal_02_24_fit.jpg",
+            "caption": "Get rich"
+          },
+          "25": {
+            "media": "",
+            "note": "Pushing back on the OpenClaw hype"
+          },
+          "26": {
+            "media": "media/derived/cal_02_26_fit.jpg",
+            "caption": "Beach talk"
+          },
+          "27": {
+            "media": "",
+            "note": "Perplexity takes its shot at OpenClaw",
+            "sticky": true
+          },
+          "28": {
+            "media": "",
+            "note": "Pentagon blacklists Anthropic"
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · GOING ALL IN ON AI",
+        "bot_label": "{month_posts:03} HIGHLIGHT POSTS · {month_views:03} VIEWS",
+        "photo1": "media/2026-03/2026-03-14_2032893417219596446_0_photo.jpg",
+        "tape1": "ALL IN ON AI",
+        "photo2": "media/derived/mar21_claude_start_here_padded.jpg",
+        "tape2": "CLAUDE, START HERE",
+        "notes": [
+          [
+            "MAR 13",
+            "\"It's time to find new friends.\" HIS BIGGEST PULLED POST OF 2026, AT 10.07M VIEWS"
+          ],
+          [
+            "MAR 13",
+            "HE EXPLAINED WHY HE STOPPED POSTING ABOUT CRYPTO: HE WAS GOING ALL IN ON AI"
+          ],
+          [
+            "MAR 14",
+            "\"CANCEL your weekend plans.\" 11,681 BOOKMARKS FOR ONE WEEKEND TO-DO LIST"
+          ]
+        ],
+        "title": "the month he went all in on AI"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-14_2032893417219596446_0_photo.jpg",
+          "media/2026-03/2026-03-21_2035402757142954156_0_photo.jpg",
+          "media/2026-03/2026-03-26_2037208976816038126_0_photo.jpg"
+        ],
+        "days": {
+          "11": {
+            "media": "",
+            "note": "OpenClaw gets more competition"
+          },
+          "12": {
+            "media": "",
+            "note": "Becoming AI-native in 30 days",
+            "sticky": true
+          },
+          "13": {
+            "media": "",
+            "note": "Time to find new friends",
+            "sticky": false
+          },
+          "14": {
+            "media": "media/derived/cal_03_14_fit.jpg",
+            "caption": "AI logos"
+          },
+          "15": {
+            "media": "",
+            "note": "Vibe coding on Apple Vision Pro"
+          },
+          "19": {
+            "media": "",
+            "note": "Asked viewers to subscribe on YouTube",
+            "sticky": true
+          },
+          "20": {
+            "media": "",
+            "note": "Read just ONE article this weekend"
+          },
+          "21": {
+            "media": "media/derived/cal_03_21_fit.jpg",
+            "caption": "Start here"
+          },
+          "22": {
+            "media": "",
+            "note": "This is pure alpha",
+            "sticky": true
+          },
+          "23": {
+            "media": "",
+            "note": "Cutting through AI content noise"
+          },
+          "24": {
+            "media": "",
+            "note": "You don't need technical expertise"
+          },
+          "25": {
+            "media": "",
+            "note": "Posted 200+ times this month",
+            "sticky": true
+          },
+          "26": {
+            "media": "media/derived/cal_03_26_fit.jpg",
+            "caption": "Team Claude"
+          },
+          "30": {
+            "media": "",
+            "note": "If you're not using Claude in 2026"
+          },
+          "31": {
+            "media": "",
+            "note": "Only 3 paths, and hiring editors",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "april, saved for later",
+        "sub": "the guides people bookmarked instead of scrolling past",
+        "hero_num": "{month_bookmarks:04}",
+        "hero_label": "april bookmarks across {month_posts:04} highlight posts",
+        "hits": [
+          {
+            "meta": "APR 15 · X ARTICLE",
+            "text": "How to Connect Claude to TradingView (FULL GUIDE)",
+            "stat": "1.28M views · 10,149 bookmarks"
+          },
+          {
+            "meta": "APR 27 · HIS OWN STORY",
+            "text": "\"Just three years ago, I was 22, sitting in my parents' house in Australia.\"",
+            "stat": "206,015 views · 1,424 bookmarks"
+          },
+          {
+            "meta": "APR 29 · X ARTICLE",
+            "text": "Never Hit Claude Usage Limits Ever Again, his most bookmarked pulled post",
+            "stat": "5.35M views · 18,655 bookmarks"
+          }
+        ],
+        "mantra": {
+          "quote": "\"Just three years ago, I was 22, sitting in my parents' house in Australia.\"",
+          "meta": "APR 27, 2026"
+        },
+        "footer_rows": [
+          [
+            "April likes",
+            "{month_likes:04}"
+          ],
+          [
+            "April active days",
+            "{month_active_days:04}"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-12_2043348933888688534_0_photo.jpg",
+          "media/2026-04/2026-04-12_2043354990404870512_0_photo.jpg",
+          "media/2026-04/2026-04-27_2048825071343665273_0_photo.jpg"
+        ],
+        "days": {
+          "10": {
+            "media": "",
+            "note": "7 skills that survive the AI era"
+          },
+          "11": {
+            "media": "",
+            "note": "Fixed Claude's memory with 3 files",
+            "sticky": true
+          },
+          "12": {
+            "media": "media/derived/cal_04_12_fit.jpg",
+            "caption": "Quit crypto"
+          },
+          "13": {
+            "media": "",
+            "note": "OpenClaw for crypto trading"
+          },
+          "14": {
+            "media": "",
+            "note": "Tested 100 AI tools, kept 7"
+          },
+          "15": {
+            "media": "",
+            "note": "Claude connected to TradingView",
+            "sticky": true
+          },
+          "25": {
+            "media": "",
+            "note": "AI tools cheat sheet, April 2026"
+          },
+          "26": {
+            "media": "",
+            "note": "ChatGPT 5.5 vs Claude, live Q&A",
+            "sticky": true
+          },
+          "27": {
+            "media": "media/derived/cal_04_27_fit.jpg",
+            "caption": "Simple fix"
+          },
+          "28": {
+            "media": "",
+            "note": "Blueprint for getting rich with AI"
+          },
+          "29": {
+            "media": "media/derived/cal_04_29_fit.jpg",
+            "caption": "Easy fix"
+          },
+          "30": {
+            "media": "",
+            "note": "World Cup, SpaceX IPO, and more"
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "MAY 2026 · {month_posts:05} HIGHLIGHT POSTS",
+        "top_right": "{month_bookmarks:05} BOOKMARKS",
+        "mid_caption": "He handed Claude the job of his financial advisor, and built an AI OS to run his life.",
+        "center_quote": "\"Whenever I think about giving up, I come back to this chart.\"",
+        "photo": "media/2026-05/2026-05-28_2059831096481878246_0_photo.jpg",
+        "bot_label": "May 14, 2026 · five dots that could change your life trajectory"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-28_2059831096481878246_0_photo.jpg",
+          "media/2026-05/2026-05-28_2059898029998845981_0_video.jpg",
+          "media/2026-05/2026-05-14_2055014920010518693_0_photo.jpg"
+        ],
+        "days": {
+          "12": {
+            "media": "",
+            "note": "/goal lets agents work for hours"
+          },
+          "13": {
+            "media": "",
+            "note": "Agents that work while you sleep",
+            "sticky": true
+          },
+          "14": {
+            "media": "media/derived/cal_05_14_fit.jpg",
+            "caption": "Runs my life"
+          },
+          "15": {
+            "media": "",
+            "note": "I fired my financial advisor"
+          },
+          "26": {
+            "media": "",
+            "note": "A personal OS built with Claude Code",
+            "sticky": true
+          },
+          "27": {
+            "media": "",
+            "note": "Once you try Claude Plugins"
+          },
+          "28": {
+            "media": "media/2026-05/2026-05-28_2059831096481878246_0_photo.jpg",
+            "caption": "Hotel lobby"
+          },
+          "29": {
+            "media": "",
+            "note": "Most important AI article all year",
+            "sticky": true
+          },
+          "30": {
+            "media": "media/derived/cal_05_30_fit.jpg",
+            "caption": "Dubai vlog"
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/2026-06/2026-06-28_2071287975942693168_0_photo.jpg",
+        "headline1": "Still curious",
+        "headline2": "June, when Fable was banned and he kept asking questions",
+        "widget_title": "June in pulled numbers",
+        "big_stat": "{month_views:06}",
+        "rows": [
+          [
+            "Highlight posts",
+            "{month_posts:06}"
+          ],
+          [
+            "Likes",
+            "{month_likes:06}"
+          ],
+          [
+            "Bookmarks",
+            "{month_bookmarks:06}"
+          ],
+          [
+            "Active days",
+            "{month_active_days:06}"
+          ]
+        ],
+        "bottom_note": "Jun 15: \"Accepting when you don't know something isn't a weakness\""
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-28_2071287975942693168_0_photo.jpg",
+          "media/2026-06/2026-06-12_2065494755220521390_0_photo.jpg",
+          "media/2026-06/2026-06-28_2071287975942693168_2_photo.jpg"
+        ],
+        "days": {
+          "11": {
+            "media": "",
+            "note": "How to prompt Fable properly"
+          },
+          "12": {
+            "media": "media/derived/cal_06_12_fit.jpg",
+            "caption": "It is a trap"
+          },
+          "13": {
+            "media": "",
+            "note": "US government suspends Claude Fable"
+          },
+          "14": {
+            "media": "",
+            "note": "Hiring for AI Edge",
+            "sticky": true
+          },
+          "15": {
+            "media": "",
+            "note": "Smart people admit what they miss"
+          },
+          "26": {
+            "media": "",
+            "note": "AI World Cup prediction system",
+            "sticky": true
+          },
+          "27": {
+            "media": "",
+            "note": "A self-evolving loop for Hermes"
+          },
+          "28": {
+            "media": "media/derived/cal_06_28_fit.jpg",
+            "caption": "On the decks"
+          },
+          "29": {
+            "media": "",
+            "note": "Loop engineering playbook leaked",
+            "sticky": true
+          },
+          "30": {
+            "media": "",
+            "note": "Claude Sonnet 5 is officially live"
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the people he learned from this summer",
+        "sub": "podcasts, trading desks and a Florence weekend, all folded into guides",
+        "hero_num": "{month_bookmarks:07}",
+        "hero_label": "july bookmarks across {month_posts:07} highlight posts",
+        "rows": [
+          {
+            "lead": "Jul 11",
+            "title": "Reverse-engineering Hormozi's funnel",
+            "detail": "Used Fable 5 to rebuild a $100M+ business funnel (1,416 bookmarks)"
+          },
+          {
+            "lead": "Jul 15",
+            "title": "Growing on X, taught in public",
+            "detail": "\"How to grow on 𝕏 as fast as possible\" after building to 700K+ followers"
+          },
+          {
+            "lead": "Jul 31",
+            "title": "Vasuman on Greg Isenberg's podcast",
+            "detail": "Listened to a forward-deployed AI engineer and shared the lessons"
+          },
+          {
+            "lead": "Jul 31",
+            "title": "Claude as Chief of Investments",
+            "detail": "X Article: I Turned Claude Into My Personal Stock Analyst (559,957 views)"
+          }
+        ],
+        "footer_rows": [
+          [
+            "July views",
+            "{month_views:07}"
+          ],
+          [
+            "July likes",
+            "{month_likes:07}"
+          ],
+          [
+            "July active days",
+            "{month_active_days:07}"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-13_2076738689800314953_0_photo.jpg",
+          "media/2026-07/2026-07-14_2076939760749162926_0_video.jpg",
+          "media/2026-07/2026-07-11_2075890851256139852_0_video.jpg"
+        ],
+        "days": {
+          "11": {
+            "media": "media/derived/cal_07_11_fit.jpg",
+            "caption": "Florence"
+          },
+          "12": {
+            "media": "",
+            "note": "Happy Sunday, back in the trenches",
+            "sticky": true
+          },
+          "13": {
+            "media": "media/derived/cal_07_13_fit.jpg",
+            "caption": "Top picks"
+          },
+          "14": {
+            "media": "media/derived/cal_07_14_fit.jpg",
+            "caption": "Studio session"
+          },
+          "15": {
+            "media": "media/derived/cal_07_15_fit.jpg",
+            "caption": "Podcast"
+          },
+          "28": {
+            "media": "",
+            "note": "Claude + TradingView for every trader",
+            "sticky": true
+          },
+          "29": {
+            "media": "",
+            "note": "How to prompt Claude 5 properly"
+          },
+          "30": {
+            "media": "",
+            "note": "Automate your entire life with Claude"
+          },
+          "31": {
+            "media": "",
+            "note": "Claude as personal Stock Analyst",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "august, building a copy of himself",
+        "sub": "cloned workflows, trading bots, and a quiet confession about time",
+        "hero_num": "{month_posts:08}",
+        "hero_label": "august highlight posts · {month_views:08} views · {month_bookmarks:08} bookmarks",
+        "rows": [
+          {
+            "lead": "Aug 12",
+            "title": "Distribution is the only moat left",
+            "detail": "\"Everyone is a builder now. Few will ever make money simply because nobody knows they exist.\""
+          },
+          {
+            "lead": "Aug 14",
+            "title": "I cloned myself with Claude",
+            "detail": "Prompts that automated 80%+ of his life (86,690 views)"
+          },
+          {
+            "lead": "Aug 14",
+            "title": "More time, more work",
+            "detail": "\"I started AI to save time.\" / \"Now I'm doing more than ever.\""
+          },
+          {
+            "lead": "Aug 27",
+            "title": "A trading bot that printed +$168,236",
+            "detail": "Built with Claude, shared as a full breakdown (1,174 bookmarks)"
+          }
+        ],
+        "footer_rows": [
+          [
+            "August likes",
+            "{month_likes:08}"
+          ],
+          [
+            "August active days",
+            "{month_active_days:08}"
+          ],
+          [
+            "Grok Bot arrives",
+            "Aug 12: xAI launches Grok 4.6 + Grok Bot"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-14_2088203991914324101_0_video.jpg",
+          "media/2026-08/2026-08-29_2093735930917998796_0_video.jpg",
+          "media/2026-08/2026-08-13_2088006181935882461_0_photo.jpg"
+        ],
+        "days": {
+          "12": {
+            "media": "",
+            "note": "Grok 4.6 + Grok Bot launch",
+            "sticky": true
+          },
+          "13": {
+            "media": "media/derived/cal_08_13_fit.jpg",
+            "caption": "Brain cloned"
+          },
+          "14": {
+            "media": "media/derived/cal_08_14_fit.jpg",
+            "caption": "Cloned myself"
+          },
+          "15": {
+            "media": "",
+            "note": "Saturdays are for vibe coding"
+          },
+          "25": {
+            "media": "",
+            "note": "We are so back, crypto heats up",
+            "sticky": true
+          },
+          "26": {
+            "media": "",
+            "note": "Traders who learn Claude will print"
+          },
+          "27": {
+            "media": "",
+            "note": "Trading bot printed +$168,236",
+            "sticky": true
+          },
+          "29": {
+            "media": "media/derived/cal_08_29_fit.jpg",
+            "caption": "By the window"
+          },
+          "31": {
+            "media": "",
+            "note": "25 Grok Bot use cases for research"
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER · CLAUDE LEARNS TO TRADE",
+        "lines": [
+          "Claude took",
+          "the charts,",
+          "and the bots",
+          "started trading."
+        ],
+        "detail_photo": "media/2026-09/2026-09-14_2099618321733931307_0_photo.jpg",
+        "main_photo": "media/2026-09/2026-09-29_2104873821937221635_0_video.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-14_2099618321733931307_0_photo.jpg",
+          "media/2026-09/2026-09-12_2098584646477074484_0_photo.jpg",
+          "media/2026-09/2026-09-15_2099652935554834471_0_photo.jpg"
+        ],
+        "days": {
+          "11": {
+            "media": "",
+            "note": "Claude can now control TradingView",
+            "sticky": true
+          },
+          "12": {
+            "media": "media/derived/cal_09_12_fit.jpg",
+            "caption": "$500 per day"
+          },
+          "13": {
+            "media": "",
+            "note": "Hit 100k on Instagram today"
+          },
+          "14": {
+            "media": "media/derived/cal_09_14_fit.jpg",
+            "caption": "Runs my money"
+          },
+          "15": {
+            "media": "media/derived/cal_09_15_fit.jpg",
+            "caption": "AI agents"
+          },
+          "27": {
+            "media": "",
+            "note": "TradingView MCP server for Claude",
+            "sticky": true
+          },
+          "28": {
+            "media": "",
+            "note": "GPT-6 Astra trades $20,000 live"
+          },
+          "29": {
+            "media": "",
+            "note": "Most powerful AI trading bot possible"
+          },
+          "30": {
+            "media": "",
+            "note": "Paste this prompt into Claude Code",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/oct_indigo_editorial_bg.jpg",
+        "search_text": "Four late-October stops on the way to Grok Bot",
+        "stops": [
+          {
+            "num": "01",
+            "label": "His best video ever",
+            "photo": "media/2026-10/2026-10-28_2115319921785622600_0_photo.jpg"
+          },
+          {
+            "num": "02",
+            "label": "Best work POV",
+            "photo": "media/2026-10/2026-10-29_2115618389133853074_0_video.jpg"
+          },
+          {
+            "num": "03",
+            "label": "Claude 2.0 updates",
+            "photo": "media/derived/oct30_route_portrait.jpg"
+          },
+          {
+            "num": "04",
+            "label": "Five levels of wealth",
+            "photo": "media/derived/oct31_route_portrait.jpg"
+          }
+        ],
+        "leg_labels": [
+          "Oct 28 to 29",
+          "Oct 30 to 31"
+        ],
+        "mantra_note": "Only Oct 28 to 31 was pulled for October: {month_posts:10} highlight posts, {month_views:10} views."
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-28_2115319921785622600_0_photo.jpg",
+          "media/2026-10/2026-10-29_2115618389133853074_0_video.jpg",
+          "media/2026-10/2026-10-30_2116101553597640818_0_video.jpg"
+        ],
+        "days": {
+          "28": {
+            "media": "media/derived/cal_10_28_fit.jpg",
+            "caption": "Last window"
+          },
+          "29": {
+            "media": "media/2026-10/2026-10-29_2115618389133853074_0_video.jpg",
+            "caption": "Trading desk"
+          },
+          "30": {
+            "media": "",
+            "note": "How to Win in the AI Era",
+            "sticky": true
+          },
+          "31": {
+            "media": "",
+            "note": "Grok Bot can fully control TradingView"
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/nov_indigo_editorial_bg.jpg",
+        "kicker": "NOVEMBER 2026 · {month_posts:11} HIGHLIGHT POSTS · {month_bookmarks:11} BOOKMARKS",
+        "notes": [
+          "He tells you to cancel your weekend plans and learn the tool.",
+          "He shares the prompts, repos and cheat sheets instead of teasing them.",
+          "He admits he feels behind too: \"If you feel behind, you're not alone.\"",
+          "He posts his own story, from his parents' house in Australia to an 8-fig company.",
+          "He says the quiet part: \"your highest-ROI investment will always be yourself.\"",
+          "He ended November writing: \"Hardest I've ever worked\" and \"Happiest I've ever been\""
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-25_2125550313532997792_0_video.jpg",
+          "media/2026-11/2026-11-26_2125908172359545035_0_video.jpg",
+          "media/2026-11/2026-11-13_2121271881185591510_0_video.jpg"
+        ],
+        "days": {
+          "10": {
+            "media": "",
+            "note": "Anthropic's fully updated Claude guide"
+          },
+          "11": {
+            "media": "",
+            "note": "Claude + GTA VI money guide",
+            "sticky": true
+          },
+          "12": {
+            "media": "",
+            "note": "GTA VI release just days away"
+          },
+          "13": {
+            "media": "media/derived/cal_11_13_fit.jpg",
+            "caption": "750K on X"
+          },
+          "14": {
+            "media": "",
+            "note": "Thoughts on crypto and markets",
+            "sticky": true
+          },
+          "15": {
+            "media": "",
+            "note": "AI concierge business model"
+          },
+          "25": {
+            "media": "media/derived/cal_11_25_fit.jpg",
+            "caption": "Uncensored AI test"
+          },
+          "26": {
+            "media": "media/derived/cal_11_26_fit.jpg",
+            "caption": "AI consultant guide"
+          },
+          "27": {
+            "media": "",
+            "note": "Every single day I feel behind with AI",
+            "sticky": true
+          },
+          "28": {
+            "media": "",
+            "note": "Holy trio of traits for 2027"
+          },
+          "29": {
+            "media": "",
+            "note": "Hardest I've ever worked",
+            "sticky": true
+          },
+          "30": {
+            "media": "",
+            "note": "Grok Bot hack for businesses"
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "words Miles came back to",
+        "rows": [
+          "K 2 0 2 6 K L S S O G T A",
+          "A L C L A U D E M E G E S",
+          "A D B U I L D K A 5 4 8 N",
+          "M T D B O O K M A R K E A",
+          "I O M O N E Y 6 5 . 6 M P",
+          "L G T R A D I N G M L S N",
+          "E E D P A G E N T S T K R",
+          "S I S K I L L S O A P I I",
+          "E N G R O K P 3 3 7 . 3 K",
+          "R O G U I D E 2 6 5 . 5 K",
+          "P P P S P R O M P T O T B"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 1,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 9,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 3,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 7,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 4,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 7,
+            "len": 6,
+            "kind": "num"
+          },
+          {
+            "row": 9,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 7,
+            "len": 6,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 4,
+            "len": 6,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 3,
+          "col": 0,
+          "len": 5
+        },
+        "legend_words": "CLAUDE (152) · BUILD (87) · MONEY (66) · TRADING (63) · AGENTS (57) · SKILLS (55) · PROMPT (49) · GUIDE (42) · GROK (37) · BOOKMARK (18) · posts mentioning each word",
+        "legend_numbers": "548 highlight posts · 65.6M views · 265.5K likes · 337.3K bookmarks · 2026",
+        "strip_left": "December to Dec 20 closed with the pinned guide on running a one-person company with Grok Bot and a16z's 2027 AI predictions.",
+        "strip_right": "{month_posts:12} highlight posts<br/>{month_views:12} views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-17_2133628542973874618_0_video.jpg",
+          "media/2026-12/2026-12-18_2133882718152777791_0_video.jpg",
+          "media/2026-12/2026-12-16_2133223661012426826_0_photo.png"
+        ],
+        "days": {
+          "15": {
+            "media": "",
+            "note": "How to Run a One-Person Company",
+            "sticky": true
+          },
+          "16": {
+            "media": "media/derived/cal_12_16_fit.jpg",
+            "caption": "Dubai skyline"
+          },
+          "17": {
+            "media": "media/derived/cal_12_17_fit.jpg",
+            "caption": "Talking agents"
+          },
+          "18": {
+            "media": "media/derived/cal_12_18_fit.jpg",
+            "caption": "GitHub repos"
+          },
+          "19": {
+            "media": "",
+            "note": "Only 6% pay for an AI subscription"
+          },
+          "20": {
+            "media": "",
+            "note": "If you trade, you need to see this",
+            "sticky": true
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "photos": [
+      "media/derived/profile_pic_esrgan_x4.png",
+      "media/2026-05/2026-05-28_2059831096481878246_0_photo.jpg",
+      "media/2026-06/2026-06-28_2071287975942693168_0_photo.jpg",
+      "media/2026-03/2026-03-14_2032893417219596446_0_photo.jpg",
+      "media/2026-11/2026-11-25_2125550313532997792_0_video.jpg"
+    ],
+    "headline_html": "bookmark it, then [[build]] it",
+    "subhead": "548 highlight posts from Jan 13 to Dec 20, 2026: Claude guides, trading bots, Grok Bot, and a pinned plan for the one-person company.",
+    "stats": [
+      {
+        "value": "{posts}",
+        "label": "Highlight Posts"
+      },
+      {
+        "value": "{views}",
+        "label": "Views"
+      },
+      {
+        "value": "{likes}",
+        "label": "Likes"
+      },
+      {
+        "value": "{bookmarks}",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 13 TO DEC 20, 2026 · {active_days} ACTIVE DAYS · HIGHLIGHTS PULL"
+  }
+}

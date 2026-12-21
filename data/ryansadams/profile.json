@@ -1,0 +1,35 @@
+{
+ "created_at": "2008-04-28T16:01:05.000Z",
+ "description": "Investor.",
+ "entities": {
+  "url": {
+   "urls": [
+    {
+     "display_url": "bankless.com",
+     "end": 23,
+     "expanded_url": "https://www.bankless.com/",
+     "start": 0,
+     "url": "https://t.co/I1MLjPiI59"
+    }
+   ]
+  }
+ },
+ "id": "14571055",
+ "location": "Internet",
+ "name": "RYAN SEAN ADAMS",
+ "pinned_post_id": "2016572587363520933",
+ "profile_banner_url": "https://pbs.twimg.com/profile_banners/14571055/1701093748",
+ "profile_image_url": "https://pbs.twimg.com/profile_images/1766150845614145536/NPX7ozxG_normal.jpg",
+ "protected": false,
+ "public_metrics": {
+  "followers_count": 275324,
+  "following_count": 2469,
+  "like_count": 46361,
+  "listed_count": 4515,
+  "media_count": 3115,
+  "post_count": 33524
+ },
+ "url": "https://t.co/I1MLjPiI59",
+ "username": "RyanSAdams",
+ "verified": false
+}

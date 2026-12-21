@@ -1,0 +1,43 @@
+{
+ "created_at": "2023-02-05T15:46:00.000Z",
+ "description": "@hyperliquidx building a pretty good house for all finance",
+ "entities": {
+  "description": {
+   "mentions": [
+    {
+     "end": 13,
+     "start": 0,
+     "username": "hyperliquidx"
+    }
+   ]
+  },
+  "url": {
+   "urls": [
+    {
+     "display_url": "hl.xyz",
+     "end": 23,
+     "expanded_url": "http://hl.xyz",
+     "start": 0,
+     "url": "https://t.co/Hoe6GYVwQR"
+    }
+   ]
+  }
+ },
+ "id": "1622260212798291972",
+ "name": "jeff.hl",
+ "profile_banner_url": "https://pbs.twimg.com/profile_banners/1622260212798291972/1683559799",
+ "profile_image_url": "https://pbs.twimg.com/profile_images/1972330511361314816/6CB8R60R_normal.jpg",
+ "protected": false,
+ "public_metrics": {
+  "followers_count": 158072,
+  "following_count": 108,
+  "like_count": 3056,
+  "listed_count": 1954,
+  "media_count": 101,
+  "tweet_count": 1327
+ },
+ "url": "https://t.co/Hoe6GYVwQR",
+ "username": "chameleon_jeff",
+ "verified": true,
+ "verified_type": "blue"
+}

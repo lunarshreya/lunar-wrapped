@@ -1,0 +1,1136 @@
+{
+ "user": {
+  "created_at": "2009-06-10T22:03:05.000Z",
+  "description": "Co-founder of @Chainlink: industry-standard for creating the verifiable web and bringing the whole world onchain. We're Hiring: https://t.co/0xiQfsV9Sz",
+  "entities": {
+   "description": {
+    "mentions": [
+     {
+      "end": 24,
+      "start": 14,
+      "username": "Chainlink"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "chainlinklabs.com/careers",
+      "end": 151,
+      "expanded_url": "http://chainlinklabs.com/careers",
+      "start": 128,
+      "url": "https://t.co/0xiQfsV9Sz"
+     }
+    ]
+   },
+   "url": {
+    "urls": [
+     {
+      "display_url": "chain.link",
+      "end": 23,
+      "expanded_url": "https://chain.link/",
+      "start": 0,
+      "url": "https://t.co/uJ3rrkzUos"
+     }
+    ]
+   }
+  },
+  "id": "46238620",
+  "name": "Sergey Nazarov",
+  "pinned_tweet_id": "1653571195147542531",
+  "profile_banner_url": "https://pbs.twimg.com/profile_banners/46238620/1398577491",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/751118197126991873/eSXubsCD_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+   "followers_count": 185425,
+   "following_count": 51,
+   "like_count": 283,
+   "listed_count": 1889,
+   "media_count": 172,
+   "tweet_count": 958
+  },
+  "url": "https://t.co/uJ3rrkzUos",
+  "username": "SergeyNazarov",
+  "verified": true,
+  "verified_type": "blue"
+ },
+ "total_posts": 19,
+ "pull_mode": "highlights",
+ "posts": [
+  {
+   "conversation_id": "2020988781872996723",
+   "created_at": "2026-02-09T22:30:48.000Z",
+   "edit_history_tweet_ids": [
+    "2020988781872996723"
+   ],
+   "id": "2020988781872996723",
+   "lang": "en",
+   "note_tweet": {
+    "text": "Cycles are a normal part of the crypto industry, what is important is what those cycles reveal about how far the industry has progressed and what next stage/trends of adoption/value creation will go on to define the industry.\n\nSo far this cycle reveals two key things for me: \n\nFirstly, there have been no large risk management failures leading to large institutional failures or widespread systemic risks. In the previous cycle you had FTX and multiple lenders cleaned out through large price drops, this time around I am pleasantly surprised to see none of that or at least none of it at any system wide scale.  If the crypto industry and its systems are able to successfully weather large drawdowns in price and liquidity issues then it is a more reliable place to put both retail/client capital and institutional capital. This time has been much better managed than last time.  \n\nSecondly, real world asset migration on-chain continues to accelerate regardless of Bitcoin/Cryptocurrency prices, signaling that having real world assets on-chain is not tightly coupled to crpytocurrency prices but provides its own unique value that can grow irrespective of market pricing of Bitcoin or other crypto assets. We have seen RWA issuance continue to grow and we've seen leading on-chain perp markets rival tradfi perp markets for very traditional commodities like silver, especially in periods when trading in permissioned traditional markets became harder or more risky vs trading in on-chain permissionless markets. As more and more RWA data goes on-chain to make perps work correctly for more asset types and as more on-chain value is generated as RWAs themselves, I expect these dynamics to only increase regardless of crypto prices. \n\nThese are both very positive signals for the assumptions I have been making about three key trends I am expecting to work together to reshape our industry in the next stage of its growth into mainstream adoption. \n\nFirstly, on-chain perps about real world assets and tokenization of the assets on-chain has unique and durable long-term value which is growing regardless of any other dynamics. It is the value of 24/7/365 markets, on-chain collateral management and on-chain data. \n\nSecondly, institutional adoption of our industry will be driven by the fundamental/technology value it provides, accelerated by access to permissionless/always on markets in DeFi, which will grow massively as a result.\n\nThirdly, the infrastructure that will make RWAs possible will be experiencing much more demand as more of the real world finds itself on-chain. As more RWAs have to go on-chain as perps via on-chan data or tokenization itself and as those RWAs are increasingly complex in how they need to work on-chain, more systems will need to interface with chains to enable those RWAs.\n\nThe first two trends are inevitable market forces that are now accelerating regardless of cryptocurrency prices, that is the real insight I see from this part of the cycle. The third trend is where Chainlink is providing the key global standards/protocols/infrastructure that is needed for providing the data, connectivity and orchestration that accelerates the first two trends. \n\nData is what allows most RWAs to exist on-chain at all. Market data for on-chain perps e.g. on-chain silver markets, Proof of Reserves for Stablecoins, NAV for Tokenized Funds to operate on-chain and many other examples touching every category of RWAs. Chainlink is the largest provider of data to the leading blockchains by far and is successfully servicing the vast majority of DeFi for all their data needs with 70%+ market share. Our new launches with leading institutional data providers like S&P, ICE and many others put Chainlink in a similar position in the growing institutional RWA world. \n\nConnectivity to both other chains and existing backend/accounting/risk management systems is key for liquidity. The ability to connect to the other chains as a system of record/source of liquidity and to the existing centralized systems of record/sources of liquidity are key for scaling RWA adoption globally. Chainlink is the leading provider of these capabilities to institutions and has been chosen by the leading security teams in Web3 to be their official bridging provider due to a superior reliability/security track record. Chainlink is also the only system that successfully pulls TradFi payments into on-chain transactions across multiple chains, integrating existing sources of liquidity and new sources of liquidity into one interoperability layer.\n\nOrchestration is the process of coordinating multiple systems into one workflow/transaction that defines the core value an application is providing to its users. Coordinating between multiple chains, multiple off-chain systems, multiple market data sources and now multiple AIs is a key function that some system needs to play for the more advanced RWAs to function properly. The Chainlink Runtime Environment seems to be the only environment in which you can currently run a workflow that can coordinate all of these key systems into a single application, already in use by enterprises and with advanced integrations into many key systems. Orchestration has an additional critical component of creating privacy, which there are now new and exciting solutions for being built on CRE. More to come on truly useful privacy as a key feature of CRE's orchestration. \n\nIf these trends continue I believe what I have been saying for years will happen; on-chain RWAs will surpass cryptocurrency in the total value in our industry and what our industry is about will fundamentally change. This shift will also lead to cryptocurrency's growth as an asset class that benefits from more capital on-chain, but RWAs is how all of this goes mainstream. \n\nI have never been more excited about our industry's potential to become the way a better version of the global financial system works to benefit all of us."
+   },
+   "public_metrics": {
+    "bookmark_count": 410,
+    "impression_count": 237964,
+    "like_count": 2031,
+    "quote_count": 58,
+    "reply_count": 263,
+    "retweet_count": 410
+   },
+   "text": "Cycles are a normal part of the crypto industry, what is important is what those cycles reveal about how far the industry has progressed and what next stage/trends of adoption/value creation will go on to define the industry.\n\nSo far this cycle reveals two key things for me:",
+   "url": "https://x.com/i/status/2020988781872996723",
+   "full_text": "Cycles are a normal part of the crypto industry, what is important is what those cycles reveal about how far the industry has progressed and what next stage/trends of adoption/value creation will go on to define the industry.\n\nSo far this cycle reveals two key things for me: \n\nFirstly, there have been no large risk management failures leading to large institutional failures or widespread systemic risks. In the previous cycle you had FTX and multiple lenders cleaned out through large price drops, this time around I am pleasantly surprised to see none of that or at least none of it at any system wide scale.  If the crypto industry and its systems are able to successfully weather large drawdowns in price and liquidity issues then it is a more reliable place to put both retail/client capital and institutional capital. This time has been much better managed than last time.  \n\nSecondly, real world asset migration on-chain continues to accelerate regardless of Bitcoin/Cryptocurrency prices, signaling that having real world assets on-chain is not tightly coupled to crpytocurrency prices but provides its own unique value that can grow irrespective of market pricing of Bitcoin or other crypto assets. We have seen RWA issuance continue to grow and we've seen leading on-chain perp markets rival tradfi perp markets for very traditional commodities like silver, especially in periods when trading in permissioned traditional markets became harder or more risky vs trading in on-chain permissionless markets. As more and more RWA data goes on-chain to make perps work correctly for more asset types and as more on-chain value is generated as RWAs themselves, I expect these dynamics to only increase regardless of crypto prices. \n\nThese are both very positive signals for the assumptions I have been making about three key trends I am expecting to work together to reshape our industry in the next stage of its growth into mainstream adoption. \n\nFirstly, on-chain perps about real world assets and tokenization of the assets on-chain has unique and durable long-term value which is growing regardless of any other dynamics. It is the value of 24/7/365 markets, on-chain collateral management and on-chain data. \n\nSecondly, institutional adoption of our industry will be driven by the fundamental/technology value it provides, accelerated by access to permissionless/always on markets in DeFi, which will grow massively as a result.\n\nThirdly, the infrastructure that will make RWAs possible will be experiencing much more demand as more of the real world finds itself on-chain. As more RWAs have to go on-chain as perps via on-chan data or tokenization itself and as those RWAs are increasingly complex in how they need to work on-chain, more systems will need to interface with chains to enable those RWAs.\n\nThe first two trends are inevitable market forces that are now accelerating regardless of cryptocurrency prices, that is the real insight I see from this part of the cycle. The third trend is where Chainlink is providing the key global standards/protocols/infrastructure that is needed for providing the data, connectivity and orchestration that accelerates the first two trends. \n\nData is what allows most RWAs to exist on-chain at all. Market data for on-chain perps e.g. on-chain silver markets, Proof of Reserves for Stablecoins, NAV for Tokenized Funds to operate on-chain and many other examples touching every category of RWAs. Chainlink is the largest provider of data to the leading blockchains by far and is successfully servicing the vast majority of DeFi for all their data needs with 70%+ market share. Our new launches with leading institutional data providers like S&P, ICE and many others put Chainlink in a similar position in the growing institutional RWA world. \n\nConnectivity to both other chains and existing backend/accounting/risk management systems is key for liquidity. The ability to connect to the other chains as a system of record/source of liquidity and to the existing centralized systems of record/sources of liquidity are key for scaling RWA adoption globally. Chainlink is the leading provider of these capabilities to institutions and has been chosen by the leading security teams in Web3 to be their official bridging provider due to a superior reliability/security track record. Chainlink is also the only system that successfully pulls TradFi payments into on-chain transactions across multiple chains, integrating existing sources of liquidity and new sources of liquidity into one interoperability layer.\n\nOrchestration is the process of coordinating multiple systems into one workflow/transaction that defines the core value an application is providing to its users. Coordinating between multiple chains, multiple off-chain systems, multiple market data sources and now multiple AIs is a key function that some system needs to play for the more advanced RWAs to function properly. The Chainlink Runtime Environment seems to be the only environment in which you can currently run a workflow that can coordinate all of these key systems into a single application, already in use by enterprises and with advanced integrations into many key systems. Orchestration has an additional critical component of creating privacy, which there are now new and exciting solutions for being built on CRE. More to come on truly useful privacy as a key feature of CRE's orchestration. \n\nIf these trends continue I believe what I have been saying for years will happen; on-chain RWAs will surpass cryptocurrency in the total value in our industry and what our industry is about will fundamentally change. This shift will also lead to cryptocurrency's growth as an asset class that benefits from more capital on-chain, but RWAs is how all of this goes mainstream. \n\nI have never been more excited about our industry's potential to become the way a better version of the global financial system works to benefit all of us."
+  },
+  {
+   "conversation_id": "2022097238088991002",
+   "created_at": "2026-02-12T23:55:24.000Z",
+   "edit_history_tweet_ids": [
+    "2022097238088991002"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/ChairmanSelig/…",
+      "end": 301,
+      "expanded_url": "https://twitter.com/ChairmanSelig/status/2022074495591493990",
+      "start": 278,
+      "url": "https://t.co/CLpjVw6V0K"
+     }
+    ]
+   },
+   "id": "2022097238088991002",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 435,
+       "id": "2006398816933851136",
+       "start": 421,
+       "username": "ChairmanSelig"
+      }
+     ]
+    },
+    "text": "Excited to join this great group of leaders from our industry on the CFTC Innovation Advisory Committee. I am looking forward to doing everything I can to help provide feedback on the key role of oracles as critical infrastructure for the reliable operation of markets, as well provide whatever insight I can on how the Cryptocurrency, DeFi and RWA industry can evolve successfully in the US as its primary global hub. \n\n@ChairmanSelig it has always been a pleasure speaking with you during your time at the SEC, I was thrilled to hear of your appointment to this new role and I am very excited about how you and this committee can work together to the benefit of both our industry and the US economy. Thank you again for forming this committee."
+   },
+   "public_metrics": {
+    "bookmark_count": 30,
+    "impression_count": 80212,
+    "like_count": 1130,
+    "quote_count": 11,
+    "reply_count": 94,
+    "retweet_count": 166
+   },
+   "referenced_tweets": [
+    {
+     "id": "2022074495591493990",
+     "type": "quoted"
+    }
+   ],
+   "text": "Excited to join this great group of leaders from our industry on the CFTC Innovation Advisory Committee. I am looking forward to doing everything I can to help provide feedback on the key role of oracles as critical infrastructure for the reliable operation of markets, as well https://t.co/CLpjVw6V0K",
+   "url": "https://x.com/i/status/2022097238088991002",
+   "full_text": "Excited to join this great group of leaders from our industry on the CFTC Innovation Advisory Committee. I am looking forward to doing everything I can to help provide feedback on the key role of oracles as critical infrastructure for the reliable operation of markets, as well provide whatever insight I can on how the Cryptocurrency, DeFi and RWA industry can evolve successfully in the US as its primary global hub. \n\n@ChairmanSelig it has always been a pleasure speaking with you during your time at the SEC, I was thrilled to hear of your appointment to this new role and I am very excited about how you and this committee can work together to the benefit of both our industry and the US economy. Thank you again for forming this committee."
+  },
+  {
+   "created_at": "2026-04-15T23:56:28.000Z",
+   "edit_history_tweet_ids": [
+    "2044565550291161319",
+    "2044565973475197302",
+    "2044567725729595498",
+    "2044568541764952432"
+   ],
+   "id": "2044565550291161319",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1194,
+    "like_count": 30,
+    "quote_count": 0,
+    "reply_count": 4,
+    "retweet_count": 5
+   },
+   "text": "Excited about the continued rollout of top institutional data on-chain via Chainlink; @sixgroup, the exchange of Switzerland has adopted @chainlink as the data standard it is using to get critical market data on-chain: https://t.co/BnFB7Ei8mc.\n\nAs the global leader powering DeFi",
+   "url": "https://x.com/i/status/2044565550291161319",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 95,
+       "id": "1461394578",
+       "start": 86,
+       "username": "sixgroup"
+      },
+      {
+       "end": 147,
+       "id": "1530530365",
+       "start": 137,
+       "username": "chainlink"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "six-group.com/en/newsroom/me…",
+       "end": 242,
+       "expanded_url": "https://www.six-group.com/en/newsroom/media-releases/2026/20260416-six-chainlink.html",
+       "start": 219,
+       "url": "https://t.co/GpQP6dowdh"
+      },
+      {
+       "display_url": "press.spglobal.com/2025-10-14-S-P…",
+       "end": 2065,
+       "expanded_url": "https://press.spglobal.com/2025-10-14-S-P-Global-Ratings-and-Chainlink-Collaboration-Brings-S-Ps-Stablecoin-Stability-Assessments-On-Chain",
+       "start": 2042,
+       "url": "https://t.co/6udBRjT7Js"
+      },
+      {
+       "display_url": "theblock.co/post/377357/ft…",
+       "end": 2103,
+       "expanded_url": "https://www.theblock.co/post/377357/ftse-russell-taps-chainlink-bring-russell-1000-other-index-data-onchain",
+       "start": 2080,
+       "url": "https://t.co/gCpz6EuGZ3"
+      },
+      {
+       "display_url": "tradeweb.com/newsroom/media…",
+       "end": 2137,
+       "expanded_url": "https://www.tradeweb.com/newsroom/media-center/news-releases/tradeweb-brings-u.s.-treasury-benchmark-data-on-chain-via-chainlink",
+       "start": 2114,
+       "url": "https://t.co/d18kWaCQ5i"
+      },
+      {
+       "display_url": "deutsche-boerse.com/dbg-en/media/n…",
+       "end": 2183,
+       "expanded_url": "https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Deutsche-B-rse-Market-Data-Services-Brings-Trusted-Market-Data-to-Blockchains-via-Chainlink-4703922",
+       "start": 2160,
+       "url": "https://t.co/KANxCI72yd"
+      },
+      {
+       "display_url": "finance.yahoo.com/news/chainlink…",
+       "end": 2234,
+       "expanded_url": "https://finance.yahoo.com/news/chainlink-teams-nyse-parent-ice-121648985.html",
+       "start": 2211,
+       "url": "https://t.co/QWS7ETOHzL"
+      },
+      {
+       "display_url": "prnewswire.com/news-releases/…",
+       "end": 2268,
+       "expanded_url": "https://www.prnewswire.com/news-releases/coinbase-and-chainlink-bring-exchange-data-powering-billions-in-trading-onchain-for-the-first-time-302724162.html",
+       "start": 2245,
+       "url": "https://t.co/FS2MLqyCL9"
+      }
+     ]
+    },
+    "text": "Excited about the continued rollout of top institutional data on-chain via Chainlink; @sixgroup, the exchange of Switzerland has adopted @chainlink as the data standard it is using to get critical market data on-chain: https://t.co/GpQP6dowdh.\n\nAs the global leader powering DeFi and TradFi RWAs, this data will help increase institutional demand for both. This is now starting to be driven by TradFi users wanting their existing data sources on-chain as they move more capital into institutional grade RWAs, which require market data to function in similar ways to how DeFi couldn't operate without a reliable data layer like Chainlink. Below are just some more examples of top institutional grade data providers choosing to put their data on-chain via Chainlink as the leading data standard powering over 70% of DeFi globally, with it now becoming the data standard that their institutional users will be asking for in order to consider an RWA as reliable enough to put institutional capital into. \n\nAlso, being able to easily access key market data from CRE workflows should accelerate your speed of building a tokenized fund, tokenized equity, on-chain vault and many other on-chain financial products. If Chainlink is the place you can receive all your needed market data, reference data and identity data on-chain, that is just the first initial level of Chainlink integration for your RWAs. If you are then choosing to build your entire on-chain financial product via CRE because it can help you reliably create key conditional statements around the use of that data, with privacy and off-chain level compute scalability, that is a whole new level of Chainlink integration. The type of data listed below opens the door for DeFi, Prediction Markets, RWAs and many new categories of on-chain smart contracts to adopt Chainlink, but then once the full capabilities of reliable on-chain data are combined with CCIP cross-chain and CRE chain abstraction, that becomes a whole different level of orchestration, reliability and privacy.\n\nS&P\nhttps://t.co/6udBRjT7Js\nFTSE Russell: https://t.co/gCpz6EuGZ3\nTradeweb: https://t.co/d18kWaCQ5i\nDeutsche Börse Group: https://t.co/KANxCI72yd\nIntercontinental Exchange: https://t.co/QWS7ETOHzL\nCoinbase: https://t.co/FS2MLqyCL9\nAmong many others...."
+   },
+   "full_text": "Excited about the continued rollout of top institutional data on-chain via Chainlink; @sixgroup, the exchange of Switzerland has adopted @chainlink as the data standard it is using to get critical market data on-chain: https://t.co/GpQP6dowdh.\n\nAs the global leader powering DeFi and TradFi RWAs, this data will help increase institutional demand for both. This is now starting to be driven by TradFi users wanting their existing data sources on-chain as they move more capital into institutional grade RWAs, which require market data to function in similar ways to how DeFi couldn't operate without a reliable data layer like Chainlink. Below are just some more examples of top institutional grade data providers choosing to put their data on-chain via Chainlink as the leading data standard powering over 70% of DeFi globally, with it now becoming the data standard that their institutional users will be asking for in order to consider an RWA as reliable enough to put institutional capital into. \n\nAlso, being able to easily access key market data from CRE workflows should accelerate your speed of building a tokenized fund, tokenized equity, on-chain vault and many other on-chain financial products. If Chainlink is the place you can receive all your needed market data, reference data and identity data on-chain, that is just the first initial level of Chainlink integration for your RWAs. If you are then choosing to build your entire on-chain financial product via CRE because it can help you reliably create key conditional statements around the use of that data, with privacy and off-chain level compute scalability, that is a whole new level of Chainlink integration. The type of data listed below opens the door for DeFi, Prediction Markets, RWAs and many new categories of on-chain smart contracts to adopt Chainlink, but then once the full capabilities of reliable on-chain data are combined with CCIP cross-chain and CRE chain abstraction, that becomes a whole different level of orchestration, reliability and privacy.\n\nS&P\nhttps://t.co/6udBRjT7Js\nFTSE Russell: https://t.co/gCpz6EuGZ3\nTradeweb: https://t.co/d18kWaCQ5i\nDeutsche Börse Group: https://t.co/KANxCI72yd\nIntercontinental Exchange: https://t.co/QWS7ETOHzL\nCoinbase: https://t.co/FS2MLqyCL9\nAmong many others...."
+  },
+  {
+   "created_at": "2026-04-15T23:58:08.000Z",
+   "edit_history_tweet_ids": [
+    "2044565550291161319",
+    "2044565973475197302",
+    "2044567725729595498",
+    "2044568541764952432"
+   ],
+   "id": "2044565973475197302",
+   "public_metrics": {
+    "bookmark_count": 2,
+    "impression_count": 3173,
+    "like_count": 68,
+    "quote_count": 3,
+    "reply_count": 7,
+    "retweet_count": 4
+   },
+   "text": "Excited about the continued rollout of top institutional data on-chain via Chainlink; @sixgroup, the exchange of Switzerland has adopted @chainlink as the data standard it is using to get critical market data on-chain: https://t.co/BnFB7EhAwE.\n\nAs the global leader powering DeFi",
+   "url": "https://x.com/i/status/2044565973475197302",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 95,
+       "id": "1461394578",
+       "start": 86,
+       "username": "sixgroup"
+      },
+      {
+       "end": 147,
+       "id": "1530530365",
+       "start": 137,
+       "username": "chainlink"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "six-group.com/en/newsroom/me…",
+       "end": 242,
+       "expanded_url": "https://www.six-group.com/en/newsroom/media-releases/2026/20260416-six-chainlink.html",
+       "start": 219,
+       "url": "https://t.co/GpQP6dnYnJ"
+      },
+      {
+       "display_url": "press.spglobal.com/2025-10-14-S-P…",
+       "end": 2066,
+       "expanded_url": "https://press.spglobal.com/2025-10-14-S-P-Global-Ratings-and-Chainlink-Collaboration-Brings-S-Ps-Stablecoin-Stability-Assessments-On-Chain",
+       "start": 2043,
+       "url": "https://t.co/6udBRjSzTU"
+      },
+      {
+       "display_url": "theblock.co/post/377357/ft…",
+       "end": 2104,
+       "expanded_url": "https://www.theblock.co/post/377357/ftse-russell-taps-chainlink-bring-russell-1000-other-index-data-onchain",
+       "start": 2081,
+       "url": "https://t.co/gCpz6Eu99v"
+      },
+      {
+       "display_url": "tradeweb.com/newsroom/media…",
+       "end": 2138,
+       "expanded_url": "https://www.tradeweb.com/newsroom/media-center/news-releases/tradeweb-brings-u.s.-treasury-benchmark-data-on-chain-via-chainlink",
+       "start": 2115,
+       "url": "https://t.co/d18kWaCifK"
+      },
+      {
+       "display_url": "deutsche-boerse.com/dbg-en/media/n…",
+       "end": 2184,
+       "expanded_url": "https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Deutsche-B-rse-Market-Data-Services-Brings-Trusted-Market-Data-to-Blockchains-via-Chainlink-4703922",
+       "start": 2161,
+       "url": "https://t.co/KANxCI6uIF"
+      },
+      {
+       "display_url": "finance.yahoo.com/news/chainlink…",
+       "end": 2235,
+       "expanded_url": "https://finance.yahoo.com/news/chainlink-teams-nyse-parent-ice-121648985.html",
+       "start": 2212,
+       "url": "https://t.co/QWS7ETO9Kd"
+      },
+      {
+       "display_url": "prnewswire.com/news-releases/…",
+       "end": 2269,
+       "expanded_url": "https://www.prnewswire.com/news-releases/coinbase-and-chainlink-bring-exchange-data-powering-billions-in-trading-onchain-for-the-first-time-302724162.html",
+       "start": 2246,
+       "url": "https://t.co/FS2MLqy4VB"
+      }
+     ]
+    },
+    "text": "Excited about the continued rollout of top institutional data on-chain via Chainlink; @sixgroup, the exchange of Switzerland has adopted @chainlink as the data standard it is using to get critical market data on-chain: https://t.co/GpQP6dnYnJ.\n\nAs the global leader powering DeFi and TradFi RWAs, this data will help increase institutional demand for both. This is now starting to be driven by TradFi users wanting their existing data sources on-chain as they move more capital into institutional grade RWAs, which require market data to function in similar ways to how DeFi couldn't operate without a reliable data layer like Chainlink. Below are just some more examples of top institutional grade data providers choosing to put their data on-chain via Chainlink as the leading data standard powering over 70% of DeFi globally, with it now becoming the data standard that their institutional users will be asking for in order to consider an RWA as reliable enough to put institutional capital into. \n\nAlso, being able to easily access key market data from CRE workflows should accelerate your speed of building a tokenized fund, tokenized equity, on-chain vault and many other on-chain financial products. If Chainlink is the place you can receive all your needed market data, reference data and identity data on-chain, that is just the first initial level of Chainlink integration for your RWAs. If you are then choosing to build your entire on-chain financial product via CRE because it can help you reliably create key conditional statements around the use of that data, with privacy and off-chain level compute scalability, that is a whole new level of Chainlink integration. The type of data listed below opens the door for DeFi, Prediction Markets, RWAs and many new categories of on-chain smart contracts to adopt Chainlink, but then once the full capabilities of reliable on-chain data are combined with CCIP cross-chain and CRE chain abstraction, that becomes a whole different level of orchestration, reliability and privacy.\n\nS&P: https://t.co/6udBRjSzTU\nFTSE Russell: https://t.co/gCpz6Eu99v\nTradeweb: https://t.co/d18kWaCifK\nDeutsche Börse Group: https://t.co/KANxCI6uIF\nIntercontinental Exchange: https://t.co/QWS7ETO9Kd\nCoinbase: https://t.co/FS2MLqy4VB\nAmong many others...."
+   },
+   "full_text": "Excited about the continued rollout of top institutional data on-chain via Chainlink; @sixgroup, the exchange of Switzerland has adopted @chainlink as the data standard it is using to get critical market data on-chain: https://t.co/GpQP6dnYnJ.\n\nAs the global leader powering DeFi and TradFi RWAs, this data will help increase institutional demand for both. This is now starting to be driven by TradFi users wanting their existing data sources on-chain as they move more capital into institutional grade RWAs, which require market data to function in similar ways to how DeFi couldn't operate without a reliable data layer like Chainlink. Below are just some more examples of top institutional grade data providers choosing to put their data on-chain via Chainlink as the leading data standard powering over 70% of DeFi globally, with it now becoming the data standard that their institutional users will be asking for in order to consider an RWA as reliable enough to put institutional capital into. \n\nAlso, being able to easily access key market data from CRE workflows should accelerate your speed of building a tokenized fund, tokenized equity, on-chain vault and many other on-chain financial products. If Chainlink is the place you can receive all your needed market data, reference data and identity data on-chain, that is just the first initial level of Chainlink integration for your RWAs. If you are then choosing to build your entire on-chain financial product via CRE because it can help you reliably create key conditional statements around the use of that data, with privacy and off-chain level compute scalability, that is a whole new level of Chainlink integration. The type of data listed below opens the door for DeFi, Prediction Markets, RWAs and many new categories of on-chain smart contracts to adopt Chainlink, but then once the full capabilities of reliable on-chain data are combined with CCIP cross-chain and CRE chain abstraction, that becomes a whole different level of orchestration, reliability and privacy.\n\nS&P: https://t.co/6udBRjSzTU\nFTSE Russell: https://t.co/gCpz6Eu99v\nTradeweb: https://t.co/d18kWaCifK\nDeutsche Börse Group: https://t.co/KANxCI6uIF\nIntercontinental Exchange: https://t.co/QWS7ETO9Kd\nCoinbase: https://t.co/FS2MLqy4VB\nAmong many others...."
+  },
+  {
+   "created_at": "2026-04-16T00:05:06.000Z",
+   "edit_history_tweet_ids": [
+    "2044565550291161319",
+    "2044565973475197302",
+    "2044567725729595498",
+    "2044568541764952432"
+   ],
+   "id": "2044567725729595498",
+   "public_metrics": {
+    "bookmark_count": 2,
+    "impression_count": 1155,
+    "like_count": 31,
+    "quote_count": 0,
+    "reply_count": 6,
+    "retweet_count": 3
+   },
+   "text": "Excited about the continued rollout of top institutional data on-chain via Chainlink; @sixgroup, the exchange of Switzerland has adopted @chainlink as the data standard it is using to get critical market data on-chain: https://t.co/BnFB7EhAwE.\n\nChainlink is the global leader",
+   "url": "https://x.com/i/status/2044567725729595498",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 95,
+       "id": "1461394578",
+       "start": 86,
+       "username": "sixgroup"
+      },
+      {
+       "end": 147,
+       "id": "1530530365",
+       "start": 137,
+       "username": "chainlink"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "six-group.com/en/newsroom/me…",
+       "end": 242,
+       "expanded_url": "https://www.six-group.com/en/newsroom/media-releases/2026/20260416-six-chainlink.html",
+       "start": 219,
+       "url": "https://t.co/GpQP6dnYnJ"
+      },
+      {
+       "display_url": "press.spglobal.com/2025-10-14-S-P…",
+       "end": 2081,
+       "expanded_url": "https://press.spglobal.com/2025-10-14-S-P-Global-Ratings-and-Chainlink-Collaboration-Brings-S-Ps-Stablecoin-Stability-Assessments-On-Chain",
+       "start": 2058,
+       "url": "https://t.co/6udBRjSzTU"
+      },
+      {
+       "display_url": "theblock.co/post/377357/ft…",
+       "end": 2119,
+       "expanded_url": "https://www.theblock.co/post/377357/ftse-russell-taps-chainlink-bring-russell-1000-other-index-data-onchain",
+       "start": 2096,
+       "url": "https://t.co/gCpz6Eu99v"
+      },
+      {
+       "display_url": "tradeweb.com/newsroom/media…",
+       "end": 2153,
+       "expanded_url": "https://www.tradeweb.com/newsroom/media-center/news-releases/tradeweb-brings-u.s.-treasury-benchmark-data-on-chain-via-chainlink",
+       "start": 2130,
+       "url": "https://t.co/d18kWaCifK"
+      },
+      {
+       "display_url": "deutsche-boerse.com/dbg-en/media/n…",
+       "end": 2199,
+       "expanded_url": "https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Deutsche-B-rse-Market-Data-Services-Brings-Trusted-Market-Data-to-Blockchains-via-Chainlink-4703922",
+       "start": 2176,
+       "url": "https://t.co/KANxCI6uIF"
+      },
+      {
+       "display_url": "finance.yahoo.com/news/chainlink…",
+       "end": 2250,
+       "expanded_url": "https://finance.yahoo.com/news/chainlink-teams-nyse-parent-ice-121648985.html",
+       "start": 2227,
+       "url": "https://t.co/QWS7ETO9Kd"
+      },
+      {
+       "display_url": "prnewswire.com/news-releases/…",
+       "end": 2284,
+       "expanded_url": "https://www.prnewswire.com/news-releases/coinbase-and-chainlink-bring-exchange-data-powering-billions-in-trading-onchain-for-the-first-time-302724162.html",
+       "start": 2261,
+       "url": "https://t.co/FS2MLqy4VB"
+      }
+     ]
+    },
+    "text": "Excited about the continued rollout of top institutional data on-chain via Chainlink; @sixgroup, the exchange of Switzerland has adopted @chainlink as the data standard it is using to get critical market data on-chain: https://t.co/GpQP6dnYnJ.\n\nChainlink is the global leader powering DeFi and TradFi RWAs, with this data will help increase institutional demand for both. This is now starting to be driven by TradFi users wanting their existing data sources on-chain as they move more capital into institutional grade RWAs, which require market data to function in similar ways to how DeFi couldn't operate without a reliable data layer like Chainlink. Below are just some more examples of top institutional grade data providers choosing to put their data on-chain via Chainlink as the leading data standard powering over 70% of DeFi globally, with it now becoming the data standard that their institutional users will be asking for in order to consider an RWA as reliable enough to put institutional capital into. \n\nAlso, being able to easily access key market data from CRE workflows should accelerate your speed of building a tokenized fund, tokenized equity, on-chain vault and many other on-chain financial products. If Chainlink is the place you can receive all your needed market data, reference data and identity data on-chain, that is just the first initial level of Chainlink integration for your RWAs. If you are then choosing to build your entire on-chain financial product via CRE because it can help you reliably create key conditional statements around the use of that data, with privacy and off-chain level compute scalability, that is a whole new level of Chainlink integration. The type of data listed below opens the door for DeFi, Prediction Markets, RWAs and many new categories of on-chain smart contracts to adopt Chainlink, but then once the full capabilities of reliable on-chain data are combined with CCIP cross-chain and CRE chain abstraction, that becomes a whole different level of orchestration, reliability and privacy.\n\nS&P: https://t.co/6udBRjSzTU\nFTSE Russell: https://t.co/gCpz6Eu99v\nTradeweb: https://t.co/d18kWaCifK\nDeutsche Börse Group: https://t.co/KANxCI6uIF\nIntercontinental Exchange: https://t.co/QWS7ETO9Kd\nCoinbase: https://t.co/FS2MLqy4VB\nAmong many others...."
+   },
+   "full_text": "Excited about the continued rollout of top institutional data on-chain via Chainlink; @sixgroup, the exchange of Switzerland has adopted @chainlink as the data standard it is using to get critical market data on-chain: https://t.co/GpQP6dnYnJ.\n\nChainlink is the global leader powering DeFi and TradFi RWAs, with this data will help increase institutional demand for both. This is now starting to be driven by TradFi users wanting their existing data sources on-chain as they move more capital into institutional grade RWAs, which require market data to function in similar ways to how DeFi couldn't operate without a reliable data layer like Chainlink. Below are just some more examples of top institutional grade data providers choosing to put their data on-chain via Chainlink as the leading data standard powering over 70% of DeFi globally, with it now becoming the data standard that their institutional users will be asking for in order to consider an RWA as reliable enough to put institutional capital into. \n\nAlso, being able to easily access key market data from CRE workflows should accelerate your speed of building a tokenized fund, tokenized equity, on-chain vault and many other on-chain financial products. If Chainlink is the place you can receive all your needed market data, reference data and identity data on-chain, that is just the first initial level of Chainlink integration for your RWAs. If you are then choosing to build your entire on-chain financial product via CRE because it can help you reliably create key conditional statements around the use of that data, with privacy and off-chain level compute scalability, that is a whole new level of Chainlink integration. The type of data listed below opens the door for DeFi, Prediction Markets, RWAs and many new categories of on-chain smart contracts to adopt Chainlink, but then once the full capabilities of reliable on-chain data are combined with CCIP cross-chain and CRE chain abstraction, that becomes a whole different level of orchestration, reliability and privacy.\n\nS&P: https://t.co/6udBRjSzTU\nFTSE Russell: https://t.co/gCpz6Eu99v\nTradeweb: https://t.co/d18kWaCifK\nDeutsche Börse Group: https://t.co/KANxCI6uIF\nIntercontinental Exchange: https://t.co/QWS7ETO9Kd\nCoinbase: https://t.co/FS2MLqy4VB\nAmong many others...."
+  },
+  {
+   "created_at": "2026-04-16T00:08:21.000Z",
+   "edit_history_tweet_ids": [
+    "2044565550291161319",
+    "2044565973475197302",
+    "2044567725729595498",
+    "2044568541764952432"
+   ],
+   "id": "2044568541764952432",
+   "public_metrics": {
+    "bookmark_count": 50,
+    "impression_count": 48852,
+    "like_count": 1030,
+    "quote_count": 14,
+    "reply_count": 89,
+    "retweet_count": 212
+   },
+   "text": "Excited about the continued rollout of top institutional data on-chain via Chainlink; @sixgroup, the exchange of Switzerland has adopted @chainlink as the data standard it is using to get critical market data on-chain: https://t.co/BnFB7EhAwE.\n\nChainlink is the global leader",
+   "url": "https://x.com/i/status/2044568541764952432",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 95,
+       "id": "1461394578",
+       "start": 86,
+       "username": "sixgroup"
+      },
+      {
+       "end": 147,
+       "id": "1530530365",
+       "start": 137,
+       "username": "chainlink"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "six-group.com/en/newsroom/me…",
+       "end": 242,
+       "expanded_url": "https://www.six-group.com/en/newsroom/media-releases/2026/20260416-six-chainlink.html",
+       "start": 219,
+       "url": "https://t.co/GpQP6dnYnJ"
+      },
+      {
+       "display_url": "press.spglobal.com/2025-10-14-S-P…",
+       "end": 2079,
+       "expanded_url": "https://press.spglobal.com/2025-10-14-S-P-Global-Ratings-and-Chainlink-Collaboration-Brings-S-Ps-Stablecoin-Stability-Assessments-On-Chain",
+       "start": 2056,
+       "url": "https://t.co/6udBRjSzTU"
+      },
+      {
+       "display_url": "theblock.co/post/377357/ft…",
+       "end": 2117,
+       "expanded_url": "https://www.theblock.co/post/377357/ftse-russell-taps-chainlink-bring-russell-1000-other-index-data-onchain",
+       "start": 2094,
+       "url": "https://t.co/gCpz6Eu99v"
+      },
+      {
+       "display_url": "tradeweb.com/newsroom/media…",
+       "end": 2151,
+       "expanded_url": "https://www.tradeweb.com/newsroom/media-center/news-releases/tradeweb-brings-u.s.-treasury-benchmark-data-on-chain-via-chainlink",
+       "start": 2128,
+       "url": "https://t.co/d18kWaCifK"
+      },
+      {
+       "display_url": "deutsche-boerse.com/dbg-en/media/n…",
+       "end": 2197,
+       "expanded_url": "https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Deutsche-B-rse-Market-Data-Services-Brings-Trusted-Market-Data-to-Blockchains-via-Chainlink-4703922",
+       "start": 2174,
+       "url": "https://t.co/KANxCI6uIF"
+      },
+      {
+       "display_url": "finance.yahoo.com/news/chainlink…",
+       "end": 2248,
+       "expanded_url": "https://finance.yahoo.com/news/chainlink-teams-nyse-parent-ice-121648985.html",
+       "start": 2225,
+       "url": "https://t.co/QWS7ETO9Kd"
+      },
+      {
+       "display_url": "prnewswire.com/news-releases/…",
+       "end": 2282,
+       "expanded_url": "https://www.prnewswire.com/news-releases/coinbase-and-chainlink-bring-exchange-data-powering-billions-in-trading-onchain-for-the-first-time-302724162.html",
+       "start": 2259,
+       "url": "https://t.co/FS2MLqy4VB"
+      }
+     ]
+    },
+    "text": "Excited about the continued rollout of top institutional data on-chain via Chainlink; @sixgroup, the exchange of Switzerland has adopted @chainlink as the data standard it is using to get critical market data on-chain: https://t.co/GpQP6dnYnJ.\n\nChainlink is the global leader powering DeFi and TradFi RWAs, with this data helping increase institutional demand for both. This is now starting to be driven by TradFi users wanting their existing data sources on-chain as they move more capital into institutional grade RWAs, which require market data to function in similar ways to how DeFi couldn't operate without a reliable data layer like Chainlink. Below are just some more examples of top institutional grade data providers choosing to put their data on-chain via Chainlink as the leading data standard powering over 70% of DeFi globally, with it now becoming the data standard that their institutional users will be asking for in order to consider an RWA as reliable enough to put institutional capital into. \n\nAlso, being able to easily access key market data from CRE workflows should accelerate your speed of building a tokenized fund, tokenized equity, on-chain vault and many other on-chain financial products. If Chainlink is the place you can receive all your needed market data, reference data and identity data on-chain, that is just the first initial level of Chainlink integration for your RWAs. If you are then choosing to build your entire on-chain financial product via CRE because it can help you reliably create key conditional statements around the use of that data, with privacy and off-chain level compute scalability, that is a whole new level of Chainlink integration. The type of data listed below opens the door for DeFi, Prediction Markets, RWAs and many new categories of on-chain smart contracts to adopt Chainlink, but then once the full capabilities of reliable on-chain data are combined with CCIP cross-chain and CRE chain abstraction, that becomes a whole different level of orchestration, reliability and privacy.\n\nS&P: https://t.co/6udBRjSzTU\nFTSE Russell: https://t.co/gCpz6Eu99v\nTradeweb: https://t.co/d18kWaCifK\nDeutsche Börse Group: https://t.co/KANxCI6uIF\nIntercontinental Exchange: https://t.co/QWS7ETO9Kd\nCoinbase: https://t.co/FS2MLqy4VB\nAmong many others...."
+   },
+   "full_text": "Excited about the continued rollout of top institutional data on-chain via Chainlink; @sixgroup, the exchange of Switzerland has adopted @chainlink as the data standard it is using to get critical market data on-chain: https://t.co/GpQP6dnYnJ.\n\nChainlink is the global leader powering DeFi and TradFi RWAs, with this data helping increase institutional demand for both. This is now starting to be driven by TradFi users wanting their existing data sources on-chain as they move more capital into institutional grade RWAs, which require market data to function in similar ways to how DeFi couldn't operate without a reliable data layer like Chainlink. Below are just some more examples of top institutional grade data providers choosing to put their data on-chain via Chainlink as the leading data standard powering over 70% of DeFi globally, with it now becoming the data standard that their institutional users will be asking for in order to consider an RWA as reliable enough to put institutional capital into. \n\nAlso, being able to easily access key market data from CRE workflows should accelerate your speed of building a tokenized fund, tokenized equity, on-chain vault and many other on-chain financial products. If Chainlink is the place you can receive all your needed market data, reference data and identity data on-chain, that is just the first initial level of Chainlink integration for your RWAs. If you are then choosing to build your entire on-chain financial product via CRE because it can help you reliably create key conditional statements around the use of that data, with privacy and off-chain level compute scalability, that is a whole new level of Chainlink integration. The type of data listed below opens the door for DeFi, Prediction Markets, RWAs and many new categories of on-chain smart contracts to adopt Chainlink, but then once the full capabilities of reliable on-chain data are combined with CCIP cross-chain and CRE chain abstraction, that becomes a whole different level of orchestration, reliability and privacy.\n\nS&P: https://t.co/6udBRjSzTU\nFTSE Russell: https://t.co/gCpz6Eu99v\nTradeweb: https://t.co/d18kWaCifK\nDeutsche Börse Group: https://t.co/KANxCI6uIF\nIntercontinental Exchange: https://t.co/QWS7ETO9Kd\nCoinbase: https://t.co/FS2MLqy4VB\nAmong many others...."
+  },
+  {
+   "conversation_id": "2052495124303654965",
+   "created_at": "2026-05-07T21:05:45.000Z",
+   "edit_history_tweet_ids": [
+    "2052495124303654965"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/SolvProtocol/s…",
+      "end": 302,
+      "expanded_url": "https://twitter.com/SolvProtocol/status/2052375784569164239",
+      "start": 279,
+      "url": "https://t.co/Lk6TN8kGmI"
+     }
+    ]
+   },
+   "id": "2052495124303654965",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/DefiantNews/st…",
+       "end": 504,
+       "expanded_url": "https://x.com/DefiantNews/status/2052471277047427564",
+       "start": 481,
+       "url": "https://t.co/LOcbYNfqnz"
+      }
+     ]
+    },
+    "text": "Glad to see all the hard work that Chainlink has put into generating real security is being recognized as valuable by more and more teams in our industry. It seems that focusing on making the secure and reliable solution is what wins in an industry where securing value is a key feature of everyone's product.\n\nWe have seen the trend of low quality data oracles with poor security being switched out for Chainlink for many years now, with that trend continuing on a regular basis; https://t.co/LOcbYNfqnz\n\nWe are also now seeing the same dynamic in cross-chain connectivity/bridging, where providing security with actual decentralization, actual monitoring and actual private key security is increasingly valuable to both protocol teams and the users of their products.\n\nIt is much easier and often faster to cut corners and run a single node and call it a decentralized bridge, have no monitoring on those bridges and keep the extra profits from cutting these key security and reliability features, but that comes at the expense of your users systems going down e.g. due to one AWS zone outage, or your bridges getting hacked with one set of admin keys. \n\nChainlink's thesis as a technology, standard and community is to not cut these corners, but do what we can to raise the standards of our industry and provide reliable on-chain data, reliable cross-chain interoperability and now reliable off-chain to on-chain orchestration across all smart contracts on all chains."
+   },
+   "public_metrics": {
+    "bookmark_count": 53,
+    "impression_count": 106185,
+    "like_count": 1437,
+    "quote_count": 26,
+    "reply_count": 113,
+    "retweet_count": 272
+   },
+   "referenced_tweets": [
+    {
+     "id": "2052375784569164239",
+     "type": "quoted"
+    }
+   ],
+   "text": "Glad to see all the hard work that Chainlink has put into generating real security is being recognized as valuable by more and more teams in our industry. It seems that focusing on making the secure and reliable solution is what wins in an industry where securing value is a key https://t.co/Lk6TN8kGmI",
+   "url": "https://x.com/i/status/2052495124303654965",
+   "full_text": "Glad to see all the hard work that Chainlink has put into generating real security is being recognized as valuable by more and more teams in our industry. It seems that focusing on making the secure and reliable solution is what wins in an industry where securing value is a key feature of everyone's product.\n\nWe have seen the trend of low quality data oracles with poor security being switched out for Chainlink for many years now, with that trend continuing on a regular basis; https://t.co/LOcbYNfqnz\n\nWe are also now seeing the same dynamic in cross-chain connectivity/bridging, where providing security with actual decentralization, actual monitoring and actual private key security is increasingly valuable to both protocol teams and the users of their products.\n\nIt is much easier and often faster to cut corners and run a single node and call it a decentralized bridge, have no monitoring on those bridges and keep the extra profits from cutting these key security and reliability features, but that comes at the expense of your users systems going down e.g. due to one AWS zone outage, or your bridges getting hacked with one set of admin keys. \n\nChainlink's thesis as a technology, standard and community is to not cut these corners, but do what we can to raise the standards of our industry and provide reliable on-chain data, reliable cross-chain interoperability and now reliable off-chain to on-chain orchestration across all smart contracts on all chains."
+  },
+  {
+   "conversation_id": "2056833543607665132",
+   "created_at": "2026-05-19T20:25:05.000Z",
+   "edit_history_tweet_ids": [
+    "2056833543607665132",
+    "2056836578073334228"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/chainlink/stat…",
+      "end": 300,
+      "expanded_url": "https://x.com/chainlink/status/2054532287660765692?s=20",
+      "start": 277,
+      "url": "https://t.co/06noNUEbEt"
+     }
+    ]
+   },
+   "id": "2056833543607665132",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/krakenfx/statu…",
+       "end": 1127,
+       "expanded_url": "https://x.com/krakenfx/status/2054941472512717301?s=20",
+       "start": 1104,
+       "url": "https://t.co/7ANpmqIlPn"
+      },
+      {
+       "display_url": "x.com/LidoFinance/st…",
+       "end": 1432,
+       "expanded_url": "https://x.com/LidoFinance/status/2055000355029807117?s=20",
+       "start": 1409,
+       "url": "https://t.co/hPnqT7CFcT"
+      },
+      {
+       "display_url": "blog.lido.fi/cross-chain-se…",
+       "end": 1460,
+       "expanded_url": "https://blog.lido.fi/cross-chain-security-principles-why-lidos-network-expansion-committee-chose-chainlink-ccip/",
+       "start": 1437,
+       "url": "https://t.co/QHXnyjO2fp"
+      },
+      {
+       "display_url": "x.com/Lombard_Financ…",
+       "end": 1726,
+       "expanded_url": "https://x.com/Lombard_Finance/status/2055326870460350635?s=20",
+       "start": 1703,
+       "url": "https://t.co/AObyg1Nunx"
+      },
+      {
+       "display_url": "blog.chain.link/chainlink-achi…",
+       "end": 3333,
+       "expanded_url": "https://blog.chain.link/chainlink-achieves-iso-soc-2-certifications/",
+       "start": 3310,
+       "url": "https://t.co/PlGDKLrJDi"
+      },
+      {
+       "display_url": "dtcc.com/news/2026/may/…",
+       "end": 3997,
+       "expanded_url": "https://www.dtcc.com/news/2026/may/12/dtcc-collaborates-with-chainlink-to-advance-24-7-collateral-management?utm_source=twitter&utm_medium=social",
+       "start": 3974,
+       "url": "https://t.co/IiXXFfUwJu"
+      },
+      {
+       "display_url": "x.com/The_DTCC/statu…",
+       "end": 4023,
+       "expanded_url": "https://x.com/The_DTCC/status/2054172654135873638?s=20new",
+       "start": 4000,
+       "url": "https://t.co/sHe6QvquYR"
+      },
+      {
+       "display_url": "x.com/chainlink/stat…",
+       "end": 4102,
+       "expanded_url": "https://x.com/chainlink/status/2056344278087966800?s=20",
+       "start": 4079,
+       "url": "https://t.co/P7uPeOzliY"
+      },
+      {
+       "display_url": "x.com/chainlink/stat…",
+       "end": 4166,
+       "expanded_url": "https://x.com/chainlink/status/2052086682879496557?s=20",
+       "start": 4143,
+       "url": "https://t.co/Jh08KBnCvN"
+      },
+      {
+       "display_url": "x.com/chainlink/stat…",
+       "end": 4218,
+       "expanded_url": "https://x.com/chainlink/status/2054532287660765692?s=20",
+       "start": 4195,
+       "url": "https://t.co/06noNUEbEt"
+      },
+      {
+       "display_url": "chainlinklabs.com/open-roles",
+       "end": 5479,
+       "expanded_url": "https://chainlinklabs.com/open-roles",
+       "start": 5456,
+       "url": "https://t.co/zhTgEzBUm0"
+      }
+     ]
+    },
+    "text": "Three key trends I am increasingly excited about...\n\n1: Our industry has started caring much more about the security and reliability of the infrastructure, standards and oracles/dependencies that it is built on top of. This shift in focus towards security is already massively benefiting Chainlink because it is built with security and reliability in mind from the start e.g. 16 nodes vs 1 of 1 or 2 of 2 (which is actually often just a 1 of 1 in disguise). This focus on reliability and security makes a better system for everyone in the DeFi/TradFi industry to transact with less risk and also leads to more overall Chainlink adoption over time. The way Chainlink became the leading data oracle is through security and reliability, I think that will happen across all categories  where Chainlink deploys services for the same reasons.\n\nWe are now clearly seeing this dynamic take place in cross-chain interoperability, with many large users migrating onto CCIP after conducting deeper security reviews of bridging providers, more and more of which are now being published, some telling quotes below: \n\nhttps://t.co/7ANpmqIlPn\nKraken chose Chainlink CCIP because it offers enterprise-grade infrastructure with strict security & risk management requirements, including:  \n\n• ISO 27001 and SOC 2 Type 2 certifications \n• Secure by default architecture \n• 16 independent nodes \n• Native rate limits, and more.\n\nhttps://t.co/hPnqT7CFcT and https://t.co/QHXnyjO2fp\nThe analysis covers how Chainlink CCIP delivers strong decentralization, native safeguards, and issuer control as default protocol-level guarantees, which insulates wstETH from a number of attack vectors behind the Kelp / LayerZero exploit.\n\nhttps://t.co/AObyg1Nunx\nChainlink CCIP has emerged as the standard in cross-chain infrastructure, providing an enterprise-grade framework to secure high-value assets\n\nWith over $4Billion migrated in just a few weeks and more on the way, I am clearly seeing the industry's clear preference for security and reliability being a key trend leading to accelerated adoption of Chainlink and CCIP. \n\n2: Chainlink has always continued to build and added many of its best features during down markets, when there is less noise to distract top teams from building. Because Chainlink already has clear product market fit, being able to focus on building the future is a powerful accelerant for future progress and is actually what I and many of the people building Chainlink are here for. \n\nI am very excited about both the use case specific features e.g. collateral management and the increasing number of reusable primitives e.g. verifiable confidential compute in CRE, which are now actively being built, refined and launched with top users. In my experience, during the down market lulls is when the best things get built, and I am truly thrilled to see Chainlink being built to better serve its existing users and entirely new users. \n\n3: The RWA, TradFi Tokenization and Digital Assets industry has now decoupled from crypto prices as a determining factor of its success and is a rapidly growing market of its own. Great news for the technologies, standards and infrastructures that can serve this new and growing demand, of which Chainlink is at the very top of the list. By having the relevant certifications; https://t.co/PlGDKLrJDi, being the historically most secure/reliable option with the largest amount of value enabled and being able to compose multiple key primitives (Data + Interoperability + Identity/compliance + verifiable off-chain orchestration) into full end-to-end solutions like no other platform can, puts the Chainlink platform/ecosystem in a unique place to be adopted by this new and growing market. \n\nThis is now becoming increasingly clear in practice through Chainlink's adoption in various parts of the capital markets; from collateral management with some of the most recent examples being...\n\nDTCC using CRE and Data for their production plans; https://t.co/IiXXFfUwJu + https://t.co/sHe6QvquYR \n\nData providers like SGX using DataLink for key data; https://t.co/P7uPeOzliY \n\nTop asset managers like State Street; https://t.co/Jh08KBnCvN and Fidelity International; https://t.co/06noNUEbEt, being powered by Chainlink on the backend.\n\nThe above are just a small number of recent examples, with many more being worked on all across the TradFi ecosystem, from payments, to tokenized equities, to tokenized funds; all of these on-chain finance use cases   need multiple Chainlink components working together.\n\nI can't wait for the next stage, where the leading DeFi applications and the top TradFi institutions start interoperating through their use of shared on-chain standards, interoperability connections and data/identity oracles, all of which are being provided by Chainlink, together with existing infrastructures. Solving each of these market's individual problems is already exciting, but helping them merge into the new global financial system is something that I and many others in our ecosystem have been working towards for a while. \n\nIf the above sounds like something worth spending many late nights on, and you can see the future I am talking about, this is the best time to join a top team like Chainlink Labs... if you're the best of the best, excited about the future of the blockchain industry, DeFi, TradFi and building the future of the new global financial system, we are excited to work together with you: https://t.co/zhTgEzBUm0."
+   },
+   "public_metrics": {
+    "bookmark_count": 9,
+    "impression_count": 21632,
+    "like_count": 147,
+    "quote_count": 4,
+    "reply_count": 16,
+    "retweet_count": 20
+   },
+   "referenced_tweets": [
+    {
+     "id": "2054532287660765692",
+     "type": "quoted"
+    }
+   ],
+   "text": "Three key trends I am increasingly excited about...\n\n1: Our industry has started caring much more about the security and reliability of the infrastructure, standards and oracles/dependencies that it is built on top of. This shift in focus towards security is already massively https://t.co/06noNUEbEt",
+   "url": "https://x.com/i/status/2056833543607665132",
+   "full_text": "Three key trends I am increasingly excited about...\n\n1: Our industry has started caring much more about the security and reliability of the infrastructure, standards and oracles/dependencies that it is built on top of. This shift in focus towards security is already massively benefiting Chainlink because it is built with security and reliability in mind from the start e.g. 16 nodes vs 1 of 1 or 2 of 2 (which is actually often just a 1 of 1 in disguise). This focus on reliability and security makes a better system for everyone in the DeFi/TradFi industry to transact with less risk and also leads to more overall Chainlink adoption over time. The way Chainlink became the leading data oracle is through security and reliability, I think that will happen across all categories  where Chainlink deploys services for the same reasons.\n\nWe are now clearly seeing this dynamic take place in cross-chain interoperability, with many large users migrating onto CCIP after conducting deeper security reviews of bridging providers, more and more of which are now being published, some telling quotes below: \n\nhttps://t.co/7ANpmqIlPn\nKraken chose Chainlink CCIP because it offers enterprise-grade infrastructure with strict security & risk management requirements, including:  \n\n• ISO 27001 and SOC 2 Type 2 certifications \n• Secure by default architecture \n• 16 independent nodes \n• Native rate limits, and more.\n\nhttps://t.co/hPnqT7CFcT and https://t.co/QHXnyjO2fp\nThe analysis covers how Chainlink CCIP delivers strong decentralization, native safeguards, and issuer control as default protocol-level guarantees, which insulates wstETH from a number of attack vectors behind the Kelp / LayerZero exploit.\n\nhttps://t.co/AObyg1Nunx\nChainlink CCIP has emerged as the standard in cross-chain infrastructure, providing an enterprise-grade framework to secure high-value assets\n\nWith over $4Billion migrated in just a few weeks and more on the way, I am clearly seeing the industry's clear preference for security and reliability being a key trend leading to accelerated adoption of Chainlink and CCIP. \n\n2: Chainlink has always continued to build and added many of its best features during down markets, when there is less noise to distract top teams from building. Because Chainlink already has clear product market fit, being able to focus on building the future is a powerful accelerant for future progress and is actually what I and many of the people building Chainlink are here for. \n\nI am very excited about both the use case specific features e.g. collateral management and the increasing number of reusable primitives e.g. verifiable confidential compute in CRE, which are now actively being built, refined and launched with top users. In my experience, during the down market lulls is when the best things get built, and I am truly thrilled to see Chainlink being built to better serve its existing users and entirely new users. \n\n3: The RWA, TradFi Tokenization and Digital Assets industry has now decoupled from crypto prices as a determining factor of its success and is a rapidly growing market of its own. Great news for the technologies, standards and infrastructures that can serve this new and growing demand, of which Chainlink is at the very top of the list. By having the relevant certifications; https://t.co/PlGDKLrJDi, being the historically most secure/reliable option with the largest amount of value enabled and being able to compose multiple key primitives (Data + Interoperability + Identity/compliance + verifiable off-chain orchestration) into full end-to-end solutions like no other platform can, puts the Chainlink platform/ecosystem in a unique place to be adopted by this new and growing market. \n\nThis is now becoming increasingly clear in practice through Chainlink's adoption in various parts of the capital markets; from collateral management with some of the most recent examples being...\n\nDTCC using CRE and Data for their production plans; https://t.co/IiXXFfUwJu + https://t.co/sHe6QvquYR \n\nData providers like SGX using DataLink for key data; https://t.co/P7uPeOzliY \n\nTop asset managers like State Street; https://t.co/Jh08KBnCvN and Fidelity International; https://t.co/06noNUEbEt, being powered by Chainlink on the backend.\n\nThe above are just a small number of recent examples, with many more being worked on all across the TradFi ecosystem, from payments, to tokenized equities, to tokenized funds; all of these on-chain finance use cases   need multiple Chainlink components working together.\n\nI can't wait for the next stage, where the leading DeFi applications and the top TradFi institutions start interoperating through their use of shared on-chain standards, interoperability connections and data/identity oracles, all of which are being provided by Chainlink, together with existing infrastructures. Solving each of these market's individual problems is already exciting, but helping them merge into the new global financial system is something that I and many others in our ecosystem have been working towards for a while. \n\nIf the above sounds like something worth spending many late nights on, and you can see the future I am talking about, this is the best time to join a top team like Chainlink Labs... if you're the best of the best, excited about the future of the blockchain industry, DeFi, TradFi and building the future of the new global financial system, we are excited to work together with you: https://t.co/zhTgEzBUm0."
+  },
+  {
+   "conversation_id": "2056836578073334228",
+   "created_at": "2026-05-19T20:37:09.000Z",
+   "edit_history_tweet_ids": [
+    "2056833543607665132",
+    "2056836578073334228"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/chainlink/stat…",
+      "end": 300,
+      "expanded_url": "https://x.com/chainlink/status/2054532287660765692?s=20",
+      "start": 277,
+      "url": "https://t.co/06noNUEbEt"
+     }
+    ]
+   },
+   "id": "2056836578073334228",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/krakenfx/statu…",
+       "end": 1126,
+       "expanded_url": "https://x.com/krakenfx/status/2054941472512717301?s=20",
+       "start": 1103,
+       "url": "https://t.co/7ANpmqIlPn"
+      },
+      {
+       "display_url": "x.com/LidoFinance/st…",
+       "end": 1431,
+       "expanded_url": "https://x.com/LidoFinance/status/2055000355029807117?s=20",
+       "start": 1408,
+       "url": "https://t.co/hPnqT7CFcT"
+      },
+      {
+       "display_url": "blog.lido.fi/cross-chain-se…",
+       "end": 1459,
+       "expanded_url": "https://blog.lido.fi/cross-chain-security-principles-why-lidos-network-expansion-committee-chose-chainlink-ccip/",
+       "start": 1436,
+       "url": "https://t.co/QHXnyjO2fp"
+      },
+      {
+       "display_url": "x.com/Lombard_Financ…",
+       "end": 1725,
+       "expanded_url": "https://x.com/Lombard_Finance/status/2055326870460350635?s=20",
+       "start": 1702,
+       "url": "https://t.co/AObyg1Nunx"
+      },
+      {
+       "display_url": "blog.chain.link/chainlink-achi…",
+       "end": 3332,
+       "expanded_url": "https://blog.chain.link/chainlink-achieves-iso-soc-2-certifications/",
+       "start": 3309,
+       "url": "https://t.co/PlGDKLrJDi"
+      },
+      {
+       "display_url": "dtcc.com/news/2026/may/…",
+       "end": 3996,
+       "expanded_url": "https://www.dtcc.com/news/2026/may/12/dtcc-collaborates-with-chainlink-to-advance-24-7-collateral-management?utm_source=twitter&utm_medium=social",
+       "start": 3973,
+       "url": "https://t.co/IiXXFfUwJu"
+      },
+      {
+       "display_url": "x.com/The_DTCC/statu…",
+       "end": 4022,
+       "expanded_url": "https://x.com/The_DTCC/status/2054172654135873638?s=20new",
+       "start": 3999,
+       "url": "https://t.co/sHe6QvquYR"
+      },
+      {
+       "display_url": "x.com/chainlink/stat…",
+       "end": 4101,
+       "expanded_url": "https://x.com/chainlink/status/2056344278087966800?s=20",
+       "start": 4078,
+       "url": "https://t.co/P7uPeOzliY"
+      },
+      {
+       "display_url": "x.com/chainlink/stat…",
+       "end": 4165,
+       "expanded_url": "https://x.com/chainlink/status/2052086682879496557?s=20",
+       "start": 4142,
+       "url": "https://t.co/Jh08KBnCvN"
+      },
+      {
+       "display_url": "x.com/chainlink/stat…",
+       "end": 4217,
+       "expanded_url": "https://x.com/chainlink/status/2054532287660765692?s=20",
+       "start": 4194,
+       "url": "https://t.co/06noNUEbEt"
+      },
+      {
+       "display_url": "chainlinklabs.com/open-roles",
+       "end": 5478,
+       "expanded_url": "https://chainlinklabs.com/open-roles",
+       "start": 5455,
+       "url": "https://t.co/zhTgEzBUm0"
+      }
+     ]
+    },
+    "text": "Three key trends I am increasingly excited about...\n\n1: Our industry has started caring much more about the security and reliability of the infrastructure, standards and oracles/dependencies that it is built on top of. This shift in focus towards security is already massively benefiting Chainlink because it is built with security and reliability in mind from the start e.g. 16 nodes vs 1 of 1 or 2 of 2 (which is actually often just a 1 of 1 in disguise). This focus on reliability and security makes a better system for everyone in the DeFi/TradFi industry to transact with less risk and also leads to more overall Chainlink adoption over time. The way Chainlink became the leading data oracle is through security and reliability, I think that will happen across all categories where Chainlink deploys services for the same reasons.\n\nWe are now clearly seeing this dynamic take place in cross-chain interoperability, with many large users migrating onto CCIP after conducting deeper security reviews of bridging providers, more and more of which are now being published, some telling quotes below: \n\nhttps://t.co/7ANpmqIlPn\nKraken chose Chainlink CCIP because it offers enterprise-grade infrastructure with strict security & risk management requirements, including:  \n\n• ISO 27001 and SOC 2 Type 2 certifications \n• Secure by default architecture \n• 16 independent nodes \n• Native rate limits, and more.\n\nhttps://t.co/hPnqT7CFcT and https://t.co/QHXnyjO2fp\nThe analysis covers how Chainlink CCIP delivers strong decentralization, native safeguards, and issuer control as default protocol-level guarantees, which insulates wstETH from a number of attack vectors behind the Kelp / LayerZero exploit.\n\nhttps://t.co/AObyg1Nunx\nChainlink CCIP has emerged as the standard in cross-chain infrastructure, providing an enterprise-grade framework to secure high-value assets\n\nWith over $4Billion migrated in just a few weeks and more on the way, I am clearly seeing the industry's clear preference for security and reliability being a key trend leading to accelerated adoption of Chainlink and CCIP. \n\n2: Chainlink has always continued to build and added many of its best features during down markets, when there is less noise to distract top teams from building. Because Chainlink already has clear product market fit, being able to focus on building the future is a powerful accelerant for future progress and is actually what I and many of the people building Chainlink are here for. \n\nI am very excited about both the use case specific features e.g. collateral management and the increasing number of reusable primitives e.g. verifiable confidential compute in CRE, which are now actively being built, refined and launched with top users. In my experience, during the down market lulls is when the best things get built, and I am truly thrilled to see Chainlink being built to better serve its existing users and entirely new users. \n\n3: The RWA, TradFi Tokenization and Digital Assets industry has now decoupled from crypto prices as a determining factor of its success and is a rapidly growing market of its own. Great news for the technologies, standards and infrastructures that can serve this new and growing demand, of which Chainlink is at the very top of the list. By having the relevant certifications; https://t.co/PlGDKLrJDi, being the historically most secure/reliable option with the largest amount of value enabled and being able to compose multiple key primitives (Data + Interoperability + Identity/compliance + verifiable off-chain orchestration) into full end-to-end solutions like no other platform can, puts the Chainlink platform/ecosystem in a unique place to be adopted by this new and growing market. \n\nThis is now becoming increasingly clear in practice through Chainlink's adoption in various parts of the capital markets; from collateral management with some of the most recent examples being...\n\nDTCC using CRE and Data for their production plans; https://t.co/IiXXFfUwJu + https://t.co/sHe6QvquYR \n\nData providers like SGX using DataLink for key data; https://t.co/P7uPeOzliY \n\nTop asset managers like State Street; https://t.co/Jh08KBnCvN and Fidelity International; https://t.co/06noNUEbEt, being powered by Chainlink on the backend.\n\nThe above are just a small number of recent examples, with many more being worked on all across the TradFi ecosystem, from payments, to tokenized equities, to tokenized funds; all of these on-chain finance use cases   need multiple Chainlink components working together.\n\nI can't wait for the next stage, where the leading DeFi applications and the top TradFi institutions start interoperating through their use of shared on-chain standards, interoperability connections and data/identity oracles, all of which are being provided by Chainlink, together with existing infrastructures. Solving each of these market's individual problems is already exciting, but helping them merge into the new global financial system is something that I and many others in our ecosystem have been working towards for a while. \n\nIf the above sounds like something worth spending many late nights on, and you can see the future I am talking about, this is the best time to join a top team like Chainlink Labs... if you're the best of the best, excited about the future of the blockchain industry, DeFi, TradFi and building the future of the new global financial system, we are excited to work together with you: https://t.co/zhTgEzBUm0."
+   },
+   "public_metrics": {
+    "bookmark_count": 175,
+    "impression_count": 136874,
+    "like_count": 1300,
+    "quote_count": 33,
+    "reply_count": 154,
+    "retweet_count": 239
+   },
+   "referenced_tweets": [
+    {
+     "id": "2054532287660765692",
+     "type": "quoted"
+    }
+   ],
+   "text": "Three key trends I am increasingly excited about...\n\n1: Our industry has started caring much more about the security and reliability of the infrastructure, standards and oracles/dependencies that it is built on top of. This shift in focus towards security is already massively https://t.co/06noNUEbEt",
+   "url": "https://x.com/i/status/2056836578073334228",
+   "full_text": "Three key trends I am increasingly excited about...\n\n1: Our industry has started caring much more about the security and reliability of the infrastructure, standards and oracles/dependencies that it is built on top of. This shift in focus towards security is already massively benefiting Chainlink because it is built with security and reliability in mind from the start e.g. 16 nodes vs 1 of 1 or 2 of 2 (which is actually often just a 1 of 1 in disguise). This focus on reliability and security makes a better system for everyone in the DeFi/TradFi industry to transact with less risk and also leads to more overall Chainlink adoption over time. The way Chainlink became the leading data oracle is through security and reliability, I think that will happen across all categories where Chainlink deploys services for the same reasons.\n\nWe are now clearly seeing this dynamic take place in cross-chain interoperability, with many large users migrating onto CCIP after conducting deeper security reviews of bridging providers, more and more of which are now being published, some telling quotes below: \n\nhttps://t.co/7ANpmqIlPn\nKraken chose Chainlink CCIP because it offers enterprise-grade infrastructure with strict security & risk management requirements, including:  \n\n• ISO 27001 and SOC 2 Type 2 certifications \n• Secure by default architecture \n• 16 independent nodes \n• Native rate limits, and more.\n\nhttps://t.co/hPnqT7CFcT and https://t.co/QHXnyjO2fp\nThe analysis covers how Chainlink CCIP delivers strong decentralization, native safeguards, and issuer control as default protocol-level guarantees, which insulates wstETH from a number of attack vectors behind the Kelp / LayerZero exploit.\n\nhttps://t.co/AObyg1Nunx\nChainlink CCIP has emerged as the standard in cross-chain infrastructure, providing an enterprise-grade framework to secure high-value assets\n\nWith over $4Billion migrated in just a few weeks and more on the way, I am clearly seeing the industry's clear preference for security and reliability being a key trend leading to accelerated adoption of Chainlink and CCIP. \n\n2: Chainlink has always continued to build and added many of its best features during down markets, when there is less noise to distract top teams from building. Because Chainlink already has clear product market fit, being able to focus on building the future is a powerful accelerant for future progress and is actually what I and many of the people building Chainlink are here for. \n\nI am very excited about both the use case specific features e.g. collateral management and the increasing number of reusable primitives e.g. verifiable confidential compute in CRE, which are now actively being built, refined and launched with top users. In my experience, during the down market lulls is when the best things get built, and I am truly thrilled to see Chainlink being built to better serve its existing users and entirely new users. \n\n3: The RWA, TradFi Tokenization and Digital Assets industry has now decoupled from crypto prices as a determining factor of its success and is a rapidly growing market of its own. Great news for the technologies, standards and infrastructures that can serve this new and growing demand, of which Chainlink is at the very top of the list. By having the relevant certifications; https://t.co/PlGDKLrJDi, being the historically most secure/reliable option with the largest amount of value enabled and being able to compose multiple key primitives (Data + Interoperability + Identity/compliance + verifiable off-chain orchestration) into full end-to-end solutions like no other platform can, puts the Chainlink platform/ecosystem in a unique place to be adopted by this new and growing market. \n\nThis is now becoming increasingly clear in practice through Chainlink's adoption in various parts of the capital markets; from collateral management with some of the most recent examples being...\n\nDTCC using CRE and Data for their production plans; https://t.co/IiXXFfUwJu + https://t.co/sHe6QvquYR \n\nData providers like SGX using DataLink for key data; https://t.co/P7uPeOzliY \n\nTop asset managers like State Street; https://t.co/Jh08KBnCvN and Fidelity International; https://t.co/06noNUEbEt, being powered by Chainlink on the backend.\n\nThe above are just a small number of recent examples, with many more being worked on all across the TradFi ecosystem, from payments, to tokenized equities, to tokenized funds; all of these on-chain finance use cases   need multiple Chainlink components working together.\n\nI can't wait for the next stage, where the leading DeFi applications and the top TradFi institutions start interoperating through their use of shared on-chain standards, interoperability connections and data/identity oracles, all of which are being provided by Chainlink, together with existing infrastructures. Solving each of these market's individual problems is already exciting, but helping them merge into the new global financial system is something that I and many others in our ecosystem have been working towards for a while. \n\nIf the above sounds like something worth spending many late nights on, and you can see the future I am talking about, this is the best time to join a top team like Chainlink Labs... if you're the best of the best, excited about the future of the blockchain industry, DeFi, TradFi and building the future of the new global financial system, we are excited to work together with you: https://t.co/zhTgEzBUm0."
+  },
+  {
+   "conversation_id": "2084721683793899722",
+   "created_at": "2026-08-04T19:22:36.000Z",
+   "edit_history_tweet_ids": [
+    "2084721683793899722"
+   ],
+   "id": "2084721683793899722",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "urls": [
+      {
+       "display_url": "theblock.co/post/410594/bi…",
+       "end": 742,
+       "expanded_url": "https://www.theblock.co/post/410594/bitgo-moves-7-4-billion-wrapped-bitcoins-to-chainlink-ccip-in-latest-layerzero-exodus",
+       "start": 719,
+       "url": "https://t.co/fR0PucO4Xg"
+      }
+     ]
+    },
+    "text": "Security, reliability and connectivity to all the key points you want to access on-chain, these are the key features Chainlink offers. Actually providing these three key features will continue to lead to a growing network effect of the top on-chain assets choosing Chainlink for cross-chain interoperability, all data and many other key operations like off-chain orchestration using CRE. \n\nWBTC is the largest form of wrapped Bitcoin available, which is being managed by BitGo, a licensed custodian that takes their system's security seriously. After a thorough security review of Chainlink vs the alternatives they have chosen CCIP as their preferred cross-chain method for the world's largest wrapped crypto asset. \n\nhttps://t.co/fR0PucO4Xg\n\nThis shift by WBTC will now have CCIP powering approximately 70% of all wrapped Bitcoin, which even if it wasn't the case initially, became that way eventually due to the security, reliability and connectivity of CCIP. This is a clear example of how building for security (e.g. multiple nodes that sign) and reliability (e.g. many nodes stay up during an AWS regional outage) is the right long-term approach to accrue a market leading position, one on-chain asset type after another. This approach is also how Chainlink got its 70%+ market share in DeFi; this works in an industry that values security and reliability."
+   },
+   "public_metrics": {
+    "bookmark_count": 50,
+    "impression_count": 66116,
+    "like_count": 977,
+    "quote_count": 17,
+    "reply_count": 151,
+    "retweet_count": 195
+   },
+   "text": "Security, reliability and connectivity to all the key points you want to access on-chain, these are the key features Chainlink offers. Actually providing these three key features will continue to lead to a growing network effect of the top on-chain assets choosing Chainlink for",
+   "url": "https://x.com/i/status/2084721683793899722",
+   "full_text": "Security, reliability and connectivity to all the key points you want to access on-chain, these are the key features Chainlink offers. Actually providing these three key features will continue to lead to a growing network effect of the top on-chain assets choosing Chainlink for cross-chain interoperability, all data and many other key operations like off-chain orchestration using CRE. \n\nWBTC is the largest form of wrapped Bitcoin available, which is being managed by BitGo, a licensed custodian that takes their system's security seriously. After a thorough security review of Chainlink vs the alternatives they have chosen CCIP as their preferred cross-chain method for the world's largest wrapped crypto asset. \n\nhttps://t.co/fR0PucO4Xg\n\nThis shift by WBTC will now have CCIP powering approximately 70% of all wrapped Bitcoin, which even if it wasn't the case initially, became that way eventually due to the security, reliability and connectivity of CCIP. This is a clear example of how building for security (e.g. multiple nodes that sign) and reliability (e.g. many nodes stay up during an AWS regional outage) is the right long-term approach to accrue a market leading position, one on-chain asset type after another. This approach is also how Chainlink got its 70%+ market share in DeFi; this works in an industry that values security and reliability."
+  },
+  {
+   "conversation_id": "2089904420704182482",
+   "created_at": "2026-08-19T02:36:57.000Z",
+   "edit_history_tweet_ids": [
+    "2089904420704182482"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/wyostable/stat…",
+      "end": 298,
+      "expanded_url": "https://twitter.com/wyostable/status/2089790926642389309",
+      "start": 275,
+      "url": "https://t.co/Nd93DoF8MN"
+     }
+    ]
+   },
+   "id": "2089904420704182482",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 285,
+       "id": "22831059",
+       "start": 275,
+       "username": "SenLummis"
+      }
+     ]
+    },
+    "text": "Very excited to be working with the great state of Wyoming. It's a great place with amazing people and one of my favorite US national parks, Yellowstone. \n\nWyoming has also supported the blockchain industry very heavily, for which we should all be very grateful. I have seen @SenLummis play a pivotal role in moving our industry forward at the federal level in DC. Thank you. \n\nWith this recent switch over to CCIP, I am truly thrilled to have seen how a government department's rigorous security review has found that Chainlink's CCIP is the best choice for their high standards, that says a lot. \n\nSecurity and reliability truly does matter when choosing oracle and cross-chain infrastructure that will enable important on-chain transactions, this is the premise that Chainlink's design is based on."
+   },
+   "public_metrics": {
+    "bookmark_count": 60,
+    "impression_count": 96662,
+    "like_count": 1883,
+    "quote_count": 20,
+    "reply_count": 111,
+    "retweet_count": 272
+   },
+   "referenced_tweets": [
+    {
+     "id": "2089790926642389309",
+     "type": "quoted"
+    }
+   ],
+   "text": "Very excited to be working with the great state of Wyoming. It's a great place with amazing people and one of my favorite US national parks, Yellowstone. \n\nWyoming has also supported the blockchain industry very heavily, for which we should all be very grateful. I have seen https://t.co/Nd93DoF8MN",
+   "url": "https://x.com/i/status/2089904420704182482",
+   "full_text": "Very excited to be working with the great state of Wyoming. It's a great place with amazing people and one of my favorite US national parks, Yellowstone. \n\nWyoming has also supported the blockchain industry very heavily, for which we should all be very grateful. I have seen @SenLummis play a pivotal role in moving our industry forward at the federal level in DC. Thank you. \n\nWith this recent switch over to CCIP, I am truly thrilled to have seen how a government department's rigorous security review has found that Chainlink's CCIP is the best choice for their high standards, that says a lot. \n\nSecurity and reliability truly does matter when choosing oracle and cross-chain infrastructure that will enable important on-chain transactions, this is the premise that Chainlink's design is based on."
+  },
+  {
+   "conversation_id": "2105280564555092288",
+   "created_at": "2026-09-30T12:56:15.000Z",
+   "edit_history_tweet_ids": [
+    "2105280564555092288"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/chainlink/stat…",
+      "end": 298,
+      "expanded_url": "https://twitter.com/chainlink/status/2104550070922129569",
+      "start": 275,
+      "url": "https://t.co/sqB7asVBph"
+     }
+    ]
+   },
+   "id": "2105280564555092288",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "urls": [
+      {
+       "display_url": "coindesk.com/business/2026/…",
+       "end": 1730,
+       "expanded_url": "https://www.coindesk.com/business/2026/09/28/chainlink-updates-its-crypto-bridge-tech-months-after-a-usd292-million-hack-shook-the-industry",
+       "start": 1707,
+       "url": "https://t.co/rYzhSWCcPY"
+      }
+     ]
+    },
+    "text": "The launch of CCIP 2.0 is something we've been working on with the world's top financial institutions for a while, we have now implemented their feedback on what is needed for institutional grade bridging of data and the movement of the digital assets themselves across both public and private chains.  \n\nThe response from the capital markets community here at Sibos has been very positive, and it is clear that the additional compliance, risk management, configurability and network participation capabilities of CCIP 2.0 are something that institutions find attractive and useful. \n\nI think the digital asset industry will end up at a new level of risk management for their data all of their tokenized value; where digital assets that are not bridged via a secure method and/or are relying on data that can be manipulated, will be viewed as much more risky. If the digital assets that bridge via providers which are not secure by default and/or keep repeatedly losing bridging keys, then they will receive worse asset risk scores which necessarily leads to worse terms for their usage as collateral, their inclusion on a balance sheet, and various other use cases. In some cases we are already seeing that having unreliable bridging or easy to manipualte data for valuation is leading to some digital assets to not be accepted for collateral or other users cases at all. \n\nWe are now working closely with top FMIs, the leading banks, top asset managers, top GSIs and various capital markets technology providers to enable digital assets to operate in a derisked way, to unlock the liquidity found in public chains and to efficiently connect the next generation of digital assets to the benefits of DeFi.\n\nhttps://t.co/rYzhSWCcPY"
+   },
+   "public_metrics": {
+    "bookmark_count": 71,
+    "impression_count": 83448,
+    "like_count": 1454,
+    "quote_count": 17,
+    "reply_count": 133,
+    "retweet_count": 291
+   },
+   "referenced_tweets": [
+    {
+     "id": "2104550070922129569",
+     "type": "quoted"
+    }
+   ],
+   "text": "The launch of CCIP 2.0 is something we've been working on with the world's top financial institutions for a while, we have now implemented their feedback on what is needed for institutional grade bridging of data and the movement of the digital assets themselves across both https://t.co/sqB7asVBph",
+   "url": "https://x.com/i/status/2105280564555092288",
+   "full_text": "The launch of CCIP 2.0 is something we've been working on with the world's top financial institutions for a while, we have now implemented their feedback on what is needed for institutional grade bridging of data and the movement of the digital assets themselves across both public and private chains.  \n\nThe response from the capital markets community here at Sibos has been very positive, and it is clear that the additional compliance, risk management, configurability and network participation capabilities of CCIP 2.0 are something that institutions find attractive and useful. \n\nI think the digital asset industry will end up at a new level of risk management for their data all of their tokenized value; where digital assets that are not bridged via a secure method and/or are relying on data that can be manipulated, will be viewed as much more risky. If the digital assets that bridge via providers which are not secure by default and/or keep repeatedly losing bridging keys, then they will receive worse asset risk scores which necessarily leads to worse terms for their usage as collateral, their inclusion on a balance sheet, and various other use cases. In some cases we are already seeing that having unreliable bridging or easy to manipualte data for valuation is leading to some digital assets to not be accepted for collateral or other users cases at all. \n\nWe are now working closely with top FMIs, the leading banks, top asset managers, top GSIs and various capital markets technology providers to enable digital assets to operate in a derisked way, to unlock the liquidity found in public chains and to efficiently connect the next generation of digital assets to the benefits of DeFi.\n\nhttps://t.co/rYzhSWCcPY"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2112987283171201024"
+    ]
+   },
+   "created_at": "2026-10-21T19:20:19.000Z",
+   "edit_history_tweet_ids": [
+    "2112987362301296787"
+   ],
+   "id": "2112987362301296787",
+   "public_metrics": {
+    "bookmark_count": 20,
+    "impression_count": 28357,
+    "like_count": 758,
+    "quote_count": 5,
+    "reply_count": 69,
+    "retweet_count": 134
+   },
+   "text": "Very excited about the Link:NYC conference next week in New York. Excited to be bringing together the top TradFi and DeFi teams and their senior leaders to discuss the future of the new global financial system.\n\nhttps://t.co/G8Sp2iLK8U https://t.co/y5uagHarFp",
+   "url": "https://x.com/i/status/2112987362301296787",
+   "full_text": "Very excited about the Link:NYC conference next week in New York. Excited to be bringing together the top TradFi and DeFi teams and their senior leaders to discuss the future of the new global financial system.\n\nhttps://t.co/G8Sp2iLK8U https://t.co/y5uagHarFp"
+  },
+  {
+   "created_at": "2026-11-02T16:15:18.000Z",
+   "edit_history_tweet_ids": [
+    "2117289456268988501"
+   ],
+   "id": "2117289456268988501",
+   "public_metrics": {
+    "bookmark_count": 36,
+    "impression_count": 49855,
+    "like_count": 991,
+    "quote_count": 13,
+    "reply_count": 81,
+    "retweet_count": 156
+   },
+   "referenced_tweets": [
+    {
+     "id": "2117255200125678045",
+     "type": "quoted"
+    }
+   ],
+   "text": "Glad we have Price working so closely with us, he is going to have a lot more work now that all financial markets are going on-chain 24/7 but I think with Chainlink he can handle it well. https://t.co/07KJgrzgOS",
+   "url": "https://x.com/i/status/2117289456268988501",
+   "full_text": "Glad we have Price working so closely with us, he is going to have a lot more work now that all financial markets are going on-chain 24/7 but I think with Chainlink he can handle it well. https://t.co/07KJgrzgOS"
+  },
+  {
+   "created_at": "2026-11-11T02:58:00.000Z",
+   "edit_history_tweet_ids": [
+    "2120350299214807267"
+   ],
+   "id": "2120350299214807267",
+   "public_metrics": {
+    "bookmark_count": 134,
+    "impression_count": 349629,
+    "like_count": 979,
+    "quote_count": 24,
+    "reply_count": 78,
+    "retweet_count": 171
+   },
+   "referenced_tweets": [
+    {
+     "id": "2120157723375333572",
+     "type": "quoted"
+    }
+   ],
+   "text": "Very excited to have spoken at the Aladdin Client Forum. I am very impressed by both Aladdin and the BlackRock team overall, they are some of the smartest people in global finance that I have ever met and I can clearly see why they have the market share that they do.\n\nIt is clear https://t.co/AwPvtfokfX",
+   "url": "https://x.com/i/status/2120350299214807267",
+   "note_tweet": {
+    "text": "Very excited to have spoken at the Aladdin Client Forum. I am very impressed by both Aladdin and the BlackRock team overall, they are some of the smartest people in global finance that I have ever met and I can clearly see why they have the market share that they do.\n\nIt is clear that BlackRock has a huge roll to play in on-chain asset management, fund tokenization and the overall growth of on-chain finance as the new preferred way that assets are managed by the top institutions.  AI is clearly a tool that will interact in many useful ways with BlackRock systems and multiple chains, adding a new layer of complexity that needs orchestration for agents to efficiently and safely use various chains; the Chainlink ecosystem has built CRE to solve exactly these multifaceted orchestration problems. I am excited about what Chainlink can offer both the BlackRock tokenized fund management side and the Aladdin software side of BlackRock, I can see both of them massively benefiting from the Chainlink Standard."
+   },
+   "full_text": "Very excited to have spoken at the Aladdin Client Forum. I am very impressed by both Aladdin and the BlackRock team overall, they are some of the smartest people in global finance that I have ever met and I can clearly see why they have the market share that they do.\n\nIt is clear that BlackRock has a huge roll to play in on-chain asset management, fund tokenization and the overall growth of on-chain finance as the new preferred way that assets are managed by the top institutions.  AI is clearly a tool that will interact in many useful ways with BlackRock systems and multiple chains, adding a new layer of complexity that needs orchestration for agents to efficiently and safely use various chains; the Chainlink ecosystem has built CRE to solve exactly these multifaceted orchestration problems. I am excited about what Chainlink can offer both the BlackRock tokenized fund management side and the Aladdin software side of BlackRock, I can see both of them massively benefiting from the Chainlink Standard."
+  },
+  {
+   "created_at": "2026-11-15T19:04:39.000Z",
+   "edit_history_tweet_ids": [
+    "2122043119038501164"
+   ],
+   "id": "2122043119038501164",
+   "public_metrics": {
+    "bookmark_count": 48,
+    "impression_count": 55431,
+    "like_count": 1849,
+    "quote_count": 14,
+    "reply_count": 111,
+    "retweet_count": 223
+   },
+   "text": "Jensen Huang should be reinstated as the CEO of NVIDIA. He has done an amazing job of building NVIDIA into a leading technology company, doing massive good in the world across many countries by supporting the growth of gaming, crypto and now AI on a global scale.\n\nI have",
+   "url": "https://x.com/i/status/2122043119038501164",
+   "note_tweet": {
+    "entities": {
+     "hashtags": [
+      {
+       "end": 774,
+       "start": 758,
+       "tag": "standwithjensen"
+      },
+      {
+       "end": 791,
+       "start": 775,
+       "tag": "BringJensenBack"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "standwithjensen.com/#sign",
+       "end": 756,
+       "expanded_url": "https://standwithjensen.com/#sign",
+       "start": 733,
+       "url": "https://t.co/oL2VEDZ6JT"
+      }
+     ]
+    },
+    "text": "Jensen Huang should be reinstated as the CEO of NVIDIA. He has done an amazing job of building NVIDIA into a leading technology company, doing massive good in the world across many countries by supporting the growth of gaming, crypto and now AI on a global scale.\n\nI have personally had my life shaped by these three industries, as I know many other people have and if you were wondering who created the conditions and infrastructure that allowed both me and you to play pc games, mine crypto and now use AI models daily, it was Jensen Huang. He deserves our respect and support.\n\nIf you like gaming, crypto and/or AI, then you like Jensen Huang and I encourage you to sign the letter seeking his reinstatement as the CEO of NVIDIA;\nhttps://t.co/oL2VEDZ6JT\n\n#standwithjensen #BringJensenBack"
+   },
+   "full_text": "Jensen Huang should be reinstated as the CEO of NVIDIA. He has done an amazing job of building NVIDIA into a leading technology company, doing massive good in the world across many countries by supporting the growth of gaming, crypto and now AI on a global scale.\n\nI have personally had my life shaped by these three industries, as I know many other people have and if you were wondering who created the conditions and infrastructure that allowed both me and you to play pc games, mine crypto and now use AI models daily, it was Jensen Huang. He deserves our respect and support.\n\nIf you like gaming, crypto and/or AI, then you like Jensen Huang and I encourage you to sign the letter seeking his reinstatement as the CEO of NVIDIA;\nhttps://t.co/oL2VEDZ6JT\n\n#standwithjensen #BringJensenBack"
+  },
+  {
+   "created_at": "2026-11-19T23:27:43.000Z",
+   "edit_history_tweet_ids": [
+    "2123558873663680540"
+   ],
+   "id": "2123558873663680540",
+   "public_metrics": {
+    "bookmark_count": 23,
+    "impression_count": 30940,
+    "like_count": 751,
+    "quote_count": 3,
+    "reply_count": 41,
+    "retweet_count": 61
+   },
+   "referenced_tweets": [
+    {
+     "id": "2123186410349830545",
+     "type": "quoted"
+    }
+   ],
+   "text": "It has been great working with you Nadine, thank you  for being a great partner and for moving the digital asset industry forward, I and many others do very much appreciate it. I am excited about what is next for you. https://t.co/yecn51lp17",
+   "url": "https://x.com/i/status/2123558873663680540",
+   "full_text": "It has been great working with you Nadine, thank you  for being a great partner and for moving the digital asset industry forward, I and many others do very much appreciate it. I am excited about what is next for you. https://t.co/yecn51lp17"
+  },
+  {
+   "created_at": "2026-11-27T00:08:40.000Z",
+   "edit_history_tweet_ids": [
+    "2126105890558300303"
+   ],
+   "id": "2126105890558300303",
+   "public_metrics": {
+    "bookmark_count": 31,
+    "impression_count": 29648,
+    "like_count": 1135,
+    "quote_count": 4,
+    "reply_count": 104,
+    "retweet_count": 94
+   },
+   "text": "Happy Thanksgiving! I'm very grateful for my family, friends and all the great people I get to work with to build the future together. I dont say it often but I am very grateful for all the people who have believed in me, supported and stood by me over the years, thank you.",
+   "url": "https://x.com/i/status/2126105890558300303",
+   "full_text": "Happy Thanksgiving! I'm very grateful for my family, friends and all the great people I get to work with to build the future together. I dont say it often but I am very grateful for all the people who have believed in me, supported and stood by me over the years, thank you."
+  },
+  {
+   "conversation_id": "2130094557492613422",
+   "created_at": "2026-12-08T00:18:12.000Z",
+   "edit_history_tweet_ids": [
+    "2130094557492613422"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/chainlink/stat…",
+      "end": 296,
+      "expanded_url": "https://twitter.com/chainlink/status/2130093101293162677",
+      "start": 273,
+      "url": "https://t.co/uWzyX3VcvR"
+     }
+    ]
+   },
+   "id": "2130094557492613422",
+   "lang": "en",
+   "note_tweet": {
+    "text": "Chainlink has always taken the security of what it provides very seriously.\n\nThe Chainlink Labs team has been working with the world’s top security experts like Ari Juels and the world’s top cryptographers like Dan Boneh for many years. We have already been in many design meetings with the world’s top cryptographers during this year, which have worked directly on post-quantum signatures and proofs, as well as cryptography built on conservative security assumptions, with the clear goal of resolving the risk of AI attacks and implementing upgrades for Chainlink’s post quantum security. I have also been reviewing this risk through my own internal/external conversations and have been looking into these topics for many months now together with our research, engineering and security teams. We have been thinking about this problem for a while and have solid plans in place to address these issues using the cutting edge approaches in cryptography, which we do have access to thanks to our world class research team. We have already accelerated solving these issues during meetings in Q3 of this year and then prioritized it as a top priority in Q4 of this year, as a result of the rapid improvement in AI models and post quantum risks. We are taking these risks seriously, we have already started the process of implementing upgrades and are taking steps to roll out the solutions that solve these risks in 2027.\n\nPersonally, I believe that this pressure on the crypto, blockchain and smart contract industries to become quantum resistant is actually a good thing for long-term adoption. If our industry implements these improvements faster than the much slower moving large systems that secure existing cash, equities, funds, etc… and then those systems are unable to resist AI attacks or quantum computing based attacks, then it will indeed be our industry delivering on its promise to be more secure and reliable. This is a new security challenge that Chainlink and our industry needs to solve successfully, but if we do, then this may well be the key security/reliability feature that creates our mass adoption."
+   },
+   "public_metrics": {
+    "bookmark_count": 105,
+    "impression_count": 76186,
+    "like_count": 1736,
+    "quote_count": 35,
+    "reply_count": 137,
+    "retweet_count": 323
+   },
+   "referenced_tweets": [
+    {
+     "id": "2130093101293162677",
+     "type": "quoted"
+    }
+   ],
+   "text": "Chainlink has always taken the security of what it provides very seriously.\n\nThe Chainlink Labs team has been working with the world’s top security experts like Ari Juels and the world’s top cryptographers like Dan Boneh for many years. We have already been in many design https://t.co/uWzyX3VcvR",
+   "url": "https://x.com/i/status/2130094557492613422",
+   "full_text": "Chainlink has always taken the security of what it provides very seriously.\n\nThe Chainlink Labs team has been working with the world’s top security experts like Ari Juels and the world’s top cryptographers like Dan Boneh for many years. We have already been in many design meetings with the world’s top cryptographers during this year, which have worked directly on post-quantum signatures and proofs, as well as cryptography built on conservative security assumptions, with the clear goal of resolving the risk of AI attacks and implementing upgrades for Chainlink’s post quantum security. I have also been reviewing this risk through my own internal/external conversations and have been looking into these topics for many months now together with our research, engineering and security teams. We have been thinking about this problem for a while and have solid plans in place to address these issues using the cutting edge approaches in cryptography, which we do have access to thanks to our world class research team. We have already accelerated solving these issues during meetings in Q3 of this year and then prioritized it as a top priority in Q4 of this year, as a result of the rapid improvement in AI models and post quantum risks. We are taking these risks seriously, we have already started the process of implementing upgrades and are taking steps to roll out the solutions that solve these risks in 2027.\n\nPersonally, I believe that this pressure on the crypto, blockchain and smart contract industries to become quantum resistant is actually a good thing for long-term adoption. If our industry implements these improvements faster than the much slower moving large systems that secure existing cash, equities, funds, etc… and then those systems are unable to resist AI attacks or quantum computing based attacks, then it will indeed be our industry delivering on its promise to be more secure and reliable. This is a new security challenge that Chainlink and our industry needs to solve successfully, but if we do, then this may well be the key security/reliability feature that creates our mass adoption."
+  }
+ ],
+ "media": {
+  "13_2112987283171201024": {
+   "height": 1080,
+   "media_key": "13_2112987283171201024",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112987283171201024/img/qHmfElAhoUuJlp2N.jpg",
+   "type": "video",
+   "width": 1920
+  }
+ },
+ "pull_notes": "Highlights pull: monthly search windows (plus backfill windows where needed), query from:SergeyNazarov -is:retweet -is:reply, up to 25 most recent posts per window. Original posts and quotes only. Not a complete archive."
+}

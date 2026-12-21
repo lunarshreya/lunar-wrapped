@@ -1,0 +1,57 @@
+{
+  "created_at": "2021-03-12T20:59:59.000Z",
+  "description": "writing: https://t.co/UXw0BYZBgO\n\nproud ambassador of @SwyftxGlobal // business enquiries: @R3ACHNTWRK",
+  "entities": {
+    "description": {
+      "mentions": [
+        {
+          "end": 67,
+          "start": 54,
+          "username": "SwyftxGlobal"
+        },
+        {
+          "end": 102,
+          "start": 91,
+          "username": "R3ACHNTWRK"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "zeneca.xyz",
+          "end": 32,
+          "expanded_url": "http://zeneca.xyz",
+          "start": 9,
+          "url": "https://t.co/UXw0BYZBgO"
+        }
+      ]
+    },
+    "url": {
+      "urls": [
+        {
+          "display_url": "cryptocardfinder.xyz",
+          "end": 23,
+          "expanded_url": "http://cryptocardfinder.xyz",
+          "start": 0,
+          "url": "https://t.co/fcjSuYyKu8"
+        }
+      ]
+    }
+  },
+  "id": "1370479673818427403",
+  "location": "Find the best crypto cards 👉",
+  "name": "Zeneca🔮",
+  "profile_banner_url": "https://pbs.twimg.com/profile_banners/1370479673818427403/1696902411",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/1869696037709041664/KV7BpbYk_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+    "followers_count": 392418,
+    "following_count": 13178,
+    "like_count": 106028,
+    "listed_count": 6158,
+    "media_count": 4397,
+    "post_count": 49116
+  },
+  "url": "https://t.co/fcjSuYyKu8",
+  "username": "Zeneca",
+  "verified": false
+}

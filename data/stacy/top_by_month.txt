@@ -1,0 +1,64 @@
+=====MONTH 4
+2026-04-17 195140 636 294 M | Tokyo pinging Hyperliquid in 3 ms. Amsterdam at 221 ms. That's simple physics. Light travels through fiber at roughly 200 km/ms. Hyperliquid's validators are in Tokyo, so
+2026-04-29 84066 164 26  | The US has Uniswap, Circle, Chainlink, Hyperliquid, Phantom, MetaMask, etc. Asia has PancakeSwap, Tron, Trust Wallet, SushiSwap, Meteora, Aster, etc. EU has _______?
+2026-04-29 73699 277 107  | Full list of protocols &amp; pool exploited in April ↓ Aftermath Finance: $ unkown Judao: $228,000 Singularity Finance: $413,000 ZetaChain: $300,000 Scallop Lend: $150,00
+2026-04-25 72264 116 7 M | TRON is heavily used to move USDT. And the weekday pattern suggests that it's mostly used by companies (sat/sun → drop in fees). Very interesting. TRON = the real institu
+2026-04-14 68648 553 657 M | I'm about to save you hours of research. This list of active VCs is for all the founders out there: → @a16zcrypto → @paradigm → @dragonflyvc → @CoinbaseAssets → @yzilabs 
+2026-04-19 65487 497 259  | https://t.co/Ufj9HJ9QVt
+2026-04-17 61781 430 247 M | The current state of prediction markets. And you’re telling me, “No, Web3 doesn’t have an idea crisis?” https://t.co/IBokpi6b7N
+=====MONTH 5
+2026-05-01 69728 703 709 M | Yay. You'll love this. https://t.co/lXrLKnQ1Vq https://t.co/OOv62s6DMY
+2026-05-25 65542 281 97 M | Two scammers have already stolen ~$400,000 from users through a phishing @Uniswap ad on Google. It’s insane that Google has ignored this issue for years while fake links 
+2026-05-19 57629 149 106  | https://t.co/H9Q1byJ7JC
+2026-05-12 56172 360 484 M | Another banger investigation dropped by Zach. In case you were wondering what tools Zach uses for his investigations, here it is: https://t.co/1PjLpegeiD https://t.co/N2F
+2026-05-07 51619 245 363  | Banger tweet. Here are some more companies that are actively hiring: @krakenfx: 46 roles (finance ops, product, legal) @coinsph: 27 roles (compliance, payments/product, m
+2026-05-30 50486 412 313 M | Thank me later. Top AI tools used by startups. Source: @a16z https://t.co/OOVrOJ6YWz
+2026-05-08 44041 129 100  | https://t.co/xNGTUhonlL
+=====MONTH 6
+2026-06-09 280521 1212 110 M | BREAKING: Anthropic’s Mythos has reportedly surfaced a critical vulnerability in Ethereum's price. https://t.co/tKMZzh7a5p
+2026-06-24 245847 1458 112 M | How exactly did CZ triple his net worth to $100B in the last 2 years while the market has been bleeding nonstop? Asking for everyone around here. https://t.co/ysehKV30h6
+2026-06-11 199205 15 0  | This is true. It is also true that marketers have never lived through harder times fighting for user attention. https://t.co/2N2IEV23GD
+2026-06-11 197415 45 2 M | With the World Cup around the corner, I expect to see @Predictstreet start shining. ICYMI, they're the only official onchain prediction market partner of the FIFA World C
+2026-06-15 150534 1442 44 M | Ansem shorts Ethereum and suddenly it starts trading like it just cured cancer. Incredible. https://t.co/HtvYj7ASQA https://t.co/9hfG7WdM37
+2026-06-14 129000 116 86  | Crypto tokens are bound to fail by design. Those who invest in early funding rounds (team, VCs, insiders) are the only ones who profit. That's why we have so many project
+2026-06-11 119503 109 6 M | So @Ethena is already a major player in DeFi, and adding JAAA through @centrifuge feels like a smart move because Centrifuge already has serious RWA traction. That said, 
+=====MONTH 7
+2026-07-14 294146 1131 192 M | These projects raised more than $500 million. VCs do also cry. https://t.co/FZqm3v7oap
+2026-07-09 165467 608 59 M | Robinhood chain has a 40% fail rate. Essentially, almost half of all transactions on the Robinhood chain don't execute successfully. "Best chain for RWA" https://t.co/CCg
+2026-07-01 112554 48 6  | I think a token launch is only as good as the mechanics behind it. I’ve talked about @squidrouter before, and the $QUID Public Sale is one of the few events in crypto I'v
+2026-07-01 110802 64 4  | Just researched a bit more on the latest ann from @SkyEcosystem x @Uniswap x @sparkfinance. They’re taking a swing at the liquidity fragmentation trap that basically ever
+2026-07-01 109210 42 10  | https://t.co/CGFCF1r9U6
+2026-07-01 109061 49 0 M | I'm usually skittish about parking stables in a new wallet app. The first thing I do before depositing is research the app and its backers. That's @unifi_x's strong suit 
+2026-07-31 85628 508 98 M | Two weeks ago, @zachxbt warned that all hardware wallets were garbage and faced major backlash. Today, Coldcard - a Bitcoin hardware wallet, was hacked for $40 million. W
+=====MONTH 8
+2026-08-05 169750 726 125 M | Uniswap 30D fees: $99M Uniswap valuation: $3.5B Hyperliquid 30D fees: $50M Hyperliquid valuation: $57B What's going on here? https://t.co/lKvAz0eD0N
+2026-08-16 139642 862 190 M | Since this @zachxbt post: • Coldcard - a Bitcoin hardware wallet, was hacked for $40 million. • Trezor - one of the largest cold wallets, experienced a major data leak. •
+2026-08-20 106012 827 22 M | The founder of Chainlink shakes hands with the President of the United States in front of the whole world, and $LINK is barely up 10%. This would've pumped to $50 in 2021
+2026-08-24 76933 308 162  | How much does it cost to onramp €1,000 into Bitcoin on top MiCA-compliant CEXs ↓ (bookmark for later) @okx: €2.67 @neverlessapp: €3.49 @bitvavocom: €4.71 @BybitEU: €8.34 
+2026-08-13 68738 499 99 M | One month ago, @zachxbt warned everyone that all hardware wallets were garbage and faced major backlash. Since then: • Coldcard - a Bitcoin hardware wallet, was hacked fo
+2026-08-11 62861 620 88 M | Fomo has onboarded almost 400K new active traders to its platform in a month. We have a new insane marketing case study. https://t.co/V6B3CJaBuz
+2026-08-10 52679 391 40 M | Ethereum marketing vs Solana marketing. https://t.co/Gl7oJwgb05 https://t.co/dXPMyCiGLl
+=====MONTH 9
+2026-09-02 714245 1073 134 M | Robinhood is now 129x more expensive than Solana. Avg. Solana fee: $0.00259 Avg. Robinhood fee: $0.3344 Robinhood TX fee has increased by almost 5,000% since August. So, 
+2026-09-11 159224 681 103 M | Yesterday, Robinhood recorded its lowest daily revenue since August. Daily revenue is now down 87% from its September 4 peak. Discuss? https://t.co/fp4vPGWYDJ
+2026-09-03 137347 559 136 M | Over the last 60 days, 94.4% of traders on @fomo lost money. So it clearly isn’t as profitable as you think. Out of the 5.6% who finished net positive: → 22,746 made <$10
+2026-09-25 132417 673 195 M | Top 10 chains by revenue and their valuation. What do you notice? https://t.co/Xei2Un083O
+2026-09-28 127031 308 57 M | What happened to Robinhood Chain? https://t.co/pjtkpGCpun
+2026-09-07 99981 2025 59 M | I guess he figured it out. https://t.co/2mduqRatkf https://t.co/EDS1KttYw7
+2026-09-08 77883 319 16 M | Let me get this straight ↓ $PONS: $54M revenue (7d) $PUMP: $32M revenue (7d) $PONS: $5.04M holder revenue (7d) $PUMP: $4.51M holder revenue (7d) $PONS: $528M market cap $
+=====MONTH 10
+2026-10-22 552071 1430 735 M | I think about this often. https://t.co/QVAMQlYPhD
+2026-10-05 210523 2932 345 M | "Are you busy today?" "I am washing Bitcoins from North Korea today" Incredible. https://t.co/mfVMP9kR4f https://t.co/pTeK9r9lSn
+2026-10-20 196589 936 408 M | Compiled a list of protocols that have shut down in 2026. 82 protocols year-to-date. I've never seen anything like this before. https://t.co/C7A7XLdQnA
+2026-10-06 143098 622 212 M | The HRT 2015 intern class mafia: @chameleon_jeff - Hyperliquid CEO @alexandr_wang - Meta AI Lead @ScottWu46 - Cognition AI CEO @thejessezhang - Decagon AI CEO Incredible 
+2026-10-28 139951 460 644 M | Compiled a list of all crypto market makers, sorted from most trustworthy to least. Do you agree with the list? https://t.co/8xU0F3zVv3
+2026-10-30 131598 1033 261 M | Incredible footage of a suspected North Korean hacker posing as Japanese getting exposed after refusing to insult Kim Jong Un. Apparently, still one of the most effective
+2026-10-23 130579 397 113 M | The Base Track in @gmgnai’s Global Championship runs through October 26, with $20K and a fast-track spot at the London finals up for grabs. This comes right after the Bas
+=====MONTH 11
+2026-11-06 361426 2246 219 M | Never deleting this app. https://t.co/8fpR4gOY0E
+2026-11-20 106654 891 109 M | Netflix portrayed @cz_binance as a complete moron in its new FTX movie while making SBF and Caroline look like innocent victims who were bullied. Who the hell wrote this 
+2026-11-03 92749 360 111  | 40+ major companies and crypto projects got hacked in just 30 days ↓ Nov 2 – GitBook Nov 2 – Mercado Bitcoin Nov 2 – TradeXYZZ Nov 1 – Triggerdev Oct 31 – Flap Oct 31 – K
+2026-11-18 63598 1209 1667 M | The full list of tools @zachxbt uses for his onchain investigations. Bookmark it. https://t.co/FIAkY02Gp9 https://t.co/XGxMLqhXFS
+2026-11-19 52104 494 418  | https://t.co/l4m2W12bRH
+2026-11-04 31676 91 113 M | Sharing some internal assets: 40 hooks for going viral. Steal this. Full version ↓ https://t.co/VPIHiWScnS https://t.co/i9Itgs8GOK
+2026-11-18 30326 433 288  | Web3 marketing growth tactics TL;DR • Zealy / Galxe quests = 💀 • Founder-led marketing = 👍 • Classic KOL marketing = 🧟 • Owned media / research arms = 👍 • SEO / GEO conte

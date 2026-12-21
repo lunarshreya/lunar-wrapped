@@ -1,0 +1,1114 @@
+{
+  "slug": "luanalopeslara",
+  "handle": "luanalopeslara",
+  "category": "founder_exec",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Luana Lopes Lara",
+    "first_name": "Luana",
+    "monogram": "LL",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "kalshi": "Kalshi",
+    "cbsmornings": "CBS Mornings",
+    "mansourtarek_": "Tarek Mansour",
+    "emmagrede": "Emma Grede",
+    "keatoninglis": "Keaton Inglis",
+    "ushcc": "USHCC",
+    "inc": "Inc.",
+    "rollingstone": "Rolling Stone",
+    "collision": "Collision",
+    "devinbook": "Devin Booker",
+    "kylekuzma": "Kyle Kuzma",
+    "giannis_an34": "Giannis",
+    "natbrunell": "Natalie Brunell",
+    "fallontonight": "The Tonight Show",
+    "kalshimarketman": "Xavier"
+  },
+  "cover": {
+    "photo": "media/2026-09/2026-09-16_2100296268081689036_2_photo.jpg",
+    "photo_position": "center 15%",
+    "headline_lines": [
+      "Let the",
+      "people trade"
+    ],
+    "callouts": [
+      "FOUNDER, KALSHI",
+      "PREDICTION MARKETS",
+      "PERPS & SINGLE STOCK PERPS",
+      "BRAZILIAN IN NEW YORK",
+      "ELECTION NIGHT IS HER SUPER BOWL",
+      "{posts} HIGHLIGHT POSTS · {views} VIEWS"
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · {month_posts:01} HIGHLIGHT POSTS",
+        "blurb": "STARTED THE YEAR NOTICING HER APP AND AN OLD FRIEND'S APP SITTING SIDE BY SIDE IN THE APP STORE, JUST LIKE THE TWO OF THEM AT DINNER. ON JAN 16 SHE WENT ON CBS MORNINGS, AND THE STUDIO TURNED FULLY GREEN FOR HER.",
+        "script_left": "meet",
+        "script_right": "Luana",
+        "photo": "media/2026-01/2026-01-16_2012146481000751350_0_photo.jpg",
+        "photo_position": "center 30%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-16_2012146481000751350_0_photo.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-03/2026-03-10_2031389025026666758_0_photo.jpg"
+        ],
+        "days": {
+          "3": {
+            "media": "",
+            "note": "apps side by side in the App Store"
+          },
+          "6": {
+            "media": "",
+            "note": "lots of work to do"
+          },
+          "8": {
+            "media": "",
+            "note": "some crazy takes on Kalshi rn",
+            "sticky": true
+          },
+          "15": {
+            "media": "",
+            "note": "I'm panicking"
+          },
+          "16": {
+            "media": "media/2026-01/2026-01-16_2012146481000751350_0_photo.jpg",
+            "caption": "CBS Mornings"
+          },
+          "23": {
+            "media": "",
+            "note": "I guess I'm not alone :(",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "log",
+      "left": {
+        "title": "february, under load",
+        "sub": "a traffic spike, a Fed paper, and a blunt streak",
+        "hero_num": "{month_views:02}",
+        "hero_label": "february views across {month_posts:02} highlight posts",
+        "rows": [
+          {
+            "lead": "Feb 8",
+            "title": "Super Bowl in the sky",
+            "detail": "A plane writing Kalshi across a blue sky (526 likes)"
+          },
+          {
+            "lead": "Feb 9",
+            "title": "Deposits delayed by traffic",
+            "detail": "\"Your money is safe and on the way\" (206,817 views, 244 replies)"
+          },
+          {
+            "lead": "Feb 10",
+            "title": "Making it right",
+            "detail": "Processing fees reimbursed, credits added for delayed deposits"
+          },
+          {
+            "lead": "Feb 18",
+            "title": "A Fed paper on Kalshi's data",
+            "detail": "Her most bookmarked post of the winter (312 bookmarks)"
+          }
+        ],
+        "footer_rows": [
+          [
+            "February likes",
+            "{month_likes:02}"
+          ],
+          [
+            "February bookmarks",
+            "{month_bookmarks:02}"
+          ],
+          [
+            "Active days",
+            "{month_active_days:02} of 28"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-08_2020607349145420060_0_photo.jpg",
+          "media/2026-01/2026-01-16_2012146481000751350_0_photo.jpg",
+          "media/2026-03/2026-03-12_2032100180980613370_0_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "media": "",
+            "note": "free markets"
+          },
+          "5": {
+            "media": "",
+            "note": "a blunt TLDR, 158K views",
+            "sticky": true
+          },
+          "6": {
+            "media": "",
+            "note": "GAME RECOGNIZES GAME"
+          },
+          "8": {
+            "media": "media/2026-02/2026-02-08_2020607349145420060_0_photo.jpg",
+            "caption": "Super Bowl sky"
+          },
+          "9": {
+            "media": "",
+            "note": "deposits delayed by traffic",
+            "sticky": true
+          },
+          "10": {
+            "media": "",
+            "note": "fees reimbursed, credits added"
+          },
+          "18": {
+            "media": "",
+            "note": "Fantastic paper by the Fed",
+            "sticky": true
+          },
+          "19": {
+            "media": "",
+            "note": "Tradeweb and Kalshi"
+          },
+          "25": {
+            "media": "",
+            "note": "a blunt sequel, 120K views",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026",
+        "bot_label": "{month_posts:03} POSTS · {month_views:03} VIEWS",
+        "photo1": "media/2026-03/2026-03-10_2031389025026666758_0_photo.jpg",
+        "tape1": "INC. COVER",
+        "photo2": "media/2026-03/2026-03-27_2037614938621972597_0_photo.jpg",
+        "tape2": "RESEARCH CONF.",
+        "notes": [
+          {
+            "title": "MAR 04",
+            "body": "PUSHES BACK ON BLOOMBERG OVER GAMBLING COMPARISONS, 685,062 VIEWS"
+          },
+          {
+            "title": "MAR 09",
+            "body": "COMING HOME TO BRAZIL, 1,346 LIKES"
+          },
+          {
+            "title": "MAR 14",
+            "body": "PI DAY: 12 YEARS SINCE HER MIT ACCEPTANCE"
+          }
+        ],
+        "title": "march: the inc. cover month"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-10_2031389025026666758_0_photo.jpg",
+          "media/2026-03/2026-03-27_2037516884845719769_0_photo.jpg",
+          "media/2026-03/2026-03-12_2032100180980613370_0_photo.jpg"
+        ],
+        "days": {
+          "4": {
+            "media": "",
+            "note": "Bloomberg critique, 685K views",
+            "sticky": true
+          },
+          "9": {
+            "media": "",
+            "note": "Coming home to Brazil"
+          },
+          "10": {
+            "media": "media/2026-03/2026-03-10_2031389025026666758_0_photo.jpg",
+            "caption": "Inc. cover",
+            "fit": "contain"
+          },
+          "12": {
+            "media": "media/2026-03/2026-03-12_2032100180980613370_0_photo.jpg",
+            "caption": "Stripe Sessions"
+          },
+          "14": {
+            "media": "",
+            "note": "12 years since MIT acceptance",
+            "sticky": true
+          },
+          "16": {
+            "media": "media/2026-03/2026-03-16_2033620282431148354_0_photo.jpg",
+            "caption": "one bracket away"
+          },
+          "17": {
+            "media": "",
+            "note": "thank you, Collision"
+          },
+          "19": {
+            "media": "",
+            "note": "If you squint you can still not see Tarek",
+            "sticky": true
+          },
+          "25": {
+            "media": "",
+            "note": "Rolling Stone feature"
+          },
+          "27": {
+            "media": "media/2026-03/2026-03-27_2037614938621972597_0_photo.jpg",
+            "caption": "Research Conference"
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/derived/apr_group_bg_portrait.jpg",
+        "headline1": "under the table",
+        "headline2": "april, a co-founder story and a quieter feed",
+        "widget_title": "april in her words",
+        "big_stat": "{month_views:04}",
+        "rows": [
+          [
+            "Apr 15: new products to Kalshi",
+            "32,143 views"
+          ],
+          [
+            "Apr 26: thanks Tarek for keeping her safe",
+            "102,171 views"
+          ],
+          [
+            "Apr 28: on with Natalie Brunell",
+            "29,145 views"
+          ],
+          [
+            "Apr 30: great step by the Senate",
+            "24,829 views"
+          ]
+        ],
+        "bottom_note": "\"If your co-founder isn't protecting you in a shooting situation, find another one\"",
+        "kicker": "APRIL 2026 · {month_posts:04} HIGHLIGHT POSTS · {month_views:04} VIEWS",
+        "headline": "under the table",
+        "deck": "april, a co-founder story and a quieter feed",
+        "items": [
+          "Apr 15: new products to Kalshi (32,143 views)",
+          "Apr 26: thanks Tarek for keeping her safe (102,171 views)",
+          "Apr 28: on with Natalie Brunell (29,145 views)",
+          "Apr 30: Senate step (24,829 views)",
+          "\"If your co-founder isn't protecting you in a shooting situation, find another one\""
+        ],
+        "bg_position": "center center"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-27_2037516884845719769_0_photo.jpg",
+          "media/2026-03/2026-03-10_2031389025026666758_0_photo.jpg",
+          "media/2026-06/2026-06-11_2064864049783787886_0_photo.jpg"
+        ],
+        "days": {
+          "6": {
+            "media": "",
+            "note": "a ride at the jersey shore?"
+          },
+          "13": {
+            "media": "",
+            "note": "eyes emoji, three of them",
+            "sticky": true
+          },
+          "15": {
+            "media": "",
+            "note": "prediction markets cut uncertainty"
+          },
+          "24": {
+            "media": "",
+            "note": "beautiful stuff"
+          },
+          "26": {
+            "media": "",
+            "note": "thank you, co-founder",
+            "sticky": true
+          },
+          "28": {
+            "media": "",
+            "note": "fun chat with Natalie Brunell"
+          },
+          "30": {
+            "media": "",
+            "note": "Great step taken by the Senate",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "may 2026",
+        "top_right": "married, thirty, perps",
+        "mid_caption": "May 8: \"Life update - Married the love of my life today\"",
+        "center_quote": "⠀⠀⠀⠀⠀⠀4,712 likes, her most liked post of 2026​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​",
+        "photo": "media/derived/may_puzzle_composite.jpg",
+        "bot_label": "may 29: the first perpetual futures product in the US launches",
+        "photo_position": "center 100%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-26_2059348886603415579_0_photo.jpg",
+          "media/2026-06/2026-06-11_2064864049783787886_0_photo.jpg",
+          "media/2026-06/2026-06-26_2070510623180677426_0_photo.jpg"
+        ],
+        "days": {
+          "4": {
+            "media": "",
+            "note": "rewrote the headline to match the data",
+            "sticky": true
+          },
+          "5": {
+            "media": "",
+            "note": "markets for everyone"
+          },
+          "7": {
+            "media": "",
+            "note": "happy birthday, co-founder",
+            "sticky": true
+          },
+          "8": {
+            "media": "",
+            "note": "Married the love of my life",
+            "sticky": true
+          },
+          "19": {
+            "media": "",
+            "note": "Damn, I'm 30!!!"
+          },
+          "21": {
+            "media": "",
+            "note": "blessed, eight times over",
+            "sticky": true
+          },
+          "26": {
+            "media": "media/2026-05/2026-05-26_2059348886603415579_0_photo.jpg",
+            "fit": "contain",
+            "caption": ""
+          },
+          "28": {
+            "media": "media/2026-05/2026-05-28_2060067763243168221_0_photo.jpg",
+            "caption": "pumped for perps",
+            "position": "center 40%"
+          },
+          "29": {
+            "media": "",
+            "note": "US perps launch, 67,483 views",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "tribe",
+      "left": {
+        "title": "the people around her",
+        "sub": "teammates, co-founders and the crew that made june loud",
+        "hero_num": "{month_posts:06}",
+        "hero_label": "june highlight posts, her busiest month by count",
+        "rows": [
+          {
+            "lead": "Jun 15",
+            "title": "Tarek and Luana",
+            "detail": "Named each other best friends out of respect for 8 years of building"
+          },
+          {
+            "lead": "Jun 11",
+            "title": "Knicks in 5",
+            "detail": "Stadium selfie on the night she posted \"KNICKS IN 5 / KALSHI FOREVER\""
+          },
+          {
+            "lead": "Jun 5",
+            "title": "The perps team",
+            "detail": "$100m traded in perps in the first 24 hours"
+          },
+          {
+            "lead": "Jun 26",
+            "title": "Her sister",
+            "detail": "A childhood photo from the 1998 World Cup, shared for the FIFA partnership"
+          }
+        ],
+        "footer_rows": [
+          [
+            "June views",
+            "{month_views:06}"
+          ],
+          [
+            "June likes",
+            "{month_likes:06}"
+          ],
+          [
+            "Active days",
+            "{month_active_days:06} of 30"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-11_2064864049783787886_0_photo.jpg",
+          "media/2026-06/2026-06-26_2070510623180677426_0_photo.jpg",
+          "media/2026-07/2026-07-03_2072844211976880255_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "note": "just a regular week at HQ"
+          },
+          "2": {
+            "media": "",
+            "note": "KOBRA",
+            "sticky": true
+          },
+          "3": {
+            "media": "",
+            "note": "American Perps, achieved"
+          },
+          "4": {
+            "media": "",
+            "note": "2nd best Mourinho video",
+            "sticky": true
+          },
+          "5": {
+            "media": "",
+            "note": "$100m perps in 24 hours",
+            "sticky": true
+          },
+          "10": {
+            "media": "",
+            "note": "$1b in 24h volume"
+          },
+          "11": {
+            "media": "media/2026-06/2026-06-11_2064864049783787886_0_photo.jpg",
+            "caption": "KNICKS IN 5"
+          },
+          "13": {
+            "media": "",
+            "note": "the perfect chipotle order",
+            "sticky": true
+          },
+          "14": {
+            "media": "",
+            "note": "Sunday brunch",
+            "sticky": false
+          },
+          "15": {
+            "media": "media/2026-06/2026-06-15_2066586300669444336_0_photo.png",
+            "caption": "killed it",
+            "position": "center 40%"
+          },
+          "19": {
+            "media": "",
+            "note": "allan effect"
+          },
+          "23": {
+            "media": "media/2026-06/2026-06-23_2069532420248883696_0_photo.png",
+            "caption": "quiet post"
+          },
+          "26": {
+            "media": "media/2026-06/2026-06-26_2070510623180677426_0_photo.jpg",
+            "caption": "FIFA World Cup partner"
+          },
+          "29": {
+            "media": "",
+            "note": "too weak to watch the World Cup",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "stat_hits",
+      "left": {
+        "title": "july went huge",
+        "sub": "her biggest month by views, led by one two-word post",
+        "hero_num": "{month_views:07}",
+        "hero_label": "july views from {month_posts:07} highlight posts",
+        "hits": [
+          {
+            "meta": "Jul 3",
+            "text": "\"Kalshi.\" with a footballer in front of the logo",
+            "stat": "3,526,023 views"
+          },
+          {
+            "meta": "Jul 4",
+            "text": "\"I want to hire Vozinha. Pls hit me up.\"",
+            "stat": "444,477 views · 3,884 likes"
+          },
+          {
+            "meta": "Jul 22",
+            "text": "Midterms hub: election markets, her dream since the start",
+            "stat": "30,659 views"
+          },
+          {
+            "meta": "Jul 24",
+            "text": "6 years with the love of my life",
+            "stat": "177,897 views · 1,326 likes"
+          }
+        ],
+        "mantra": {
+          "quote": "America is bold, entrepreneurial, but ultimately a nation of dreamers.",
+          "meta": "Jul 4, on 250 years"
+        },
+        "footer_rows": [
+          [
+            "July likes",
+            "{month_likes:07}"
+          ],
+          [
+            "July bookmarks",
+            "{month_bookmarks:07}"
+          ],
+          [
+            "Active days",
+            "{month_active_days:07} of 31"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-03_2072844211976880255_0_photo.jpg",
+          "media/2026-06/2026-06-26_2070510623180677426_0_photo.jpg",
+          "media/2026-06/2026-06-11_2064864049783787886_0_photo.jpg"
+        ],
+        "days": {
+          "3": {
+            "media": "media/2026-07/2026-07-03_2072844211976880255_0_photo.jpg",
+            "caption": "Kalshi."
+          },
+          "4": {
+            "media": "",
+            "note": "Happy birthday, America",
+            "sticky": true
+          },
+          "5": {
+            "media": "",
+            "note": "crying emoji"
+          },
+          "7": {
+            "media": "",
+            "note": "encara messi",
+            "sticky": true
+          },
+          "8": {
+            "media": "",
+            "note": "love the paradigm team"
+          },
+          "12": {
+            "media": "",
+            "note": "hey Jude",
+            "sticky": true
+          },
+          "13": {
+            "media": "",
+            "note": "Kalshi Pro for advanced traders"
+          },
+          "14": {
+            "media": "",
+            "note": "uno dos tres cuatro",
+            "sticky": true
+          },
+          "15": {
+            "media": "",
+            "note": "a messi barcelona jersey"
+          },
+          "19": {
+            "media": "",
+            "note": "LA ROJA LETS GOOOOOOOOO",
+            "sticky": true
+          },
+          "21": {
+            "media": "",
+            "note": "working with Keaton is awesome"
+          },
+          "22": {
+            "media": "",
+            "note": "midterms hub, election markets",
+            "sticky": true
+          },
+          "24": {
+            "media": "",
+            "note": "6 years with the love of my life",
+            "sticky": true
+          },
+          "27": {
+            "media": "",
+            "note": "green heart",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "a quiet august",
+        "sub": "only 3 highlight posts, each one a one-liner",
+        "hero_num": "{month_posts:08}",
+        "hero_label": "august highlight posts · {month_views:08} views",
+        "rows": [
+          {
+            "lead": "Aug 12",
+            "title": "\"5% is not 0%\"",
+            "detail": "111,819 views, the month's top post"
+          },
+          {
+            "lead": "Aug 13",
+            "title": "A single goat emoji",
+            "detail": "22,643 views"
+          },
+          {
+            "lead": "Aug 24",
+            "title": "\"our entire tennis campaign is insane\"",
+            "detail": "Shout-out to Keaton Inglis, 67,906 views"
+          }
+        ],
+        "footer_rows": [
+          [
+            "August likes",
+            "{month_likes:08}"
+          ],
+          [
+            "August bookmarks",
+            "{month_bookmarks:08}"
+          ],
+          [
+            "Active days",
+            "{month_active_days:08} of 31"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-03_2072844211976880255_0_photo.jpg",
+          "media/2026-06/2026-06-11_2064864049783787886_0_photo.jpg",
+          "media/2026-09/2026-09-16_2100296268081689036_1_photo.jpg"
+        ],
+        "days": {
+          "12": {
+            "media": "",
+            "note": "5% is not 0%",
+            "sticky": true
+          },
+          "13": {
+            "media": "",
+            "note": "goat emoji"
+          },
+          "24": {
+            "media": "",
+            "note": "our tennis campaign is insane",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · {month_posts:09} HIGHLIGHT POSTS · {month_views:09} VIEWS",
+        "lines": [
+          "grew up in",
+          "Brazil,",
+          "built Kalshi",
+          "here."
+        ],
+        "detail_photo": "media/2026-09/2026-09-16_2100296268081689036_2_photo.jpg",
+        "main_photo": "media/2026-09/2026-09-16_2100296268081689036_0_photo.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-16_2100296268081689036_1_photo.jpg",
+          "media/2026-09/2026-09-16_2100296268081689036_0_photo.jpg",
+          "media/2026-09/2026-09-16_2100296268081689036_2_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "media": "media/2026-09/2026-09-02_2095171209549746307_0_photo.jpg",
+            "caption": "Kalshi en español"
+          },
+          "13": {
+            "media": "",
+            "note": "if you're not first you're last"
+          },
+          "16": {
+            "media": "media/2026-09/2026-09-16_2100296268081689036_0_photo.jpg",
+            "caption": "USHCC stage"
+          },
+          "29": {
+            "media": "",
+            "note": "Nico is the goat",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/group_bg_portrait.jpg",
+        "search_text": "october route... (partnerships)",
+        "stops": [
+          {
+            "num": "01",
+            "label": "oct 20: new ad",
+            "photo": "media/2026-10/2026-10-20_2112631063222886838_0_photo.jpg",
+            "date": "oct 20",
+            "title": "our most beautiful ad to date",
+            "detail": "\"this might be our most beautiful ad to date.\""
+          },
+          {
+            "num": "02",
+            "label": "oct 26: NBA",
+            "photo": "media/2026-06/2026-06-11_2064864049783787886_0_photo.jpg",
+            "date": "oct 26",
+            "title": "Kalshi and the NBA",
+            "detail": "The partnership post drew 59,437 views and 594 likes.",
+            "position": "center 30%"
+          },
+          {
+            "num": "03",
+            "label": "oct 27: S&P",
+            "photo": "media/2026-11/2026-11-17_2122725697038786756_0_photo.jpg",
+            "date": "oct 27",
+            "title": "Kalshi and S&P",
+            "detail": "52,983 views and 587 likes on the S&P partnership post.",
+            "position": "center 25%"
+          },
+          {
+            "num": "04",
+            "label": "oct 30: the team",
+            "photo": "media/2026-09/2026-09-16_2100296268081689036_0_photo.jpg",
+            "date": "oct 30",
+            "title": "grateful for the team",
+            "detail": "\"grateful for the team that got us here, and to infinity and beyond\""
+          }
+        ],
+        "leg_labels": [
+          "Kalshi and NBA",
+          "Kalshi and S&P"
+        ],
+        "mantra_note": "Oct 30: \"grateful for the team that got us here, and to infinity and beyond\"",
+        "search_query": "october partnerships",
+        "bg_position": "center center"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-23_2113726237445345466_0_photo.jpg",
+          "media/2026-10/2026-10-20_2112631063222886838_0_photo.jpg",
+          "media/2026-09/2026-09-16_2100296268081689036_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "note": "futures markets hedge risk",
+            "sticky": true
+          },
+          "2": {
+            "media": "",
+            "note": "Beautiful."
+          },
+          "15": {
+            "media": "",
+            "note": "so cool"
+          },
+          "20": {
+            "media": "media/2026-10/2026-10-20_2112631063222886838_0_photo.jpg",
+            "caption": "most beautiful ad"
+          },
+          "21": {
+            "media": "",
+            "note": "thank you, this was fun",
+            "sticky": true
+          },
+          "23": {
+            "media": "media/2026-10/2026-10-23_2113726237445345466_0_photo.jpg",
+            "caption": "new meal plan"
+          },
+          "26": {
+            "media": "media/2026-10/2026-10-26_2114846900520411517_0_photo.jpg",
+            "caption": "dinner spot",
+            "position": "center 30%"
+          },
+          "27": {
+            "media": "",
+            "note": "Kalshi and S&P"
+          },
+          "30": {
+            "media": "",
+            "note": "to infinity and beyond",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/2026-09/2026-09-16_2100296268081689036_2_photo.jpg",
+        "kicker": "NOVEMBER 2026 · {month_views:11} VIEWS · {month_likes:11} LIKES · {month_bookmarks:11} BOOKMARKS",
+        "title_html": "reasons to follow Luana",
+        "notes": [
+          "calls election night her super bowl",
+          "kept the pitch deck that gave her PTSD",
+          "launched single stock perps after a year of work",
+          "rates goop kitchen's miso salmon bento",
+          "ranks DC chipotle over NY chipotle",
+          "says listen to Martha, don't insider trade"
+        ],
+        "bg_position": "center 15%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-03_2117761735616827632_0_photo.jpg",
+          "media/2026-11/2026-11-17_2122725697038786756_0_photo.jpg",
+          "media/2026-06/2026-06-11_2064864049783787886_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "note": "the old pitch deck, 780 bookmarks",
+            "sticky": true
+          },
+          "3": {
+            "media": "media/2026-11/2026-11-03_2117761735616827632_0_photo.jpg",
+            "caption": "election night at HQ"
+          },
+          "4": {
+            "media": "",
+            "note": "NYT needle vs Kalshi odds",
+            "sticky": true
+          },
+          "5": {
+            "media": "",
+            "note": "Single stock perps are here",
+            "sticky": true
+          },
+          "6": {
+            "media": "",
+            "note": "first in the US to offer single stock perps",
+            "sticky": true
+          },
+          "11": {
+            "media": "",
+            "note": "goop kitchen, miso salmon",
+            "sticky": true
+          },
+          "12": {
+            "media": "",
+            "note": "best way to follow the news"
+          },
+          "13": {
+            "media": "media/2026-11/2026-11-13_2121264978686779812_0_photo.jpg",
+            "caption": "special delivery",
+            "position": "center 40%"
+          },
+          "17": {
+            "media": "media/2026-11/2026-11-17_2122725697038786756_0_photo.jpg",
+            "caption": "Martha's hat"
+          },
+          "18": {
+            "media": "",
+            "note": "I lied"
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "luana's 2026, in her own words",
+        "rows": [
+          "F N V V K A L S H I Z F K",
+          "L Y M A R K E T S Y 1 3 5",
+          "U W R T E A M X W T X S K",
+          "A B Y D F M W O R L D F S",
+          "N B P E R P S 1 3 . 5 2 M",
+          "A T N B R A Z I L J Q L P",
+          "P Q F U T U R E V 6 7 K Z",
+          "D N L I F E D C U P W W M",
+          "M S G Z T R A D E X M B P",
+          "P S E L E C T I O N R D Q",
+          "X W T F R V Y T 2 0 2 6 Q"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 4,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 10,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 2,
+            "col": 3,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 6,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 7,
+            "len": 6,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 3,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 9,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 7,
+            "len": 3,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 4,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 2,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 8,
+            "len": 4,
+            "kind": "num"
+          }
+        ],
+        "vertical": {
+          "row": 1,
+          "col": 0,
+          "len": 5
+        },
+        "legend_words": "KALSHI (27) · MARKETS (11) · TEAM (10) · WORLD (7) · LIFE (7) · FUTURE (5) · BRAZIL (5) · PERPS (4) · CUP · TRADE · ELECTION",
+        "legend_numbers": "135 highlight posts · 13.52M views · 67.5K likes · 5.5K bookmarks · 2026",
+        "strip_left": "December to Dec 20: 2 highlight posts, incl. Kalshi, S&P and Basketball (117,438 views)",
+        "strip_right": "{month_posts:12} posts<br/>{month_views:12} views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-17_2122725697038786756_0_photo.jpg",
+          "media/2026-11/2026-11-03_2117761735616827632_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "note": "thank you for having me",
+            "sticky": true
+          },
+          "8": {
+            "media": "",
+            "note": "Kalshi, S&P and Basketball",
+            "sticky": true
+          }
+        },
+        "offline_notes": {
+          "21": "on to 2027"
+        }
+      }
+    }
+  ],
+  "closing": {
+    "photos": [
+      "media/profile_pic.jpg",
+      "media/2026-06/2026-06-11_2064864049783787886_0_photo.jpg",
+      "media/2026-09/2026-09-16_2100296268081689036_2_photo.jpg",
+      "media/2026-06/2026-06-26_2070510623180677426_0_photo.jpg",
+      "media/2026-11/2026-11-17_2122725697038786756_0_photo.jpg"
+    ],
+    "headline_html": "to infinity and [[beyond]]",
+    "subhead": "Perps, a World Cup partnership, election night at HQ and a wedding. Let the people trade in 2027.",
+    "stats": [
+      {
+        "value": "{posts}",
+        "label": "Highlight Posts"
+      },
+      {
+        "value": "{views}",
+        "label": "Views"
+      },
+      {
+        "value": "{likes}",
+        "label": "Likes"
+      },
+      {
+        "value": "{bookmarks}",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 3 TO DEC 8, 2026 · {replies} REPLIES · HIGHLIGHTS PULL"
+  }
+}

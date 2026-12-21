@@ -1,0 +1,1239 @@
+{
+  "slug": "route2fi",
+  "handle": "Route2FI",
+  "category": "creator_analyst",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Route 2 FI",
+    "first_name": "Route 2 FI",
+    "monogram": "R2",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "phantom": "Phantom",
+    "theo_network": "Theo",
+    "txflow_l1": "TxFlow",
+    "satrush": "SatRush",
+    "deepbookonsui": "DeepBook",
+    "concordium": "Concordium",
+    "clickoptions_ai": "ClickOptions",
+    "stacks": "Stacks",
+    "protocol_fx": "f(x) Protocol",
+    "alturax": "Altura",
+    "solsticefi": "Solstice",
+    "zama": "Zama",
+    "variational_io": "Variational",
+    "route2fi1": "Route 2 FI",
+    "worldlibertyfi": "World Liberty Financial",
+    "konnex_world": "Konnex",
+    "standard_rsv": "Standard Reserve",
+    "doppler_fi": "Doppler",
+    "lifiprotocol": "LI.FI",
+    "jumperapp": "Jumper",
+    "suinetwork": "Sui",
+    "pythnetwork": "Pyth",
+    "renzofinance": "Renzo",
+    "muneeb": "Muneeb",
+    "byrrgis": "Byrrgis",
+    "nansen_ai": "Nansen",
+    "genlayer": "GenLayer",
+    "awakentax": "Awaken",
+    "axisfdn": "Axis",
+    "blocmates": "blocmates",
+    "layerv_official": "LayerV"
+  },
+  "cover": {
+    "photo": "media/2026-06/2026-06-27_2070836244322369755_0_photo.jpg",
+    "photo_position": "center 40%",
+    "headline_lines": [
+      "No Safe",
+      "Route"
+    ],
+    "callouts": [
+      "TRADING ON NEWS AND THE LATEST NARRATIVES",
+      "RISK, FREEDOM AND THE WAY OUT OF THE 9 TO 5",
+      "HYPERLIQUID, DEFI YIELDS AND WORLD CUP BETS",
+      "SWITZERLAND AND STOCKHOLM IN THE SUMMER",
+      "294.9K FOLLOWERS",
+      "312 PULLED POSTS · 10.12M VIEWS"
+    ],
+    "edition_label": "Route 2 FI · (2026 Pulled Highlights)"
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · {month_posts:01} PULLED POSTS · {month_views:01} VIEWS",
+        "blurb": "JANUARY STARTED LATE, ON JAN 22, WITH A TWAP INTO HYPE WHILE CRYPTO SAT IN HARD MODE. BETWEEN HYPE RUNNING 55% IN 48 HOURS AND A POST ABOUT THE UNLOCKED CELL DOOR OF THE 9 TO 5, HE KEPT SAYING THE SAME THING: STAY LOCKED IN WHEN MOST PEOPLE ARE NOT WATCHING.",
+        "script_left": "meet",
+        "script_right": "Route 2 FI",
+        "photo": "media/profile_pic.jpg",
+        "photo_position": "50% 30%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/cal_01_27_fit.jpg",
+          "media/derived/cal_01_31_fit.jpg",
+          "media/derived/cal_01_28_fit.jpg"
+        ],
+        "days": {
+          "22": {
+            "note": "Fully filled on LIT, TWAP into HYPE",
+            "media": ""
+          },
+          "24": {
+            "note": "Stay locked in when nobody is watching",
+            "media": ""
+          },
+          "25": {
+            "note": "Male loneliness chart meme",
+            "media": "media/derived/cal_01_25_fit.jpg",
+            "caption": "Reversal meme"
+          },
+          "26": {
+            "note": "First 10k in crypto shows another way",
+            "media": ""
+          },
+          "27": {
+            "note": "HYPE up 35% since yesterday",
+            "media": "media/derived/cal_01_27_fit.jpg",
+            "caption": "HYPE up 35%"
+          },
+          "28": {
+            "note": "Crypto optimism returns with HYPE",
+            "media": "media/derived/cal_01_28_fit.jpg",
+            "caption": "55% in 48h"
+          },
+          "29": {
+            "note": "Staking LIT and shorting it for funding",
+            "media": ""
+          },
+          "30": {
+            "note": "1.75B liquidated, zero on f(x)",
+            "media": "media/derived/cal_01_30_fit.jpg",
+            "caption": "Liquidations"
+          },
+          "31": {
+            "note": "It's been a good run, back to my real job",
+            "media": "media/derived/cal_01_31_fit.jpg",
+            "caption": "Back to my job"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "february asked who escapes the permanent underclass",
+        "sub": "the starting block, writing that changes the writer, and his most viewed pulled post",
+        "hero_num": "{month_views:02}",
+        "hero_label": "february views across {month_posts:02} pulled posts, from Feb 16 to Feb 27",
+        "rows": [
+          {
+            "lead": "Feb 26 · 220K views",
+            "title": "\"This was probably the starting block.\"",
+            "detail": "1,085 likes on his most viewed pulled post of 2026, on Wall Street cutting staff with AI"
+          },
+          {
+            "lead": "Feb 23 · 239 bookmarks",
+            "title": "Two years left to escape the permanent underclass",
+            "detail": "79.2K views and 442 likes for the one-line summary that stuck"
+          },
+          {
+            "lead": "Feb 20 · 665 likes",
+            "title": "Not a single one of my sharp friends is interested in crypto",
+            "detail": "Either early to something big, or already late"
+          },
+          {
+            "lead": "Feb 17",
+            "title": "Writing changes the person who writes",
+            "detail": "Thoughts are shaped and developed as they are written down"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Feb 22",
+            "Twitter is the best place to find new ideas"
+          ],
+          [
+            "Feb 24",
+            "If your perfect day isn't different at 10x, you don't need it"
+          ],
+          [
+            "Active days",
+            "{month_active_days:02} of 28 · {month_likes:02} likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-19_2024536943678087515_0_photo.png",
+          "media/2026-02/2026-02-16_2023439589084721388_0_photo.jpg",
+          "media/2026-02/2026-02-24_2026374525923844561_0_photo.jpg"
+        ],
+        "days": {
+          "16": {
+            "note": "Tap trading on MegaETH, like old Nokia Snake",
+            "media": "media/derived/cal_02_16_fit.jpg",
+            "caption": "Tap trading"
+          },
+          "17": {
+            "note": "Writing changes the person who writes",
+            "media": ""
+          },
+          "18": {
+            "note": "DeFi sites hiding behind wallet connect",
+            "media": ""
+          },
+          "19": {
+            "note": "Crypto turned into a narrative machine",
+            "media": "media/derived/cal_02_19_fit.jpg",
+            "caption": "Pepe Einstein"
+          },
+          "20": {
+            "note": "None of my sharp friends want crypto",
+            "media": ""
+          },
+          "21": {
+            "note": "Second-order thinking: what will others do?",
+            "media": ""
+          },
+          "22": {
+            "note": "One winning trade can change everything",
+            "media": ""
+          },
+          "23": {
+            "note": "Two years to escape the permanent underclass",
+            "media": ""
+          },
+          "24": {
+            "note": "Net worth 10x, is your perfect day different?",
+            "media": "media/derived/cal_02_24_fit.jpg",
+            "caption": "Bitcoin maxi meme"
+          },
+          "25": {
+            "note": "Missing the old bull market adrenaline",
+            "media": "media/derived/cal_02_25_fit.jpg",
+            "caption": "Lighter longs"
+          },
+          "26": {
+            "note": "This was probably the starting block.",
+            "media": ""
+          },
+          "27": {
+            "note": "AI gives companies the perfect scapegoat",
+            "media": ""
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · THE BEAR MARKET MONTH OF CAGES AND FREEDOM",
+        "bot_label": "{month_posts:03} PULLED POSTS · {month_views:03} VIEWS · {month_likes:03} LIKES",
+        "photo1": "media/2026-03/2026-03-21_2035310392839160268_0_photo.png",
+        "tape1": "brain in a cage",
+        "photo2": "media/2026-03/2026-03-25_2036834772610093143_0_photo.jpg",
+        "tape2": "fee curves",
+        "notes": [
+          [
+            "MAR 20",
+            "\"ONCE I MAKE IT THEN MY REAL LIFE CAN BEGIN.\""
+          ],
+          [
+            "MAR 21",
+            "THE BRAIN IN A CAGE: NO WAY TO MAKE IT OUTSIDE THE SAFE 9 TO 5"
+          ],
+          [
+            "MAR 24",
+            "WHAT YOU ACTUALLY WANT IS THE FREEDOM TO WAKE UP AND DO WHATEVER YOU WANT"
+          ],
+          [
+            "MAR 30",
+            "IT'S A BEAR MARKET, SO REFLECT ON HOW FAR YOU HAVE COME ALREADY"
+          ]
+        ],
+        "title": "cages and open doors"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-21_2035310392839160268_0_photo.png",
+          "media/2026-03/2026-03-25_2036834772610093143_0_photo.jpg",
+          "media/2026-03/2026-03-29_2038293493592776879_0_photo.png"
+        ],
+        "days": {
+          "20": {
+            "note": "Once I make it, my real life can begin",
+            "media": ""
+          },
+          "21": {
+            "note": "The brain that cannot quit its safe 9 to 5",
+            "media": "media/derived/cal_03_21_fit.jpg",
+            "caption": "Brain in cage"
+          },
+          "22": {
+            "note": "Weird times, tempted to buy the dip",
+            "media": ""
+          },
+          "23": {
+            "note": "Most people are too lazy to act on it",
+            "media": ""
+          },
+          "24": {
+            "note": "You want freedom, not 100 million",
+            "media": ""
+          },
+          "25": {
+            "note": "Fee curves, and why this change was necessary",
+            "media": "media/derived/cal_03_25_fit.jpg",
+            "caption": "Fee curves"
+          },
+          "26": {
+            "note": "No edge? Only pick up the easy trades",
+            "media": ""
+          },
+          "28": {
+            "note": "The office guy who felt irreplaceable",
+            "media": ""
+          },
+          "29": {
+            "note": "$ETH holders right now.",
+            "media": "media/derived/cal_03_29_fit.jpg",
+            "caption": "ETH holders"
+          },
+          "30": {
+            "note": "Reflect on how far you have come already",
+            "media": ""
+          },
+          "31": {
+            "note": "Not bear, not bull, just a quiet stage",
+            "media": ""
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "april learned what risk really costs",
+        "sub": "the Aave bad debt scare, being young enough to lose, and the joy of obsession",
+        "hero_num": "{month_likes:04}",
+        "hero_label": "april likes across {month_posts:04} pulled posts · {month_views:04} views",
+        "hits": [
+          {
+            "meta": "Apr 21 · 76.8K views",
+            "text": "Aave lost 40% of its TVL when bad debt locked depositors out",
+            "stat": "The month opened on Apr 20 with pools slammed to 100% utilization"
+          },
+          {
+            "meta": "Apr 27 · 381 likes",
+            "text": "If you're young, take risk after risk, because you have nothing to lose",
+            "stat": "No bills, no family, no real obligations yet"
+          },
+          {
+            "meta": "Apr 29 · 542 likes",
+            "text": "How boring life must be without a chronic obsession",
+            "stat": "Crypto, AI, stocks, or whatever you love"
+          }
+        ],
+        "mantra": {
+          "quote": "\"How boring life must be if you're not chronically obsessed with something.\"",
+          "meta": "APR 29, 2026 · ON THE JOY OF OBSESSION"
+        },
+        "footer_rows": [
+          [
+            "Apr 24",
+            "Risk reward is about the size of the upside, not only failure"
+          ],
+          [
+            "Apr 27",
+            "How much money do you need to bet on yourself?"
+          ],
+          [
+            "Active days",
+            "{month_active_days:04} of 30 · {month_bookmarks:04} bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [],
+        "days": {
+          "20": {
+            "note": "Aave bad debt slams pools to 100%",
+            "media": ""
+          },
+          "21": {
+            "note": "AAVE lost 40% of its TVL here",
+            "media": ""
+          },
+          "22": {
+            "note": "My timeline feels like peak 2021 again",
+            "media": ""
+          },
+          "23": {
+            "note": "Ready to quit for crypto full-time?",
+            "media": ""
+          },
+          "24": {
+            "note": "Most people ignore how big upside is",
+            "media": ""
+          },
+          "26": {
+            "note": "How are you going to play the MEGA TGE?",
+            "media": ""
+          },
+          "27": {
+            "note": "If you're young, take advantage of it",
+            "media": ""
+          },
+          "28": {
+            "note": "What are you spending time on in crypto?",
+            "media": ""
+          },
+          "29": {
+            "note": "How boring life is without an obsession",
+            "media": ""
+          },
+          "30": {
+            "note": "All eyes on the MEGA TGE",
+            "media": ""
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "may 2026 · {month_posts:05} pulled posts · {month_views:05} views",
+        "top_right": "{month_likes:05} likes · {month_active_days:05} active days",
+        "mid_caption": "a Norway bet, a Hyperliquid ATH, and the in-between phase after the all-in years",
+        "center_quote": "Something I am not willing to sacrifice again is my health.",
+        "photo": "media/derived/indigo_editorial_texture_bg.jpg",
+        "bot_label": "From his post on May 27, 2026"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-29_2060349934566560154_0_photo.jpg",
+          "media/2026-05/2026-05-30_2060679824075559139_0_photo.jpg",
+          "media/2026-05/2026-05-25_2058863785985663359_0_photo.jpg"
+        ],
+        "days": {
+          "20": {
+            "note": "Considering a move, Switzerland first",
+            "media": ""
+          },
+          "21": {
+            "note": "Happy Hyperliquid ATH!",
+            "media": "media/derived/cal_05_21_fit.jpg",
+            "caption": "HYPE ATH"
+          },
+          "22": {
+            "note": "HYPE, ZEC, NEAR strong in a bear market",
+            "media": ""
+          },
+          "23": {
+            "note": "Retirement only sounds great in a hated job",
+            "media": ""
+          },
+          "24": {
+            "note": "Regret selling HYPE in the low 50s",
+            "media": "media/derived/cal_05_24_fit.jpg",
+            "caption": "HYPE chart"
+          },
+          "25": {
+            "note": "Betting on Norway to win the World Cup",
+            "media": "media/derived/cal_05_25_fit.jpg",
+            "caption": "Norway bet"
+          },
+          "26": {
+            "note": "Signs of a small alt season, maybe",
+            "media": "media/derived/cal_05_26_fit.jpg",
+            "caption": "Alt season?"
+          },
+          "27": {
+            "note": "My health is not something I sacrifice again",
+            "media": ""
+          },
+          "28": {
+            "note": "In 2021 I sacrificed all to make it",
+            "media": ""
+          },
+          "29": {
+            "note": "The in-between phase after the all-in years",
+            "media": "media/derived/cal_05_29_fit.jpg",
+            "caption": "Risk vs reward"
+          },
+          "30": {
+            "note": "A grind-mode brain doesn't want a calm life",
+            "media": "media/derived/cal_05_30_fit.jpg",
+            "caption": "On the Edge"
+          },
+          "31": {
+            "note": "Crypto now trades against institutions",
+            "media": ""
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/2026-06/2026-06-27_2070836244322369755_0_photo.jpg",
+        "headline1": "a summer of big cities and Swiss lakes",
+        "headline2": "june moved him out of his house and toward Switzerland, and gave him his most liked post",
+        "widget_title": "FOUR JUNE MOMENTS FROM THE PULLED POSTS",
+        "big_stat": "{month_likes:06} likes",
+        "rows": [
+          [
+            "Jun 22 · Moving",
+            "Heading for Switzerland on a research trip"
+          ],
+          [
+            "Jun 23 · Friends",
+            "Early 20s friends on the same path, 553 bookmarks"
+          ],
+          [
+            "Jun 27 · Zürich",
+            "Living in a big city is crucial, 3,318 likes"
+          ],
+          [
+            "Jun 28 · Luzern",
+            "There are actually other people like me"
+          ]
+        ],
+        "bottom_note": "{month_active_days:06} active days · {month_views:06} views · {month_bookmarks:06} bookmarks, his most liked pulled month"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-27_2070836244322369755_0_photo.jpg",
+          "media/2026-06/2026-06-28_2071193502474547675_0_photo.jpg",
+          "media/2026-06/2026-06-24_2069816533681914194_0_photo.jpg"
+        ],
+        "days": {
+          "22": {
+            "note": "Heading for Switzerland, a research trip",
+            "media": ""
+          },
+          "23": {
+            "note": "Early 20s friends on the same path",
+            "media": ""
+          },
+          "24": {
+            "note": "BTC down 27%, Nasdaq up 69%, correlation dead",
+            "media": "media/derived/cal_06_24_fit.jpg",
+            "caption": "BTC vs Nasdaq"
+          },
+          "25": {
+            "note": "Young people see no path to normal life",
+            "media": ""
+          },
+          "26": {
+            "note": "Portugal must beat Colombia to top Group K",
+            "media": "media/derived/cal_06_26_fit.jpg",
+            "caption": "Group K"
+          },
+          "27": {
+            "note": "Living in a big city is crucial. Gm from Zürich",
+            "media": "media/2026-06/2026-06-27_2070836244322369755_0_photo.jpg",
+            "caption": "Zürich"
+          },
+          "28": {
+            "note": "Gm from Luzern, so many beautiful places",
+            "media": "media/2026-06/2026-06-28_2071193502474547675_0_photo.jpg",
+            "caption": "Luzern"
+          },
+          "29": {
+            "note": "A normal job narrows your ambition",
+            "media": "media/derived/cal_06_29_fit.jpg",
+            "caption": "Office life"
+          },
+          "30": {
+            "note": "Swiss prices leave no room for small thinking",
+            "media": ""
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "july remembered the people the internet gave him",
+        "sub": "eight years of writing, World Cup bets, and a morning in Stockholm",
+        "hero_num": "{month_active_days:07}",
+        "hero_label": "active days in july, his most consistent pulled month · {month_posts:07} pulled posts",
+        "rows": [
+          {
+            "lead": "Jul 18",
+            "title": "Started writing on the internet 8 years ago",
+            "detail": "Because he had no friends to discuss these topics in depth"
+          },
+          {
+            "lead": "Jun 28",
+            "title": "There are actually other people like me",
+            "detail": "What he felt when he first discovered Twitter"
+          },
+          {
+            "lead": "Jul 20",
+            "title": "Wishing all my crypto degens their dream life",
+            "detail": "Financial freedom, and working for yourself on something you love"
+          },
+          {
+            "lead": "Jul 22",
+            "title": "Unfollowed about 300 inactive accounts",
+            "detail": "Accounts no longer active, or rebranded into something else"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Jul 28",
+            "Gm from Stockholm"
+          ],
+          [
+            "Jul 31",
+            "Never thought rabbit holes would lead me here"
+          ],
+          [
+            "Views",
+            "{month_views:07} · {month_likes:07} likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-28_2082077267589537994_0_photo.jpg",
+          "media/2026-07/2026-07-29_2082572703219712354_0_photo.png",
+          "media/2026-07/2026-07-19_2078824544664498391_0_photo.png"
+        ],
+        "days": {
+          "17": {
+            "note": "100k feels big in life, small in a wallet",
+            "media": ""
+          },
+          "18": {
+            "note": "Eight years of writing on the internet",
+            "media": ""
+          },
+          "19": {
+            "note": "The Mbappé bet went in, now Messi to score",
+            "media": "media/derived/cal_07_19_fit.jpg",
+            "caption": "Messi bet"
+          },
+          "20": {
+            "note": "Wishing my crypto degens dream lives",
+            "media": ""
+          },
+          "21": {
+            "note": "Crypto is a never-ending video game",
+            "media": ""
+          },
+          "22": {
+            "note": "Unfollowed about 300 inactive accounts",
+            "media": ""
+          },
+          "23": {
+            "note": "Is 2026 to 2028 our last chance?",
+            "media": ""
+          },
+          "24": {
+            "note": "Trading more and more on Variational",
+            "media": "media/derived/cal_07_24_fit.jpg",
+            "caption": "Variational"
+          },
+          "25": {
+            "note": "The game theory of the new Ponzi",
+            "media": ""
+          },
+          "26": {
+            "note": "Biggest narratives for Q3 and Q4?",
+            "media": ""
+          },
+          "27": {
+            "note": "Smarter to have a job with fixed income first",
+            "media": "media/derived/cal_07_27_fit.jpg",
+            "caption": "US Open bet"
+          },
+          "28": {
+            "note": "Gm from Stockholm",
+            "media": "media/2026-07/2026-07-28_2082077267589537994_0_photo.jpg",
+            "caption": "Stockholm"
+          },
+          "29": {
+            "note": "Not exactly easy mode in the trenches",
+            "media": "media/derived/cal_07_29_fit.jpg",
+            "caption": "The trenches"
+          },
+          "30": {
+            "note": "Fun trading TradFi, a lovely rebound",
+            "media": ""
+          },
+          "31": {
+            "note": "My internet obsession led me here",
+            "media": ""
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "august turned risk into a trading challenge",
+        "sub": "a Phantom partnership, a case for gambling, and whispers of altseason",
+        "hero_num": "{month_views:08}",
+        "hero_label": "august views across {month_posts:08} pulled posts · {month_bookmarks:08} bookmarks",
+        "rows": [
+          {
+            "lead": "Aug 22",
+            "title": "Status since April 7th",
+            "detail": "LIT +218%, PUMP +174%, ZEC +169%, HYPE +122%"
+          },
+          {
+            "lead": "Aug 24",
+            "title": "Partnered up with Phantom",
+            "detail": "A trading challenge to turn $22,915 into $50,000"
+          },
+          {
+            "lead": "Aug 25",
+            "title": "The only rational thing to do is to gamble",
+            "detail": "96.1K views and 479 likes on the case for asymmetric bets"
+          },
+          {
+            "lead": "Aug 27",
+            "title": "So many coins pumping, where is the altseason talk?",
+            "detail": "News trading worked again without an instant retrace"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Aug 24",
+            "Minimise actions, maximise asymmetry"
+          ],
+          [
+            "Aug 31",
+            "Respect for young people who choose a different route"
+          ],
+          [
+            "Active days",
+            "{month_active_days:08} of 31 · {month_likes:08} likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/cal_08_31_fit.jpg"
+        ],
+        "days": {
+          "22": {
+            "note": "Since April 7th: LIT, PUMP, ZEC, HYPE up",
+            "media": ""
+          },
+          "23": {
+            "note": "MON and MEGA must go full send sometime",
+            "media": ""
+          },
+          "24": {
+            "note": "Happy to share that I partnered with Phantom",
+            "media": ""
+          },
+          "25": {
+            "note": "The only rational thing is to gamble",
+            "media": ""
+          },
+          "26": {
+            "note": "Be around people with your motivation",
+            "media": ""
+          },
+          "27": {
+            "note": "Coins pumping, but where is altseason talk?",
+            "media": ""
+          },
+          "28": {
+            "note": "Missing early entries makes me chase",
+            "media": ""
+          },
+          "29": {
+            "note": "Treat crypto as real money, never risk big",
+            "media": ""
+          },
+          "31": {
+            "note": "I respect young people who choose a different route",
+            "media": "media/derived/cal_08_31_fit.jpg",
+            "caption": "Almanak launch"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · {month_posts:09} PULLED POSTS · {month_views:09} VIEWS",
+        "lines": [
+          "easy mode",
+          "makes",
+          "you",
+          "soft."
+        ],
+        "detail_photo": "media/2026-09/2026-09-11_2098424299388313675_0_photo.png",
+        "main_photo": "media/derived/sep_left_wojak_fit.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/cal_09_09_fit.jpg",
+          "media/derived/cal_09_13_fit.jpg",
+          "media/derived/cal_09_24_fit.jpg"
+        ],
+        "days": {
+          "7": {
+            "note": "See a bubble forming? Rush in to buy",
+            "media": ""
+          },
+          "8": {
+            "note": "Five years at the grocery store for $15 an hour",
+            "media": ""
+          },
+          "9": {
+            "note": "Really good article. Worth reading.",
+            "media": "media/derived/cal_09_09_fit.jpg",
+            "caption": "LIT ATH"
+          },
+          "10": {
+            "note": "Tempted to short oil above $100",
+            "media": ""
+          },
+          "11": {
+            "note": "Back in 2021 I wrote ELI5 DeFi content",
+            "media": "media/derived/cal_09_11_fit.jpg",
+            "caption": "First 1,000"
+          },
+          "12": {
+            "note": "The only number that matters is what you leave with",
+            "media": ""
+          },
+          "13": {
+            "note": "The high school reunion that showed the gap",
+            "media": "media/derived/cal_09_13_fit.jpg",
+            "caption": "Morning flush"
+          },
+          "14": {
+            "note": "Let the game begin.",
+            "media": ""
+          },
+          "15": {
+            "note": "Earning 636 STANDARD tokens daily",
+            "media": ""
+          },
+          "23": {
+            "note": "Bull market: HYPE to $120 before Dec 31st?",
+            "media": "media/derived/cal_09_23_fit.jpg",
+            "caption": "HYPE targets"
+          },
+          "24": {
+            "note": "32% airdropped at TGE, all revenue to buybacks",
+            "media": "media/derived/cal_09_24_fit.jpg",
+            "caption": "DeepBook"
+          },
+          "25": {
+            "note": "We are in a bull market. Glad to see purpose win",
+            "media": "media/derived/cal_09_25_fit.jpg",
+            "caption": "Bull market"
+          },
+          "26": {
+            "note": "Buyback tokens should increase in price",
+            "media": "media/derived/cal_09_26_fit.jpg",
+            "caption": "Buyback tokens"
+          },
+          "27": {
+            "note": "Holding conviction spot may outperform",
+            "media": ""
+          },
+          "28": {
+            "note": "An agent watching every 15 min BTC market",
+            "media": ""
+          },
+          "29": {
+            "note": "Something worth watching: Concordium joins x402",
+            "media": ""
+          },
+          "30": {
+            "note": "Tax on unrealized gains every year? Insane.",
+            "media": "media/derived/cal_09_30_fit.jpg",
+            "caption": "Jumper sale"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/indigo_editorial_waves_bg.jpg",
+        "search_text": "october, the month he said there is no safe route",
+        "stops": [
+          {
+            "num": "01",
+            "label": "Concordium agent identity",
+            "photo": "media/2026-10/2026-10-21_2112952710102163859_0_photo.jpg"
+          },
+          {
+            "num": "02",
+            "label": "RIP Friendtech memories",
+            "photo": "media/2026-10/2026-10-26_2114819476147605756_0_photo.png",
+            "fit": "contain"
+          },
+          {
+            "num": "03",
+            "label": "BTC struggles to hold $80k",
+            "photo": "media/2026-10/2026-10-27_2115086633909301419_0_photo.jpg",
+            "fit": "contain",
+            "position": "center center"
+          },
+          {
+            "num": "04",
+            "label": "Forgot how to switch off",
+            "photo": "media/derived/oct_stop04_switch_off.jpg",
+            "fit": "cover",
+            "position": "center top"
+          }
+        ],
+        "leg_labels": [
+          "Oct 21 to Oct 26",
+          "Oct 28 to Oct 30"
+        ],
+        "mantra_note": "Oct 30: \"If you're still here and doing okay, give yourself a pat on the back.\""
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/cal_10_26_fit.jpg",
+          "media/derived/cal_10_21_fit.jpg"
+        ],
+        "days": {
+          "21": {
+            "note": "Not taking a swing is a disrespect to life",
+            "media": "media/derived/cal_10_21_fit.jpg",
+            "caption": "Agent identity"
+          },
+          "22": {
+            "note": "Most crypto people have one good cycle",
+            "media": ""
+          },
+          "23": {
+            "note": "Never posting on CT leaves a lot behind",
+            "media": ""
+          },
+          "25": {
+            "note": "Some of us aren't wired to do nothing",
+            "media": ""
+          },
+          "26": {
+            "note": "Some of the most fun I've had onchain. RIP Friendtech.",
+            "media": "media/derived/cal_10_26_fit.jpg",
+            "caption": "RIP Friendtech"
+          },
+          "27": {
+            "note": "BTC struggles to hold $80k",
+            "media": "media/derived/cal_10_27_fit.jpg",
+            "caption": "Account balance"
+          },
+          "28": {
+            "note": "There is no such thing as a safe route",
+            "media": ""
+          },
+          "29": {
+            "note": "Binance potentially hacked for $2.7b?",
+            "media": ""
+          },
+          "30": {
+            "note": "Survived LUNA/UST, FTX and more",
+            "media": ""
+          },
+          "31": {
+            "note": "One PC caused a $6B hack? Fishy",
+            "media": ""
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/indigo_editorial_texture_bg.jpg",
+        "kicker": "NOVEMBER 2026 · {month_posts:11} PULLED POSTS · {month_views:11} VIEWS · {month_likes:11} LIKES",
+        "notes": [
+          "he says out loud that there is no safe route, twice this autumn",
+          "he admits he didn't sell ENA after it bounced, and got forced out",
+          "he deleted a withdrawal post that felt way too flexy",
+          "he thinks compute is starting to look like an asset class",
+          "he believes you don't always have to be in a trade",
+          "he will not sacrifice his health for sleepless nights again"
+        ],
+        "title": "reasons to follow (or unfollow) Route 2 FI"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/cal_11_30_fit.jpg",
+          "media/derived/cal_11_15_fit.jpg"
+        ],
+        "days": {
+          "10": {
+            "note": "Lots of crypto fatigue on the timeline",
+            "media": ""
+          },
+          "11": {
+            "note": "Best stablecoin opportunities over $1b TVL",
+            "media": "media/derived/cal_11_11_fit.jpg",
+            "caption": "Stable yields"
+          },
+          "12": {
+            "note": "Thinking about shorting the Anthropic IPO",
+            "media": ""
+          },
+          "13": {
+            "note": "Nvidia mess makes the Anthropic trade violent",
+            "media": ""
+          },
+          "14": {
+            "note": "Bought ENA at $0.20 with 2x, and didn't sell",
+            "media": "media/derived/cal_11_14_fit.jpg",
+            "caption": "ENA 2x long"
+          },
+          "15": {
+            "note": "BTC roundtripped the whole move since August",
+            "media": "media/derived/cal_11_15_fit.jpg",
+            "caption": "BTC roundtrip"
+          },
+          "24": {
+            "note": "Testing the Nansen trading app leaderboard",
+            "media": "media/derived/cal_11_24_fit.jpg",
+            "caption": "Nansen app"
+          },
+          "25": {
+            "note": "No safe route, said again for markets",
+            "media": ""
+          },
+          "26": {
+            "note": "You don't always have to be in a trade.",
+            "media": "media/derived/cal_11_26_fit.jpg",
+            "caption": "Cash rewards"
+          },
+          "27": {
+            "note": "Plasma One adds 1% cashback for Black Friday",
+            "media": "media/derived/cal_11_27_fit.jpg",
+            "caption": "Black Friday"
+          },
+          "28": {
+            "note": "Now I see why rich people keep working",
+            "media": ""
+          },
+          "29": {
+            "note": "Tracking the Etherfi buyback drama",
+            "media": "media/derived/cal_11_29_fit.jpg",
+            "caption": "Etherfi drama"
+          },
+          "30": {
+            "note": "Bitcoin mining cost now above its price",
+            "media": "media/derived/cal_11_30_fit.jpg",
+            "caption": "Mining cost"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "the words and numbers of 2026",
+        "rows": [
+          "R K 2 0 2 6 Q W E T Y U I",
+          "O P C R Y P T O M N B V X",
+          "U T M A R K E T S Q H J K",
+          "T Q M O N E Y W E R T Y U",
+          "E K 3 1 2 X C V B N M Q W",
+          "2 P R I S K L M N O P Q R",
+          "F Q H Y P E T R W S D F G",
+          "I M F R E E D O M K L P Q",
+          "A B L I F E K 7 0 . 7 K Q",
+          "S D 1 0 . 1 2 M X T Q W E",
+          "P Q 1 3 3 W E R T Y U I O"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 7,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 9,
+            "col": 2,
+            "len": 6,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 2,
+            "len": 3,
+            "kind": "num"
+          }
+        ],
+        "vertical": {
+          "row": 0,
+          "col": 0,
+          "len": 8
+        },
+        "legend_words": "Pulled posts mentioning each word: CRYPTO 67 · MARKETS 64 · MONEY 44 · LIFE 38 · HYPE 39 · RISKS 26 · FREEDOM 8",
+        "legend_numbers": "312 PULLED POSTS · 10.12M VIEWS · 70.7K LIKES · 10.5K BOOKMARKS · 2026",
+        "strip_left": "December closed with Phantom trade notes, a bear case on OpenAI, and an honest look at a year that tested crypto.",
+        "strip_right": "{month_posts:12} pulled posts<br/>{month_views:12} views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/cal_12_16_fit.jpg",
+          "media/derived/cal_12_18_fit.jpg"
+        ],
+        "days": {
+          "15": {
+            "note": "Two ways to think about making it",
+            "media": ""
+          },
+          "16": {
+            "note": "Got the Plasma One Platinum metal card",
+            "media": "media/derived/cal_12_16_fit.jpg",
+            "caption": "Plasma card"
+          },
+          "17": {
+            "note": "So, Axis turned a liquidity desk into a game",
+            "media": "media/derived/cal_12_17_fit.jpg",
+            "caption": "Axis game"
+          },
+          "18": {
+            "note": "The bear case on OpenAI is pretty simple",
+            "media": "media/derived/cal_12_18_fit.jpg",
+            "caption": "OpenAI odds"
+          },
+          "19": {
+            "note": "This year tested many in crypto",
+            "media": ""
+          },
+          "20": {
+            "note": "Fat and poor then, the American dream in 2026",
+            "media": "media/derived/cal_12_20_fit.jpg",
+            "caption": "Then and now"
+          }
+        },
+        "offline_notes": {}
+      }
+    }
+  ],
+  "closing": {
+    "headline_html": "still here, [[no safe route]]",
+    "subhead": "312 pulled posts from Jan 22 to Dec 20, 2026: hard mode, alt drawdowns, and a year that tested everyone who stayed.",
+    "photos": [
+      "media/profile_pic.jpg",
+      "media/2026-06/2026-06-27_2070836244322369755_0_photo.jpg",
+      "media/2026-03/2026-03-21_2035310392839160268_0_photo.png",
+      "media/2026-07/2026-07-28_2082077267589537994_0_photo.jpg",
+      "media/2026-05/2026-05-29_2060349934566560154_0_photo.jpg"
+    ],
+    "stats": [
+      {
+        "value": "312",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "10.12M",
+        "label": "Pulled Views"
+      },
+      {
+        "value": "70.7K",
+        "label": "Likes"
+      },
+      {
+        "value": "10.5K",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "Route 2 FI · Jan 22 to Dec 20, 2026 · 133 active days"
+  }
+}

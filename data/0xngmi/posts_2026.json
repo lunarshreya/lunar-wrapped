@@ -1,0 +1,4405 @@
+{
+ "user": {
+  "created_at": "2021-03-20T16:03:52.000Z",
+  "description": "Building a transparent defi dashboard at @defillama.\n\nWould rather be right than make money",
+  "entities": {
+   "description": {
+    "mentions": [
+     {
+      "end": 51,
+      "start": 41,
+      "username": "defillama"
+     }
+    ]
+   },
+   "url": {
+    "urls": [
+     {
+      "display_url": "defillama.com",
+      "end": 23,
+      "expanded_url": "https://defillama.com/",
+      "start": 0,
+      "url": "https://t.co/i7mdWH9C11"
+     }
+    ]
+   }
+  },
+  "id": "1373304198448709632",
+  "name": "0xngmi",
+  "profile_banner_url": "https://pbs.twimg.com/profile_banners/1373304198448709632/1651875593",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/1653148127623249924/E5-smZYA_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+   "followers_count": 198998,
+   "following_count": 326,
+   "like_count": 50766,
+   "listed_count": 2433,
+   "media_count": 2548,
+   "tweet_count": 30092
+  },
+  "url": "https://t.co/i7mdWH9C11",
+  "username": "0xngmi",
+  "verified": true,
+  "verified_type": "blue"
+ },
+ "total_posts": 149,
+ "pull_mode": "highlights",
+ "posts": [
+  {
+   "conversation_id": "2006877536383615153",
+   "created_at": "2026-01-01T23:57:45.000Z",
+   "edit_history_tweet_ids": [
+    "2006877536383615153"
+   ],
+   "id": "2006877536383615153",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 13,
+    "impression_count": 24056,
+    "like_count": 295,
+    "quote_count": 3,
+    "reply_count": 41,
+    "retweet_count": 7
+   },
+   "text": "Llama's 2025 recap:\n- Closed our first government-level sale (for defi data)\n- Llamaswap did &gt;50bn of volume this year\n- Llama team grew by &gt;2x\n\nDownside is a slow down in our shipping speed for new things, 2026 focus is gonna be to get our speed back",
+   "url": "https://x.com/i/status/2006877536383615153",
+   "full_text": "Llama's 2025 recap:\n- Closed our first government-level sale (for defi data)\n- Llamaswap did &gt;50bn of volume this year\n- Llama team grew by &gt;2x\n\nDownside is a slow down in our shipping speed for new things, 2026 focus is gonna be to get our speed back"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2006918701279268864"
+    ]
+   },
+   "conversation_id": "2006919435626668543",
+   "created_at": "2026-01-02T02:44:14.000Z",
+   "edit_history_tweet_ids": [
+    "2006919435626668543"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/Zql6iT4gWL",
+      "end": 154,
+      "expanded_url": "https://x.com/0xngmi/status/2006919435626668543/photo/1",
+      "media_key": "3_2006918701279268864",
+      "start": 131,
+      "url": "https://t.co/Zql6iT4gWL"
+     },
+     {
+      "display_url": "x.com/CL207/status/2…",
+      "end": 178,
+      "expanded_url": "https://twitter.com/CL207/status/2006377713641328848",
+      "start": 155,
+      "url": "https://t.co/UFeYDfJff1"
+     }
+    ]
+   },
+   "id": "2006919435626668543",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 62,
+    "impression_count": 50571,
+    "like_count": 396,
+    "quote_count": 3,
+    "reply_count": 50,
+    "retweet_count": 8
+   },
+   "referenced_tweets": [
+    {
+     "id": "2006377713641328848",
+     "type": "quoted"
+    }
+   ],
+   "text": "got inspired by this and added sankey diagrams to all protocols on defillama\n\ni know, i missed the 'came in fluffer' branch llamao https://t.co/Zql6iT4gWL https://t.co/UFeYDfJff1",
+   "url": "https://x.com/i/status/2006919435626668543",
+   "full_text": "got inspired by this and added sankey diagrams to all protocols on defillama\n\ni know, i missed the 'came in fluffer' branch llamao https://t.co/Zql6iT4gWL https://t.co/UFeYDfJff1"
+  },
+  {
+   "conversation_id": "2007118891500150907",
+   "created_at": "2026-01-02T15:56:48.000Z",
+   "edit_history_tweet_ids": [
+    "2007118891500150907"
+   ],
+   "id": "2007118891500150907",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 9,
+    "impression_count": 37085,
+    "like_count": 455,
+    "quote_count": 4,
+    "reply_count": 79,
+    "retweet_count": 1
+   },
+   "text": "First time defillama team met irl in buenos aires i got to pick the restaurant\n\nscoured all of buenos aires to find a place that served llama meat (not easy) and then ordered that for everyone llamao",
+   "url": "https://x.com/i/status/2007118891500150907",
+   "full_text": "First time defillama team met irl in buenos aires i got to pick the restaurant\n\nscoured all of buenos aires to find a place that served llama meat (not easy) and then ordered that for everyone llamao"
+  },
+  {
+   "conversation_id": "2007277877214240902",
+   "created_at": "2026-01-03T02:28:34.000Z",
+   "edit_history_tweet_ids": [
+    "2007277877214240902"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/VannaCharmer/s…",
+      "end": 143,
+      "expanded_url": "https://twitter.com/VannaCharmer/status/2007156605532705014",
+      "start": 120,
+      "url": "https://t.co/Sij7aE8J3V"
+     }
+    ]
+   },
+   "id": "2007277877214240902",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 11,
+    "impression_count": 36292,
+    "like_count": 509,
+    "quote_count": 3,
+    "reply_count": 91,
+    "retweet_count": 22
+   },
+   "referenced_tweets": [
+    {
+     "id": "2007156605532705014",
+     "type": "quoted"
+    }
+   ],
+   "text": "at defillama we turned down so much money in order to stay neutral\n\nsaddest part is that nobody will ever know about it https://t.co/Sij7aE8J3V",
+   "url": "https://x.com/i/status/2007277877214240902",
+   "full_text": "at defillama we turned down so much money in order to stay neutral\n\nsaddest part is that nobody will ever know about it https://t.co/Sij7aE8J3V"
+  },
+  {
+   "conversation_id": "2008950807656267784",
+   "created_at": "2026-01-07T17:16:11.000Z",
+   "edit_history_tweet_ids": [
+    "2008950807656267784"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/jeuasommenulle…",
+      "end": 249,
+      "expanded_url": "https://twitter.com/jeuasommenulle/status/2008862963063820634",
+      "start": 226,
+      "url": "https://t.co/P3bjQ2vk1h"
+     }
+    ]
+   },
+   "id": "2008950807656267784",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 208,
+    "impression_count": 132576,
+    "like_count": 1934,
+    "quote_count": 5,
+    "reply_count": 36,
+    "retweet_count": 64
+   },
+   "referenced_tweets": [
+    {
+     "id": "2008862963063820634",
+     "type": "quoted"
+    }
+   ],
+   "text": "looked into it and it was insane\n\nit was a &gt;2bn fund managed by a group of practicing dentists where they started doing shady things such as having the fund buy a hotel and then having that hotel rent their personal assets https://t.co/P3bjQ2vk1h",
+   "url": "https://x.com/i/status/2008950807656267784",
+   "full_text": "looked into it and it was insane\n\nit was a &gt;2bn fund managed by a group of practicing dentists where they started doing shady things such as having the fund buy a hotel and then having that hotel rent their personal assets https://t.co/P3bjQ2vk1h"
+  },
+  {
+   "conversation_id": "2009290183435223428",
+   "created_at": "2026-01-08T15:44:45.000Z",
+   "edit_history_tweet_ids": [
+    "2009290183435223428"
+   ],
+   "id": "2009290183435223428",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 14,
+    "impression_count": 9632,
+    "like_count": 120,
+    "quote_count": 1,
+    "reply_count": 23,
+    "retweet_count": 10
+   },
+   "text": "One thing we saw with LlamaAI is that for people who use it, it saves them a ton of time\n\nHowever the first step of subscribing is really hard for lots of ppl that could use it\n\nSo we've introduced free trials, now you can test it out first and see if you want it",
+   "url": "https://x.com/i/status/2009290183435223428",
+   "full_text": "One thing we saw with LlamaAI is that for people who use it, it saves them a ton of time\n\nHowever the first step of subscribing is really hard for lots of ppl that could use it\n\nSo we've introduced free trials, now you can test it out first and see if you want it"
+  },
+  {
+   "conversation_id": "2009672153424449865",
+   "created_at": "2026-01-09T17:02:33.000Z",
+   "edit_history_tweet_ids": [
+    "2009672153424449865"
+   ],
+   "id": "2009672153424449865",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 7,
+    "impression_count": 9746,
+    "like_count": 108,
+    "quote_count": 1,
+    "reply_count": 51,
+    "retweet_count": 1
+   },
+   "text": "thinking of adding a sound when LlamaAi finishes crafting a response to alert that its done, like cowswap's moo\n\nwhat sound should we add?",
+   "url": "https://x.com/i/status/2009672153424449865",
+   "full_text": "thinking of adding a sound when LlamaAi finishes crafting a response to alert that its done, like cowswap's moo\n\nwhat sound should we add?"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2010080563495919617"
+    ]
+   },
+   "conversation_id": "2010080635667525641",
+   "created_at": "2026-01-10T20:05:43.000Z",
+   "edit_history_tweet_ids": [
+    "2010080635667525641"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/ieMXXBNNCn",
+      "end": 62,
+      "expanded_url": "https://x.com/0xngmi/status/2010080635667525641/photo/1",
+      "media_key": "3_2010080563495919617",
+      "start": 39,
+      "url": "https://t.co/ieMXXBNNCn"
+     }
+    ]
+   },
+   "id": "2010080635667525641",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 42,
+    "impression_count": 63172,
+    "like_count": 3802,
+    "quote_count": 19,
+    "reply_count": 83,
+    "retweet_count": 157
+   },
+   "text": "whenever i open the this site nowadays https://t.co/ieMXXBNNCn",
+   "url": "https://x.com/i/status/2010080635667525641",
+   "full_text": "whenever i open the this site nowadays https://t.co/ieMXXBNNCn"
+  },
+  {
+   "conversation_id": "2010835663914979611",
+   "created_at": "2026-01-12T22:05:56.000Z",
+   "edit_history_tweet_ids": [
+    "2010835663914979611"
+   ],
+   "id": "2010835663914979611",
+   "lang": "en",
+   "note_tweet": {
+    "text": "at defillama we focused a lot on having very wide coverage, tracking >10x than all of our competitors\n\nrecently got asked if now that defi is consolidating coverage will stop mattering since only the top protocols will matter and long tail is not so important\n\nimo its still very important in crypto to be able to spot trends early, you want to get on hyperliquid when its starting, not when everyone already knows of it and the token has already done a 15x\n\ndefillama was the first data platform to list pumpfun and hyperliquid revenue, which means that our users were the first to know about these trends and be able to act on them\n\nand to list platforms before they get huge you either:\n- have insane foresight to pick which projects will be the top projects in a cycle\n- list everything so when projects start outperforming theyre already listed\n\nso if you want to be early and spot things before everyone knows, our wide coverage is still going to matter imo"
+   },
+   "public_metrics": {
+    "bookmark_count": 20,
+    "impression_count": 22264,
+    "like_count": 333,
+    "quote_count": 12,
+    "reply_count": 49,
+    "retweet_count": 25
+   },
+   "text": "at defillama we focused a lot on having very wide coverage, tracking &gt;10x than all of our competitors\n\nrecently got asked if now that defi is consolidating coverage will stop mattering since only the top protocols will matter and long tail is not so important\n\nimo its still very",
+   "url": "https://x.com/i/status/2010835663914979611",
+   "full_text": "at defillama we focused a lot on having very wide coverage, tracking >10x than all of our competitors\n\nrecently got asked if now that defi is consolidating coverage will stop mattering since only the top protocols will matter and long tail is not so important\n\nimo its still very important in crypto to be able to spot trends early, you want to get on hyperliquid when its starting, not when everyone already knows of it and the token has already done a 15x\n\ndefillama was the first data platform to list pumpfun and hyperliquid revenue, which means that our users were the first to know about these trends and be able to act on them\n\nand to list platforms before they get huge you either:\n- have insane foresight to pick which projects will be the top projects in a cycle\n- list everything so when projects start outperforming theyre already listed\n\nso if you want to be early and spot things before everyone knows, our wide coverage is still going to matter imo"
+  },
+  {
+   "conversation_id": "2010871442867700143",
+   "created_at": "2026-01-13T00:28:06.000Z",
+   "edit_history_tweet_ids": [
+    "2010871442867700143"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/thdxr/status/2…",
+      "end": 283,
+      "expanded_url": "https://twitter.com/thdxr/status/2010827351416803502",
+      "start": 260,
+      "url": "https://t.co/M1ZBIZBVCG"
+     }
+    ]
+   },
+   "id": "2010871442867700143",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 16,
+    "impression_count": 21112,
+    "like_count": 160,
+    "quote_count": 4,
+    "reply_count": 18,
+    "retweet_count": 8
+   },
+   "referenced_tweets": [
+    {
+     "id": "2010827351416803502",
+     "type": "quoted"
+    }
+   ],
+   "text": "earlier we saw the potential hack where anyone could have run arbitrary code on every pc where cursor was installed and now this\n\nuncomfy, my guess is that the ai race is putting on a lot of pressure to ship stuff and security problems slip through the cracks https://t.co/M1ZBIZBVCG",
+   "url": "https://x.com/i/status/2010871442867700143",
+   "full_text": "earlier we saw the potential hack where anyone could have run arbitrary code on every pc where cursor was installed and now this\n\nuncomfy, my guess is that the ai race is putting on a lot of pressure to ship stuff and security problems slip through the cracks https://t.co/M1ZBIZBVCG"
+  },
+  {
+   "conversation_id": "2011502005282619809",
+   "created_at": "2026-01-14T18:13:44.000Z",
+   "edit_history_tweet_ids": [
+    "2011502005282619809"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/antonttc/statu…",
+      "end": 290,
+      "expanded_url": "https://twitter.com/antonttc/status/2011388024375173128",
+      "start": 267,
+      "url": "https://t.co/ZLmw8yapFx"
+     }
+    ]
+   },
+   "id": "2011502005282619809",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 88,
+    "impression_count": 121426,
+    "like_count": 632,
+    "quote_count": 23,
+    "reply_count": 75,
+    "retweet_count": 31
+   },
+   "referenced_tweets": [
+    {
+     "id": "2011388024375173128",
+     "type": "quoted"
+    }
+   ],
+   "text": "at defillama we've also been moving away from discord into other channels like live support chat &amp; email tickets\n\ndiscord makes it impossible to protect your users from getting scammed, even if you ban scammers instantly they still DM users directly to scam them https://t.co/ZLmw8yapFx",
+   "url": "https://x.com/i/status/2011502005282619809",
+   "full_text": "at defillama we've also been moving away from discord into other channels like live support chat &amp; email tickets\n\ndiscord makes it impossible to protect your users from getting scammed, even if you ban scammers instantly they still DM users directly to scam them https://t.co/ZLmw8yapFx"
+  },
+  {
+   "conversation_id": "2011590537409646907",
+   "created_at": "2026-01-15T00:05:32.000Z",
+   "edit_history_tweet_ids": [
+    "2011590537409646907"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/0xngmi/status/…",
+      "end": 300,
+      "expanded_url": "https://twitter.com/0xngmi/status/2011502005282619809",
+      "start": 277,
+      "url": "https://t.co/LrEnK42gwq"
+     }
+    ]
+   },
+   "id": "2011590537409646907",
+   "lang": "en",
+   "note_tweet": {
+    "text": "Since I saw some other defi teams thinking about ditching discord\n\nMy experience after months of running this transition is that there's some users that really want to use discord, so if you drop discord they will just not send feedback at all instead of using another channel\n\nYou want all user feedback you can get, so we made it so to join our discord users need to go through a gateway page that points all new users to open a ticket, but if they really want discord they can do a captcha (to stop bots too)"
+   },
+   "public_metrics": {
+    "bookmark_count": 15,
+    "impression_count": 21215,
+    "like_count": 170,
+    "quote_count": 4,
+    "reply_count": 42,
+    "retweet_count": 2
+   },
+   "referenced_tweets": [
+    {
+     "id": "2011502005282619809",
+     "type": "quoted"
+    }
+   ],
+   "text": "Since I saw some other defi teams thinking about ditching discord\n\nMy experience after months of running this transition is that there's some users that really want to use discord, so if you drop discord they will just not send feedback at all instead of using another channel https://t.co/LrEnK42gwq",
+   "url": "https://x.com/i/status/2011590537409646907",
+   "full_text": "Since I saw some other defi teams thinking about ditching discord\n\nMy experience after months of running this transition is that there's some users that really want to use discord, so if you drop discord they will just not send feedback at all instead of using another channel\n\nYou want all user feedback you can get, so we made it so to join our discord users need to go through a gateway page that points all new users to open a ticket, but if they really want discord they can do a captcha (to stop bots too)"
+  },
+  {
+   "conversation_id": "2013693707862540443",
+   "created_at": "2026-01-20T19:22:47.000Z",
+   "edit_history_tweet_ids": [
+    "2013693707862540443"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/MartinShkreli/…",
+      "end": 302,
+      "expanded_url": "https://twitter.com/MartinShkreli/status/2013612503301784031",
+      "start": 279,
+      "url": "https://t.co/ZXvFfbJseJ"
+     }
+    ]
+   },
+   "id": "2013693707862540443",
+   "lang": "en",
+   "note_tweet": {
+    "text": "This is a valid question, why havent more companies (even within crypto) implemented \"log in with wallet\"?\n\nAt DefiLlama we've run wallet logins in production for a while and the truth is there are significant issues with them\n\nOne of the biggest issues is that users forget the wallet they used to sign up, leading to this:\n1. User creates account with wallet A\n2. They start paying on stripe and give stripe their email\n3. Later on want to cancel the subscription, they forgot how they signed up so they try to log in with the email where they received the receipts from stripe\n4. Can't log in and they blame us thinking we are purposefully preventing them from canceling their subscription\n\nEven if they remember they used their wallet, they frequently forget the specific address they used\n\nAnother common issue is that you want to notify users for things like \"You've used 80% of your API quota\" to prevent surprises, but you simply cant\n\nYou can partially solve this by adding another step to sign up where you collect email and then email the address, but that sort of defeats the purpose of wallet login and it's extra work of patching things and adding extra friction\n\nIMO there's still value in wallet logins because of the extra security you can achieve vs simple email/password, but that is a niche market for apps that require high security, which is a small subset of all apps."
+   },
+   "public_metrics": {
+    "bookmark_count": 151,
+    "impression_count": 79057,
+    "like_count": 604,
+    "quote_count": 21,
+    "reply_count": 101,
+    "retweet_count": 46
+   },
+   "referenced_tweets": [
+    {
+     "id": "2013612503301784031",
+     "type": "quoted"
+    }
+   ],
+   "text": "This is a valid question, why havent more companies (even within crypto) implemented \"log in with wallet\"?\n\nAt DefiLlama we've run wallet logins in production for a while and the truth is there are significant issues with them\n\nOne of the biggest issues is that users forget the https://t.co/ZXvFfbJseJ",
+   "url": "https://x.com/i/status/2013693707862540443",
+   "full_text": "This is a valid question, why havent more companies (even within crypto) implemented \"log in with wallet\"?\n\nAt DefiLlama we've run wallet logins in production for a while and the truth is there are significant issues with them\n\nOne of the biggest issues is that users forget the wallet they used to sign up, leading to this:\n1. User creates account with wallet A\n2. They start paying on stripe and give stripe their email\n3. Later on want to cancel the subscription, they forgot how they signed up so they try to log in with the email where they received the receipts from stripe\n4. Can't log in and they blame us thinking we are purposefully preventing them from canceling their subscription\n\nEven if they remember they used their wallet, they frequently forget the specific address they used\n\nAnother common issue is that you want to notify users for things like \"You've used 80% of your API quota\" to prevent surprises, but you simply cant\n\nYou can partially solve this by adding another step to sign up where you collect email and then email the address, but that sort of defeats the purpose of wallet login and it's extra work of patching things and adding extra friction\n\nIMO there's still value in wallet logins because of the extra security you can achieve vs simple email/password, but that is a niche market for apps that require high security, which is a small subset of all apps."
+  },
+  {
+   "conversation_id": "2014035775990501476",
+   "created_at": "2026-01-21T18:02:02.000Z",
+   "edit_history_tweet_ids": [
+    "2014035775990501476"
+   ],
+   "id": "2014035775990501476",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 7,
+    "impression_count": 9456,
+    "like_count": 125,
+    "quote_count": 1,
+    "reply_count": 21,
+    "retweet_count": 17
+   },
+   "text": "If you're using llamapay, in the last months you may have seen some website crashes that lasted a few minutes at a time\n\nThis was because thegraph infra was breaking, last week we migrated to our own in-house indexer so you shouldn't see any more crashes (if you do dm me)",
+   "url": "https://x.com/i/status/2014035775990501476",
+   "full_text": "If you're using llamapay, in the last months you may have seen some website crashes that lasted a few minutes at a time\n\nThis was because thegraph infra was breaking, last week we migrated to our own in-house indexer so you shouldn't see any more crashes (if you do dm me)"
+  },
+  {
+   "conversation_id": "2014039658842198132",
+   "created_at": "2026-01-21T18:17:28.000Z",
+   "edit_history_tweet_ids": [
+    "2014039658842198132"
+   ],
+   "id": "2014039658842198132",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 60,
+    "impression_count": 72744,
+    "like_count": 540,
+    "quote_count": 10,
+    "reply_count": 118,
+    "retweet_count": 17
+   },
+   "text": "why did the 2 biggest crypto social products, farcaster and lens, leave their products at exactly the same time?",
+   "url": "https://x.com/i/status/2014039658842198132",
+   "full_text": "why did the 2 biggest crypto social products, farcaster and lens, leave their products at exactly the same time?"
+  },
+  {
+   "conversation_id": "2014595274019070440",
+   "created_at": "2026-01-23T07:05:17.000Z",
+   "edit_history_tweet_ids": [
+    "2014595274019070440"
+   ],
+   "id": "2014595274019070440",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 86,
+    "impression_count": 27421,
+    "like_count": 450,
+    "quote_count": 0,
+    "reply_count": 44,
+    "retweet_count": 51
+   },
+   "text": "a huge security benefit of claude code that i haven't seen anyone talk about is that now, for the first time, it's become possible to audit your dependencies\n\nI make claude go through node_modules and do a security audit of all the deps, which before was impossible",
+   "url": "https://x.com/i/status/2014595274019070440",
+   "full_text": "a huge security benefit of claude code that i haven't seen anyone talk about is that now, for the first time, it's become possible to audit your dependencies\n\nI make claude go through node_modules and do a security audit of all the deps, which before was impossible"
+  },
+  {
+   "conversation_id": "2015956440901472616",
+   "created_at": "2026-01-27T01:14:04.000Z",
+   "edit_history_tweet_ids": [
+    "2015956440901472616"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/coingecko/stat…",
+      "end": 277,
+      "expanded_url": "https://twitter.com/coingecko/status/2015744320419070166",
+      "start": 254,
+      "url": "https://t.co/QAHT3X2gkh"
+     }
+    ]
+   },
+   "id": "2015956440901472616",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 21,
+    "impression_count": 59246,
+    "like_count": 386,
+    "quote_count": 4,
+    "reply_count": 45,
+    "retweet_count": 21
+   },
+   "referenced_tweets": [
+    {
+     "id": "2015744320419070166",
+     "type": "quoted"
+    }
+   ],
+   "text": "Yesterday, users of meta matcha (product similar to llamaswap) got exploited for $16.8M from an approval hack\n\nI'm extremely paranoid about this, so for llamaswap I personally manually audit every single contract our users approve to make sure it's safe https://t.co/QAHT3X2gkh",
+   "url": "https://x.com/i/status/2015956440901472616",
+   "full_text": "Yesterday, users of meta matcha (product similar to llamaswap) got exploited for $16.8M from an approval hack\n\nI'm extremely paranoid about this, so for llamaswap I personally manually audit every single contract our users approve to make sure it's safe https://t.co/QAHT3X2gkh"
+  },
+  {
+   "created_at": "2026-02-03T19:04:07.000Z",
+   "edit_history_tweet_ids": [
+    "2018762442487075223"
+   ],
+   "id": "2018762442487075223",
+   "public_metrics": {
+    "bookmark_count": 19,
+    "impression_count": 16571,
+    "like_count": 157,
+    "quote_count": 1,
+    "reply_count": 21,
+    "retweet_count": 2
+   },
+   "referenced_tweets": [
+    {
+     "id": "2016549586614046873",
+     "type": "quoted"
+    }
+   ],
+   "text": "The end state of tokens where value accrual goes to equity instead of token is that people will stop investing in tokens\n\nAnd since DeFi is still significantly driven by crypto tokens, that could be a real issue\n\nLlama adding our little contribution to make this more transparent https://t.co/VwGLxMFfHT",
+   "url": "https://x.com/i/status/2018762442487075223",
+   "full_text": "The end state of tokens where value accrual goes to equity instead of token is that people will stop investing in tokens\n\nAnd since DeFi is still significantly driven by crypto tokens, that could be a real issue\n\nLlama adding our little contribution to make this more transparent https://t.co/VwGLxMFfHT"
+  },
+  {
+   "created_at": "2026-02-04T21:48:32.000Z",
+   "edit_history_tweet_ids": [
+    "2019166206096294196"
+   ],
+   "id": "2019166206096294196",
+   "public_metrics": {
+    "bookmark_count": 22,
+    "impression_count": 14807,
+    "like_count": 91,
+    "quote_count": 2,
+    "reply_count": 16,
+    "retweet_count": 5
+   },
+   "referenced_tweets": [
+    {
+     "id": "2019165752813580407",
+     "type": "quoted"
+    }
+   ],
+   "text": "ever since I tweeted this I've been thinking about how we could improve it https://t.co/e77hUYqbeH\n\nSo we built a RWA dashboard tracking RWA value at risk, excluding idle 'fake' assets\n\n+ we track what y'all care about in RWAs: do you have to KYC? can you buy it on a DEX? https://t.co/CYUvBJbZR8",
+   "url": "https://x.com/i/status/2019166206096294196",
+   "full_text": "ever since I tweeted this I've been thinking about how we could improve it https://t.co/e77hUYqbeH\n\nSo we built a RWA dashboard tracking RWA value at risk, excluding idle 'fake' assets\n\n+ we track what y'all care about in RWAs: do you have to KYC? can you buy it on a DEX? https://t.co/CYUvBJbZR8"
+  },
+  {
+   "created_at": "2026-02-05T09:57:27.000Z",
+   "edit_history_tweet_ids": [
+    "2019349644929622044"
+   ],
+   "id": "2019349644929622044",
+   "public_metrics": {
+    "bookmark_count": 11,
+    "impression_count": 18274,
+    "like_count": 99,
+    "quote_count": 0,
+    "reply_count": 20,
+    "retweet_count": 1
+   },
+   "referenced_tweets": [
+    {
+     "id": "2018711006394843585",
+     "type": "quoted"
+    }
+   ],
+   "text": "Thing I dont understand about this tweet is that the primary drive seems to be that 'L2s are not able or willing to satisfy the properties that a true \"branded shard\" would require'\n\nBut by tweeting this he's removing a lot of the incentives for current L2s to move to stage 2 https://t.co/MvKe9p0ZFJ",
+   "url": "https://x.com/i/status/2019349644929622044",
+   "full_text": "Thing I dont understand about this tweet is that the primary drive seems to be that 'L2s are not able or willing to satisfy the properties that a true \"branded shard\" would require'\n\nBut by tweeting this he's removing a lot of the incentives for current L2s to move to stage 2 https://t.co/MvKe9p0ZFJ"
+  },
+  {
+   "created_at": "2026-02-05T18:05:19.000Z",
+   "edit_history_tweet_ids": [
+    "2019472419438674048"
+   ],
+   "id": "2019472419438674048",
+   "public_metrics": {
+    "bookmark_count": 48,
+    "impression_count": 165528,
+    "like_count": 398,
+    "quote_count": 5,
+    "reply_count": 74,
+    "retweet_count": 11
+   },
+   "referenced_tweets": [
+    {
+     "id": "2019464301699035289",
+     "type": "quoted"
+    }
+   ],
+   "text": "The UST collapse had:\n- stablecoins go into a multi-year downtrend\n- massive liquidity drain from defi (down 66%)\n- huge loss of confidence in crypto\n\nbut now... nothing structural happened? why is sentiment so bad? https://t.co/KHwYSY9F1B",
+   "url": "https://x.com/i/status/2019472419438674048",
+   "full_text": "The UST collapse had:\n- stablecoins go into a multi-year downtrend\n- massive liquidity drain from defi (down 66%)\n- huge loss of confidence in crypto\n\nbut now... nothing structural happened? why is sentiment so bad? https://t.co/KHwYSY9F1B"
+  },
+  {
+   "created_at": "2026-02-07T17:06:23.000Z",
+   "edit_history_tweet_ids": [
+    "2020182363343655136"
+   ],
+   "id": "2020182363343655136",
+   "public_metrics": {
+    "bookmark_count": 142,
+    "impression_count": 41886,
+    "like_count": 270,
+    "quote_count": 3,
+    "reply_count": 42,
+    "retweet_count": 10
+   },
+   "text": "Last few months we've been testing a few algorithms to remove washtrading from perp dex volume\n\nIdea: orderbook depth is the hardest metric to manipulate so let's normalize volume based on that\n\nLong form: https://t.co/PinOQFmbII\nSimulation: https://t.co/PVOtUDOurQ\n\nthoughts?",
+   "url": "https://x.com/i/status/2020182363343655136",
+   "full_text": "Last few months we've been testing a few algorithms to remove washtrading from perp dex volume\n\nIdea: orderbook depth is the hardest metric to manipulate so let's normalize volume based on that\n\nLong form: https://t.co/PinOQFmbII\nSimulation: https://t.co/PVOtUDOurQ\n\nthoughts?"
+  },
+  {
+   "created_at": "2026-02-08T23:19:00.000Z",
+   "edit_history_tweet_ids": [
+    "2020638525776117979"
+   ],
+   "id": "2020638525776117979",
+   "public_metrics": {
+    "bookmark_count": 50,
+    "impression_count": 61219,
+    "like_count": 249,
+    "quote_count": 11,
+    "reply_count": 42,
+    "retweet_count": 3
+   },
+   "text": "got asked why don't more big tradfi players become lending curators since they could dominate in a very reputation-focused market like curation\n\nimo its because over the last year revenues across all curators were only 13.3m, and if you mess up losses are in the billions",
+   "url": "https://x.com/i/status/2020638525776117979",
+   "full_text": "got asked why don't more big tradfi players become lending curators since they could dominate in a very reputation-focused market like curation\n\nimo its because over the last year revenues across all curators were only 13.3m, and if you mess up losses are in the billions"
+  },
+  {
+   "created_at": "2026-02-11T10:48:07.000Z",
+   "edit_history_tweet_ids": [
+    "2021536723352875069"
+   ],
+   "id": "2021536723352875069",
+   "public_metrics": {
+    "bookmark_count": 36,
+    "impression_count": 27131,
+    "like_count": 149,
+    "quote_count": 3,
+    "reply_count": 37,
+    "retweet_count": 2
+   },
+   "referenced_tweets": [
+    {
+     "id": "2021372616339227011",
+     "type": "quoted"
+    }
+   ],
+   "text": "They have a point tho, if you see stablecoins as a narrow bank (bank that doesnt lend) and money flows from other banks to this, it would cause a credit crunch across the economy and slow it down\n\nThis is the reason why narrow banks are banned in the US https://t.co/wZSjhs0kJB",
+   "url": "https://x.com/i/status/2021536723352875069",
+   "full_text": "They have a point tho, if you see stablecoins as a narrow bank (bank that doesnt lend) and money flows from other banks to this, it would cause a credit crunch across the economy and slow it down\n\nThis is the reason why narrow banks are banned in the US https://t.co/wZSjhs0kJB"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2021653269039497217"
+    ]
+   },
+   "created_at": "2026-02-11T18:32:41.000Z",
+   "edit_history_tweet_ids": [
+    "2021653635982414291"
+   ],
+   "id": "2021653635982414291",
+   "public_metrics": {
+    "bookmark_count": 7,
+    "impression_count": 25457,
+    "like_count": 341,
+    "quote_count": 6,
+    "reply_count": 50,
+    "retweet_count": 6
+   },
+   "text": "layerzero announced yesterday a new chain called zero\n\nthere's actually another chain called zero (launched by zerion last year) but its so forgotten that i didnt see a single person mention in on CT https://t.co/YjZF3ZUfdh",
+   "url": "https://x.com/i/status/2021653635982414291",
+   "full_text": "layerzero announced yesterday a new chain called zero\n\nthere's actually another chain called zero (launched by zerion last year) but its so forgotten that i didnt see a single person mention in on CT https://t.co/YjZF3ZUfdh"
+  },
+  {
+   "created_at": "2026-02-11T23:49:36.000Z",
+   "edit_history_tweet_ids": [
+    "2021733388948783330"
+   ],
+   "id": "2021733388948783330",
+   "public_metrics": {
+    "bookmark_count": 2,
+    "impression_count": 6355,
+    "like_count": 92,
+    "quote_count": 0,
+    "reply_count": 17,
+    "retweet_count": 1
+   },
+   "text": "with all the fast changes in AI it looks like every AI product needs to be rebuilt every few months to adapt\n\nrn we are testing a new pipeline for LlamaAI that seems to improve speed by 2x while improving accuracy too, but it means throwing away previous system",
+   "url": "https://x.com/i/status/2021733388948783330",
+   "full_text": "with all the fast changes in AI it looks like every AI product needs to be rebuilt every few months to adapt\n\nrn we are testing a new pipeline for LlamaAI that seems to improve speed by 2x while improving accuracy too, but it means throwing away previous system"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2022297412987957248"
+    ]
+   },
+   "created_at": "2026-02-13T13:12:45.000Z",
+   "edit_history_tweet_ids": [
+    "2022297895064465580"
+   ],
+   "id": "2022297895064465580",
+   "public_metrics": {
+    "bookmark_count": 718,
+    "impression_count": 173158,
+    "like_count": 1629,
+    "quote_count": 66,
+    "reply_count": 195,
+    "retweet_count": 214
+   },
+   "text": "Ever had to use a new wallet or defi protocol, googled it, and worried about picking the wrong one from a scam ad?\n\nI built https://t.co/nuiOTTI5dn to solve this\n\nIt searches over &gt;5k whitelisted domains manually curated by DefiLlama, it's &lt;6kb and loads instantly\n\nBookmark it https://t.co/nLglim1Mr7",
+   "url": "https://x.com/i/status/2022297895064465580",
+   "full_text": "Ever had to use a new wallet or defi protocol, googled it, and worried about picking the wrong one from a scam ad?\n\nI built https://t.co/nuiOTTI5dn to solve this\n\nIt searches over &gt;5k whitelisted domains manually curated by DefiLlama, it's &lt;6kb and loads instantly\n\nBookmark it https://t.co/nLglim1Mr7"
+  },
+  {
+   "created_at": "2026-02-16T01:08:37.000Z",
+   "edit_history_tweet_ids": [
+    "2023202824583340353"
+   ],
+   "id": "2023202824583340353",
+   "public_metrics": {
+    "bookmark_count": 75,
+    "impression_count": 67732,
+    "like_count": 387,
+    "quote_count": 16,
+    "reply_count": 39,
+    "retweet_count": 30
+   },
+   "referenced_tweets": [
+    {
+     "id": "2023164677992128539",
+     "type": "quoted"
+    }
+   ],
+   "text": "Was curious if this was true and looks like it\n\nAmong projects that reached some pmf (&gt;10m in tvl or &gt;1m/mo in fees), those that launched a token were +50% more likely to die compared to those that didn't launch a token https://t.co/Aam4XfedtF",
+   "url": "https://x.com/i/status/2023202824583340353",
+   "full_text": "Was curious if this was true and looks like it\n\nAmong projects that reached some pmf (&gt;10m in tvl or &gt;1m/mo in fees), those that launched a token were +50% more likely to die compared to those that didn't launch a token https://t.co/Aam4XfedtF"
+  },
+  {
+   "created_at": "2026-02-16T11:48:03.000Z",
+   "edit_history_tweet_ids": [
+    "2023363745297174645"
+   ],
+   "id": "2023363745297174645",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 18933,
+    "like_count": 183,
+    "quote_count": 0,
+    "reply_count": 20,
+    "retweet_count": 4
+   },
+   "referenced_tweets": [
+    {
+     "id": "2023358944446738756",
+     "type": "quoted"
+    }
+   ],
+   "text": "curvance removed from llamasearch 🫡\n\nkeeping our users safe even if theyre not 24/7 on twitter checking for exploits https://t.co/BSZ75rBjV6",
+   "url": "https://x.com/i/status/2023363745297174645",
+   "full_text": "curvance removed from llamasearch 🫡\n\nkeeping our users safe even if theyre not 24/7 on twitter checking for exploits https://t.co/BSZ75rBjV6"
+  },
+  {
+   "created_at": "2026-02-16T12:51:02.000Z",
+   "edit_history_tweet_ids": [
+    "2023379593155993907"
+   ],
+   "id": "2023379593155993907",
+   "public_metrics": {
+    "bookmark_count": 167,
+    "impression_count": 112776,
+    "like_count": 857,
+    "quote_count": 42,
+    "reply_count": 105,
+    "retweet_count": 87
+   },
+   "text": "I think ppl don't realize how bad the problem is with time-based token unlocks\n\nIf the token has perps or can be borrowed anywhere, they can be hedged by shorting the token\n\nAnd that incentivizes team to make token price go down, as if it goes up their position blows up",
+   "url": "https://x.com/i/status/2023379593155993907",
+   "full_text": "I think ppl don't realize how bad the problem is with time-based token unlocks\n\nIf the token has perps or can be borrowed anywhere, they can be hedged by shorting the token\n\nAnd that incentivizes team to make token price go down, as if it goes up their position blows up"
+  },
+  {
+   "created_at": "2026-02-17T13:27:03.000Z",
+   "edit_history_tweet_ids": [
+    "2023751044417912948"
+   ],
+   "id": "2023751044417912948",
+   "public_metrics": {
+    "bookmark_count": 19,
+    "impression_count": 12023,
+    "like_count": 115,
+    "quote_count": 1,
+    "reply_count": 26,
+    "retweet_count": 12
+   },
+   "referenced_tweets": [
+    {
+     "id": "2023202824583340353",
+     "type": "quoted"
+    }
+   ],
+   "text": "Previously getting this result would have taken me &gt;4h hours getting all the apis, connecting the datapoints, coding the conditions...\n\nNow I was able to test the hypothesis extremely quickly with LlamaAI\n\nI see users using LlamaAI to write some basic queries that don't save much https://t.co/v57zxstDSW",
+   "url": "https://x.com/i/status/2023751044417912948",
+   "full_text": "Previously getting this result would have taken me &gt;4h hours getting all the apis, connecting the datapoints, coding the conditions...\n\nNow I was able to test the hypothesis extremely quickly with LlamaAI\n\nI see users using LlamaAI to write some basic queries that don't save much https://t.co/v57zxstDSW"
+  },
+  {
+   "created_at": "2026-02-17T18:45:17.000Z",
+   "edit_history_tweet_ids": [
+    "2023831132664684722"
+   ],
+   "id": "2023831132664684722",
+   "public_metrics": {
+    "bookmark_count": 7,
+    "impression_count": 9790,
+    "like_count": 79,
+    "quote_count": 0,
+    "reply_count": 22,
+    "retweet_count": 2
+   },
+   "text": "since US VC funds report their AUM through 13f forms\n\nis it possible to calculate their ROI by comparing current AUM with how much money they raised?",
+   "url": "https://x.com/i/status/2023831132664684722",
+   "full_text": "since US VC funds report their AUM through 13f forms\n\nis it possible to calculate their ROI by comparing current AUM with how much money they raised?"
+  },
+  {
+   "created_at": "2026-02-19T19:51:41.000Z",
+   "edit_history_tweet_ids": [
+    "2024572619601924447"
+   ],
+   "id": "2024572619601924447",
+   "public_metrics": {
+    "bookmark_count": 20,
+    "impression_count": 22465,
+    "like_count": 240,
+    "quote_count": 3,
+    "reply_count": 22,
+    "retweet_count": 10
+   },
+   "text": "ngl kinda sad that data in crypto is moving to a place that is worse for retail investors than tradfi, where SEC mandates that all companies report info to all investors at once",
+   "url": "https://x.com/i/status/2024572619601924447",
+   "full_text": "ngl kinda sad that data in crypto is moving to a place that is worse for retail investors than tradfi, where SEC mandates that all companies report info to all investors at once"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2024624348070281216"
+    ]
+   },
+   "created_at": "2026-02-19T23:24:09.000Z",
+   "edit_history_tweet_ids": [
+    "2024626086093475892"
+   ],
+   "id": "2024626086093475892",
+   "public_metrics": {
+    "bookmark_count": 745,
+    "impression_count": 448057,
+    "like_count": 1998,
+    "quote_count": 45,
+    "reply_count": 169,
+    "retweet_count": 146
+   },
+   "referenced_tweets": [
+    {
+     "id": "2024513850133840183",
+     "type": "quoted"
+    }
+   ],
+   "text": "This person lost his entire net worth, a mid-six-figs portfolio, in a single tx because of a scam uniswap ad on google\n\nI've spent years trying to stop these losses, I've built 5 different products to stop this\n\npls use https://t.co/n7L9D9A5N1 to get a safe link https://t.co/THXdT4l9Z0 https://t.co/AivuwnXOtJ",
+   "url": "https://x.com/i/status/2024626086093475892",
+   "full_text": "This person lost his entire net worth, a mid-six-figs portfolio, in a single tx because of a scam uniswap ad on google\n\nI've spent years trying to stop these losses, I've built 5 different products to stop this\n\npls use https://t.co/n7L9D9A5N1 to get a safe link https://t.co/THXdT4l9Z0 https://t.co/AivuwnXOtJ"
+  },
+  {
+   "created_at": "2026-02-20T00:54:46.000Z",
+   "edit_history_tweet_ids": [
+    "2024648890192896434"
+   ],
+   "id": "2024648890192896434",
+   "public_metrics": {
+    "bookmark_count": 89,
+    "impression_count": 39879,
+    "like_count": 192,
+    "quote_count": 3,
+    "reply_count": 33,
+    "retweet_count": 12
+   },
+   "text": "just watched this video of a whistleblower that leaked how pig butchering (fake romance) scams are run\n\nit's crazy how industrialized and streamlined everything is, they even have a stackoverflow-like Q&amp;A site for how to scam, which also plays music\n\nhttps://t.co/stQ7osxkce",
+   "url": "https://x.com/i/status/2024648890192896434",
+   "full_text": "just watched this video of a whistleblower that leaked how pig butchering (fake romance) scams are run\n\nit's crazy how industrialized and streamlined everything is, they even have a stackoverflow-like Q&amp;A site for how to scam, which also plays music\n\nhttps://t.co/stQ7osxkce"
+  },
+  {
+   "created_at": "2026-02-23T22:05:11.000Z",
+   "edit_history_tweet_ids": [
+    "2026055766210236424"
+   ],
+   "id": "2026055766210236424",
+   "public_metrics": {
+    "bookmark_count": 27,
+    "impression_count": 48200,
+    "like_count": 427,
+    "quote_count": 2,
+    "reply_count": 34,
+    "retweet_count": 6
+   },
+   "referenced_tweets": [
+    {
+     "id": "2025986934112145849",
+     "type": "quoted"
+    }
+   ],
+   "text": "man, in the last month a bunch of data companies that started at around the same time as defillama have been shutting down, feels strange https://t.co/vZUBV2EXxv",
+   "url": "https://x.com/i/status/2026055766210236424",
+   "full_text": "man, in the last month a bunch of data companies that started at around the same time as defillama have been shutting down, feels strange https://t.co/vZUBV2EXxv"
+  },
+  {
+   "created_at": "2026-02-23T22:40:10.000Z",
+   "edit_history_tweet_ids": [
+    "2026064570389872901"
+   ],
+   "id": "2026064570389872901",
+   "public_metrics": {
+    "bookmark_count": 29,
+    "impression_count": 14026,
+    "like_count": 172,
+    "quote_count": 4,
+    "reply_count": 39,
+    "retweet_count": 4
+   },
+   "text": "not viable rn because of cost/speed, but a goated use of homomorphic encryption would be cryptographically-proven private LLMs\n\n1. User encrypts prompt\n2. sends to server that runs LLM inference using FHE\n3. Server sends back encrypted answer\n4. User decrypts it",
+   "url": "https://x.com/i/status/2026064570389872901",
+   "full_text": "not viable rn because of cost/speed, but a goated use of homomorphic encryption would be cryptographically-proven private LLMs\n\n1. User encrypts prompt\n2. sends to server that runs LLM inference using FHE\n3. Server sends back encrypted answer\n4. User decrypts it"
+  },
+  {
+   "created_at": "2026-02-24T00:57:17.000Z",
+   "edit_history_tweet_ids": [
+    "2026099076089962957"
+   ],
+   "id": "2026099076089962957",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 8018,
+    "like_count": 105,
+    "quote_count": 1,
+    "reply_count": 11,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2026063151482216939",
+     "type": "quoted"
+    }
+   ],
+   "text": "llamao someone finally noticed https://t.co/gyNOEB3Aki",
+   "url": "https://x.com/i/status/2026099076089962957",
+   "full_text": "llamao someone finally noticed https://t.co/gyNOEB3Aki"
+  },
+  {
+   "created_at": "2026-02-25T23:22:56.000Z",
+   "edit_history_tweet_ids": [
+    "2026800109292274072"
+   ],
+   "id": "2026800109292274072",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 15182,
+    "like_count": 182,
+    "quote_count": 1,
+    "reply_count": 14,
+    "retweet_count": 3
+   },
+   "referenced_tweets": [
+    {
+     "id": "2026797562846474425",
+     "type": "quoted"
+    }
+   ],
+   "text": "woke up today and there were errors popping in our API with no discernible pattern reeee\n\nfixed some hours ago and we want to show that we are serious about building reliable infra, so we are gonna send a week-long refund to all API users who ran into any error https://t.co/Ng8lTbPcVi",
+   "url": "https://x.com/i/status/2026800109292274072",
+   "full_text": "woke up today and there were errors popping in our API with no discernible pattern reeee\n\nfixed some hours ago and we want to show that we are serious about building reliable infra, so we are gonna send a week-long refund to all API users who ran into any error https://t.co/Ng8lTbPcVi"
+  },
+  {
+   "created_at": "2026-02-28T02:14:14.000Z",
+   "edit_history_tweet_ids": [
+    "2027567994067353800"
+   ],
+   "id": "2027567994067353800",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 7763,
+    "like_count": 131,
+    "quote_count": 0,
+    "reply_count": 24,
+    "retweet_count": 1
+   },
+   "text": "at defillama ive noticed that whereas before it was important to keep all devs focused on main product, now with AI's extra efficiency we can explore other side-quests\n\nso actually AI has led us to more hiring rather than less, because you still need someone to lead new things",
+   "url": "https://x.com/i/status/2027567994067353800",
+   "full_text": "at defillama ive noticed that whereas before it was important to keep all devs focused on main product, now with AI's extra efficiency we can explore other side-quests\n\nso actually AI has led us to more hiring rather than less, because you still need someone to lead new things"
+  },
+  {
+   "created_at": "2026-02-28T02:27:02.000Z",
+   "edit_history_tweet_ids": [
+    "2027571214567297417"
+   ],
+   "id": "2027571214567297417",
+   "public_metrics": {
+    "bookmark_count": 11,
+    "impression_count": 12266,
+    "like_count": 85,
+    "quote_count": 0,
+    "reply_count": 12,
+    "retweet_count": 3
+   },
+   "referenced_tweets": [
+    {
+     "id": "2027413482283348364",
+     "type": "quoted"
+    }
+   ],
+   "text": "source: defillama\n\nif a protocol is on defillama they dont just get distribution through us but through tons of other integrations across the ecosystem https://t.co/SeLMbPMarN",
+   "url": "https://x.com/i/status/2027571214567297417",
+   "full_text": "source: defillama\n\nif a protocol is on defillama they dont just get distribution through us but through tons of other integrations across the ecosystem https://t.co/SeLMbPMarN"
+  },
+  {
+   "created_at": "2026-02-28T17:53:35.000Z",
+   "edit_history_tweet_ids": [
+    "2027804389348426232"
+   ],
+   "id": "2027804389348426232",
+   "public_metrics": {
+    "bookmark_count": 105,
+    "impression_count": 96865,
+    "like_count": 2291,
+    "quote_count": 1,
+    "reply_count": 27,
+    "retweet_count": 78
+   },
+   "text": "The thing about these attacks on dubai is they have an extremely high asymmetry in costs. The cost of the missile is tiny compared to loss in real estate, GDP loss due to tourism tanking...\n\nFor egypt, extremely cheap (&lt;100k) terror attacks led to 13bn in lost GDP from tourism",
+   "url": "https://x.com/i/status/2027804389348426232",
+   "full_text": "The thing about these attacks on dubai is they have an extremely high asymmetry in costs. The cost of the missile is tiny compared to loss in real estate, GDP loss due to tourism tanking...\n\nFor egypt, extremely cheap (&lt;100k) terror attacks led to 13bn in lost GDP from tourism"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2028159110965800963"
+    ]
+   },
+   "created_at": "2026-03-01T17:26:23.000Z",
+   "edit_history_tweet_ids": [
+    "2028159931430351337"
+   ],
+   "id": "2028159931430351337",
+   "public_metrics": {
+    "bookmark_count": 11,
+    "impression_count": 22256,
+    "like_count": 206,
+    "quote_count": 2,
+    "reply_count": 37,
+    "retweet_count": 11
+   },
+   "text": "Some reactions to the aave gov drama have been overblown imo, saying that the protocol will fall because of it\n\nThis is a chart of aave inflows, there is 0 impact from the drama, nobody is withdrawing or switching protocols due to it, it's just a gov discussion https://t.co/uEfRg9neyB",
+   "url": "https://x.com/i/status/2028159931430351337",
+   "full_text": "Some reactions to the aave gov drama have been overblown imo, saying that the protocol will fall because of it\n\nThis is a chart of aave inflows, there is 0 impact from the drama, nobody is withdrawing or switching protocols due to it, it's just a gov discussion https://t.co/uEfRg9neyB"
+  },
+  {
+   "created_at": "2026-03-03T17:47:45.000Z",
+   "edit_history_tweet_ids": [
+    "2028890085052059661"
+   ],
+   "id": "2028890085052059661",
+   "public_metrics": {
+    "bookmark_count": 7,
+    "impression_count": 18273,
+    "like_count": 195,
+    "quote_count": 0,
+    "reply_count": 19,
+    "retweet_count": 2
+   },
+   "referenced_tweets": [
+    {
+     "id": "2028787784282980534",
+     "type": "quoted"
+    }
+   ],
+   "text": "I always thought that aave-chan was very undercompensated for their work/impact\n\nthis is a big change https://t.co/lzzmPuqtGn",
+   "url": "https://x.com/i/status/2028890085052059661",
+   "full_text": "I always thought that aave-chan was very undercompensated for their work/impact\n\nthis is a big change https://t.co/lzzmPuqtGn"
+  },
+  {
+   "created_at": "2026-03-04T23:25:59.000Z",
+   "edit_history_tweet_ids": [
+    "2029337590780870920"
+   ],
+   "id": "2029337590780870920",
+   "public_metrics": {
+    "bookmark_count": 51,
+    "impression_count": 53173,
+    "like_count": 251,
+    "quote_count": 12,
+    "reply_count": 77,
+    "retweet_count": 10
+   },
+   "text": "why has no lending market explored the idea of making the calculation of interest charged be dependent on the LTV of a loan\n\nthe riskier a loan, the higher the interest the borrower pays\n\nafaik only protocol that has smth along these lines is Maker with ETH-A, ETH-B...",
+   "url": "https://x.com/i/status/2029337590780870920",
+   "full_text": "why has no lending market explored the idea of making the calculation of interest charged be dependent on the LTV of a loan\n\nthe riskier a loan, the higher the interest the borrower pays\n\nafaik only protocol that has smth along these lines is Maker with ETH-A, ETH-B..."
+  },
+  {
+   "created_at": "2026-03-05T17:32:46.000Z",
+   "edit_history_tweet_ids": [
+    "2029611089982300559"
+   ],
+   "id": "2029611089982300559",
+   "public_metrics": {
+    "bookmark_count": 20,
+    "impression_count": 9758,
+    "like_count": 114,
+    "quote_count": 1,
+    "reply_count": 24,
+    "retweet_count": 8
+   },
+   "referenced_tweets": [
+    {
+     "id": "2029609926507778251",
+     "type": "quoted"
+    }
+   ],
+   "text": "we launched LlamaAI 2.0, a completely new version built from the ground up\n\nas AI improved we found that different architectures were giving better results so we re-architected it\n\nNow it's:\n- 5x faster on average\n- More accurate than before\n- Can handle more complex queries https://t.co/4gDWnrGGgl",
+   "url": "https://x.com/i/status/2029611089982300559",
+   "full_text": "we launched LlamaAI 2.0, a completely new version built from the ground up\n\nas AI improved we found that different architectures were giving better results so we re-architected it\n\nNow it's:\n- 5x faster on average\n- More accurate than before\n- Can handle more complex queries https://t.co/4gDWnrGGgl"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2030014999012196353"
+    ]
+   },
+   "created_at": "2026-03-06T20:21:30.000Z",
+   "edit_history_tweet_ids": [
+    "2030015940935532724"
+   ],
+   "id": "2030015940935532724",
+   "public_metrics": {
+    "bookmark_count": 271,
+    "impression_count": 125176,
+    "like_count": 730,
+    "quote_count": 33,
+    "reply_count": 81,
+    "retweet_count": 87
+   },
+   "text": "In many defi sectors almost all revenue is captured by the top 2 market participants, basically most crypto verticals are turning into duopolies\n\ncredit to @joeljohn (based on defillama data) https://t.co/SEihYVEnfj",
+   "url": "https://x.com/i/status/2030015940935532724",
+   "full_text": "In many defi sectors almost all revenue is captured by the top 2 market participants, basically most crypto verticals are turning into duopolies\n\ncredit to @joeljohn (based on defillama data) https://t.co/SEihYVEnfj"
+  },
+  {
+   "created_at": "2026-03-11T00:06:42.000Z",
+   "edit_history_tweet_ids": [
+    "2031522162444489187"
+   ],
+   "id": "2031522162444489187",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 9606,
+    "like_count": 83,
+    "quote_count": 0,
+    "reply_count": 10,
+    "retweet_count": 4
+   },
+   "referenced_tweets": [
+    {
+     "id": "2031375984675389718",
+     "type": "quoted"
+    }
+   ],
+   "text": "defillama data in the kobeissi letter 🤝 https://t.co/5ReChGf7V1",
+   "url": "https://x.com/i/status/2031522162444489187",
+   "full_text": "defillama data in the kobeissi letter 🤝 https://t.co/5ReChGf7V1"
+  },
+  {
+   "created_at": "2026-03-11T03:10:04.000Z",
+   "edit_history_tweet_ids": [
+    "2031568309863198939"
+   ],
+   "id": "2031568309863198939",
+   "public_metrics": {
+    "bookmark_count": 14,
+    "impression_count": 9098,
+    "like_count": 92,
+    "quote_count": 0,
+    "reply_count": 18,
+    "retweet_count": 3
+   },
+   "text": "any heavy user of our yields data wants to chat with our yields team?\n\nWant to see what ppl care about, whether its risks, coverage... to focus on\n\nif you're down for a call dm me",
+   "url": "https://x.com/i/status/2031568309863198939",
+   "full_text": "any heavy user of our yields data wants to chat with our yields team?\n\nWant to see what ppl care about, whether its risks, coverage... to focus on\n\nif you're down for a call dm me"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2032180507988148225"
+    ]
+   },
+   "created_at": "2026-03-12T19:49:10.000Z",
+   "edit_history_tweet_ids": [
+    "2032182131498098900"
+   ],
+   "id": "2032182131498098900",
+   "public_metrics": {
+    "bookmark_count": 171,
+    "impression_count": 275179,
+    "like_count": 1760,
+    "quote_count": 102,
+    "reply_count": 182,
+    "retweet_count": 127
+   },
+   "text": "someone just swapped $50m for $36k on cowswap through aave's frontend, effectively losing 50m\n\nif you try to make this swap on llamaswap the UI won't let you at all, buttons get locked\n\nwe've spent years building a price API with the highest coverage of defi tokens to avoid this https://t.co/CkjvsVEHec",
+   "url": "https://x.com/i/status/2032182131498098900",
+   "full_text": "someone just swapped $50m for $36k on cowswap through aave's frontend, effectively losing 50m\n\nif you try to make this swap on llamaswap the UI won't let you at all, buttons get locked\n\nwe've spent years building a price API with the highest coverage of defi tokens to avoid this https://t.co/CkjvsVEHec"
+  },
+  {
+   "created_at": "2026-03-12T22:19:41.000Z",
+   "edit_history_tweet_ids": [
+    "2032220006944055611"
+   ],
+   "id": "2032220006944055611",
+   "public_metrics": {
+    "bookmark_count": 46,
+    "impression_count": 80557,
+    "like_count": 757,
+    "quote_count": 11,
+    "reply_count": 46,
+    "retweet_count": 46
+   },
+   "text": "My #1 priority with llamaswap is user safety and making sure our users don't get rekt\n\nAfaik rn we are the only meta-aggregator to outright block swaps like this because of this focus on safety\n\nIt's imo too easy to sleepwalk through warnings or they can fail, we gotta protect",
+   "url": "https://x.com/i/status/2032220006944055611",
+   "full_text": "My #1 priority with llamaswap is user safety and making sure our users don't get rekt\n\nAfaik rn we are the only meta-aggregator to outright block swaps like this because of this focus on safety\n\nIt's imo too easy to sleepwalk through warnings or they can fail, we gotta protect"
+  },
+  {
+   "created_at": "2026-03-18T17:03:03.000Z",
+   "edit_history_tweet_ids": [
+    "2034314652591530060"
+   ],
+   "id": "2034314652591530060",
+   "public_metrics": {
+    "bookmark_count": 9,
+    "impression_count": 10049,
+    "like_count": 105,
+    "quote_count": 0,
+    "reply_count": 12,
+    "retweet_count": 1
+   },
+   "text": "Last week we gave LlamaAI an onchain wallet so it can buy data from other providers and now we have users spending 6h a day on LlamaAI",
+   "url": "https://x.com/i/status/2034314652591530060",
+   "full_text": "Last week we gave LlamaAI an onchain wallet so it can buy data from other providers and now we have users spending 6h a day on LlamaAI"
+  },
+  {
+   "created_at": "2026-03-19T00:24:47.000Z",
+   "edit_history_tweet_ids": [
+    "2034425816277221849"
+   ],
+   "id": "2034425816277221849",
+   "public_metrics": {
+    "bookmark_count": 123,
+    "impression_count": 50717,
+    "like_count": 398,
+    "quote_count": 4,
+    "reply_count": 29,
+    "retweet_count": 34
+   },
+   "referenced_tweets": [
+    {
+     "id": "2034423848175579493",
+     "type": "quoted"
+    }
+   ],
+   "text": "If anyone else is affected by coinbase shutting down their commerce accounts you can use\n\nhttps://t.co/TScZCLzbbL\n\nIt's API is a drop-in replacement for coinbase commerce so you can switch by just replacing urls and keys\n\nPlus much more efficient + lower cost https://t.co/JcWZrs69SX",
+   "url": "https://x.com/i/status/2034425816277221849",
+   "full_text": "If anyone else is affected by coinbase shutting down their commerce accounts you can use\n\nhttps://t.co/TScZCLzbbL\n\nIt's API is a drop-in replacement for coinbase commerce so you can switch by just replacing urls and keys\n\nPlus much more efficient + lower cost https://t.co/JcWZrs69SX"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2034835008481890305"
+    ]
+   },
+   "created_at": "2026-03-20T03:34:20.000Z",
+   "edit_history_tweet_ids": [
+    "2034835909368070551"
+   ],
+   "id": "2034835909368070551",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 4517,
+    "like_count": 38,
+    "quote_count": 0,
+    "reply_count": 13,
+    "retweet_count": 1
+   },
+   "text": "seeing some ppl use this chart from openrouter as a way to track model usage\n\nat defillama we use openrouter but for some providers, the openrouter omnibus api key gets rate limited so we switched to our own account\n\nso theres structural bias in this chart against some models https://t.co/bBFwmYuAnA",
+   "url": "https://x.com/i/status/2034835909368070551",
+   "full_text": "seeing some ppl use this chart from openrouter as a way to track model usage\n\nat defillama we use openrouter but for some providers, the openrouter omnibus api key gets rate limited so we switched to our own account\n\nso theres structural bias in this chart against some models https://t.co/bBFwmYuAnA"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2035816876840738816",
+     "3_2035817013034049536",
+     "13_2035817556133511168"
+    ]
+   },
+   "created_at": "2026-03-22T20:35:11.000Z",
+   "edit_history_tweet_ids": [
+    "2035817587259441309"
+   ],
+   "id": "2035817587259441309",
+   "public_metrics": {
+    "bookmark_count": 45,
+    "impression_count": 36432,
+    "like_count": 469,
+    "quote_count": 6,
+    "reply_count": 44,
+    "retweet_count": 16
+   },
+   "text": "Today got an email from a company created by that ai slop company creator, asking us to list it on defillama\n\nIt has a live page where you can see arbitrage trades its executing with profit\n\nBut code is just generating random numbers, trades are made up\n\nAll smoke and mirrors https://t.co/S17ttfg4ES",
+   "url": "https://x.com/i/status/2035817587259441309",
+   "full_text": "Today got an email from a company created by that ai slop company creator, asking us to list it on defillama\n\nIt has a live page where you can see arbitrage trades its executing with profit\n\nBut code is just generating random numbers, trades are made up\n\nAll smoke and mirrors https://t.co/S17ttfg4ES"
+  },
+  {
+   "created_at": "2026-03-22T23:36:45.000Z",
+   "edit_history_tweet_ids": [
+    "2035863282322481573"
+   ],
+   "id": "2035863282322481573",
+   "public_metrics": {
+    "bookmark_count": 10,
+    "impression_count": 17201,
+    "like_count": 87,
+    "quote_count": 0,
+    "reply_count": 14,
+    "retweet_count": 4
+   },
+   "referenced_tweets": [
+    {
+     "id": "2035845616190787644",
+     "type": "quoted"
+    }
+   ],
+   "text": "MEV researchers feeling finally vindicated for all those papers on auctions after ebay adopts auctions for buying 8.5$ noodles\n\nbig day https://t.co/SkHoMnLIaF",
+   "url": "https://x.com/i/status/2035863282322481573",
+   "full_text": "MEV researchers feeling finally vindicated for all those papers on auctions after ebay adopts auctions for buying 8.5$ noodles\n\nbig day https://t.co/SkHoMnLIaF"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2036189035559813120"
+    ]
+   },
+   "created_at": "2026-03-23T21:11:51.000Z",
+   "edit_history_tweet_ids": [
+    "2036189205571780947"
+   ],
+   "id": "2036189205571780947",
+   "public_metrics": {
+    "bookmark_count": 35,
+    "impression_count": 39104,
+    "like_count": 311,
+    "quote_count": 4,
+    "reply_count": 25,
+    "retweet_count": 6
+   },
+   "text": "brutal that Balancer was just extremely close to fully shutting down and winding down the whole protocol\n\nfrom the founder post https://t.co/AsfwB6M2dp",
+   "url": "https://x.com/i/status/2036189205571780947",
+   "full_text": "brutal that Balancer was just extremely close to fully shutting down and winding down the whole protocol\n\nfrom the founder post https://t.co/AsfwB6M2dp"
+  },
+  {
+   "created_at": "2026-03-24T03:09:22.000Z",
+   "edit_history_tweet_ids": [
+    "2036279178211856415"
+   ],
+   "id": "2036279178211856415",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 8853,
+    "like_count": 97,
+    "quote_count": 0,
+    "reply_count": 21,
+    "retweet_count": 0
+   },
+   "text": "i feel like crypto vc funding data gotta be one of the most commoditized datasets in crypto\n\nliterally every crypto media org sells it and many others do as well",
+   "url": "https://x.com/i/status/2036279178211856415",
+   "full_text": "i feel like crypto vc funding data gotta be one of the most commoditized datasets in crypto\n\nliterally every crypto media org sells it and many others do as well"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2037248892031688705"
+    ]
+   },
+   "created_at": "2026-03-26T19:23:10.000Z",
+   "edit_history_tweet_ids": [
+    "2037249018699350333"
+   ],
+   "id": "2037249018699350333",
+   "public_metrics": {
+    "bookmark_count": 7,
+    "impression_count": 23592,
+    "like_count": 83,
+    "quote_count": 2,
+    "reply_count": 5,
+    "retweet_count": 2
+   },
+   "referenced_tweets": [
+    {
+     "id": "2037156355606298673",
+     "type": "quoted"
+    }
+   ],
+   "text": "RFVooors just reaped a 3x https://t.co/5i5VmuyZ5i https://t.co/yh1mmVrUL0",
+   "url": "https://x.com/i/status/2037249018699350333",
+   "full_text": "RFVooors just reaped a 3x https://t.co/5i5VmuyZ5i https://t.co/yh1mmVrUL0"
+  },
+  {
+   "created_at": "2026-03-26T19:29:50.000Z",
+   "edit_history_tweet_ids": [
+    "2037250692612563237"
+   ],
+   "id": "2037250692612563237",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 5725,
+    "like_count": 76,
+    "quote_count": 1,
+    "reply_count": 11,
+    "retweet_count": 0
+   },
+   "text": "Besides everything thats been said about the EF manifesto, another issue is that the stated goals (freedom) are not quantifiable\n\nSo its not possible to answer objectively 'are we getting closer or father from our goal?' or set specific measurable goals",
+   "url": "https://x.com/i/status/2037250692612563237",
+   "full_text": "Besides everything thats been said about the EF manifesto, another issue is that the stated goals (freedom) are not quantifiable\n\nSo its not possible to answer objectively 'are we getting closer or father from our goal?' or set specific measurable goals"
+  },
+  {
+   "created_at": "2026-03-27T02:28:05.000Z",
+   "edit_history_tweet_ids": [
+    "2037355948872810773"
+   ],
+   "id": "2037355948872810773",
+   "public_metrics": {
+    "bookmark_count": 16,
+    "impression_count": 14957,
+    "like_count": 211,
+    "quote_count": 4,
+    "reply_count": 53,
+    "retweet_count": 13
+   },
+   "text": "One aspect of DeFi that has been getting overlooked is efficiency\n\nYes, there's trustlessness, transparency... but fundamentally a system where anyone can lend and anyone can provide liquidity is much more efficient than one where that is gated",
+   "url": "https://x.com/i/status/2037355948872810773",
+   "full_text": "One aspect of DeFi that has been getting overlooked is efficiency\n\nYes, there's trustlessness, transparency... but fundamentally a system where anyone can lend and anyone can provide liquidity is much more efficient than one where that is gated"
+  },
+  {
+   "created_at": "2026-03-31T14:55:43.000Z",
+   "edit_history_tweet_ids": [
+    "2038993650474946939"
+   ],
+   "id": "2038993650474946939",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 18891,
+    "like_count": 324,
+    "quote_count": 6,
+    "reply_count": 32,
+    "retweet_count": 5
+   },
+   "text": "The defillama event at ethcc today got oversubscribed by 5x\n\nFirst event ever and we can only accept 20%",
+   "url": "https://x.com/i/status/2038993650474946939",
+   "full_text": "The defillama event at ethcc today got oversubscribed by 5x\n\nFirst event ever and we can only accept 20%"
+  },
+  {
+   "conversation_id": "2041848298672189584",
+   "created_at": "2026-04-08T11:59:04.000Z",
+   "edit_history_tweet_ids": [
+    "2041848298672189584"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/reynardoew/sta…",
+      "end": 288,
+      "expanded_url": "https://twitter.com/reynardoew/status/2041847744344814048",
+      "start": 265,
+      "url": "https://t.co/ITrpcveTJX"
+     }
+    ]
+   },
+   "id": "2041848298672189584",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 69,
+    "impression_count": 29117,
+    "like_count": 184,
+    "quote_count": 0,
+    "reply_count": 22,
+    "retweet_count": 2
+   },
+   "referenced_tweets": [
+    {
+     "id": "2041847744344814048",
+     "type": "quoted"
+    }
+   ],
+   "text": "i love openrouter but if anyone is using AI at scale it's worth migrating to use the underlying APIs directly\n\nAt defillama we reduced AI costs by 40% while speeding up prompts for the same model by doing this migration\n\nexplanation in QT thread by one of our devs https://t.co/ITrpcveTJX",
+   "url": "https://x.com/i/status/2041848298672189584",
+   "full_text": "i love openrouter but if anyone is using AI at scale it's worth migrating to use the underlying APIs directly\n\nAt defillama we reduced AI costs by 40% while speeding up prompts for the same model by doing this migration\n\nexplanation in QT thread by one of our devs https://t.co/ITrpcveTJX"
+  },
+  {
+   "conversation_id": "2043278896674558427",
+   "created_at": "2026-04-12T10:43:45.000Z",
+   "edit_history_tweet_ids": [
+    "2043278896674558427"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/Brentsketit/st…",
+      "end": 91,
+      "expanded_url": "https://twitter.com/Brentsketit/status/2042868027356778609",
+      "start": 68,
+      "url": "https://t.co/8GYqO6WWQ5"
+     }
+    ]
+   },
+   "id": "2043278896674558427",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 23,
+    "impression_count": 18224,
+    "like_count": 102,
+    "quote_count": 0,
+    "reply_count": 10,
+    "retweet_count": 6
+   },
+   "referenced_tweets": [
+    {
+     "id": "2042868027356778609",
+     "type": "quoted"
+    }
+   ],
+   "text": "He avoided a week of work by simply using LlamaAI\n\nJust use LlamaAI https://t.co/8GYqO6WWQ5",
+   "url": "https://x.com/i/status/2043278896674558427",
+   "full_text": "He avoided a week of work by simply using LlamaAI\n\nJust use LlamaAI https://t.co/8GYqO6WWQ5"
+  },
+  {
+   "conversation_id": "2044082900165918767",
+   "created_at": "2026-04-14T15:58:35.000Z",
+   "edit_history_tweet_ids": [
+    "2044082900165918767"
+   ],
+   "id": "2044082900165918767",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 8,
+    "impression_count": 17725,
+    "like_count": 364,
+    "quote_count": 4,
+    "reply_count": 22,
+    "retweet_count": 22
+   },
+   "text": "llamaswap marked safe from the cowswap hack\n\nall users that used cowswap through llamaswap are safe 🫡",
+   "url": "https://x.com/i/status/2044082900165918767",
+   "full_text": "llamaswap marked safe from the cowswap hack\n\nall users that used cowswap through llamaswap are safe 🫡"
+  },
+  {
+   "conversation_id": "2044498688572002472",
+   "created_at": "2026-04-15T19:30:46.000Z",
+   "edit_history_tweet_ids": [
+    "2044498688572002472"
+   ],
+   "id": "2044498688572002472",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 9137,
+    "like_count": 213,
+    "quote_count": 1,
+    "reply_count": 17,
+    "retweet_count": 1
+   },
+   "text": "talking to ppl in ct is insane cause i'll be talking to someone and then 10 minutes later see them tweeting about our conversation llamao",
+   "url": "https://x.com/i/status/2044498688572002472",
+   "full_text": "talking to ppl in ct is insane cause i'll be talking to someone and then 10 minutes later see them tweeting about our conversation llamao"
+  },
+  {
+   "conversation_id": "2044534705656086587",
+   "created_at": "2026-04-15T21:53:54.000Z",
+   "edit_history_tweet_ids": [
+    "2044534705656086587"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 255,
+      "id": "1309850729688035330",
+      "start": 244,
+      "username": "Meta_Mark_"
+     }
+    ]
+   },
+   "id": "2044534705656086587",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 37,
+    "impression_count": 32138,
+    "like_count": 433,
+    "quote_count": 8,
+    "reply_count": 44,
+    "retweet_count": 27
+   },
+   "text": "We're launching a new Token Rights framework at DefiLlama, where we're gonna be classifying all tokens according to the rights that they give to tokenholders\n\nIf anyone wants to give any feedback or just contribute to industry metrics, just DM @Meta_Mark_",
+   "url": "https://x.com/i/status/2044534705656086587",
+   "full_text": "We're launching a new Token Rights framework at DefiLlama, where we're gonna be classifying all tokens according to the rights that they give to tokenholders\n\nIf anyone wants to give any feedback or just contribute to industry metrics, just DM @Meta_Mark_"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2044767287513919488"
+    ]
+   },
+   "conversation_id": "2044767583853760853",
+   "created_at": "2026-04-16T13:19:16.000Z",
+   "edit_history_tweet_ids": [
+    "2044767583853760853"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/unliIjRAaX",
+      "end": 207,
+      "expanded_url": "https://x.com/0xngmi/status/2044767583853760853/photo/1",
+      "media_key": "3_2044767287513919488",
+      "start": 184,
+      "url": "https://t.co/unliIjRAaX"
+     },
+     {
+      "display_url": "x.com/zoomerfied/sta…",
+      "end": 231,
+      "expanded_url": "https://twitter.com/zoomerfied/status/2044762286623986030",
+      "start": 208,
+      "url": "https://t.co/pDlxilfKod"
+     }
+    ]
+   },
+   "id": "2044767583853760853",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 20,
+    "impression_count": 39092,
+    "like_count": 216,
+    "quote_count": 9,
+    "reply_count": 25,
+    "retweet_count": 4
+   },
+   "referenced_tweets": [
+    {
+     "id": "2044762286623986030",
+     "type": "quoted"
+    }
+   ],
+   "text": "looks like instead of a full recovery/refund this will be closer to a plan where users recover their hacked amounts by trading on drift? since recovery will be linked to drift revenue https://t.co/unliIjRAaX https://t.co/pDlxilfKod",
+   "url": "https://x.com/i/status/2044767583853760853",
+   "full_text": "looks like instead of a full recovery/refund this will be closer to a plan where users recover their hacked amounts by trading on drift? since recovery will be linked to drift revenue https://t.co/unliIjRAaX https://t.co/pDlxilfKod"
+  },
+  {
+   "conversation_id": "2044848154705596868",
+   "created_at": "2026-04-16T18:39:26.000Z",
+   "edit_history_tweet_ids": [
+    "2044848154705596868"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "sealed.art/foundation-lis…",
+      "end": 277,
+      "expanded_url": "https://sealed.art/foundation-listings",
+      "start": 254,
+      "status": 404,
+      "unwound_url": "https://sealed.art/foundation-listings",
+      "url": "https://t.co/KhouKdiehX"
+     },
+     {
+      "display_url": "x.com/saturnial/stat…",
+      "end": 301,
+      "expanded_url": "https://twitter.com/saturnial/status/2044555725717098750",
+      "start": 278,
+      "url": "https://t.co/FA9ZDxoPRk"
+     }
+    ]
+   },
+   "id": "2044848154705596868",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 84,
+    "impression_count": 35368,
+    "like_count": 261,
+    "quote_count": 7,
+    "reply_count": 17,
+    "retweet_count": 54
+   },
+   "referenced_tweets": [
+    {
+     "id": "2044555725717098750",
+     "type": "quoted"
+    }
+   ],
+   "text": "For any artist or collector with NFTs stuck on Foundation\n\nWe built a page that lists all of them and lets you get them back from their contracts\n\nSealed is still standing and we have no plans to shut down, we'll always be your trusty platform for 1/1s\n\nhttps://t.co/KhouKdiehX https://t.co/FA9ZDxoPRk",
+   "url": "https://x.com/i/status/2044848154705596868",
+   "full_text": "For any artist or collector with NFTs stuck on Foundation\n\nWe built a page that lists all of them and lets you get them back from their contracts\n\nSealed is still standing and we have no plans to shut down, we'll always be your trusty platform for 1/1s\n\nhttps://t.co/KhouKdiehX https://t.co/FA9ZDxoPRk"
+  },
+  {
+   "conversation_id": "2045096424069648412",
+   "created_at": "2026-04-17T11:05:58.000Z",
+   "edit_history_tweet_ids": [
+    "2045096424069648412"
+   ],
+   "id": "2045096424069648412",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 31,
+    "impression_count": 41735,
+    "like_count": 355,
+    "quote_count": 1,
+    "reply_count": 34,
+    "retweet_count": 14
+   },
+   "text": "i think ppl are misunderstanding the drift-tether deal, its not a bailout\n\nThe money will be released progressively based on drift revenue, and i imagine in exchange of tokens\n\nso its actually much closer to tether getting a free call on drift, def not a bailout",
+   "url": "https://x.com/i/status/2045096424069648412",
+   "full_text": "i think ppl are misunderstanding the drift-tether deal, its not a bailout\n\nThe money will be released progressively based on drift revenue, and i imagine in exchange of tokens\n\nso its actually much closer to tether getting a free call on drift, def not a bailout"
+  },
+  {
+   "conversation_id": "2045830559683768711",
+   "created_at": "2026-04-19T11:43:09.000Z",
+   "edit_history_tweet_ids": [
+    "2045830559683768711"
+   ],
+   "id": "2045830559683768711",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 143,
+    "impression_count": 246627,
+    "like_count": 1236,
+    "quote_count": 61,
+    "reply_count": 122,
+    "retweet_count": 101
+   },
+   "text": "The rsETH hack is leading to withdrawals across all lending protocols, even on solana and unaffected protocols:\n- Aave: -6,200m (-23%) net inflows\n- Morpho: -716m (-9%)\n- Sky: -272m (-4%)\n- JupLend: -76m (-8%)",
+   "url": "https://x.com/i/status/2045830559683768711",
+   "full_text": "The rsETH hack is leading to withdrawals across all lending protocols, even on solana and unaffected protocols:\n- Aave: -6,200m (-23%) net inflows\n- Morpho: -716m (-9%)\n- Sky: -272m (-4%)\n- JupLend: -76m (-8%)"
+  },
+  {
+   "conversation_id": "2045836918030508248",
+   "created_at": "2026-04-19T12:08:25.000Z",
+   "edit_history_tweet_ids": [
+    "2045836918030508248"
+   ],
+   "id": "2045836918030508248",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 16480,
+    "like_count": 228,
+    "quote_count": 0,
+    "reply_count": 13,
+    "retweet_count": 4
+   },
+   "text": "This time I decided not to tweet much about the hack because thought it could easily create panic, lead ppl to wrong decisions...\n\ni dont think it had any impact at all smh",
+   "url": "https://x.com/i/status/2045836918030508248",
+   "full_text": "This time I decided not to tweet much about the hack because thought it could easily create panic, lead ppl to wrong decisions...\n\ni dont think it had any impact at all smh"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2045853077882728449",
+     "3_2045853309471510528"
+    ]
+   },
+   "conversation_id": "2045853784077701356",
+   "created_at": "2026-04-19T13:15:26.000Z",
+   "edit_history_tweet_ids": [
+    "2045853784077701356"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "defillama.com/liquidations?t…",
+      "end": 222,
+      "expanded_url": "https://defillama.com/liquidations?token=WETH",
+      "start": 199,
+      "status": 200,
+      "unwound_url": "https://defillama.com/liquidations?token=WETH",
+      "url": "https://t.co/oUxCG8HD6q"
+     },
+     {
+      "display_url": "pic.x.com/UVyHzzch1a",
+      "end": 246,
+      "expanded_url": "https://x.com/0xngmi/status/2045853784077701356/photo/1",
+      "media_key": "3_2045853077882728449",
+      "start": 223,
+      "url": "https://t.co/UVyHzzch1a"
+     },
+     {
+      "display_url": "pic.x.com/UVyHzzch1a",
+      "end": 246,
+      "expanded_url": "https://x.com/0xngmi/status/2045853784077701356/photo/2",
+      "media_key": "3_2045853309471510528",
+      "start": 223,
+      "url": "https://t.co/UVyHzzch1a"
+     }
+    ]
+   },
+   "id": "2045853784077701356",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 12,
+    "impression_count": 12071,
+    "like_count": 118,
+    "quote_count": 0,
+    "reply_count": 11,
+    "retweet_count": 5
+   },
+   "text": "luckily atm there are no weth positions at imminent risk of liquidation\n\nweETH on aave is very close to liquidation prices, but all those loans should be against ETH so thus safe unless rates spike\n\nhttps://t.co/oUxCG8HD6q https://t.co/UVyHzzch1a",
+   "url": "https://x.com/i/status/2045853784077701356",
+   "full_text": "luckily atm there are no weth positions at imminent risk of liquidation\n\nweETH on aave is very close to liquidation prices, but all those loans should be against ETH so thus safe unless rates spike\n\nhttps://t.co/oUxCG8HD6q https://t.co/UVyHzzch1a"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2045888794407186432"
+    ]
+   },
+   "conversation_id": "2045889200407429622",
+   "created_at": "2026-04-19T15:36:10.000Z",
+   "edit_history_tweet_ids": [
+    "2045889200407429622"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/1zt5kGi1Oz",
+      "end": 188,
+      "expanded_url": "https://x.com/0xngmi/status/2045889200407429622/photo/1",
+      "media_key": "3_2045888794407186432",
+      "start": 165,
+      "url": "https://t.co/1zt5kGi1Oz"
+     }
+    ]
+   },
+   "id": "2045889200407429622",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 43,
+    "impression_count": 48173,
+    "like_count": 439,
+    "quote_count": 3,
+    "reply_count": 23,
+    "retweet_count": 20
+   },
+   "text": "atm you can exit aETH for a ~1.1% haircut on llamaswap\n\ni wouldnt recommend it, but you get way better quotes onchain than these otc offers that are floating around https://t.co/1zt5kGi1Oz",
+   "url": "https://x.com/i/status/2045889200407429622",
+   "full_text": "atm you can exit aETH for a ~1.1% haircut on llamaswap\n\ni wouldnt recommend it, but you get way better quotes onchain than these otc offers that are floating around https://t.co/1zt5kGi1Oz"
+  },
+  {
+   "conversation_id": "2045990123414970662",
+   "created_at": "2026-04-19T22:17:12.000Z",
+   "edit_history_tweet_ids": [
+    "2045990123414970662"
+   ],
+   "id": "2045990123414970662",
+   "lang": "en",
+   "note_tweet": {
+    "text": "Let's run the numbers on potential scenarios\n\nImo there's 3 potential actions for kelpDAO to take:\n- Socialize losses among all users\n- Rug rsETH holders on L2s\n- Try to return to holders before hack by using a pre-hack snapshot (very hard to do)\n\nIf they socialize losses among users, that's a 18.5% haircut. There is 666k rsETH across all aave deployments and for the mainnet one all the positions are close to max looping so we'll assume they are at liquidation LTV (95%) for all chains\n\nIf socialized, all the equity in these positions would be wiped out and 13.5% of their value would become bad debt, meaning around 216m\n\nThen umbrella ETH would cover 55m, and aave could cover an extra 85m using it's treasury, leaving 76m.\n\nThey could take a loan to cover the remainder or sell the AAVE tokens in treasury (rn worth $51m).\n\nIf they rug rsETH holders on L2s, aave has $359m (assuming at par price currently in use by oracle) of rsETH supplied there, and if we make the assumption of all looped at max ltv, that would create 341m of bad debt\n\nNone of it would be covered with umbrella, so aave would need to cover all losses themselves and they might choose to save some markets with their treasury/loans and let others fail (arbitrum, mantle and base would be the ones with largest losses)\n\nThird option would be quite complicated since money has been moving a lot since then and protocols are pools that cant really separate depositors, but hacker borrowed $124m from aave mainnet and $18m on arbitrum, so maybe theres a way to only repay that? would be a $91m loss after umbrella coverage"
+   },
+   "public_metrics": {
+    "bookmark_count": 138,
+    "impression_count": 97357,
+    "like_count": 445,
+    "quote_count": 12,
+    "reply_count": 44,
+    "retweet_count": 33
+   },
+   "text": "Let's run the numbers on potential scenarios\n\nImo there's 3 potential actions for kelpDAO to take:\n- Socialize losses among all users\n- Rug rsETH holders on L2s\n- Try to return to holders before hack by using a pre-hack snapshot (very hard to do)\n\nIf they socialize losses among",
+   "url": "https://x.com/i/status/2045990123414970662",
+   "full_text": "Let's run the numbers on potential scenarios\n\nImo there's 3 potential actions for kelpDAO to take:\n- Socialize losses among all users\n- Rug rsETH holders on L2s\n- Try to return to holders before hack by using a pre-hack snapshot (very hard to do)\n\nIf they socialize losses among users, that's a 18.5% haircut. There is 666k rsETH across all aave deployments and for the mainnet one all the positions are close to max looping so we'll assume they are at liquidation LTV (95%) for all chains\n\nIf socialized, all the equity in these positions would be wiped out and 13.5% of their value would become bad debt, meaning around 216m\n\nThen umbrella ETH would cover 55m, and aave could cover an extra 85m using it's treasury, leaving 76m.\n\nThey could take a loan to cover the remainder or sell the AAVE tokens in treasury (rn worth $51m).\n\nIf they rug rsETH holders on L2s, aave has $359m (assuming at par price currently in use by oracle) of rsETH supplied there, and if we make the assumption of all looped at max ltv, that would create 341m of bad debt\n\nNone of it would be covered with umbrella, so aave would need to cover all losses themselves and they might choose to save some markets with their treasury/loans and let others fail (arbitrum, mantle and base would be the ones with largest losses)\n\nThird option would be quite complicated since money has been moving a lot since then and protocols are pools that cant really separate depositors, but hacker borrowed $124m from aave mainnet and $18m on arbitrum, so maybe theres a way to only repay that? would be a $91m loss after umbrella coverage"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2046125326258892800"
+    ]
+   },
+   "conversation_id": "2046125464427630607",
+   "created_at": "2026-04-20T07:15:00.000Z",
+   "edit_history_tweet_ids": [
+    "2046125464427630607"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/lWlGhfiuGs",
+      "end": 294,
+      "expanded_url": "https://x.com/0xngmi/status/2046125464427630607/photo/1",
+      "media_key": "3_2046125326258892800",
+      "start": 271,
+      "url": "https://t.co/lWlGhfiuGs"
+     },
+     {
+      "display_url": "x.com/LayerZero_Core…",
+      "end": 318,
+      "expanded_url": "https://twitter.com/LayerZero_Core/status/2046081551574983137",
+      "start": 295,
+      "url": "https://t.co/qWRgIlXjSY"
+     }
+    ]
+   },
+   "id": "2046125464427630607",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 221,
+    "impression_count": 149953,
+    "like_count": 1412,
+    "quote_count": 12,
+    "reply_count": 77,
+    "retweet_count": 94
+   },
+   "referenced_tweets": [
+    {
+     "id": "2046081551574983137",
+     "type": "quoted"
+    }
+   ],
+   "text": "The attack was\n1. North Korea figured out which RPC providers LZ was using\n2. They compromised two of the providers to make them return fake data\n3. DDoSed other providers to shut them down, forcing LZ to use the bad ones\n\nAFAIK I was the only one who actually called it https://t.co/lWlGhfiuGs https://t.co/qWRgIlXjSY",
+   "url": "https://x.com/i/status/2046125464427630607",
+   "full_text": "The attack was\n1. North Korea figured out which RPC providers LZ was using\n2. They compromised two of the providers to make them return fake data\n3. DDoSed other providers to shut them down, forcing LZ to use the bad ones\n\nAFAIK I was the only one who actually called it https://t.co/lWlGhfiuGs https://t.co/qWRgIlXjSY"
+  },
+  {
+   "conversation_id": "2046146227398414803",
+   "created_at": "2026-04-20T08:37:30.000Z",
+   "edit_history_tweet_ids": [
+    "2046146227398414803"
+   ],
+   "id": "2046146227398414803",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 58,
+    "impression_count": 25363,
+    "like_count": 393,
+    "quote_count": 3,
+    "reply_count": 20,
+    "retweet_count": 15
+   },
+   "text": "Btw ethereum has a very simple solution to faulty rpcs, rpc nodes maintain state tries to the block header\n\nRPCs can use that to craft a cryptographic proof that its response is correct\n\nThat way even if rpc provider is hacked you’re safe, a much better solution than high quorum",
+   "url": "https://x.com/i/status/2046146227398414803",
+   "full_text": "Btw ethereum has a very simple solution to faulty rpcs, rpc nodes maintain state tries to the block header\n\nRPCs can use that to craft a cryptographic proof that its response is correct\n\nThat way even if rpc provider is hacked you’re safe, a much better solution than high quorum"
+  },
+  {
+   "conversation_id": "2046199927101919644",
+   "created_at": "2026-04-20T12:10:53.000Z",
+   "edit_history_tweet_ids": [
+    "2046199927101919644"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/karinadoteth/s…",
+      "end": 310,
+      "expanded_url": "https://twitter.com/karinadoteth/status/2046002555508158672",
+      "start": 287,
+      "url": "https://t.co/GqrgKRjhOH"
+     }
+    ]
+   },
+   "id": "2046199927101919644",
+   "lang": "en",
+   "note_tweet": {
+    "text": "Seeing a lot of takes that assume that defillama's aave TVL is inflated by looping\n\nThat's NOT the case, because borrowed coins are removed from TVL\n\nImagine:\n1.  A deposits 1m eth -> tvl = 1m\n2. B deposits 1m steth and borrows 1m -> +1m - 1m\n3. final tvl = 1m\n\nOn top of that, we monitor TVL sources and actively remove sources of doublecounting too\n\nFor example we found that ethena was depositing its collateral into aave and people were looping it, which actually led to tvl increasing from loops. Then we specially removed ethena's deposited TVL from aave TVL to avoid this\n\nSo our TVL numbers already have looping removed, idk where everyone is getting this idea that is not"
+   },
+   "public_metrics": {
+    "bookmark_count": 25,
+    "impression_count": 62022,
+    "like_count": 313,
+    "quote_count": 9,
+    "reply_count": 23,
+    "retweet_count": 13
+   },
+   "referenced_tweets": [
+    {
+     "id": "2046002555508158672",
+     "type": "quoted"
+    }
+   ],
+   "text": "Seeing a lot of takes that assume that defillama's aave TVL is inflated by looping\n\nThat's NOT the case, because borrowed coins are removed from TVL\n\nImagine:\n1.  A deposits 1m eth -&gt; tvl = 1m\n2. B deposits 1m steth and borrows 1m -&gt; +1m - 1m\n3. final tvl = 1m\n\nOn top of that, we https://t.co/GqrgKRjhOH",
+   "url": "https://x.com/i/status/2046199927101919644",
+   "full_text": "Seeing a lot of takes that assume that defillama's aave TVL is inflated by looping\n\nThat's NOT the case, because borrowed coins are removed from TVL\n\nImagine:\n1.  A deposits 1m eth -> tvl = 1m\n2. B deposits 1m steth and borrows 1m -> +1m - 1m\n3. final tvl = 1m\n\nOn top of that, we monitor TVL sources and actively remove sources of doublecounting too\n\nFor example we found that ethena was depositing its collateral into aave and people were looping it, which actually led to tvl increasing from loops. Then we specially removed ethena's deposited TVL from aave TVL to avoid this\n\nSo our TVL numbers already have looping removed, idk where everyone is getting this idea that is not"
+  },
+  {
+   "conversation_id": "2046500231265566974",
+   "created_at": "2026-04-21T08:04:11.000Z",
+   "edit_history_tweet_ids": [
+    "2046500231265566974"
+   ],
+   "id": "2046500231265566974",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 15,
+    "impression_count": 33775,
+    "like_count": 299,
+    "quote_count": 1,
+    "reply_count": 29,
+    "retweet_count": 12
+   },
+   "text": "checked the numbers and if arbitrum spends the seized money giving priority to arbitrum's aave market:\n- in case of socialization of losses -&gt; no bad debt at all on arb\n- in case of rsETH on L2s getting rugged -&gt; aave on arbitrum reduces bad debt by 80% ($88M to $17M)",
+   "url": "https://x.com/i/status/2046500231265566974",
+   "full_text": "checked the numbers and if arbitrum spends the seized money giving priority to arbitrum's aave market:\n- in case of socialization of losses -&gt; no bad debt at all on arb\n- in case of rsETH on L2s getting rugged -&gt; aave on arbitrum reduces bad debt by 80% ($88M to $17M)"
+  },
+  {
+   "conversation_id": "2046557112218640583",
+   "created_at": "2026-04-21T11:50:13.000Z",
+   "edit_history_tweet_ids": [
+    "2046557112218640583"
+   ],
+   "id": "2046557112218640583",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 29,
+    "impression_count": 52793,
+    "like_count": 1264,
+    "quote_count": 27,
+    "reply_count": 141,
+    "retweet_count": 103
+   },
+   "text": "I see ppl calling for the death of defi\n\nThey're wrong\n\nDeFi is gonna take a hit but it will not die, current situation is completely recoverable with protocol treasuries and loans\n\nI believe in DeFi and I'm gonna keep working to make it succeed🦙",
+   "url": "https://x.com/i/status/2046557112218640583",
+   "full_text": "I see ppl calling for the death of defi\n\nThey're wrong\n\nDeFi is gonna take a hit but it will not die, current situation is completely recoverable with protocol treasuries and loans\n\nI believe in DeFi and I'm gonna keep working to make it succeed🦙"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2047659817926320128"
+    ]
+   },
+   "conversation_id": "2047664718798610831",
+   "created_at": "2026-04-24T13:11:27.000Z",
+   "edit_history_tweet_ids": [
+    "2047664718798610831"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/zMLoYJk1rG",
+      "end": 300,
+      "expanded_url": "https://x.com/0xngmi/status/2047664718798610831/photo/1",
+      "media_key": "3_2047659817926320128",
+      "start": 277,
+      "url": "https://t.co/zMLoYJk1rG"
+     }
+    ]
+   },
+   "id": "2047664718798610831",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 143,
+    "impression_count": 76170,
+    "like_count": 706,
+    "quote_count": 16,
+    "reply_count": 65,
+    "retweet_count": 81
+   },
+   "text": "We've launched Risk metrics in DefiLlama!\n\nThe best metrics come with real money on the line, so we devised a new one: how much $ would be lost across lending markets if a token got hacked\n\nThis aggregates trust and willingness to extend credit to a token across risk managers https://t.co/zMLoYJk1rG",
+   "url": "https://x.com/i/status/2047664718798610831",
+   "full_text": "We've launched Risk metrics in DefiLlama!\n\nThe best metrics come with real money on the line, so we devised a new one: how much $ would be lost across lending markets if a token got hacked\n\nThis aggregates trust and willingness to extend credit to a token across risk managers https://t.co/zMLoYJk1rG"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2047747345987645440"
+    ]
+   },
+   "conversation_id": "2047747437608018416",
+   "created_at": "2026-04-24T18:40:09.000Z",
+   "edit_history_tweet_ids": [
+    "2047747437608018416"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/9ELGlTIwr9",
+      "end": 127,
+      "expanded_url": "https://x.com/0xngmi/status/2047747437608018416/photo/1",
+      "media_key": "3_2047747345987645440",
+      "start": 104,
+      "url": "https://t.co/9ELGlTIwr9"
+     },
+     {
+      "display_url": "x.com/aave/status/20…",
+      "end": 151,
+      "expanded_url": "https://twitter.com/aave/status/2047740040218816739",
+      "start": 128,
+      "url": "https://t.co/2PH837Ov1B"
+     }
+    ]
+   },
+   "id": "2047747437608018416",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 36,
+    "impression_count": 83851,
+    "like_count": 518,
+    "quote_count": 17,
+    "reply_count": 35,
+    "retweet_count": 53
+   },
+   "referenced_tweets": [
+    {
+     "id": "2047740040218816739",
+     "type": "quoted"
+    }
+   ],
+   "text": "Looks like this will be the final tally, with just 3% left to cover the entire hole from the rsETH hack https://t.co/9ELGlTIwr9 https://t.co/2PH837Ov1B",
+   "url": "https://x.com/i/status/2047747437608018416",
+   "full_text": "Looks like this will be the final tally, with just 3% left to cover the entire hole from the rsETH hack https://t.co/9ELGlTIwr9 https://t.co/2PH837Ov1B"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2048051879016538112"
+    ]
+   },
+   "conversation_id": "2048052445578662342",
+   "created_at": "2026-04-25T14:52:08.000Z",
+   "edit_history_tweet_ids": [
+    "2048052445578662342"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/Ys4ATOpcR8",
+      "end": 96,
+      "expanded_url": "https://x.com/0xngmi/status/2048052445578662342/photo/1",
+      "media_key": "3_2048051879016538112",
+      "start": 73,
+      "url": "https://t.co/Ys4ATOpcR8"
+     }
+    ]
+   },
+   "id": "2048052445578662342",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 24515,
+    "like_count": 115,
+    "quote_count": 1,
+    "reply_count": 10,
+    "retweet_count": 1
+   },
+   "text": "another founder just found about LlamaAI\n\n(llama got permission to post) https://t.co/Ys4ATOpcR8",
+   "url": "https://x.com/i/status/2048052445578662342",
+   "full_text": "another founder just found about LlamaAI\n\n(llama got permission to post) https://t.co/Ys4ATOpcR8"
+  },
+  {
+   "conversation_id": "2048882995260531186",
+   "created_at": "2026-04-27T21:52:27.000Z",
+   "edit_history_tweet_ids": [
+    "2048882995260531186"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "description": "Come join us! Contribute to DefiLlama/careers development by creating an account on GitHub.",
+      "display_url": "github.com/DefiLlama/care…",
+      "end": 253,
+      "expanded_url": "https://github.com/DefiLlama/careers",
+      "images": [
+       {
+        "height": 600,
+        "url": "https://pbs.twimg.com/news_img/2074476260353327104/9Tgo8XIY?format=jpg&name=orig",
+        "width": 1200
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2074476260353327104/9Tgo8XIY?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 230,
+      "status": 200,
+      "title": "GitHub - DefiLlama/careers: Come join us!",
+      "unwound_url": "https://github.com/DefiLlama/careers",
+      "url": "https://t.co/MuOWStWBrW"
+     }
+    ]
+   },
+   "id": "2048882995260531186",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 723,
+    "impression_count": 120951,
+    "like_count": 1280,
+    "quote_count": 11,
+    "reply_count": 73,
+    "retweet_count": 88
+   },
+   "text": "We are now hiring new developers at DefiLlama!\n\n- High impact &amp; ownership\n- No meetings, everything is async\n\nDevs that joined us less than 3mo ago are now leading new core products, you won't get this anywhere else\n\nApply at https://t.co/MuOWStWBrW",
+   "url": "https://x.com/i/status/2048882995260531186",
+   "full_text": "We are now hiring new developers at DefiLlama!\n\n- High impact &amp; ownership\n- No meetings, everything is async\n\nDevs that joined us less than 3mo ago are now leading new core products, you won't get this anywhere else\n\nApply at https://t.co/MuOWStWBrW"
+  },
+  {
+   "conversation_id": "2049062508971827381",
+   "created_at": "2026-04-28T09:45:46.000Z",
+   "edit_history_tweet_ids": [
+    "2049062508971827381"
+   ],
+   "id": "2049062508971827381",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 8922,
+    "like_count": 187,
+    "quote_count": 1,
+    "reply_count": 27,
+    "retweet_count": 4
+   },
+   "text": "LlamaAI usage is growing 281% Month-on-Month\n\nWe already had to do 2 migrations in April just to scale capacity",
+   "url": "https://x.com/i/status/2049062508971827381",
+   "full_text": "LlamaAI usage is growing 281% Month-on-Month\n\nWe already had to do 2 migrations in April just to scale capacity"
+  },
+  {
+   "conversation_id": "2049927052258676913",
+   "created_at": "2026-04-30T19:01:09.000Z",
+   "edit_history_tweet_ids": [
+    "2049927052258676913"
+   ],
+   "id": "2049927052258676913",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 16,
+    "impression_count": 21659,
+    "like_count": 316,
+    "quote_count": 3,
+    "reply_count": 55,
+    "retweet_count": 12
+   },
+   "text": "A secondary effect of defi united is that it will likely lead to more capital concentration\n\nHaving your capital in a big protocol will be safer than in a small one because if there’s a hack ecosystem is more likely to cover for it",
+   "url": "https://x.com/i/status/2049927052258676913",
+   "full_text": "A secondary effect of defi united is that it will likely lead to more capital concentration\n\nHaving your capital in a big protocol will be safer than in a small one because if there’s a hack ecosystem is more likely to cover for it"
+  },
+  {
+   "conversation_id": "2049940432436572530",
+   "created_at": "2026-04-30T19:54:19.000Z",
+   "edit_history_tweet_ids": [
+    "2049940432436572530"
+   ],
+   "id": "2049940432436572530",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 8,
+    "impression_count": 18189,
+    "like_count": 89,
+    "quote_count": 1,
+    "reply_count": 29,
+    "retweet_count": 2
+   },
+   "text": "why was erebor able to get a bank charter that fast when there's been many crypto businesses and CEXs that have been trying to get one for years and still don't have one?\n\nCustodia has been in a legal fight about it for 4 years now",
+   "url": "https://x.com/i/status/2049940432436572530",
+   "full_text": "why was erebor able to get a bank charter that fast when there's been many crypto businesses and CEXs that have been trying to get one for years and still don't have one?\n\nCustodia has been in a legal fight about it for 4 years now"
+  },
+  {
+   "created_at": "2026-05-07T20:28:19.000Z",
+   "edit_history_tweet_ids": [
+    "2052485702386913769"
+   ],
+   "id": "2052485702386913769",
+   "public_metrics": {
+    "bookmark_count": 10,
+    "impression_count": 31580,
+    "like_count": 300,
+    "quote_count": 3,
+    "reply_count": 31,
+    "retweet_count": 15
+   },
+   "referenced_tweets": [
+    {
+     "id": "2052478747983466878",
+     "type": "quoted"
+    }
+   ],
+   "text": "Excited for this!\n\nDLResearch is gonna merge into DefiLlama, which will allow us to start directly delivering research along with our data https://t.co/tfcNV3Ewmh",
+   "url": "https://x.com/i/status/2052485702386913769",
+   "full_text": "Excited for this!\n\nDLResearch is gonna merge into DefiLlama, which will allow us to start directly delivering research along with our data https://t.co/tfcNV3Ewmh"
+  },
+  {
+   "created_at": "2026-05-15T21:29:00.000Z",
+   "edit_history_tweet_ids": [
+    "2055400078454476976"
+   ],
+   "id": "2055400078454476976",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 14526,
+    "like_count": 163,
+    "quote_count": 0,
+    "reply_count": 18,
+    "retweet_count": 1
+   },
+   "text": "For the last two weeks, with the research acquisition, ive been working 12-14h/day\n\ntbh i love it, maybe my siblings were right when they said im a workaholic llamao",
+   "url": "https://x.com/i/status/2055400078454476976",
+   "full_text": "For the last two weeks, with the research acquisition, ive been working 12-14h/day\n\ntbh i love it, maybe my siblings were right when they said im a workaholic llamao"
+  },
+  {
+   "created_at": "2026-05-22T00:01:51.000Z",
+   "edit_history_tweet_ids": [
+    "2057612868820885994"
+   ],
+   "id": "2057612868820885994",
+   "public_metrics": {
+    "bookmark_count": 22,
+    "impression_count": 8306,
+    "like_count": 127,
+    "quote_count": 1,
+    "reply_count": 26,
+    "retweet_count": 5
+   },
+   "text": "Worst thing about running something in crypto is getting a report that theres a security bug, dropping everything to go investigate it and then it turns out its a false alarm\n\nspeedrunning cardiac arrest",
+   "url": "https://x.com/i/status/2057612868820885994",
+   "full_text": "Worst thing about running something in crypto is getting a report that theres a security bug, dropping everything to go investigate it and then it turns out its a false alarm\n\nspeedrunning cardiac arrest"
+  },
+  {
+   "created_at": "2026-05-27T09:14:07.000Z",
+   "edit_history_tweet_ids": [
+    "2059563792602673522"
+   ],
+   "id": "2059563792602673522",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 19116,
+    "like_count": 414,
+    "quote_count": 0,
+    "reply_count": 38,
+    "retweet_count": 0
+   },
+   "text": "was talking to someone, showed them defillama and page was slow to load\n\ngot so annoyed that last few days i decided to drop everything and just focus on making defillama fast\n\nanyway, now it should be much more snappier and load faster",
+   "url": "https://x.com/i/status/2059563792602673522",
+   "full_text": "was talking to someone, showed them defillama and page was slow to load\n\ngot so annoyed that last few days i decided to drop everything and just focus on making defillama fast\n\nanyway, now it should be much more snappier and load faster"
+  },
+  {
+   "created_at": "2026-05-27T12:48:21.000Z",
+   "edit_history_tweet_ids": [
+    "2059617706580603271"
+   ],
+   "id": "2059617706580603271",
+   "public_metrics": {
+    "bookmark_count": 28,
+    "impression_count": 107612,
+    "like_count": 813,
+    "quote_count": 21,
+    "reply_count": 87,
+    "retweet_count": 24
+   },
+   "text": "Defillama removed some tvl for a chain that was inflating it and now I see their team writing novels about how tvl is not a good metric to value them\n\nYeah I’m sure it has nothing to do with it being low for their chain",
+   "url": "https://x.com/i/status/2059617706580603271",
+   "full_text": "Defillama removed some tvl for a chain that was inflating it and now I see their team writing novels about how tvl is not a good metric to value them\n\nYeah I’m sure it has nothing to do with it being low for their chain"
+  },
+  {
+   "created_at": "2026-05-31T23:13:44.000Z",
+   "edit_history_tweet_ids": [
+    "2061224638907101562"
+   ],
+   "id": "2061224638907101562",
+   "public_metrics": {
+    "bookmark_count": 37,
+    "impression_count": 36263,
+    "like_count": 121,
+    "quote_count": 2,
+    "reply_count": 52,
+    "retweet_count": 1
+   },
+   "text": "How is everyone doing tech interviews in the age of ai now? Do you do live coding with ai? Go hard on architecture questions?",
+   "url": "https://x.com/i/status/2061224638907101562",
+   "full_text": "How is everyone doing tech interviews in the age of ai now? Do you do live coding with ai? Go hard on architecture questions?"
+  },
+  {
+   "created_at": "2026-06-01T18:39:34.000Z",
+   "edit_history_tweet_ids": [
+    "2061518031516229953"
+   ],
+   "id": "2061518031516229953",
+   "public_metrics": {
+    "bookmark_count": 32,
+    "impression_count": 9348,
+    "like_count": 173,
+    "quote_count": 3,
+    "reply_count": 16,
+    "retweet_count": 7
+   },
+   "text": "We finally hit a new ATH in LlamaAI usage\n\nPrevious ath was when we gave unlimited free access to everyone, which created a huge spike that went down when we closed it again (settled above previous baseline tho)\n\nand since then it’s been a slow grind to this new ath",
+   "url": "https://x.com/i/status/2061518031516229953",
+   "full_text": "We finally hit a new ATH in LlamaAI usage\n\nPrevious ath was when we gave unlimited free access to everyone, which created a huge spike that went down when we closed it again (settled above previous baseline tho)\n\nand since then it’s been a slow grind to this new ath"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2061891424384131072"
+    ]
+   },
+   "created_at": "2026-06-02T19:24:15.000Z",
+   "edit_history_tweet_ids": [
+    "2061891662654116157"
+   ],
+   "id": "2061891662654116157",
+   "public_metrics": {
+    "bookmark_count": 16,
+    "impression_count": 36796,
+    "like_count": 148,
+    "quote_count": 2,
+    "reply_count": 23,
+    "retweet_count": 7
+   },
+   "referenced_tweets": [
+    {
+     "id": "2061828414634361284",
+     "type": "quoted"
+    }
+   ],
+   "text": "looks like tokenholders are getting nothing from this acquisition (it was for an arm of helium, not the whole thing tho) https://t.co/ThfM42qcYO https://t.co/F4AZlObXao",
+   "url": "https://x.com/i/status/2061891662654116157",
+   "full_text": "looks like tokenholders are getting nothing from this acquisition (it was for an arm of helium, not the whole thing tho) https://t.co/ThfM42qcYO https://t.co/F4AZlObXao"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2067010890151387136"
+    ]
+   },
+   "created_at": "2026-06-16T22:28:02.000Z",
+   "edit_history_tweet_ids": [
+    "2067011346609119642"
+   ],
+   "id": "2067011346609119642",
+   "public_metrics": {
+    "bookmark_count": 20,
+    "impression_count": 19027,
+    "like_count": 136,
+    "quote_count": 0,
+    "reply_count": 50,
+    "retweet_count": 2
+   },
+   "text": "We're thinking of switching from annualized numbers for revenue to TTM (last trailing 12 months)\n\nwhat should we do for projects that are younger than 12mo?\n- use ttm anyway\n- annualize based on the data we have (eg if live for 6mo, multiply by 2)\n- dont use ttm, use 30d instead https://t.co/9Bky8fkjUz",
+   "url": "https://x.com/i/status/2067011346609119642",
+   "full_text": "We're thinking of switching from annualized numbers for revenue to TTM (last trailing 12 months)\n\nwhat should we do for projects that are younger than 12mo?\n- use ttm anyway\n- annualize based on the data we have (eg if live for 6mo, multiply by 2)\n- dont use ttm, use 30d instead https://t.co/9Bky8fkjUz"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2067232891730329600"
+    ]
+   },
+   "created_at": "2026-06-17T13:08:27.000Z",
+   "edit_history_tweet_ids": [
+    "2067232910839619721"
+   ],
+   "id": "2067232910839619721",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 12872,
+    "like_count": 127,
+    "quote_count": 0,
+    "reply_count": 21,
+    "retweet_count": 2
+   },
+   "referenced_tweets": [
+    {
+     "id": "2066905113168425282",
+     "type": "quoted"
+    }
+   ],
+   "text": "https://t.co/8HARKmB26J https://t.co/hpXZp6wzws",
+   "url": "https://x.com/i/status/2067232910839619721",
+   "full_text": "https://t.co/8HARKmB26J https://t.co/hpXZp6wzws"
+  },
+  {
+   "created_at": "2026-06-25T18:50:27.000Z",
+   "edit_history_tweet_ids": [
+    "2070218078110027993"
+   ],
+   "id": "2070218078110027993",
+   "public_metrics": {
+    "bookmark_count": 85,
+    "impression_count": 78976,
+    "like_count": 792,
+    "quote_count": 8,
+    "reply_count": 78,
+    "retweet_count": 41
+   },
+   "text": "DefiLlama is launching a new offchain attestation/verification service, where we'll attest stuff such as bank account balances and other offchain bits that we will audit\n\nIf any team is interested, DM me",
+   "url": "https://x.com/i/status/2070218078110027993",
+   "full_text": "DefiLlama is launching a new offchain attestation/verification service, where we'll attest stuff such as bank account balances and other offchain bits that we will audit\n\nIf any team is interested, DM me"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2071472988906549248"
+    ]
+   },
+   "created_at": "2026-06-29T05:58:41.000Z",
+   "edit_history_tweet_ids": [
+    "2071473408060047845"
+   ],
+   "id": "2071473408060047845",
+   "public_metrics": {
+    "bookmark_count": 20,
+    "impression_count": 49270,
+    "like_count": 1112,
+    "quote_count": 3,
+    "reply_count": 49,
+    "retweet_count": 63
+   },
+   "text": "sigh... another influencer shitcoin https://t.co/MXR8PBpzS7",
+   "url": "https://x.com/i/status/2071473408060047845",
+   "full_text": "sigh... another influencer shitcoin https://t.co/MXR8PBpzS7"
+  },
+  {
+   "created_at": "2026-07-01T06:04:26.000Z",
+   "edit_history_tweet_ids": [
+    "2072199632495518039"
+   ],
+   "id": "2072199632495518039",
+   "public_metrics": {
+    "bookmark_count": 259,
+    "impression_count": 109450,
+    "like_count": 651,
+    "quote_count": 5,
+    "reply_count": 59,
+    "retweet_count": 56
+   },
+   "referenced_tweets": [
+    {
+     "id": "2072198519390421146",
+     "type": "quoted"
+    }
+   ],
+   "text": "Today MiCA is going into force, so we built a dashboard for anyone in EU to see the best CEX alternatives\n\nWe tracked fees, liquidity on EU orderbooks, KYC reqs and any EU promotions that CEXs are currently running so you can pick the best one https://t.co/SUVHBf6AiO",
+   "url": "https://x.com/i/status/2072199632495518039",
+   "full_text": "Today MiCA is going into force, so we built a dashboard for anyone in EU to see the best CEX alternatives\n\nWe tracked fees, liquidity on EU orderbooks, KYC reqs and any EU promotions that CEXs are currently running so you can pick the best one https://t.co/SUVHBf6AiO"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2072618687694061569"
+    ]
+   },
+   "created_at": "2026-07-02T09:49:50.000Z",
+   "edit_history_tweet_ids": [
+    "2072618744770101722"
+   ],
+   "id": "2072618744770101722",
+   "public_metrics": {
+    "bookmark_count": 5,
+    "impression_count": 11409,
+    "like_count": 69,
+    "quote_count": 1,
+    "reply_count": 21,
+    "retweet_count": 1
+   },
+   "text": "what other data would you want us to add here to make it easier to pick a CEX post-MiCA? https://t.co/KQqqoIbDBt",
+   "url": "https://x.com/i/status/2072618744770101722",
+   "full_text": "what other data would you want us to add here to make it easier to pick a CEX post-MiCA? https://t.co/KQqqoIbDBt"
+  },
+  {
+   "created_at": "2026-07-02T12:37:41.000Z",
+   "edit_history_tweet_ids": [
+    "2072660985018450073"
+   ],
+   "id": "2072660985018450073",
+   "public_metrics": {
+    "bookmark_count": 34,
+    "impression_count": 76416,
+    "like_count": 700,
+    "quote_count": 3,
+    "reply_count": 34,
+    "retweet_count": 69
+   },
+   "text": "pls don't trust anything from @dlnews \n\nIt got sold, so it has absolutely no connection to defillama now",
+   "url": "https://x.com/i/status/2072660985018450073",
+   "full_text": "pls don't trust anything from @dlnews \n\nIt got sold, so it has absolutely no connection to defillama now"
+  },
+  {
+   "created_at": "2026-07-03T14:06:16.000Z",
+   "edit_history_tweet_ids": [
+    "2073045665429516592"
+   ],
+   "id": "2073045665429516592",
+   "public_metrics": {
+    "bookmark_count": 295,
+    "impression_count": 69904,
+    "like_count": 574,
+    "quote_count": 8,
+    "reply_count": 61,
+    "retweet_count": 37
+   },
+   "text": "We are hiring a new analyst at defillama! You will be writing new research on defi and crypto, joining a new team within defillama\n\nFor more info on role and how to apply go to https://t.co/uKCO8iUTKH\n\nDeadline to apply is next Sunday 5th by EOD",
+   "url": "https://x.com/i/status/2073045665429516592",
+   "full_text": "We are hiring a new analyst at defillama! You will be writing new research on defi and crypto, joining a new team within defillama\n\nFor more info on role and how to apply go to https://t.co/uKCO8iUTKH\n\nDeadline to apply is next Sunday 5th by EOD"
+  },
+  {
+   "created_at": "2026-07-03T17:22:44.000Z",
+   "edit_history_tweet_ids": [
+    "2073095106693861794"
+   ],
+   "id": "2073095106693861794",
+   "public_metrics": {
+    "bookmark_count": 16,
+    "impression_count": 11733,
+    "like_count": 83,
+    "quote_count": 0,
+    "reply_count": 11,
+    "retweet_count": 8
+   },
+   "text": "If youre in eu and looking for a new CEX, we got deals with all the major CEXs we could (not all have this) to provide 20% fee rebates if you sign up through our links on MiCA page https://t.co/4XPQ2crops",
+   "url": "https://x.com/i/status/2073095106693861794",
+   "full_text": "If youre in eu and looking for a new CEX, we got deals with all the major CEXs we could (not all have this) to provide 20% fee rebates if you sign up through our links on MiCA page https://t.co/4XPQ2crops"
+  },
+  {
+   "created_at": "2026-07-04T06:57:40.000Z",
+   "edit_history_tweet_ids": [
+    "2073300192539881736"
+   ],
+   "id": "2073300192539881736",
+   "public_metrics": {
+    "bookmark_count": 14,
+    "impression_count": 19855,
+    "like_count": 158,
+    "quote_count": 1,
+    "reply_count": 29,
+    "retweet_count": 4
+   },
+   "text": "Lately noticed many new manga scanlations sites popping up that translate very niche mangas very quickly. This would never happen before\n\nImo some people have cracked an AI pipeline to translate mangas and everyone is flooding the market. That or theyre copying each other",
+   "url": "https://x.com/i/status/2073300192539881736",
+   "full_text": "Lately noticed many new manga scanlations sites popping up that translate very niche mangas very quickly. This would never happen before\n\nImo some people have cracked an AI pipeline to translate mangas and everyone is flooding the market. That or theyre copying each other"
+  },
+  {
+   "created_at": "2026-07-04T09:25:53.000Z",
+   "edit_history_tweet_ids": [
+    "2073337490795118618"
+   ],
+   "id": "2073337490795118618",
+   "public_metrics": {
+    "bookmark_count": 45,
+    "impression_count": 28428,
+    "like_count": 180,
+    "quote_count": 4,
+    "reply_count": 30,
+    "retweet_count": 8
+   },
+   "referenced_tweets": [
+    {
+     "id": "2072796184725373108",
+     "type": "quoted"
+    }
+   ],
+   "text": "There’s a lot of focus on direct vault ratings\n\nBut for our risk data I decided to go the other way and show all the ways users could lose money, the risks they take\n\nOur goal is not to make risks decisions for users but help them do that and cover their blind spots on any risks https://t.co/lLFDZ8GGFn",
+   "url": "https://x.com/i/status/2073337490795118618",
+   "full_text": "There’s a lot of focus on direct vault ratings\n\nBut for our risk data I decided to go the other way and show all the ways users could lose money, the risks they take\n\nOur goal is not to make risks decisions for users but help them do that and cover their blind spots on any risks https://t.co/lLFDZ8GGFn"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2074205133315969024"
+    ]
+   },
+   "created_at": "2026-07-06T18:54:36.000Z",
+   "edit_history_tweet_ids": [
+    "2074205390707757558"
+   ],
+   "id": "2074205390707757558",
+   "public_metrics": {
+    "bookmark_count": 118,
+    "impression_count": 112942,
+    "like_count": 983,
+    "quote_count": 15,
+    "reply_count": 80,
+    "retweet_count": 50
+   },
+   "referenced_tweets": [
+    {
+     "id": "2074151766829002907",
+     "type": "quoted"
+    }
+   ],
+   "text": "LlamaSwap makes these losses impossible\n\nWe literally dont allow you to even make a trade where you'll get rekt like that, the buttons are disabled https://t.co/On8nJbViMN https://t.co/b1aW1rC8k4",
+   "url": "https://x.com/i/status/2074205390707757558",
+   "full_text": "LlamaSwap makes these losses impossible\n\nWe literally dont allow you to even make a trade where you'll get rekt like that, the buttons are disabled https://t.co/On8nJbViMN https://t.co/b1aW1rC8k4"
+  },
+  {
+   "created_at": "2026-07-10T14:39:58.000Z",
+   "edit_history_tweet_ids": [
+    "2075590862428409879"
+   ],
+   "id": "2075590862428409879",
+   "public_metrics": {
+    "bookmark_count": 18,
+    "impression_count": 37670,
+    "like_count": 322,
+    "quote_count": 2,
+    "reply_count": 27,
+    "retweet_count": 15
+   },
+   "referenced_tweets": [
+    {
+     "id": "2074962917146141169",
+     "type": "quoted"
+    }
+   ],
+   "text": "I’ve been trying to stop this for years now, Google earns a lot from this so trying to stop it there is not gonna work\n\nJust use llamasearch https://t.co/XwgeLsXntL",
+   "url": "https://x.com/i/status/2075590862428409879",
+   "full_text": "I’ve been trying to stop this for years now, Google earns a lot from this so trying to stop it there is not gonna work\n\nJust use llamasearch https://t.co/XwgeLsXntL"
+  },
+  {
+   "created_at": "2026-07-17T22:45:01.000Z",
+   "edit_history_tweet_ids": [
+    "2078249642903339069"
+   ],
+   "id": "2078249642903339069",
+   "public_metrics": {
+    "bookmark_count": 31,
+    "impression_count": 39206,
+    "like_count": 276,
+    "quote_count": 3,
+    "reply_count": 36,
+    "retweet_count": 7
+   },
+   "referenced_tweets": [
+    {
+     "id": "2078189561843462582",
+     "type": "quoted"
+    }
+   ],
+   "text": "India already had a network state in the 70s\n\nHippies got together, bought land and moved from across the globe to create Auroville, which is very similar to a network state\n\nTheyre constantly going to court and in the 80s the indian gov took over control by making a new law https://t.co/r1zcc8veLe",
+   "url": "https://x.com/i/status/2078249642903339069",
+   "full_text": "India already had a network state in the 70s\n\nHippies got together, bought land and moved from across the globe to create Auroville, which is very similar to a network state\n\nTheyre constantly going to court and in the 80s the indian gov took over control by making a new law https://t.co/r1zcc8veLe"
+  },
+  {
+   "created_at": "2026-07-25T23:18:45.000Z",
+   "edit_history_tweet_ids": [
+    "2081157235099480306"
+   ],
+   "id": "2081157235099480306",
+   "public_metrics": {
+    "bookmark_count": 30,
+    "impression_count": 47842,
+    "like_count": 270,
+    "quote_count": 4,
+    "reply_count": 45,
+    "retweet_count": 6
+   },
+   "referenced_tweets": [
+    {
+     "id": "2077887252852617257",
+     "type": "quoted"
+    }
+   ],
+   "text": "Everyone missed this, but the blockchain started by Neal Stephenson shut down last week\n\nHe was the writer of Snowcrash and Cryptonomicon, last cycle we had famous scifi writers launching blockchain L1s smh https://t.co/7gFpkW242C",
+   "url": "https://x.com/i/status/2081157235099480306",
+   "full_text": "Everyone missed this, but the blockchain started by Neal Stephenson shut down last week\n\nHe was the writer of Snowcrash and Cryptonomicon, last cycle we had famous scifi writers launching blockchain L1s smh https://t.co/7gFpkW242C"
+  },
+  {
+   "conversation_id": "2087947972692554092",
+   "created_at": "2026-08-13T17:02:43.000Z",
+   "edit_history_tweet_ids": [
+    "2087947972692554092"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/WuBlockchain/s…",
+      "end": 44,
+      "expanded_url": "https://twitter.com/WuBlockchain/status/2087927793552339376",
+      "start": 21,
+      "url": "https://t.co/pwNmZasK1d"
+     }
+    ]
+   },
+   "id": "2087947972692554092",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 4,
+    "impression_count": 11736,
+    "like_count": 62,
+    "quote_count": 2,
+    "reply_count": 14,
+    "retweet_count": 2
+   },
+   "referenced_tweets": [
+    {
+     "id": "2087927793552339376",
+     "type": "quoted"
+    }
+   ],
+   "text": "Just use LlamaSearch https://t.co/pwNmZasK1d",
+   "url": "https://x.com/i/status/2087947972692554092",
+   "full_text": "Just use LlamaSearch https://t.co/pwNmZasK1d"
+  },
+  {
+   "conversation_id": "2088016545033146616",
+   "created_at": "2026-08-13T21:35:12.000Z",
+   "edit_history_tweet_ids": [
+    "2088016545033146616"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/EthanDeFi_/sta…",
+      "end": 293,
+      "expanded_url": "https://twitter.com/EthanDeFi_/status/2087970248062374084",
+      "start": 270,
+      "url": "https://t.co/PR2vyKvpSx"
+     }
+    ]
+   },
+   "id": "2088016545033146616",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 16,
+    "impression_count": 19686,
+    "like_count": 132,
+    "quote_count": 1,
+    "reply_count": 25,
+    "retweet_count": 3
+   },
+   "referenced_tweets": [
+    {
+     "id": "2087970248062374084",
+     "type": "quoted"
+    }
+   ],
+   "text": "We've been working on a verification product and one issue I've found is that there's adverse selection in projects that want verification the most\n\nIn public markets this doesn't happen cause everyone needs to get audited, but when its voluntary it can create bad bias https://t.co/PR2vyKvpSx",
+   "url": "https://x.com/i/status/2088016545033146616",
+   "full_text": "We've been working on a verification product and one issue I've found is that there's adverse selection in projects that want verification the most\n\nIn public markets this doesn't happen cause everyone needs to get audited, but when its voluntary it can create bad bias https://t.co/PR2vyKvpSx"
+  },
+  {
+   "conversation_id": "2088473910903800051",
+   "created_at": "2026-08-15T03:52:36.000Z",
+   "edit_history_tweet_ids": [
+    "2088473910903800051"
+   ],
+   "id": "2088473910903800051",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 59,
+    "impression_count": 106344,
+    "like_count": 1117,
+    "quote_count": 14,
+    "reply_count": 72,
+    "retweet_count": 50
+   },
+   "text": "We had been trying to take down a fake DefiLlama app on apple’s store for months, telling Apple about trademark violations, impersonation…\n\nThen we loaded a small wallet, downloaded the app, got drained as expected and reported it to Apple.\n\nApp was taken down in days after that",
+   "url": "https://x.com/i/status/2088473910903800051",
+   "full_text": "We had been trying to take down a fake DefiLlama app on apple’s store for months, telling Apple about trademark violations, impersonation…\n\nThen we loaded a small wallet, downloaded the app, got drained as expected and reported it to Apple.\n\nApp was taken down in days after that"
+  },
+  {
+   "conversation_id": "2088493922691518517",
+   "created_at": "2026-08-15T05:12:08.000Z",
+   "edit_history_tweet_ids": [
+    "2088493922691518517"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/defillama_res/…",
+      "end": 301,
+      "expanded_url": "https://twitter.com/defillama_res/status/2087912448984498334",
+      "start": 278,
+      "url": "https://t.co/bPkNYLO6jI"
+     }
+    ]
+   },
+   "id": "2088493922691518517",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 25,
+    "impression_count": 52259,
+    "like_count": 313,
+    "quote_count": 5,
+    "reply_count": 39,
+    "retweet_count": 11
+   },
+   "referenced_tweets": [
+    {
+     "id": "2087912448984498334",
+     "type": "quoted"
+    }
+   ],
+   "text": "Was wondering if HL is taking users from cexs like:\n1. Binance user wants to trade rwa\n2. Joins HL for RWA\n3. Eventually moves all its crypto trading to HL\n\nIt’s not really happening, 80.9% of users who’s first trade was RWA stick to it and never trade crypto markets, only rwa https://t.co/bPkNYLO6jI",
+   "url": "https://x.com/i/status/2088493922691518517",
+   "full_text": "Was wondering if HL is taking users from cexs like:\n1. Binance user wants to trade rwa\n2. Joins HL for RWA\n3. Eventually moves all its crypto trading to HL\n\nIt’s not really happening, 80.9% of users who’s first trade was RWA stick to it and never trade crypto markets, only rwa https://t.co/bPkNYLO6jI"
+  },
+  {
+   "conversation_id": "2088653853780578336",
+   "created_at": "2026-08-15T15:47:38.000Z",
+   "edit_history_tweet_ids": [
+    "2088653853780578336"
+   ],
+   "id": "2088653853780578336",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 18798,
+    "like_count": 151,
+    "quote_count": 2,
+    "reply_count": 28,
+    "retweet_count": 2
+   },
+   "text": "Was picking a place for lunch with someone else, I showed up to the restaurant and asked front desk to go in to check noise levels and they looked at me like I’m crazy\n\nHow is a llama supposed to find noise levels? Llama just doing my due diligence",
+   "url": "https://x.com/i/status/2088653853780578336",
+   "full_text": "Was picking a place for lunch with someone else, I showed up to the restaurant and asked front desk to go in to check noise levels and they looked at me like I’m crazy\n\nHow is a llama supposed to find noise levels? Llama just doing my due diligence"
+  },
+  {
+   "conversation_id": "2089793436400398783",
+   "created_at": "2026-08-18T19:15:56.000Z",
+   "edit_history_tweet_ids": [
+    "2089793436400398783"
+   ],
+   "id": "2089793436400398783",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 7,
+    "impression_count": 33531,
+    "like_count": 324,
+    "quote_count": 3,
+    "reply_count": 46,
+    "retweet_count": 2
+   },
+   "text": "Created a 1:1 meeting called “discussion” cause I didn’t want to bother coming up with a name for a minor meeting, and the other person thought he was about to get fired 😭",
+   "url": "https://x.com/i/status/2089793436400398783",
+   "full_text": "Created a 1:1 meeting called “discussion” cause I didn’t want to bother coming up with a name for a minor meeting, and the other person thought he was about to get fired 😭"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2093221044261625856"
+    ]
+   },
+   "conversation_id": "2093221415889555799",
+   "created_at": "2026-08-28T06:17:30.000Z",
+   "edit_history_tweet_ids": [
+    "2093221415889555799"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/JwgMFOMMfF",
+      "end": 131,
+      "expanded_url": "https://x.com/0xngmi/status/2093221415889555799/photo/1",
+      "media_key": "3_2093221044261625856",
+      "start": 108,
+      "url": "https://t.co/JwgMFOMMfF"
+     },
+     {
+      "display_url": "x.com/EthenaFndtn/st…",
+      "end": 155,
+      "expanded_url": "https://twitter.com/EthenaFndtn/status/2092976592738001383",
+      "start": 132,
+      "url": "https://t.co/XPtSUq5WGd"
+     }
+    ]
+   },
+   "id": "2093221415889555799",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 49,
+    "impression_count": 55369,
+    "like_count": 447,
+    "quote_count": 12,
+    "reply_count": 58,
+    "retweet_count": 30
+   },
+   "referenced_tweets": [
+    {
+     "id": "2092976592738001383",
+     "type": "quoted"
+    }
+   ],
+   "text": "The number of defi protocols distributing money to holders via dividends or buybacks has been going up only https://t.co/JwgMFOMMfF https://t.co/XPtSUq5WGd",
+   "url": "https://x.com/i/status/2093221415889555799",
+   "full_text": "The number of defi protocols distributing money to holders via dividends or buybacks has been going up only https://t.co/JwgMFOMMfF https://t.co/XPtSUq5WGd"
+  },
+  {
+   "conversation_id": "2096637780289855805",
+   "created_at": "2026-09-06T16:32:55.000Z",
+   "edit_history_tweet_ids": [
+    "2096637780289855805"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/seyong/status/…",
+      "end": 42,
+      "expanded_url": "https://twitter.com/seyong/status/2096620097339072910",
+      "start": 19,
+      "url": "https://t.co/G92nnCN94I"
+     }
+    ]
+   },
+   "id": "2096637780289855805",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 19121,
+    "like_count": 95,
+    "quote_count": 1,
+    "reply_count": 9,
+    "retweet_count": 4
+   },
+   "referenced_tweets": [
+    {
+     "id": "2096620097339072910",
+     "type": "quoted"
+    }
+   ],
+   "text": "Just use defillama https://t.co/G92nnCN94I",
+   "url": "https://x.com/i/status/2096637780289855805",
+   "full_text": "Just use defillama https://t.co/G92nnCN94I"
+  },
+  {
+   "conversation_id": "2098501881408401908",
+   "created_at": "2026-09-11T20:00:11.000Z",
+   "edit_history_tweet_ids": [
+    "2098501881408401908"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/DefiLlama/stat…",
+      "end": 299,
+      "expanded_url": "https://twitter.com/DefiLlama/status/2098499834432954799",
+      "start": 276,
+      "url": "https://t.co/mF2oJNdqis"
+     }
+    ]
+   },
+   "id": "2098501881408401908",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 78,
+    "impression_count": 41410,
+    "like_count": 396,
+    "quote_count": 5,
+    "reply_count": 46,
+    "retweet_count": 29
+   },
+   "referenced_tweets": [
+    {
+     "id": "2098499834432954799",
+     "type": "quoted"
+    }
+   ],
+   "text": "Our biggest update in a while\n\nNow for yield data we simulate onchain withdrawal transactions for all depositors in a pool, so we know:\n- How much is instantly withdrawable at any time\n- What's the real APY\n- Delay length\n\nOur yields are now the most accurate in the industry https://t.co/mF2oJNdqis",
+   "url": "https://x.com/i/status/2098501881408401908",
+   "full_text": "Our biggest update in a while\n\nNow for yield data we simulate onchain withdrawal transactions for all depositors in a pool, so we know:\n- How much is instantly withdrawable at any time\n- What's the real APY\n- Delay length\n\nOur yields are now the most accurate in the industry https://t.co/mF2oJNdqis"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2100019619339649024"
+    ]
+   },
+   "conversation_id": "2100020670411206755",
+   "created_at": "2026-09-16T00:35:18.000Z",
+   "edit_history_tweet_ids": [
+    "2100020670411206755"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/mIsGq4Rs8m",
+      "end": 298,
+      "expanded_url": "https://x.com/0xngmi/status/2100020670411206755/photo/1",
+      "media_key": "3_2100019619339649024",
+      "start": 275,
+      "url": "https://t.co/mIsGq4Rs8m"
+     },
+     {
+      "display_url": "x.com/DefiLlama/stat…",
+      "end": 322,
+      "expanded_url": "https://twitter.com/DefiLlama/status/2100011786129080726",
+      "start": 299,
+      "url": "https://t.co/h4xi33Tunt"
+     }
+    ]
+   },
+   "id": "2100020670411206755",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 286,
+    "impression_count": 170514,
+    "like_count": 902,
+    "quote_count": 24,
+    "reply_count": 106,
+    "retweet_count": 66
+   },
+   "referenced_tweets": [
+    {
+     "id": "2100011786129080726",
+     "type": "quoted"
+    }
+   ],
+   "text": "We just created a new metric for exchanges: realized perp slippage\n\n1. We take a snapshot of the orderbook right before market orders execute\n2. Calculate the slippage at which it should fill ($0.94 on Binance)\n3. Compare against actual slippage on the fill (actually $1.63) https://t.co/mIsGq4Rs8m https://t.co/h4xi33Tunt",
+   "url": "https://x.com/i/status/2100020670411206755",
+   "full_text": "We just created a new metric for exchanges: realized perp slippage\n\n1. We take a snapshot of the orderbook right before market orders execute\n2. Calculate the slippage at which it should fill ($0.94 on Binance)\n3. Compare against actual slippage on the fill (actually $1.63) https://t.co/mIsGq4Rs8m https://t.co/h4xi33Tunt"
+  },
+  {
+   "conversation_id": "2102259423569957045",
+   "created_at": "2026-09-22T04:51:19.000Z",
+   "edit_history_tweet_ids": [
+    "2102259423569957045"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "description": "Join Forgd & DeFiLlama for an evening of drinks and conversation as we celebrate our recent partnership and launch of Universal Token Ratings. Connect with…",
+      "display_url": "luma.com/685mx98g",
+      "end": 250,
+      "expanded_url": "https://luma.com/685mx98g",
+      "images": [
+       {
+        "height": 420,
+        "url": "https://pbs.twimg.com/news_img/2102259424928886784/_VIRT3qb?format=jpg&name=orig",
+        "width": 800
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2102259424928886784/_VIRT3qb?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 227,
+      "status": 200,
+      "title": "Forgd & DefiLlama Happy Hour · Luma",
+      "unwound_url": "https://luma.com/685mx98g",
+      "url": "https://t.co/Fp6YhDlzWt"
+     }
+    ]
+   },
+   "id": "2102259423569957045",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 60,
+    "impression_count": 51265,
+    "like_count": 403,
+    "quote_count": 4,
+    "reply_count": 76,
+    "retweet_count": 7
+   },
+   "text": "We're hosting a DefiLlama event in Singapore for Token2049\n\nOur previous event got oversubscribed by 5x, so get in now before we fill capacity\n\nFor 'Who invited you?' just write '0xngmi' so we know you're coming from my tweet\n\nhttps://t.co/Fp6YhDlzWt",
+   "url": "https://x.com/i/status/2102259423569957045",
+   "full_text": "We're hosting a DefiLlama event in Singapore for Token2049\n\nOur previous event got oversubscribed by 5x, so get in now before we fill capacity\n\nFor 'Who invited you?' just write '0xngmi' so we know you're coming from my tweet\n\nhttps://t.co/Fp6YhDlzWt"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2114075885590437888"
+    ]
+   },
+   "conversation_id": "2114077162403987818",
+   "created_at": "2026-10-24T19:30:47.000Z",
+   "edit_history_tweet_ids": [
+    "2114077162403987818"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/HSVRj1fkpO",
+      "end": 300,
+      "expanded_url": "https://x.com/0xngmi/status/2114077162403987818/photo/1",
+      "media_key": "3_2114075885590437888",
+      "start": 277,
+      "url": "https://t.co/HSVRj1fkpO"
+     },
+     {
+      "display_url": "x.com/0x_Osprey/stat…",
+      "end": 324,
+      "expanded_url": "https://twitter.com/0x_Osprey/status/2113152595930022281",
+      "start": 301,
+      "url": "https://t.co/wmfIEWNCPN"
+     }
+    ]
+   },
+   "id": "2114077162403987818",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 14,
+    "impression_count": 23781,
+    "like_count": 101,
+    "quote_count": 3,
+    "reply_count": 16,
+    "retweet_count": 8
+   },
+   "referenced_tweets": [
+    {
+     "id": "2113152595930022281",
+     "type": "quoted"
+    }
+   ],
+   "text": "Actually the number of exploitable machines from new CVEs hasn't changed that much YoY\n\nI went through all CVEs and:\n1. Filtered out all the ones that dont lead to RCE\n2. Estimated # of affected machines\n3. Deduplicated (so 2 chrome exploits dont count chrome install base x2) https://t.co/HSVRj1fkpO https://t.co/wmfIEWNCPN",
+   "url": "https://x.com/i/status/2114077162403987818",
+   "full_text": "Actually the number of exploitable machines from new CVEs hasn't changed that much YoY\n\nI went through all CVEs and:\n1. Filtered out all the ones that dont lead to RCE\n2. Estimated # of affected machines\n3. Deduplicated (so 2 chrome exploits dont count chrome install base x2) https://t.co/HSVRj1fkpO https://t.co/wmfIEWNCPN"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2114065911262904320"
+    ]
+   },
+   "conversation_id": "2114079604080300380",
+   "created_at": "2026-10-24T19:40:29.000Z",
+   "edit_history_tweet_ids": [
+    "2114079604080300380"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/agPuUvLE1M",
+      "end": 303,
+      "expanded_url": "https://x.com/0xngmi/status/2114079604080300380/photo/1",
+      "media_key": "3_2114065911262904320",
+      "start": 280,
+      "url": "https://t.co/agPuUvLE1M"
+     },
+     {
+      "display_url": "x.com/cdixon/status/…",
+      "end": 327,
+      "expanded_url": "https://twitter.com/cdixon/status/2113299399254176221",
+      "start": 304,
+      "url": "https://t.co/oCl4KVLY49"
+     }
+    ]
+   },
+   "id": "2114079604080300380",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 31,
+    "impression_count": 17646,
+    "like_count": 197,
+    "quote_count": 2,
+    "reply_count": 38,
+    "retweet_count": 8
+   },
+   "referenced_tweets": [
+    {
+     "id": "2113299399254176221",
+     "type": "quoted"
+    }
+   ],
+   "text": "a16z just rebranded outside of crypto but actually crypto vcs have been silently investing in non-crypto projects for 2 years already\n\nThis is the chart of # crypto vcs that have invested in non-crypto (among the top 25 by dealcount)\n\nonly ~50% of top vcs stayed pure crypto-only https://t.co/agPuUvLE1M https://t.co/oCl4KVLY49",
+   "url": "https://x.com/i/status/2114079604080300380",
+   "full_text": "a16z just rebranded outside of crypto but actually crypto vcs have been silently investing in non-crypto projects for 2 years already\n\nThis is the chart of # crypto vcs that have invested in non-crypto (among the top 25 by dealcount)\n\nonly ~50% of top vcs stayed pure crypto-only https://t.co/agPuUvLE1M https://t.co/oCl4KVLY49"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2114755842822041600",
+     "3_2114756306020040704",
+     "3_2114756752805691392"
+    ]
+   },
+   "conversation_id": "2114756960621121542",
+   "created_at": "2026-10-26T16:32:04.000Z",
+   "edit_history_tweet_ids": [
+    "2114756960621121542"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/K2dLg9soJu",
+      "end": 283,
+      "expanded_url": "https://x.com/0xngmi/status/2114756960621121542/photo/1",
+      "media_key": "3_2114755842822041600",
+      "start": 260,
+      "url": "https://t.co/K2dLg9soJu"
+     },
+     {
+      "display_url": "pic.x.com/K2dLg9soJu",
+      "end": 283,
+      "expanded_url": "https://x.com/0xngmi/status/2114756960621121542/photo/2",
+      "media_key": "3_2114756306020040704",
+      "start": 260,
+      "url": "https://t.co/K2dLg9soJu"
+     },
+     {
+      "display_url": "pic.x.com/K2dLg9soJu",
+      "end": 283,
+      "expanded_url": "https://x.com/0xngmi/status/2114756960621121542/photo/3",
+      "media_key": "3_2114756752805691392",
+      "start": 260,
+      "url": "https://t.co/K2dLg9soJu"
+     }
+    ]
+   },
+   "id": "2114756960621121542",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 111,
+    "impression_count": 28390,
+    "like_count": 367,
+    "quote_count": 5,
+    "reply_count": 27,
+    "retweet_count": 30
+   },
+   "text": "Unlock chart for Anthropic for each group\n\n- Employees get unlocked at roughly the same pace as SpaceX\n- Investors get unlocked faster than SpaceX\n- Founders get unlocked much faster, with 30% unlocked in 6mo vs musk's first unlock at 1y\n\ndotted line = spaceX https://t.co/K2dLg9soJu",
+   "url": "https://x.com/i/status/2114756960621121542",
+   "full_text": "Unlock chart for Anthropic for each group\n\n- Employees get unlocked at roughly the same pace as SpaceX\n- Investors get unlocked faster than SpaceX\n- Founders get unlocked much faster, with 30% unlocked in 6mo vs musk's first unlock at 1y\n\ndotted line = spaceX https://t.co/K2dLg9soJu"
+  },
+  {
+   "conversation_id": "2114758086305190319",
+   "created_at": "2026-10-26T16:36:32.000Z",
+   "edit_history_tweet_ids": [
+    "2114758086305190319"
+   ],
+   "id": "2114758086305190319",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 38,
+    "impression_count": 46569,
+    "like_count": 612,
+    "quote_count": 5,
+    "reply_count": 80,
+    "retweet_count": 31
+   },
+   "text": "crazy how for crypto everyone obsessed over 4y vesting schedules from token launch but for both anthropic and spaceX everyone is gonna be fully unlocked in just 1y",
+   "url": "https://x.com/i/status/2114758086305190319",
+   "full_text": "crazy how for crypto everyone obsessed over 4y vesting schedules from token launch but for both anthropic and spaceX everyone is gonna be fully unlocked in just 1y"
+  },
+  {
+   "conversation_id": "2115889322130120849",
+   "created_at": "2026-10-29T19:31:40.000Z",
+   "edit_history_tweet_ids": [
+    "2115889322130120849"
+   ],
+   "id": "2115889322130120849",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 56,
+    "impression_count": 51085,
+    "like_count": 472,
+    "quote_count": 9,
+    "reply_count": 32,
+    "retweet_count": 33
+   },
+   "text": "Tracked 2.7m losses from polymarket hack\n\nAttacker attacked a company that does web performance tracking and whose scripts were being pulled on polymarket\n\nso everyone who visited polymarket got exposed (seeds are safe tho!)\n\ni wouldnt freak out, instead better to set on hands",
+   "url": "https://x.com/i/status/2115889322130120849",
+   "full_text": "Tracked 2.7m losses from polymarket hack\n\nAttacker attacked a company that does web performance tracking and whose scripts were being pulled on polymarket\n\nso everyone who visited polymarket got exposed (seeds are safe tho!)\n\ni wouldnt freak out, instead better to set on hands"
+  },
+  {
+   "conversation_id": "2115915491600380212",
+   "created_at": "2026-10-29T21:15:39.000Z",
+   "edit_history_tweet_ids": [
+    "2115915491600380212"
+   ],
+   "id": "2115915491600380212",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 7,
+    "impression_count": 13686,
+    "like_count": 188,
+    "quote_count": 2,
+    "reply_count": 14,
+    "retweet_count": 9
+   },
+   "text": "Circle and Tether just froze 1.8bn in stolen stablecoins from binance",
+   "url": "https://x.com/i/status/2115915491600380212",
+   "full_text": "Circle and Tether just froze 1.8bn in stolen stablecoins from binance"
+  },
+  {
+   "conversation_id": "2115918200013533203",
+   "created_at": "2026-10-29T21:26:25.000Z",
+   "edit_history_tweet_ids": [
+    "2115918200013533203"
+   ],
+   "id": "2115918200013533203",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 314,
+    "impression_count": 3376458,
+    "like_count": 4105,
+    "quote_count": 80,
+    "reply_count": 283,
+    "retweet_count": 331
+   },
+   "text": "Binance has 144bn of assets under custody, with USDT and USDC frozen the total loss now is around ~1bn, which is only 0.69% of their total assets under custody\n\nThey'll cover it from balance sheet easily",
+   "url": "https://x.com/i/status/2115918200013533203",
+   "full_text": "Binance has 144bn of assets under custody, with USDT and USDC frozen the total loss now is around ~1bn, which is only 0.69% of their total assets under custody\n\nThey'll cover it from balance sheet easily"
+  },
+  {
+   "conversation_id": "2115923477173612622",
+   "created_at": "2026-10-29T21:47:23.000Z",
+   "edit_history_tweet_ids": [
+    "2115923477173612622"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "swap.defillama.com",
+      "end": 62,
+      "expanded_url": "https://swap.defillama.com",
+      "start": 39,
+      "status": 200,
+      "unwound_url": "https://swap.defillama.com",
+      "url": "https://t.co/ucTip1eMLT"
+     },
+     {
+      "display_url": "x.com/dcfgod/status/…",
+      "end": 155,
+      "expanded_url": "https://twitter.com/dcfgod/status/2115919171179704632",
+      "start": 132,
+      "url": "https://t.co/rvEo5a21Me"
+     }
+    ]
+   },
+   "id": "2115923477173612622",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 82,
+    "impression_count": 40158,
+    "like_count": 232,
+    "quote_count": 4,
+    "reply_count": 16,
+    "retweet_count": 12
+   },
+   "referenced_tweets": [
+    {
+     "id": "2115919171179704632",
+     "type": "quoted"
+    }
+   ],
+   "text": "if youre looking to arb the situation\n\nhttps://t.co/ucTip1eMLT has all the top aggregators so we can get you the best price onchain https://t.co/rvEo5a21Me",
+   "url": "https://x.com/i/status/2115923477173612622",
+   "full_text": "if youre looking to arb the situation\n\nhttps://t.co/ucTip1eMLT has all the top aggregators so we can get you the best price onchain https://t.co/rvEo5a21Me"
+  },
+  {
+   "conversation_id": "2115926308458741887",
+   "created_at": "2026-10-29T21:58:38.000Z",
+   "edit_history_tweet_ids": [
+    "2115926308458741887"
+   ],
+   "id": "2115926308458741887",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 26,
+    "impression_count": 87104,
+    "like_count": 727,
+    "quote_count": 22,
+    "reply_count": 30,
+    "retweet_count": 48
+   },
+   "text": "aave just froze its v3 markets on mainnet",
+   "url": "https://x.com/i/status/2115926308458741887",
+   "full_text": "aave just froze its v3 markets on mainnet"
+  },
+  {
+   "conversation_id": "2115929296300920894",
+   "created_at": "2026-10-29T22:10:30.000Z",
+   "edit_history_tweet_ids": [
+    "2115929296300920894"
+   ],
+   "id": "2115929296300920894",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 20,
+    "impression_count": 39826,
+    "like_count": 767,
+    "quote_count": 5,
+    "reply_count": 41,
+    "retweet_count": 46
+   },
+   "text": "Reminder that Binance paid $4.3bn to the US Gov to settle charges a few years ago\n\nthis hack is less than that so they should be able to cover it fully",
+   "url": "https://x.com/i/status/2115929296300920894",
+   "full_text": "Reminder that Binance paid $4.3bn to the US Gov to settle charges a few years ago\n\nthis hack is less than that so they should be able to cover it fully"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2115935798801391616"
+    ]
+   },
+   "conversation_id": "2115936225341137054",
+   "created_at": "2026-10-29T22:38:02.000Z",
+   "edit_history_tweet_ids": [
+    "2115936225341137054"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "description": "Compare assets held in tracked centralized exchange wallets, clean reserves, and net inflows. Reserve assets do not include exchange liabilities.",
+      "display_url": "defillama.com/cexs",
+      "end": 71,
+      "expanded_url": "https://defillama.com/cexs",
+      "images": [
+       {
+        "height": 630,
+        "url": "https://pbs.twimg.com/news_img/2133910561050198016/ghw6t2zD?format=jpg&name=orig",
+        "width": 1200
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2133910561050198016/ghw6t2zD?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 48,
+      "status": 200,
+      "title": "Crypto Exchange Reserves and Inflows - DefiLlama",
+      "unwound_url": "https://defillama.com/cexs",
+      "url": "https://t.co/JeDk2WYaoB"
+     },
+     {
+      "display_url": "pic.x.com/5z4nUUbMEI",
+      "end": 95,
+      "expanded_url": "https://x.com/0xngmi/status/2115936225341137054/photo/1",
+      "media_key": "3_2115935798801391616",
+      "start": 72,
+      "url": "https://t.co/5z4nUUbMEI"
+     }
+    ]
+   },
+   "id": "2115936225341137054",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 66,
+    "impression_count": 35749,
+    "like_count": 311,
+    "quote_count": 2,
+    "reply_count": 25,
+    "retweet_count": 26
+   },
+   "text": "You can track inflows/outflows from all CEXs on https://t.co/JeDk2WYaoB https://t.co/5z4nUUbMEI",
+   "url": "https://x.com/i/status/2115936225341137054",
+   "full_text": "You can track inflows/outflows from all CEXs on https://t.co/JeDk2WYaoB https://t.co/5z4nUUbMEI"
+  },
+  {
+   "conversation_id": "2116214905590133122",
+   "created_at": "2026-10-30T17:05:25.000Z",
+   "edit_history_tweet_ids": [
+    "2116214905590133122"
+   ],
+   "id": "2116214905590133122",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 235,
+    "impression_count": 81703,
+    "like_count": 1096,
+    "quote_count": 14,
+    "reply_count": 60,
+    "retweet_count": 36
+   },
+   "text": "MEV bots printed so hard over the last 24h\n\nTitanBuilder collected 24.7m in fees, it was so high compared to their daily fees that our systems initially blocked it as a data error\n\nThe huge capital dislocations from hacker actions and general panic created huge arb opportunities",
+   "url": "https://x.com/i/status/2116214905590133122",
+   "full_text": "MEV bots printed so hard over the last 24h\n\nTitanBuilder collected 24.7m in fees, it was so high compared to their daily fees that our systems initially blocked it as a data error\n\nThe huge capital dislocations from hacker actions and general panic created huge arb opportunities"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2116863057909383168"
+    ]
+   },
+   "conversation_id": "2116864334160687194",
+   "created_at": "2026-11-01T12:06:01.000Z",
+   "edit_history_tweet_ids": [
+    "2116864334160687194"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/VYeFAtoKD4",
+      "end": 161,
+      "expanded_url": "https://x.com/0xngmi/status/2116864334160687194/photo/1",
+      "media_key": "3_2116863057909383168",
+      "start": 138,
+      "url": "https://t.co/VYeFAtoKD4"
+     }
+    ]
+   },
+   "id": "2116864334160687194",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 101,
+    "impression_count": 146932,
+    "like_count": 1908,
+    "quote_count": 24,
+    "reply_count": 168,
+    "retweet_count": 92
+   },
+   "text": "Since Binance enabled withdrawals a few hours ago, only $2.5bn has been withdrawn\n\nthis is less than 2% of all their assets under custody https://t.co/VYeFAtoKD4",
+   "url": "https://x.com/i/status/2116864334160687194",
+   "full_text": "Since Binance enabled withdrawals a few hours ago, only $2.5bn has been withdrawn\n\nthis is less than 2% of all their assets under custody https://t.co/VYeFAtoKD4"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2121714341456031744"
+    ]
+   },
+   "conversation_id": "2121714360284570043",
+   "created_at": "2026-11-14T21:18:17.000Z",
+   "edit_history_tweet_ids": [
+    "2121714360284570043"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/9Xd23DMLGX",
+      "end": 55,
+      "expanded_url": "https://x.com/0xngmi/status/2121714360284570043/photo/1",
+      "media_key": "3_2121714341456031744",
+      "start": 32,
+      "url": "https://t.co/9Xd23DMLGX"
+     }
+    ]
+   },
+   "id": "2121714360284570043",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 2,
+    "impression_count": 8185,
+    "like_count": 159,
+    "quote_count": 0,
+    "reply_count": 28,
+    "retweet_count": 4
+   },
+   "text": "Waking up to another price drop https://t.co/9Xd23DMLGX",
+   "url": "https://x.com/i/status/2121714360284570043",
+   "full_text": "Waking up to another price drop https://t.co/9Xd23DMLGX"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2128446864437501952",
+     "3_2128447054020030464"
+    ]
+   },
+   "conversation_id": "2128448184305496573",
+   "created_at": "2026-12-03T11:16:06.000Z",
+   "edit_history_tweet_ids": [
+    "2128448184305496573"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/NADdrs3yoG",
+      "end": 298,
+      "expanded_url": "https://x.com/0xngmi/status/2128448184305496573/photo/1",
+      "media_key": "3_2128446864437501952",
+      "start": 275,
+      "url": "https://t.co/NADdrs3yoG"
+     },
+     {
+      "display_url": "pic.x.com/NADdrs3yoG",
+      "end": 298,
+      "expanded_url": "https://x.com/0xngmi/status/2128448184305496573/photo/2",
+      "media_key": "3_2128447054020030464",
+      "start": 275,
+      "url": "https://t.co/NADdrs3yoG"
+     }
+    ]
+   },
+   "id": "2128448184305496573",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 29,
+    "impression_count": 18986,
+    "like_count": 245,
+    "quote_count": 3,
+    "reply_count": 23,
+    "retweet_count": 20
+   },
+   "text": "NSA saying that adversaries are collecting information to be decrypted later once capabilities evolve\n\nUK gov pushing quantum migration by 2031\n\nIMO this is clearly not impacting crypto systems rn (but in 4y according to UK gov)\n\nyet everyone's panicking like it's immediate https://t.co/NADdrs3yoG",
+   "url": "https://x.com/i/status/2128448184305496573",
+   "full_text": "NSA saying that adversaries are collecting information to be decrypted later once capabilities evolve\n\nUK gov pushing quantum migration by 2031\n\nIMO this is clearly not impacting crypto systems rn (but in 4y according to UK gov)\n\nyet everyone's panicking like it's immediate https://t.co/NADdrs3yoG"
+  },
+  {
+   "conversation_id": "2128451185917173993",
+   "created_at": "2026-12-03T11:28:02.000Z",
+   "edit_history_tweet_ids": [
+    "2128451185917173993"
+   ],
+   "id": "2128451185917173993",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 18,
+    "impression_count": 24658,
+    "like_count": 612,
+    "quote_count": 5,
+    "reply_count": 29,
+    "retweet_count": 10
+   },
+   "text": "Over 200bn$ in crypto value has been wiped since Cloudflare CEO started tweeting\n\nThis has to be one of the most value destructive disclosures ever",
+   "url": "https://x.com/i/status/2128451185917173993",
+   "full_text": "Over 200bn$ in crypto value has been wiped since Cloudflare CEO started tweeting\n\nThis has to be one of the most value destructive disclosures ever"
+  },
+  {
+   "conversation_id": "2128830418199679095",
+   "created_at": "2026-12-04T12:34:58.000Z",
+   "edit_history_tweet_ids": [
+    "2128830418199679095"
+   ],
+   "id": "2128830418199679095",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 27,
+    "impression_count": 34604,
+    "like_count": 676,
+    "quote_count": 3,
+    "reply_count": 70,
+    "retweet_count": 14
+   },
+   "text": "Crypto teams have such high turnover that it's pretty common for me to open a 1 year old group chat and everyone in the other team is working at a different company now",
+   "url": "https://x.com/i/status/2128830418199679095",
+   "full_text": "Crypto teams have such high turnover that it's pretty common for me to open a 1 year old group chat and everyone in the other team is working at a different company now"
+  },
+  {
+   "conversation_id": "2129152479359099011",
+   "created_at": "2026-12-05T09:54:43.000Z",
+   "edit_history_tweet_ids": [
+    "2129152479359099011"
+   ],
+   "id": "2129152479359099011",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 9396,
+    "like_count": 201,
+    "quote_count": 0,
+    "reply_count": 15,
+    "retweet_count": 13
+   },
+   "text": "\"there's so much apathy in crypto, i wish ppl cared again\"\n\n*monkey paw curls*",
+   "url": "https://x.com/i/status/2129152479359099011",
+   "full_text": "\"there's so much apathy in crypto, i wish ppl cared again\"\n\n*monkey paw curls*"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2129158629840371712"
+    ]
+   },
+   "conversation_id": "2129159191348527296",
+   "created_at": "2026-12-05T10:21:23.000Z",
+   "edit_history_tweet_ids": [
+    "2129159191348527296"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/coU8Ah1ZKS",
+      "end": 203,
+      "expanded_url": "https://x.com/0xngmi/status/2129159191348527296/photo/1",
+      "media_key": "3_2129158629840371712",
+      "start": 180,
+      "url": "https://t.co/coU8Ah1ZKS"
+     }
+    ]
+   },
+   "id": "2129159191348527296",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 55,
+    "impression_count": 31827,
+    "like_count": 341,
+    "quote_count": 7,
+    "reply_count": 49,
+    "retweet_count": 22
+   },
+   "text": "liquidatable ETH positions in lending prototocols are surprisingly healthy rn\n\nliquidations would only start triggering at 1300$ and even then wouldnt be much, grows bigger at 1k$ https://t.co/coU8Ah1ZKS",
+   "url": "https://x.com/i/status/2129159191348527296",
+   "full_text": "liquidatable ETH positions in lending prototocols are surprisingly healthy rn\n\nliquidations would only start triggering at 1300$ and even then wouldnt be much, grows bigger at 1k$ https://t.co/coU8Ah1ZKS"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2129218510953873410"
+    ]
+   },
+   "conversation_id": "2129218520164819022",
+   "created_at": "2026-12-05T14:17:08.000Z",
+   "edit_history_tweet_ids": [
+    "2129218520164819022"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/7K045JuQrJ",
+      "end": 123,
+      "expanded_url": "https://x.com/0xngmi/status/2129218520164819022/photo/1",
+      "media_key": "3_2129218510953873410",
+      "start": 100,
+      "url": "https://t.co/7K045JuQrJ"
+     }
+    ]
+   },
+   "id": "2129218520164819022",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 64,
+    "impression_count": 38738,
+    "like_count": 581,
+    "quote_count": 10,
+    "reply_count": 39,
+    "retweet_count": 51
+   },
+   "text": "Right now 64.3% of all BTC sits in quantum safe addresses\n\nSo 35.7% of supply is exposed to quantum https://t.co/7K045JuQrJ",
+   "url": "https://x.com/i/status/2129218520164819022",
+   "full_text": "Right now 64.3% of all BTC sits in quantum safe addresses\n\nSo 35.7% of supply is exposed to quantum https://t.co/7K045JuQrJ"
+  },
+  {
+   "conversation_id": "2129259452171788505",
+   "created_at": "2026-12-05T16:59:47.000Z",
+   "edit_history_tweet_ids": [
+    "2129259452171788505"
+   ],
+   "id": "2129259452171788505",
+   "lang": "en",
+   "note_tweet": {
+    "text": "rn there's 7.18m BTC (35%) in non-quantum-safe addresses, split between:\n\nSatoshi: 5.47%\nPre 2012 miners: 2.87% (likely will never move)\nWBTC and other BTC wrappers: 1.05%\nBinance: 2.89%\nOther CEXs: 3.61%\nETFs: 1.93%\n\nIf CEXs, WBTC and ETFs upgrade to quantum-safe addresses, and we assume satoshi and old miners are irrecoverable\n\nOnly 17.80% of supply will be left exposed to quantum\n\nIf half of that upgrades to quantum safe, thats only 8.9% of total BTC supply that would be left at risk, a transition would be viable"
+   },
+   "public_metrics": {
+    "bookmark_count": 39,
+    "impression_count": 33442,
+    "like_count": 288,
+    "quote_count": 4,
+    "reply_count": 22,
+    "retweet_count": 17
+   },
+   "text": "rn there's 7.18m BTC (35%) in non-quantum-safe addresses, split between:\n\nSatoshi: 5.47%\nPre 2012 miners: 2.87% (likely will never move)\nWBTC and other BTC wrappers: 1.05%\nBinance: 2.89%\nOther CEXs: 3.61%\nETFs: 1.93%\n\nIf CEXs, WBTC and ETFs upgrade to quantum-safe addresses, and",
+   "url": "https://x.com/i/status/2129259452171788505",
+   "full_text": "rn there's 7.18m BTC (35%) in non-quantum-safe addresses, split between:\n\nSatoshi: 5.47%\nPre 2012 miners: 2.87% (likely will never move)\nWBTC and other BTC wrappers: 1.05%\nBinance: 2.89%\nOther CEXs: 3.61%\nETFs: 1.93%\n\nIf CEXs, WBTC and ETFs upgrade to quantum-safe addresses, and we assume satoshi and old miners are irrecoverable\n\nOnly 17.80% of supply will be left exposed to quantum\n\nIf half of that upgrades to quantum safe, thats only 8.9% of total BTC supply that would be left at risk, a transition would be viable"
+  },
+  {
+   "conversation_id": "2129274983964909820",
+   "created_at": "2026-12-05T18:01:30.000Z",
+   "edit_history_tweet_ids": [
+    "2129274983964909820"
+   ],
+   "id": "2129274983964909820",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 30,
+    "impression_count": 35784,
+    "like_count": 381,
+    "quote_count": 6,
+    "reply_count": 20,
+    "retweet_count": 19
+   },
+   "text": "Seeing claims about long timelines for quantum migration because of all the txs needed to migrate and BTC throughput\n\nBut BTC holdings are very concentrated/top heavy\n\nin just 1 day you could migrate 89.1% of all quantum vulnerable addresses\n95% within 1 month",
+   "url": "https://x.com/i/status/2129274983964909820",
+   "full_text": "Seeing claims about long timelines for quantum migration because of all the txs needed to migrate and BTC throughput\n\nBut BTC holdings are very concentrated/top heavy\n\nin just 1 day you could migrate 89.1% of all quantum vulnerable addresses\n95% within 1 month"
+  },
+  {
+   "conversation_id": "2129282258934940111",
+   "created_at": "2026-12-05T18:30:25.000Z",
+   "edit_history_tweet_ids": [
+    "2129282258934940111"
+   ],
+   "id": "2129282258934940111",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 29,
+    "impression_count": 27657,
+    "like_count": 555,
+    "quote_count": 8,
+    "reply_count": 67,
+    "retweet_count": 41
+   },
+   "text": "Reminder that the cryptography attacks being discussed would require insane amounts of energy per address\n\nIf an attack to one address costs 100m$ and the address holds less than that, its unprofitable\n\nSo address holdings just need to stay below attack cost",
+   "url": "https://x.com/i/status/2129282258934940111",
+   "full_text": "Reminder that the cryptography attacks being discussed would require insane amounts of energy per address\n\nIf an attack to one address costs 100m$ and the address holds less than that, its unprofitable\n\nSo address holdings just need to stay below attack cost"
+  },
+  {
+   "conversation_id": "2129897053547569308",
+   "created_at": "2026-12-07T11:13:23.000Z",
+   "edit_history_tweet_ids": [
+    "2129897053547569308"
+   ],
+   "id": "2129897053547569308",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 42,
+    "impression_count": 36967,
+    "like_count": 546,
+    "quote_count": 7,
+    "reply_count": 45,
+    "retweet_count": 30
+   },
+   "text": "Lately been seeing some malicious PRs in our repos\n\nAn attacker will create a legit PR and then sneak in some changes that add a drainer or some malware into the code\n\nThis never happened before, low costs of labour are enabling new attacks",
+   "url": "https://x.com/i/status/2129897053547569308",
+   "full_text": "Lately been seeing some malicious PRs in our repos\n\nAn attacker will create a legit PR and then sneak in some changes that add a drainer or some malware into the code\n\nThis never happened before, low costs of labour are enabling new attacks"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2130241840792129536"
+    ]
+   },
+   "conversation_id": "2130242336986890312",
+   "created_at": "2026-12-08T10:05:25.000Z",
+   "edit_history_tweet_ids": [
+    "2130242336986890312"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "description": "Track how far Bitcoin, Ethereum, Solana, XRP and other major chains are on moving user accounts to post-quantum cryptography (PQC): the stage each has reached, what holders can use today, the post-quantum scheme each has picked, and which account keys are exposed.",
+      "display_url": "defillama.com/quantum-readin…",
+      "end": 197,
+      "expanded_url": "https://defillama.com/quantum-readiness",
+      "images": [
+       {
+        "height": 630,
+        "url": "https://pbs.twimg.com/news_img/2132881471199137792/03i8PYgs?format=jpg&name=orig",
+        "width": 1200
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2132881471199137792/03i8PYgs?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 174,
+      "status": 200,
+      "title": "Quantum Readiness by Chain: Bitcoin, Ethereum, Solana & More - DefiLlama",
+      "unwound_url": "https://defillama.com/quantum-readiness",
+      "url": "https://t.co/Q2CSjtRwKM"
+     },
+     {
+      "display_url": "pic.x.com/FxhCUU2dma",
+      "end": 221,
+      "expanded_url": "https://x.com/0xngmi/status/2130242336986890312/photo/1",
+      "media_key": "3_2130241840792129536",
+      "start": 198,
+      "url": "https://t.co/FxhCUU2dma"
+     }
+    ]
+   },
+   "id": "2130242336986890312",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 292,
+    "impression_count": 133649,
+    "like_count": 1335,
+    "quote_count": 42,
+    "reply_count": 170,
+    "retweet_count": 174
+   },
+   "text": "We now track quantum readiness by chain\n\nWe track:\n- Current exposure\n- Status of proposals to move to quantum safe\n- When keys gets exposed\n- Proposed post quantum schemes\n\nhttps://t.co/Q2CSjtRwKM https://t.co/FxhCUU2dma",
+   "url": "https://x.com/i/status/2130242336986890312",
+   "full_text": "We now track quantum readiness by chain\n\nWe track:\n- Current exposure\n- Status of proposals to move to quantum safe\n- When keys gets exposed\n- Proposed post quantum schemes\n\nhttps://t.co/Q2CSjtRwKM https://t.co/FxhCUU2dma"
+  },
+  {
+   "conversation_id": "2131042388781223967",
+   "created_at": "2026-12-10T15:04:32.000Z",
+   "edit_history_tweet_ids": [
+    "2131042388781223967"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/defillama/stat…",
+      "end": 175,
+      "expanded_url": "https://twitter.com/defillama/status/2131023937249194011",
+      "start": 152,
+      "url": "https://t.co/SL3MkOChls"
+     }
+    ]
+   },
+   "id": "2131042388781223967",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 16,
+    "impression_count": 9814,
+    "like_count": 192,
+    "quote_count": 1,
+    "reply_count": 23,
+    "retweet_count": 11
+   },
+   "referenced_tweets": [
+    {
+     "id": "2131023937249194011",
+     "type": "quoted"
+    }
+   ],
+   "text": "Since we launched it a few days ago, our quantum readiness tracker has been the top 1 page by visits on defillama\n\nEveryone is keeping track of quantum https://t.co/SL3MkOChls",
+   "url": "https://x.com/i/status/2131042388781223967",
+   "full_text": "Since we launched it a few days ago, our quantum readiness tracker has been the top 1 page by visits on defillama\n\nEveryone is keeping track of quantum https://t.co/SL3MkOChls"
+  },
+  {
+   "conversation_id": "2132487464983969923",
+   "created_at": "2026-12-14T14:46:46.000Z",
+   "edit_history_tweet_ids": [
+    "2132487464983969923"
+   ],
+   "id": "2132487464983969923",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 8,
+    "impression_count": 9819,
+    "like_count": 99,
+    "quote_count": 0,
+    "reply_count": 20,
+    "retweet_count": 2
+   },
+   "text": "Kinda funny that ppl thought that AI collapsing the cost of video creation would lead to an explosion of non-commercial art\n\nBut actually the bulk of it is stuff like ai fruit slop, since 0 cost means you can hill climb on making the most addictive content ever",
+   "url": "https://x.com/i/status/2132487464983969923",
+   "full_text": "Kinda funny that ppl thought that AI collapsing the cost of video creation would lead to an explosion of non-commercial art\n\nBut actually the bulk of it is stuff like ai fruit slop, since 0 cost means you can hill climb on making the most addictive content ever"
+  },
+  {
+   "conversation_id": "2134283894719701249",
+   "created_at": "2026-12-19T13:45:08.000Z",
+   "edit_history_tweet_ids": [
+    "2134283894719701249"
+   ],
+   "id": "2134283894719701249",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 29,
+    "impression_count": 25229,
+    "like_count": 345,
+    "quote_count": 3,
+    "reply_count": 26,
+    "retweet_count": 9
+   },
+   "text": "10 months ago we decided to rebuild our whole yield dataset, which we had been building for 4 years, to get the accuracy you get when depositing directly\n\nWe just finally reached 90% verified coverage\n\nNow there's at least 2bn being actively allocated in defi based on this data",
+   "url": "https://x.com/i/status/2134283894719701249",
+   "full_text": "10 months ago we decided to rebuild our whole yield dataset, which we had been building for 4 years, to get the accuracy you get when depositing directly\n\nWe just finally reached 90% verified coverage\n\nNow there's at least 2bn being actively allocated in defi based on this data"
+  }
+ ],
+ "media": {
+  "3_2010080563495919617": {
+   "height": 1500,
+   "media_key": "3_2010080563495919617",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G-U9n2UXYAEe8qy.jpg",
+   "width": 1491
+  },
+  "3_2006918701279268864": {
+   "height": 626,
+   "media_key": "3_2006918701279268864",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G9oB7PrW0AA3zbY.jpg",
+   "width": 1572
+  },
+  "3_2024624348070281216": {
+   "height": 497,
+   "media_key": "3_2024624348070281216",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HBjpHh5WAAA6tTN.png",
+   "width": 750
+  },
+  "13_2022297412987957248": {
+   "height": 1080,
+   "media_key": "13_2022297412987957248",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2022297412987957248/img/sDh05a0uIMrC7YS8.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "3_2021653269039497217": {
+   "height": 443,
+   "media_key": "3_2021653269039497217",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HA5a7-AbQAEb9dn.jpg",
+   "width": 1365
+  },
+  "3_2037248892031688705": {
+   "height": 501,
+   "media_key": "3_2037248892031688705",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HEXDEtCbYAEAGo3.jpg",
+   "width": 1060
+  },
+  "3_2036189035559813120": {
+   "height": 133,
+   "media_key": "3_2036189035559813120",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HEH_I8AWgAAiZk4.png",
+   "width": 875
+  },
+  "3_2035816876840738816": {
+   "height": 575,
+   "media_key": "3_2035816876840738816",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HECsqcvWYAAla4d.jpg",
+   "width": 1225
+  },
+  "3_2035817013034049536": {
+   "height": 658,
+   "media_key": "3_2035817013034049536",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HECsyYGXYAAjc2u.png",
+   "width": 818
+  },
+  "13_2035817556133511168": {
+   "height": 460,
+   "media_key": "13_2035817556133511168",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2035817556133511168/img/iF_a8Y2q9ERJPIIA.jpg",
+   "type": "video",
+   "width": 884
+  },
+  "3_2034835008481890305": {
+   "height": 571,
+   "media_key": "3_2034835008481890305",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HD0vqMEXkAEIX7j.png",
+   "width": 1250
+  },
+  "3_2032180507988148225": {
+   "height": 416,
+   "media_key": "3_2032180507988148225",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HDPBZ7IbQAEvrOG.png",
+   "width": 898
+  },
+  "3_2030014999012196353": {
+   "height": 1348,
+   "media_key": "3_2030014999012196353",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HCwP4tjWQAEp3pd.png",
+   "width": 1312
+  },
+  "3_2028159110965800963": {
+   "height": 1440,
+   "media_key": "3_2028159110965800963",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HCV39z0WsAMqf2T.png",
+   "width": 2560
+  },
+  "3_2048051879016538112": {
+   "height": 151,
+   "media_key": "3_2048051879016538112",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HGwkVTpaIAALpUl.png",
+   "width": 490
+  },
+  "3_2047747345987645440": {
+   "height": 333,
+   "media_key": "3_2047747345987645440",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HGsPXJtXsAA-Enc.png",
+   "width": 1060
+  },
+  "3_2047659817926320128": {
+   "height": 958,
+   "media_key": "3_2047659817926320128",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HGq_wWRW4AA_blj.jpg",
+   "width": 1040
+  },
+  "3_2046125326258892800": {
+   "height": 202,
+   "media_key": "3_2046125326258892800",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HGVMJLWXcAAYccF.png",
+   "width": 737
+  },
+  "3_2045888794407186432": {
+   "height": 522,
+   "media_key": "3_2045888794407186432",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HGR1BNiXsAA175n.jpg",
+   "width": 1231
+  },
+  "3_2045853077882728449": {
+   "height": 596,
+   "media_key": "3_2045853077882728449",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HGRUiPHW8AEXdLM.jpg",
+   "width": 933
+  },
+  "3_2045853309471510528": {
+   "height": 596,
+   "media_key": "3_2045853309471510528",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HGRUvt2bUAAN4wH.jpg",
+   "width": 933
+  },
+  "3_2044767287513919488": {
+   "height": 386,
+   "media_key": "3_2044767287513919488",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HGB5A6ybMAAVwtc.png",
+   "width": 1011
+  },
+  "3_2071472988906549248": {
+   "height": 853,
+   "media_key": "3_2071472988906549248",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HL9ZtVGXcAAVtfh.jpg",
+   "width": 1156
+  },
+  "3_2067232891730329600": {
+   "height": 957,
+   "media_key": "3_2067232891730329600",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HLBJXMOXAAA8phv.jpg",
+   "width": 1080
+  },
+  "3_2067010890151387136": {
+   "height": 323,
+   "media_key": "3_2067010890151387136",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HK9_c_5WYAAJ4rY.png",
+   "width": 535
+  },
+  "3_2061891424384131072": {
+   "height": 120,
+   "media_key": "3_2061891424384131072",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HJ1PU3vXIAAabwO.png",
+   "width": 938
+  },
+  "3_2074205133315969024": {
+   "height": 922,
+   "media_key": "3_2074205133315969024",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HMkOlEKXEAAU3DM.jpg",
+   "width": 891
+  },
+  "3_2072618687694061569": {
+   "height": 600,
+   "media_key": "3_2072618687694061569",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HMNrtxrXQAE0s9f.jpg",
+   "width": 1398
+  },
+  "3_2093221044261625856": {
+   "height": 390,
+   "media_key": "3_2093221044261625856",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HQydcwuWIAACufZ.png",
+   "width": 872
+  },
+  "3_2100019619339649024": {
+   "height": 746,
+   "media_key": "3_2100019619339649024",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HSTEt6gXQAAxscA.png",
+   "width": 591
+  },
+  "3_2115935798801391616": {
+   "height": 576,
+   "media_key": "3_2115935798801391616",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HV1QZfcW4AAxlwN.png",
+   "width": 883
+  },
+  "3_2114755842822041600": {
+   "height": 785,
+   "media_key": "3_2114755842822041600",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HVkfPA4W8AAIuf2.jpg",
+   "width": 1197
+  },
+  "3_2114756306020040704": {
+   "height": 501,
+   "media_key": "3_2114756306020040704",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HVkfp-bXgAArloA.jpg",
+   "width": 1237
+  },
+  "3_2114756752805691392": {
+   "height": 492,
+   "media_key": "3_2114756752805691392",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HVkgD-1XgAAPY5N.jpg",
+   "width": 1247
+  },
+  "3_2114065911262904320": {
+   "height": 455,
+   "media_key": "3_2114065911262904320",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HVarvtiWgAAXP1f.png",
+   "width": 881
+  },
+  "3_2114075885590437888": {
+   "height": 421,
+   "media_key": "3_2114075885590437888",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HVa00SzWYAAggTv.png",
+   "width": 847
+  },
+  "3_2121714341456031744": {
+   "height": 464,
+   "media_key": "3_2121714341456031744",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HXHX88VWsAAGOxW.jpg",
+   "width": 660
+  },
+  "3_2116863057909383168": {
+   "height": 133,
+   "media_key": "3_2116863057909383168",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HWCbvEzWAAAzlv2.png",
+   "width": 588
+  },
+  "3_2130241840792129536": {
+   "height": 1012,
+   "media_key": "3_2130241840792129536",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HZAjqu4W0AA5tJi.jpg",
+   "width": 1625
+  },
+  "3_2129218510953873410": {
+   "height": 931,
+   "media_key": "3_2129218510953873410",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HYyA9GKXgAIJDsw.jpg",
+   "width": 1151
+  },
+  "3_2129158629840371712": {
+   "height": 648,
+   "media_key": "3_2129158629840371712",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HYxKfjoXwAAssAO.jpg",
+   "width": 927
+  },
+  "3_2128446864437501952": {
+   "height": 793,
+   "media_key": "3_2128446864437501952",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HYnDJW4XYAAypGi.jpg",
+   "width": 930
+  },
+  "3_2128447054020030464": {
+   "height": 212,
+   "media_key": "3_2128447054020030464",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HYnDUZIXMAADiQG.jpg",
+   "width": 926
+  }
+ },
+ "pull_notes": "Highlights pull: monthly search windows (plus backfill windows where needed), query from:0xngmi -is:retweet -is:reply, up to 25 most recent posts per window. Original posts and quotes only. Not a complete archive."
+}

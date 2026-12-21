@@ -1,0 +1,410 @@
+{
+  "2026-01": [
+    {
+      "id": "M01-0",
+      "date": "2026-01-06",
+      "day": 6,
+      "w": 2048,
+      "h": 2048,
+      "path": "/workspace/stacy-magazine/media/2026-01/2026-01-06_2008574837384466490_0_photo.jpg"
+    },
+    {
+      "id": "M01-1",
+      "date": "2026-01-29",
+      "day": 29,
+      "w": 2048,
+      "h": 2048,
+      "path": "/workspace/stacy-magazine/media/2026-01/2026-01-29_2016841773424005388_0_photo.jpg"
+    },
+    {
+      "id": "M01-2",
+      "date": "2026-01-08",
+      "day": 8,
+      "w": 2048,
+      "h": 2048,
+      "path": "/workspace/stacy-magazine/media/2026-01/2026-01-08_2009223331820839310_0_photo.jpg"
+    },
+    {
+      "id": "M01-3",
+      "date": "2026-01-04",
+      "day": 4,
+      "w": 2048,
+      "h": 2048,
+      "path": "/workspace/stacy-magazine/media/2026-01/2026-01-04_2007761948092583949_0_photo.jpg"
+    }
+  ],
+  "2026-02": [
+    {
+      "id": "M02-0",
+      "date": "2026-02-09",
+      "day": 9,
+      "w": 2048,
+      "h": 1599,
+      "path": "/workspace/stacy-magazine/media/2026-02/2026-02-09_2020860755348975948_0_photo.jpg"
+    },
+    {
+      "id": "M02-1",
+      "date": "2026-02-03",
+      "day": 3,
+      "w": 2048,
+      "h": 2048,
+      "path": "/workspace/stacy-magazine/media/2026-02/2026-02-03_2018628295143960649_0_photo.jpg"
+    },
+    {
+      "id": "M02-2",
+      "date": "2026-02-20",
+      "day": 20,
+      "w": 2048,
+      "h": 2048,
+      "path": "/workspace/stacy-magazine/media/2026-02/2026-02-20_2024884512518537356_0_photo.jpg"
+    },
+    {
+      "id": "M02-3",
+      "date": "2026-02-17",
+      "day": 17,
+      "w": 2048,
+      "h": 2048,
+      "path": "/workspace/stacy-magazine/media/2026-02/2026-02-17_2023740992965537939_0_photo.jpg"
+    }
+  ],
+  "2026-03": [
+    {
+      "id": "M03-0",
+      "date": "2026-03-05",
+      "day": 5,
+      "w": 1200,
+      "h": 675,
+      "path": "/workspace/stacy-magazine/media/2026-03/2026-03-05_2029588308112863554_0_video.jpg"
+    },
+    {
+      "id": "M03-1",
+      "date": "2026-03-13",
+      "day": 13,
+      "w": 2048,
+      "h": 2048,
+      "path": "/workspace/stacy-magazine/media/2026-03/2026-03-13_2032349201884160164_0_photo.jpg"
+    },
+    {
+      "id": "M03-2",
+      "date": "2026-03-10",
+      "day": 10,
+      "w": 1400,
+      "h": 1056,
+      "path": "/workspace/stacy-magazine/media/2026-03/2026-03-10_2031338549409362267_0_photo.jpg"
+    },
+    {
+      "id": "M03-3",
+      "date": "2026-03-10",
+      "day": 10,
+      "w": 800,
+      "h": 1200,
+      "path": "/workspace/stacy-magazine/media/2026-03/2026-03-10_2031418827670696070_0_photo.jpg"
+    }
+  ],
+  "2026-04": [
+    {
+      "id": "M04-0",
+      "date": "2026-04-17",
+      "day": 17,
+      "w": 1536,
+      "h": 2048,
+      "path": "/workspace/stacy-magazine/media/2026-04/2026-04-17_2045035545957732739_0_photo.jpg"
+    },
+    {
+      "id": "M04-1",
+      "date": "2026-04-09",
+      "day": 9,
+      "w": 736,
+      "h": 551,
+      "path": "/workspace/stacy-magazine/media/2026-04/2026-04-09_2042340288560316829_0_photo.png"
+    },
+    {
+      "id": "M04-2",
+      "date": "2026-04-08",
+      "day": 8,
+      "w": 1536,
+      "h": 2048,
+      "path": "/workspace/stacy-magazine/media/2026-04/2026-04-08_2042007057801617773_0_photo.jpg"
+    },
+    {
+      "id": "M04-3",
+      "date": "2026-04-28",
+      "day": 28,
+      "w": 1200,
+      "h": 675,
+      "path": "/workspace/stacy-magazine/media/2026-04/2026-04-28_2049138958882558298_0_video.jpg"
+    }
+  ],
+  "2026-05": [
+    {
+      "id": "M05-0",
+      "date": "2026-05-12",
+      "day": 12,
+      "w": 1528,
+      "h": 1512,
+      "path": "/workspace/stacy-magazine/media/2026-05/2026-05-12_2054262344465920279_0_photo.jpg"
+    },
+    {
+      "id": "M05-1",
+      "date": "2026-05-21",
+      "day": 21,
+      "w": 1200,
+      "h": 675,
+      "path": "/workspace/stacy-magazine/media/2026-05/2026-05-21_2057553073757884642_0_video.jpg"
+    },
+    {
+      "id": "M05-2",
+      "date": "2026-05-12",
+      "day": 12,
+      "w": 1080,
+      "h": 1080,
+      "path": "/workspace/stacy-magazine/media/2026-05/2026-05-12_2054112859093885034_0_photo.jpg"
+    },
+    {
+      "id": "M05-3",
+      "date": "2026-05-29",
+      "day": 29,
+      "w": 1098,
+      "h": 965,
+      "path": "/workspace/stacy-magazine/media/2026-05/2026-05-29_2060361025564901474_0_photo.png"
+    }
+  ],
+  "2026-06": [
+    {
+      "id": "M06-0",
+      "date": "2026-06-24",
+      "day": 24,
+      "w": 640,
+      "h": 853,
+      "path": "/workspace/stacy-magazine/media/2026-06/2026-06-24_2069821609909834013_0_photo.png"
+    },
+    {
+      "id": "M06-1",
+      "date": "2026-06-18",
+      "day": 18,
+      "w": 2048,
+      "h": 2048,
+      "path": "/workspace/stacy-magazine/media/2026-06/2026-06-18_2067606015051473320_0_photo.jpg"
+    },
+    {
+      "id": "M06-2",
+      "date": "2026-06-02",
+      "day": 2,
+      "w": 1536,
+      "h": 1536,
+      "path": "/workspace/stacy-magazine/media/2026-06/2026-06-02_2061900413759336676_0_photo.jpg"
+    },
+    {
+      "id": "M06-3",
+      "date": "2026-06-01",
+      "day": 1,
+      "w": 592,
+      "h": 442,
+      "path": "/workspace/stacy-magazine/media/2026-06/2026-06-01_2061454735740481745_1_photo.png"
+    }
+  ],
+  "2026-07": [
+    {
+      "id": "M07-0",
+      "date": "2026-07-06",
+      "day": 6,
+      "w": 1200,
+      "h": 600,
+      "path": "/workspace/stacy-magazine/media/2026-07/2026-07-06_2074179827440177579_0_photo.jpg"
+    },
+    {
+      "id": "M07-1",
+      "date": "2026-07-18",
+      "day": 18,
+      "w": 1672,
+      "h": 941,
+      "path": "/workspace/stacy-magazine/media/2026-07/2026-07-18_2078335555004416509_0_photo.jpg"
+    },
+    {
+      "id": "M07-2",
+      "date": "2026-07-31",
+      "day": 31,
+      "w": 1200,
+      "h": 800,
+      "path": "/workspace/stacy-magazine/media/2026-07/2026-07-31_2083176132371984456_0_photo.jpg"
+    },
+    {
+      "id": "M07-3",
+      "date": "2026-07-06",
+      "day": 6,
+      "w": 2048,
+      "h": 2048,
+      "path": "/workspace/stacy-magazine/media/2026-07/2026-07-06_2074014488194691367_0_photo.jpg"
+    }
+  ],
+  "2026-08": [
+    {
+      "id": "M08-0",
+      "date": "2026-08-27",
+      "day": 27,
+      "w": 1000,
+      "h": 762,
+      "path": "/workspace/stacy-magazine/media/2026-08/2026-08-27_2092907226109526324_0_photo.jpg"
+    },
+    {
+      "id": "M08-1",
+      "date": "2026-08-20",
+      "day": 20,
+      "w": 1200,
+      "h": 772,
+      "path": "/workspace/stacy-magazine/media/2026-08/2026-08-20_2090413797592953125_0_photo.jpg"
+    },
+    {
+      "id": "M08-2",
+      "date": "2026-08-10",
+      "day": 10,
+      "w": 1334,
+      "h": 830,
+      "path": "/workspace/stacy-magazine/media/2026-08/2026-08-10_2086815840293556255_0_photo.png"
+    },
+    {
+      "id": "M08-3",
+      "date": "2026-08-11",
+      "day": 11,
+      "w": 1184,
+      "h": 1758,
+      "path": "/workspace/stacy-magazine/media/2026-08/2026-08-11_2087183524935942651_1_photo.jpg"
+    }
+  ],
+  "2026-09": [
+    {
+      "id": "M09-0",
+      "date": "2026-09-05",
+      "day": 5,
+      "w": 1280,
+      "h": 720,
+      "path": "/workspace/stacy-magazine/media/2026-09/2026-09-05_2096298572346261766_0_photo.jpg"
+    },
+    {
+      "id": "M09-1",
+      "date": "2026-09-30",
+      "day": 30,
+      "w": 1200,
+      "h": 1600,
+      "path": "/workspace/stacy-magazine/media/2026-09/2026-09-30_2105315217144213800_0_photo.jpg"
+    },
+    {
+      "id": "M09-2",
+      "date": "2026-09-30",
+      "day": 30,
+      "w": 600,
+      "h": 754,
+      "path": "/workspace/stacy-magazine/media/2026-09/2026-09-30_2105315217144213800_1_photo.png"
+    },
+    {
+      "id": "M09-3",
+      "date": "2026-09-30",
+      "day": 30,
+      "w": 2048,
+      "h": 1280,
+      "path": "/workspace/stacy-magazine/media/2026-09/2026-09-30_2105198474648342822_0_photo.jpg"
+    }
+  ],
+  "2026-10": [
+    {
+      "id": "M10-0",
+      "date": "2026-10-12",
+      "day": 12,
+      "w": 2048,
+      "h": 1404,
+      "path": "/workspace/stacy-magazine/media/2026-10/2026-10-12_2109655775731933365_0_photo.jpg"
+    },
+    {
+      "id": "M10-1",
+      "date": "2026-10-06",
+      "day": 6,
+      "w": 960,
+      "h": 720,
+      "path": "/workspace/stacy-magazine/media/2026-10/2026-10-06_2107429052508479654_0_photo.jpg"
+    },
+    {
+      "id": "M10-2",
+      "date": "2026-10-15",
+      "day": 15,
+      "w": 1672,
+      "h": 941,
+      "path": "/workspace/stacy-magazine/media/2026-10/2026-10-15_2110728007992443084_0_photo.jpg"
+    },
+    {
+      "id": "M10-3",
+      "date": "2026-10-01",
+      "day": 1,
+      "w": 1526,
+      "h": 1524,
+      "path": "/workspace/stacy-magazine/media/2026-10/2026-10-01_2105508741387018720_0_photo.jpg"
+    }
+  ],
+  "2026-11": [
+    {
+      "id": "M11-0",
+      "date": "2026-11-05",
+      "day": 5,
+      "w": 1576,
+      "h": 950,
+      "path": "/workspace/stacy-magazine/media/2026-11/2026-11-05_2118352644356157612_0_photo.jpg"
+    },
+    {
+      "id": "M11-1",
+      "date": "2026-11-20",
+      "day": 20,
+      "w": 1200,
+      "h": 675,
+      "path": "/workspace/stacy-magazine/media/2026-11/2026-11-20_2123898176998605136_0_video.jpg"
+    },
+    {
+      "id": "M11-2",
+      "date": "2026-11-20",
+      "day": 20,
+      "w": 1200,
+      "h": 675,
+      "path": "/workspace/stacy-magazine/media/2026-11/2026-11-20_2123836851396182371_0_video.jpg"
+    },
+    {
+      "id": "M11-3",
+      "date": "2026-11-27",
+      "day": 27,
+      "w": 675,
+      "h": 1200,
+      "path": "/workspace/stacy-magazine/media/2026-11/2026-11-27_2126275881404715030_0_video.jpg"
+    }
+  ],
+  "2026-12": [
+    {
+      "id": "M12-0",
+      "date": "2026-12-08",
+      "day": 8,
+      "w": 1200,
+      "h": 822,
+      "path": "/workspace/stacy-magazine/media/2026-12/2026-12-08_2130391739592761486_0_video.jpg"
+    },
+    {
+      "id": "M12-1",
+      "date": "2026-12-10",
+      "day": 10,
+      "w": 1086,
+      "h": 1448,
+      "path": "/workspace/stacy-magazine/media/2026-12/2026-12-10_2131078246762721786_0_photo.jpg"
+    },
+    {
+      "id": "M12-2",
+      "date": "2026-12-06",
+      "day": 6,
+      "w": 1688,
+      "h": 1688,
+      "path": "/workspace/stacy-magazine/media/2026-12/2026-12-06_2129595475422753203_0_photo.jpg"
+    },
+    {
+      "id": "M12-3",
+      "date": "2026-12-13",
+      "day": 13,
+      "w": 1080,
+      "h": 1350,
+      "path": "/workspace/stacy-magazine/media/2026-12/2026-12-13_2132132190993699149_0_photo.jpg"
+    }
+  ]
+}

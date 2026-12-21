@@ -1,0 +1,843 @@
+{
+ "user": {
+  "created_at": "2023-02-05T15:46:00.000Z",
+  "description": "@hyperliquidx building a pretty good house for all finance",
+  "entities": {
+   "description": {
+    "mentions": [
+     {
+      "end": 13,
+      "start": 0,
+      "username": "hyperliquidx"
+     }
+    ]
+   },
+   "url": {
+    "urls": [
+     {
+      "display_url": "hl.xyz",
+      "end": 23,
+      "expanded_url": "http://hl.xyz",
+      "start": 0,
+      "url": "https://t.co/Hoe6GYVwQR"
+     }
+    ]
+   }
+  },
+  "id": "1622260212798291972",
+  "name": "jeff.hl",
+  "profile_banner_url": "https://pbs.twimg.com/profile_banners/1622260212798291972/1683559799",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/1972330511361314816/6CB8R60R_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+   "followers_count": 158072,
+   "following_count": 108,
+   "like_count": 3056,
+   "listed_count": 1954,
+   "media_count": 101,
+   "tweet_count": 1327
+  },
+  "url": "https://t.co/Hoe6GYVwQR",
+  "username": "chameleon_jeff",
+  "verified": true,
+  "verified_type": "blue"
+ },
+ "total_posts": 20,
+ "pull_mode": "highlights",
+ "posts": [
+  {
+   "created_at": "2026-01-01T18:02:56.000Z",
+   "edit_history_tweet_ids": [
+    "2006788242713227395"
+   ],
+   "id": "2006788242713227395",
+   "public_metrics": {
+    "bookmark_count": 326,
+    "impression_count": 860582,
+    "like_count": 4841,
+    "quote_count": 195,
+    "reply_count": 734,
+    "retweet_count": 823
+   },
+   "referenced_tweets": [
+    {
+     "id": "1751692534483505649",
+     "type": "quoted"
+    }
+   ],
+   "text": "Integrity has always been one of Hyperliquid's core values.\n\nThe house of all finance must be credibly neutral. This means no private investors, no market maker deals, and no protocol fees to any company. \n\nThe initial state of any blockchain is a crucial part of its story that https://t.co/5Y4hKknJDP",
+   "url": "https://x.com/i/status/2006788242713227395",
+   "note_tweet": {
+    "text": "Integrity has always been one of Hyperliquid's core values.\n\nThe house of all finance must be credibly neutral. This means no private investors, no market maker deals, and no protocol fees to any company. \n\nThe initial state of any blockchain is a crucial part of its story that can never be erased. The original ethos of Bitcoin was a permissionless network accessible to all. Hyperliquid's genesis distribution followed this spirit, going entirely to early users with core contributors excluded. The full distribution is verifiable onchain without obfuscation.\n\nThis principle of fairness frustrates a few users and builders who are used to special treatment. It means that Labs has zero tolerance for team members with integrity yellow flags. It means we do things the hard way as a community. But the world deserves a financial system owned by the people, where fairness to all users is in the DNA. Nothing else is worth building."
+   },
+   "full_text": "Integrity has always been one of Hyperliquid's core values.\n\nThe house of all finance must be credibly neutral. This means no private investors, no market maker deals, and no protocol fees to any company. \n\nThe initial state of any blockchain is a crucial part of its story that can never be erased. The original ethos of Bitcoin was a permissionless network accessible to all. Hyperliquid's genesis distribution followed this spirit, going entirely to early users with core contributors excluded. The full distribution is verifiable onchain without obfuscation.\n\nThis principle of fairness frustrates a few users and builders who are used to special treatment. It means that Labs has zero tolerance for team members with integrity yellow flags. It means we do things the hard way as a community. But the world deserves a financial system owned by the people, where fairness to all users is in the DNA. Nothing else is worth building."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2015819457671614464"
+    ]
+   },
+   "created_at": "2026-01-26T16:12:52.000Z",
+   "edit_history_tweet_ids": [
+    "2015820241524379991"
+   ],
+   "id": "2015820241524379991",
+   "public_metrics": {
+    "bookmark_count": 574,
+    "impression_count": 1303054,
+    "like_count": 6123,
+    "quote_count": 332,
+    "reply_count": 749,
+    "retweet_count": 1014
+   },
+   "referenced_tweets": [
+    {
+     "id": "2015812710483845519",
+     "type": "quoted"
+    }
+   ],
+   "text": "Hyperliquid has quietly achieved an important milestone of becoming the most liquid venue for crypto price discovery in the world. See below for side by side comparison of BTC perps on Binance (left) and Hyperliquid (right).\n\nWith HIP-3 teams leading the way, Hyperliquid has also https://t.co/aJCFYjMoxV https://t.co/xu41eTqPfI",
+   "url": "https://x.com/i/status/2015820241524379991",
+   "note_tweet": {
+    "text": "Hyperliquid has quietly achieved an important milestone of becoming the most liquid venue for crypto price discovery in the world. See below for side by side comparison of BTC perps on Binance (left) and Hyperliquid (right).\n\nWith HIP-3 teams leading the way, Hyperliquid has also grown to become the most liquid venue for perps on tradfi assets. Thank you to everyone's hard work as we upgrade the financial system and house all of finance."
+   },
+   "full_text": "Hyperliquid has quietly achieved an important milestone of becoming the most liquid venue for crypto price discovery in the world. See below for side by side comparison of BTC perps on Binance (left) and Hyperliquid (right).\n\nWith HIP-3 teams leading the way, Hyperliquid has also grown to become the most liquid venue for perps on tradfi assets. Thank you to everyone's hard work as we upgrade the financial system and house all of finance."
+  },
+  {
+   "conversation_id": "2024128348059062570",
+   "created_at": "2026-02-18T14:26:19.000Z",
+   "edit_history_tweet_ids": [
+    "2024128348059062570"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 41,
+      "id": "2017426849677062144",
+      "start": 27,
+      "username": "HyperliquidPC"
+     },
+     {
+      "end": 168,
+      "id": "47003920",
+      "start": 156,
+      "username": "jchervinsky"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/HyperliquidPC/…",
+      "end": 301,
+      "expanded_url": "https://twitter.com/HyperliquidPC/status/2024115893786067190",
+      "start": 278,
+      "url": "https://t.co/hSOlEjEci6"
+     }
+    ]
+   },
+   "id": "2024128348059062570",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 41,
+       "id": "2017426849677062144",
+       "start": 27,
+       "username": "HyperliquidPC"
+      },
+      {
+       "end": 168,
+       "id": "47003920",
+       "start": 156,
+       "username": "jchervinsky"
+      }
+     ]
+    },
+    "text": "I’m excited to support the @HyperliquidPC launch. The Hyperliquid ecosystem needs a policy voice that represents our core values in DC. I’ve gotten to know @jchervinsky and seen his principled and unwavering support of defi over the years. There is no better person to advocate for Hyperliquid and defi broadly in this critical time in policy discussions. HPC will champion the message that Hyperliquid and defi align with core American values: transparency, fairness, and financial freedom for all.\n\nSince the chain’s genesis three years ago, Hyperliquid has pushed the limits of decentralized financial infrastructure. It’s been an honor to work with such a passionate and diverse group of builders toward the ambitious goal of housing all of finance in a fair and transparent system. However, this decentralized stewardship and development meant that Hyperliquid lacked a unified voice in important policy discussions until now.\n\nAt this point, Hyperliquid has grown to where “housing all of finance” is more than a tagline. There is a tangible and urgent possibility of upgrading the tech stack of the existing financial system, bringing immense value and accessibility to everyone. Democratizing finance requires education and advocacy for laws that protect users and builders alike. Global financial regulation will be shaped in the United States, and we must work to ensure that these new policies thoughtfully embrace the potential of the new financial system enabled by Hyperliquid. I’m confident that the team at HPC will take on this challenge and push for a clear, regulated path for defi to thrive."
+   },
+   "public_metrics": {
+    "bookmark_count": 156,
+    "impression_count": 229188,
+    "like_count": 2075,
+    "quote_count": 54,
+    "reply_count": 248,
+    "retweet_count": 303
+   },
+   "text": "I’m excited to support the @HyperliquidPC launch. The Hyperliquid ecosystem needs a policy voice that represents our core values in DC. I’ve gotten to know @jchervinsky and seen his principled and unwavering support of defi over the years. There is no better person to advocate https://t.co/hSOlEjEci6",
+   "url": "https://x.com/i/status/2024128348059062570",
+   "full_text": "I’m excited to support the @HyperliquidPC launch. The Hyperliquid ecosystem needs a policy voice that represents our core values in DC. I’ve gotten to know @jchervinsky and seen his principled and unwavering support of defi over the years. There is no better person to advocate for Hyperliquid and defi broadly in this critical time in policy discussions. HPC will champion the message that Hyperliquid and defi align with core American values: transparency, fairness, and financial freedom for all.\n\nSince the chain’s genesis three years ago, Hyperliquid has pushed the limits of decentralized financial infrastructure. It’s been an honor to work with such a passionate and diverse group of builders toward the ambitious goal of housing all of finance in a fair and transparent system. However, this decentralized stewardship and development meant that Hyperliquid lacked a unified voice in important policy discussions until now.\n\nAt this point, Hyperliquid has grown to where “housing all of finance” is more than a tagline. There is a tangible and urgent possibility of upgrading the tech stack of the existing financial system, bringing immense value and accessibility to everyone. Democratizing finance requires education and advocacy for laws that protect users and builders alike. Global financial regulation will be shaped in the United States, and we must work to ensure that these new policies thoughtfully embrace the potential of the new financial system enabled by Hyperliquid. I’m confident that the team at HPC will take on this challenge and push for a clear, regulated path for defi to thrive."
+  },
+  {
+   "conversation_id": "2024680215960850578",
+   "created_at": "2026-02-20T02:59:14.000Z",
+   "edit_history_tweet_ids": [
+    "2024680215960850578"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 60,
+      "id": "1328652802344833024",
+      "start": 48,
+      "username": "KevinWSHPod"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/KevinWSHPod/st…",
+      "end": 299,
+      "expanded_url": "https://twitter.com/KevinWSHPod/status/2024493656187847046",
+      "start": 276,
+      "url": "https://t.co/JuSsyTfk9m"
+     }
+    ]
+   },
+   "id": "2024680215960850578",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 60,
+       "id": "1328652802344833024",
+       "start": 48,
+       "username": "KevinWSHPod"
+      }
+     ]
+    },
+    "text": "It was great to have a second conversation with @KevinWSHPod more than a year after the first. While the first conversation was a general introduction to Hyperliquid's mission and philosophy, the second goes deeper into technical points. We also discuss how the ecosystem and vision have expanded since then. Thanks for having me on!"
+   },
+   "public_metrics": {
+    "bookmark_count": 276,
+    "impression_count": 248667,
+    "like_count": 1533,
+    "quote_count": 13,
+    "reply_count": 165,
+    "retweet_count": 189
+   },
+   "text": "It was great to have a second conversation with @KevinWSHPod more than a year after the first. While the first conversation was a general introduction to Hyperliquid's mission and philosophy, the second goes deeper into technical points. We also discuss how the ecosystem and https://t.co/JuSsyTfk9m",
+   "url": "https://x.com/i/status/2024680215960850578",
+   "full_text": "It was great to have a second conversation with @KevinWSHPod more than a year after the first. While the first conversation was a general introduction to Hyperliquid's mission and philosophy, the second goes deeper into technical points. We also discuss how the ecosystem and vision have expanded since then. Thanks for having me on!"
+  },
+  {
+   "created_at": "2026-03-18T14:26:17.000Z",
+   "edit_history_tweet_ids": [
+    "2034275201371066432"
+   ],
+   "id": "2034275201371066432",
+   "public_metrics": {
+    "bookmark_count": 371,
+    "impression_count": 633994,
+    "like_count": 5395,
+    "quote_count": 128,
+    "reply_count": 522,
+    "retweet_count": 804
+   },
+   "referenced_tweets": [
+    {
+     "id": "2034260987197444255",
+     "type": "quoted"
+    }
+   ],
+   "text": "Huge congratulations to TradeXYZ and S&amp;P for this historic partnership. I'm honored that these teams choose to build on Hyperliquid.\n\nSeeing official S&amp;P500 perpetual futures launch exclusively on Hyperliquid is a validation of everyone's past years of hard work: global access to https://t.co/Zl49ZP093h",
+   "url": "https://x.com/i/status/2034275201371066432",
+   "note_tweet": {
+    "text": "Huge congratulations to TradeXYZ and S&P for this historic partnership. I'm honored that these teams choose to build on Hyperliquid.\n\nSeeing official S&P500 perpetual futures launch exclusively on Hyperliquid is a validation of everyone's past years of hard work: global access to decentralized finance, perpetual futures as 24/7 price discovery, and Hyperliquid upgrading the existing financial stack to house all of finance.\n\nThe S&P500 is synonymous with \"the market,\" a single number that captures the essence of the largest economy in the world. Looking forward to tracking the world's most important financial gauge 24/7 on the most liquid permissionless markets."
+   },
+   "full_text": "Huge congratulations to TradeXYZ and S&P for this historic partnership. I'm honored that these teams choose to build on Hyperliquid.\n\nSeeing official S&P500 perpetual futures launch exclusively on Hyperliquid is a validation of everyone's past years of hard work: global access to decentralized finance, perpetual futures as 24/7 price discovery, and Hyperliquid upgrading the existing financial stack to house all of finance.\n\nThe S&P500 is synonymous with \"the market,\" a single number that captures the essence of the largest economy in the world. Looking forward to tracking the world's most important financial gauge 24/7 on the most liquid permissionless markets."
+  },
+  {
+   "created_at": "2026-04-13T15:35:58.000Z",
+   "edit_history_tweet_ids": [
+    "2043714821074624796"
+   ],
+   "id": "2043714821074624796",
+   "public_metrics": {
+    "bookmark_count": 639,
+    "impression_count": 488431,
+    "like_count": 3734,
+    "quote_count": 49,
+    "reply_count": 326,
+    "retweet_count": 497
+   },
+   "referenced_tweets": [
+    {
+     "id": "2043654616257077548",
+     "type": "quoted"
+    }
+   ],
+   "text": "Thanks @domcooke for spending months on researching and writing this piece. Einstein once said, \"If you can't explain it simply, you don't understand it well enough.\" By that measure, Dom has blown me away with how deeply he came to understand Hyperliquid and what we're all https://t.co/5RjLU1DqGv",
+   "url": "https://x.com/i/status/2043714821074624796",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 16,
+       "id": "312496204",
+       "start": 7,
+       "username": "domcooke"
+      },
+      {
+       "end": 563,
+       "id": "1528558014",
+       "start": 549,
+       "username": "patrick_oshag"
+      }
+     ]
+    },
+    "text": "Thanks @domcooke for spending months on researching and writing this piece. Einstein once said, \"If you can't explain it simply, you don't understand it well enough.\" By that measure, Dom has blown me away with how deeply he came to understand Hyperliquid and what we're all building together. \n\nWhen someone asks what \"housing all of finance\" means, I'm proud to point them to this piece. I hope readers appreciate just how much Dom and his team put into their work. It reflects the thoughtful craft that is in Hyperliquid's DNA. Special thanks to @patrick_oshag for taking a bet on Hyperliquid's story."
+   },
+   "full_text": "Thanks @domcooke for spending months on researching and writing this piece. Einstein once said, \"If you can't explain it simply, you don't understand it well enough.\" By that measure, Dom has blown me away with how deeply he came to understand Hyperliquid and what we're all building together. \n\nWhen someone asks what \"housing all of finance\" means, I'm proud to point them to this piece. I hope readers appreciate just how much Dom and his team put into their work. It reflects the thoughtful craft that is in Hyperliquid's DNA. Special thanks to @patrick_oshag for taking a bet on Hyperliquid's story."
+  },
+  {
+   "created_at": "2026-05-14T14:51:28.000Z",
+   "edit_history_tweet_ids": [
+    "2054937646883827775"
+   ],
+   "id": "2054937646883827775",
+   "public_metrics": {
+    "bookmark_count": 134,
+    "impression_count": 449878,
+    "like_count": 2981,
+    "quote_count": 67,
+    "reply_count": 358,
+    "retweet_count": 464
+   },
+   "referenced_tweets": [
+    {
+     "id": "2054895699498619143",
+     "type": "quoted"
+    }
+   ],
+   "text": "Excited to see everyone come together for this historic moment. AQAv2 brings the protocol-aligned stablecoin model that @Nativemarkets trail-blazed to USDC with @Coinbase and @Circle's commitment to Hyperliquid. The community no longer has to choose between liquidity and https://t.co/A0NPJVGFd3",
+   "url": "https://x.com/i/status/2054937646883827775",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 134,
+       "id": "1963713874965762048",
+       "start": 120,
+       "username": "Nativemarkets"
+      },
+      {
+       "end": 170,
+       "id": "574032254",
+       "start": 161,
+       "username": "Coinbase"
+      },
+      {
+       "end": 182,
+       "id": "2151686839",
+       "start": 175,
+       "username": "Circle"
+      }
+     ]
+    },
+    "text": "Excited to see everyone come together for this historic moment. AQAv2 brings the protocol-aligned stablecoin model that @Nativemarkets trail-blazed to USDC with @Coinbase and @Circle's commitment to Hyperliquid. The community no longer has to choose between liquidity and alignment.\n\nOur industry will face adversity as we continue to grow. It gives me hope seeing titans of the industry come together to build for users and bring all of finance onchain."
+   },
+   "full_text": "Excited to see everyone come together for this historic moment. AQAv2 brings the protocol-aligned stablecoin model that @Nativemarkets trail-blazed to USDC with @Coinbase and @Circle's commitment to Hyperliquid. The community no longer has to choose between liquidity and alignment.\n\nOur industry will face adversity as we continue to grow. It gives me hope seeing titans of the industry come together to build for users and bring all of finance onchain."
+  },
+  {
+   "created_at": "2026-05-15T17:38:21.000Z",
+   "edit_history_tweet_ids": [
+    "2055342031514599592"
+   ],
+   "id": "2055342031514599592",
+   "public_metrics": {
+    "bookmark_count": 282,
+    "impression_count": 895788,
+    "like_count": 5258,
+    "quote_count": 172,
+    "reply_count": 538,
+    "retweet_count": 907
+   },
+   "text": "I spent the past few days in Washington with @hyperliquidpc meeting with policymakers during the historic advancement of the Clarity Act. We discussed Hyperliquid, the benefits that it offers to American consumers, and the regulatory path to bring onchain derivatives markets into",
+   "url": "https://x.com/i/status/2055342031514599592",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 59,
+       "id": "2017426849677062144",
+       "start": 45,
+       "username": "hyperliquidpc"
+      }
+     ]
+    },
+    "text": "I spent the past few days in Washington with @hyperliquidpc meeting with policymakers during the historic advancement of the Clarity Act. We discussed Hyperliquid, the benefits that it offers to American consumers, and the regulatory path to bring onchain derivatives markets into the United States.\n\nSome conversations were technical with an impressive baseline understanding of Hyperliquid. Discussions included how onchain trading is a financial innovation that has clear global user demand. Other conversations focused more on a first principles introduction to defi and the promise of onchain markets. It was encouraging to see bipartisan support for thoughtful regulation of crypto. I look forward to continuing discussions in DC and working hard to make American access to Hyperliquid a reality."
+   },
+   "full_text": "I spent the past few days in Washington with @hyperliquidpc meeting with policymakers during the historic advancement of the Clarity Act. We discussed Hyperliquid, the benefits that it offers to American consumers, and the regulatory path to bring onchain derivatives markets into the United States.\n\nSome conversations were technical with an impressive baseline understanding of Hyperliquid. Discussions included how onchain trading is a financial innovation that has clear global user demand. Other conversations focused more on a first principles introduction to defi and the promise of onchain markets. It was encouraging to see bipartisan support for thoughtful regulation of crypto. I look forward to continuing discussions in DC and working hard to make American access to Hyperliquid a reality."
+  },
+  {
+   "conversation_id": "2073010145651503121",
+   "created_at": "2026-07-03T11:45:08.000Z",
+   "edit_history_tweet_ids": [
+    "2073010145651503121"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/VALRdotcom/sta…",
+      "end": 297,
+      "expanded_url": "https://twitter.com/VALRdotcom/status/2072587501009858702",
+      "start": 274,
+      "url": "https://t.co/I7AcXwQxYk"
+     }
+    ]
+   },
+   "id": "2073010145651503121",
+   "lang": "en",
+   "note_tweet": {
+    "text": "Africa's largest crypto exchange will power their core perps offering directly using Hyperliquid's onchain liquidity. This is a major milestone that will redefine how the next generation of financial applications are built.\n\nThe breakthrough of cloud computing was that any startup could quickly test their idea, with the comfort that the infrastructure would scale with their business. As the most liquid global venue for assets such as BTC, Hyperliquid will play the same role in the global economy. By tapping into the deepest onchain liquidity, builders can instead focus on their product and users.\n\nHuge congratulations to the VALR team. We are honored that they chose to build on Hyperliquid. Excited to scale together!"
+   },
+   "public_metrics": {
+    "bookmark_count": 107,
+    "impression_count": 259932,
+    "like_count": 2335,
+    "quote_count": 69,
+    "reply_count": 264,
+    "retweet_count": 419
+   },
+   "text": "Africa's largest crypto exchange will power their core perps offering directly using Hyperliquid's onchain liquidity. This is a major milestone that will redefine how the next generation of financial applications are built.\n\nThe breakthrough of cloud computing was that any https://t.co/I7AcXwQxYk",
+   "url": "https://x.com/i/status/2073010145651503121",
+   "full_text": "Africa's largest crypto exchange will power their core perps offering directly using Hyperliquid's onchain liquidity. This is a major milestone that will redefine how the next generation of financial applications are built.\n\nThe breakthrough of cloud computing was that any startup could quickly test their idea, with the comfort that the infrastructure would scale with their business. As the most liquid global venue for assets such as BTC, Hyperliquid will play the same role in the global economy. By tapping into the deepest onchain liquidity, builders can instead focus on their product and users.\n\nHuge congratulations to the VALR team. We are honored that they chose to build on Hyperliquid. Excited to scale together!"
+  },
+  {
+   "conversation_id": "2075595742912377150",
+   "created_at": "2026-07-10T14:59:22.000Z",
+   "edit_history_tweet_ids": [
+    "2075595742912377150"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/VALRdotcom/sta…",
+      "end": 216,
+      "expanded_url": "https://twitter.com/VALRdotcom/status/2075171863723143219",
+      "start": 193,
+      "url": "https://t.co/GBasRqCMke"
+     }
+    ]
+   },
+   "id": "2075595742912377150",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 188,
+    "impression_count": 176264,
+    "like_count": 1275,
+    "quote_count": 16,
+    "reply_count": 126,
+    "retweet_count": 215
+   },
+   "text": "Thanks for having me on the podcast! It was a great conversation about a new category of integration: the first centralized exchange directly tapping into Hyperliquid's onchain infrastructure. https://t.co/GBasRqCMke",
+   "url": "https://x.com/i/status/2075595742912377150",
+   "full_text": "Thanks for having me on the podcast! It was a great conversation about a new category of integration: the first centralized exchange directly tapping into Hyperliquid's onchain infrastructure. https://t.co/GBasRqCMke"
+  },
+  {
+   "created_at": "2026-08-12T15:18:47.000Z",
+   "edit_history_tweet_ids": [
+    "2087559428342215100"
+   ],
+   "id": "2087559428342215100",
+   "public_metrics": {
+    "bookmark_count": 300,
+    "impression_count": 222092,
+    "like_count": 1838,
+    "quote_count": 43,
+    "reply_count": 217,
+    "retweet_count": 234
+   },
+   "referenced_tweets": [
+    {
+     "id": "2085742057315094666",
+     "type": "quoted"
+    }
+   ],
+   "text": "This is a cool dashboard: historical and realtime liquidity comparisons across venues. Hyperliquid is not only the most liquid venue for major crypto and RWA perps, it's more liquid by an *order of magnitude* for some of them like the S&amp;P500.\n\nThanks to the ASXN team for building https://t.co/mlJNRSb6Da",
+   "url": "https://x.com/i/status/2087559428342215100",
+   "note_tweet": {
+    "text": "This is a cool dashboard: historical and realtime liquidity comparisons across venues. Hyperliquid is not only the most liquid venue for major crypto and RWA perps, it's more liquid by an *order of magnitude* for some of them like the S&P500.\n\nThanks to the ASXN team for building this!"
+   },
+   "full_text": "This is a cool dashboard: historical and realtime liquidity comparisons across venues. Hyperliquid is not only the most liquid venue for major crypto and RWA perps, it's more liquid by an *order of magnitude* for some of them like the S&P500.\n\nThanks to the ASXN team for building this!"
+  },
+  {
+   "created_at": "2026-08-19T09:02:39.000Z",
+   "edit_history_tweet_ids": [
+    "2090001486553981135"
+   ],
+   "id": "2090001486553981135",
+   "public_metrics": {
+    "bookmark_count": 527,
+    "impression_count": 401895,
+    "like_count": 2484,
+    "quote_count": 86,
+    "reply_count": 265,
+    "retweet_count": 313
+   },
+   "referenced_tweets": [
+    {
+     "id": "1929753039969440212",
+     "type": "quoted"
+    }
+   ],
+   "text": "Someone recently shared this paper with me, which rigorously studies the execution improvement of visible TWAPs on Hyperliquid: \"Trading in the Sunshine or in the Shade: Market Impact and Adverse Selection on Hyperliquid,\" by Davide Barone and Fabrizio Lillo.\n\nIn physics, https://t.co/Mm0lnupEjV",
+   "url": "https://x.com/i/status/2090001486553981135",
+   "note_tweet": {
+    "text": "Someone recently shared this paper with me, which rigorously studies the execution improvement of visible TWAPs on Hyperliquid: \"Trading in the Sunshine or in the Shade: Market Impact and Adverse Selection on Hyperliquid,\" by Davide Barone and Fabrizio Lillo.\n\nIn physics, theorists can say all they want, but the case isn't closed until an experimentalist comes with the cold hard data. So thank you to the authors of this paper for their hard work! The paper demonstrates that liquidity net tightens as onchain TWAPs surface, improving the average execution of the TWAP order.\n\nThis has been a deeply personal question for me. Even before building Hyperliquid, I've defended from first principles that transparent trading ought to improve execution for non-toxic flow. This is a corrollary of the efficient market hypothesis, but the amount of pushback always surprised me. I've quote tweeted a previous post where I make the argument in detail.\n\nTransparency and equal access bring improved execution over traditional private venues. It's an honor to build with everyone to upgrade the financial system with onchain technology."
+   },
+   "full_text": "Someone recently shared this paper with me, which rigorously studies the execution improvement of visible TWAPs on Hyperliquid: \"Trading in the Sunshine or in the Shade: Market Impact and Adverse Selection on Hyperliquid,\" by Davide Barone and Fabrizio Lillo.\n\nIn physics, theorists can say all they want, but the case isn't closed until an experimentalist comes with the cold hard data. So thank you to the authors of this paper for their hard work! The paper demonstrates that liquidity net tightens as onchain TWAPs surface, improving the average execution of the TWAP order.\n\nThis has been a deeply personal question for me. Even before building Hyperliquid, I've defended from first principles that transparent trading ought to improve execution for non-toxic flow. This is a corrollary of the efficient market hypothesis, but the amount of pushback always surprised me. I've quote tweeted a previous post where I make the argument in detail.\n\nTransparency and equal access bring improved execution over traditional private venues. It's an honor to build with everyone to upgrade the financial system with onchain technology."
+  },
+  {
+   "created_at": "2026-08-19T09:02:52.000Z",
+   "edit_history_tweet_ids": [
+    "2090001539754770802"
+   ],
+   "id": "2090001539754770802",
+   "in_reply_to_user_id": "1622260212798291972",
+   "public_metrics": {
+    "bookmark_count": 102,
+    "impression_count": 64584,
+    "like_count": 291,
+    "quote_count": 4,
+    "reply_count": 46,
+    "retweet_count": 18
+   },
+   "referenced_tweets": [
+    {
+     "id": "2090001486553981135",
+     "type": "replied_to"
+    }
+   ],
+   "text": "link to the paper: https://t.co/pcrrmFsVSl",
+   "url": "https://x.com/i/status/2090001539754770802",
+   "full_text": "link to the paper: https://t.co/pcrrmFsVSl",
+   "is_reply": true
+  },
+  {
+   "conversation_id": "2100892325547504016",
+   "created_at": "2026-09-18T10:18:57.000Z",
+   "edit_history_tweet_ids": [
+    "2100892325547504016"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/HyperliquidX/s…",
+      "end": 304,
+      "expanded_url": "https://twitter.com/HyperliquidX/status/2100838194317312446",
+      "start": 281,
+      "url": "https://t.co/Mgzo63Zo8F"
+     }
+    ]
+   },
+   "id": "2100892325547504016",
+   "lang": "en",
+   "note_tweet": {
+    "text": "Most tech giants in the 2000s built their infrastructure and product as one entangled unit. Amazon had the foresight to separate out AWS as an API layer, of which Amazon retail was the first of many users. Today, AWS generates more profit than all of Amazon's other business lines combined.\n\nHyperliquid is built with the same philosophy. Housing all of finance requires thoughtfully designed, open financial primitives. Each primitive should obey the Unix principle of \"Do one thing and do it well.\" Talented builders then have the foundation to chain these together to create magical applications.\n\nHyperCore borrowing is an example to highlight this philosophy in action.\n\nMost other platforms implement portfolio margin by marking an account's collateral to market value with an LTV haircut, creating borrowed assets without an explicit lender. This system is simpler to implement, but misses a golden opportunity for composability.\n\nHyperliquid instead begins with a borrow/lend protocol on HyperCore. Every borrowed asset is sourced from a supplier, so risk is isolated within the borrow/lend primitive instead of platform-wide. HyperCore's portfolio margin system is implemented as an orchestration layer that composes borrow/lend, with other primitives such as perps, spot, and outcome trading.\n\nThis decomposition has several nice corollaries:\n1. Today's announcement of manual borrowing is not a new feature, but simply an extension of the underlying primitive. Borrowers on day one have access to 400M and growing of supplied liquidity.\n2. Portfolio margin users earn interest on their idle stablecoin collateral. This is not a new feature, but a natural byproduct of composing trading with lending.\n3. System safety is easier to reason about when perp and borrow/lend margining are independent.\n\nIn the same way that math theorems almost prove themselves when the right abstractions are defined, composable designs just feel right."
+   },
+   "public_metrics": {
+    "bookmark_count": 528,
+    "impression_count": 377590,
+    "like_count": 3550,
+    "quote_count": 146,
+    "reply_count": 437,
+    "retweet_count": 589
+   },
+   "text": "Most tech giants in the 2000s built their infrastructure and product as one entangled unit. Amazon had the foresight to separate out AWS as an API layer, of which Amazon retail was the first of many users. Today, AWS generates more profit than all of Amazon's other business lines https://t.co/Mgzo63Zo8F",
+   "url": "https://x.com/i/status/2100892325547504016",
+   "full_text": "Most tech giants in the 2000s built their infrastructure and product as one entangled unit. Amazon had the foresight to separate out AWS as an API layer, of which Amazon retail was the first of many users. Today, AWS generates more profit than all of Amazon's other business lines combined.\n\nHyperliquid is built with the same philosophy. Housing all of finance requires thoughtfully designed, open financial primitives. Each primitive should obey the Unix principle of \"Do one thing and do it well.\" Talented builders then have the foundation to chain these together to create magical applications.\n\nHyperCore borrowing is an example to highlight this philosophy in action.\n\nMost other platforms implement portfolio margin by marking an account's collateral to market value with an LTV haircut, creating borrowed assets without an explicit lender. This system is simpler to implement, but misses a golden opportunity for composability.\n\nHyperliquid instead begins with a borrow/lend protocol on HyperCore. Every borrowed asset is sourced from a supplier, so risk is isolated within the borrow/lend primitive instead of platform-wide. HyperCore's portfolio margin system is implemented as an orchestration layer that composes borrow/lend, with other primitives such as perps, spot, and outcome trading.\n\nThis decomposition has several nice corollaries:\n1. Today's announcement of manual borrowing is not a new feature, but simply an extension of the underlying primitive. Borrowers on day one have access to 400M and growing of supplied liquidity.\n2. Portfolio margin users earn interest on their idle stablecoin collateral. This is not a new feature, but a natural byproduct of composing trading with lending.\n3. System safety is easier to reason about when perp and borrow/lend margining are independent.\n\nIn the same way that math theorems almost prove themselves when the right abstractions are defined, composable designs just feel right."
+  },
+  {
+   "conversation_id": "2107387650508505343",
+   "created_at": "2026-10-06T08:29:03.000Z",
+   "edit_history_tweet_ids": [
+    "2107387650508505343"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 83,
+      "id": "1805894867215925248",
+      "start": 73,
+      "username": "Valinorae"
+     },
+     {
+      "end": 168,
+      "id": "1917053617145843716",
+      "start": 158,
+      "username": "jaygee_hl"
+     },
+     {
+      "end": 228,
+      "id": "1168696272477253632",
+      "start": 218,
+      "username": "iliensinc"
+     }
+    ]
+   },
+   "id": "2107387650508505343",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "hashtags": [
+      {
+       "end": 308,
+       "start": 298,
+       "tag": "Singapore"
+      }
+     ],
+     "mentions": [
+      {
+       "end": 83,
+       "id": "1805894867215925248",
+       "start": 73,
+       "username": "Valinorae"
+      },
+      {
+       "end": 168,
+       "id": "1917053617145843716",
+       "start": 158,
+       "username": "jaygee_hl"
+      },
+      {
+       "end": 228,
+       "id": "1168696272477253632",
+       "start": 218,
+       "username": "iliensinc"
+      },
+      {
+       "end": 297,
+       "id": "31176167",
+       "start": 285,
+       "username": "RitzCarlton"
+      }
+     ]
+    },
+    "text": "Thanks to everyone for coming out to yesterday's event! Huge shoutout to @Valinorae for fulfilling a grand architectural vision down to the smallest details, @jaygee_hl for the top tier execution and coordination, and @iliensinc for the tireless work behind the scenes. Also thank you @RitzCarlton #Singapore for going above and beyond and for your warm hospitality. The community and ecosystem are deeply grateful to you all for putting on the best event that I and many others have ever experienced.\n\nIt's incredible to see how far Hyperliquid has come and the momentum with which the ecosystem is growing. Looking forward to another year of building alongside the ever-growing community."
+   },
+   "public_metrics": {
+    "bookmark_count": 95,
+    "impression_count": 151234,
+    "like_count": 3004,
+    "quote_count": 46,
+    "reply_count": 390,
+    "retweet_count": 210
+   },
+   "text": "Thanks to everyone for coming out to yesterday's event! Huge shoutout to @Valinorae for fulfilling a grand architectural vision down to the smallest details, @jaygee_hl for the top tier execution and coordination, and @iliensinc for the tireless work behind the scenes. Also thank",
+   "url": "https://x.com/i/status/2107387650508505343",
+   "full_text": "Thanks to everyone for coming out to yesterday's event! Huge shoutout to @Valinorae for fulfilling a grand architectural vision down to the smallest details, @jaygee_hl for the top tier execution and coordination, and @iliensinc for the tireless work behind the scenes. Also thank you @RitzCarlton #Singapore for going above and beyond and for your warm hospitality. The community and ecosystem are deeply grateful to you all for putting on the best event that I and many others have ever experienced.\n\nIt's incredible to see how far Hyperliquid has come and the momentum with which the ecosystem is growing. Looking forward to another year of building alongside the ever-growing community."
+  },
+  {
+   "conversation_id": "2111072101905957097",
+   "created_at": "2026-10-16T12:29:45.000Z",
+   "edit_history_tweet_ids": [
+    "2111072101905957097"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 25,
+      "id": "14096763",
+      "start": 13,
+      "username": "TheStalwart"
+     },
+     {
+      "end": 43,
+      "id": "20169416",
+      "start": 30,
+      "username": "tracyalloway"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/TheStalwart/st…",
+      "end": 299,
+      "expanded_url": "https://twitter.com/TheStalwart/status/2110698207684813053",
+      "start": 276,
+      "url": "https://t.co/7plLswrQpo"
+     }
+    ]
+   },
+   "id": "2111072101905957097",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 25,
+       "id": "14096763",
+       "start": 13,
+       "username": "TheStalwart"
+      },
+      {
+       "end": 43,
+       "id": "20169416",
+       "start": 30,
+       "username": "tracyalloway"
+      }
+     ]
+    },
+    "text": "Thank you to @TheStalwart and @tracyalloway for having me on! Appreciate the research that went into the thoughtful questions and discussion. \n\nWe derived some interesting results live about how mechanisms such as HIP-3* ought to work. This wasn't scripted and reflects close listening and quick learning by the hosts. I was impressed and enjoyed the conversation."
+   },
+   "public_metrics": {
+    "bookmark_count": 89,
+    "impression_count": 103639,
+    "like_count": 1093,
+    "quote_count": 7,
+    "reply_count": 98,
+    "retweet_count": 92
+   },
+   "text": "Thank you to @TheStalwart and @tracyalloway for having me on! Appreciate the research that went into the thoughtful questions and discussion. \n\nWe derived some interesting results live about how mechanisms such as HIP-3* ought to work. This wasn't scripted and reflects close https://t.co/7plLswrQpo",
+   "url": "https://x.com/i/status/2111072101905957097",
+   "full_text": "Thank you to @TheStalwart and @tracyalloway for having me on! Appreciate the research that went into the thoughtful questions and discussion. \n\nWe derived some interesting results live about how mechanisms such as HIP-3* ought to work. This wasn't scripted and reflects close listening and quick learning by the hosts. I was impressed and enjoyed the conversation."
+  },
+  {
+   "conversation_id": "2114946582390948119",
+   "created_at": "2026-10-27T05:05:33.000Z",
+   "edit_history_tweet_ids": [
+    "2114946582390948119"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/HyperliquidX/s…",
+      "end": 302,
+      "expanded_url": "https://twitter.com/HyperliquidX/status/2114772826435866711",
+      "start": 279,
+      "url": "https://t.co/2vN2E2fkTw"
+     }
+    ]
+   },
+   "id": "2114946582390948119",
+   "lang": "en",
+   "note_tweet": {
+    "text": "Excited to work with Payward to forge a path for onchain derivatives built on Hyperliquid's infrastructure. Kraken is one of the most trusted and respected exchanges in crypto. They are also true believers in the technology and crypto ethos. We're honored that they are building on Hyperliquid to bring the next evolution of perpetual markets to the United States."
+   },
+   "public_metrics": {
+    "bookmark_count": 143,
+    "impression_count": 206409,
+    "like_count": 2935,
+    "quote_count": 92,
+    "reply_count": 258,
+    "retweet_count": 384
+   },
+   "text": "Excited to work with Payward to forge a path for onchain derivatives built on Hyperliquid's infrastructure. Kraken is one of the most trusted and respected exchanges in crypto. They are also true believers in the technology and crypto ethos. We're honored that they are building https://t.co/2vN2E2fkTw",
+   "url": "https://x.com/i/status/2114946582390948119",
+   "full_text": "Excited to work with Payward to forge a path for onchain derivatives built on Hyperliquid's infrastructure. Kraken is one of the most trusted and respected exchanges in crypto. They are also true believers in the technology and crypto ethos. We're honored that they are building on Hyperliquid to bring the next evolution of perpetual markets to the United States."
+  },
+  {
+   "conversation_id": "2115786013352378712",
+   "created_at": "2026-10-29T12:41:09.000Z",
+   "edit_history_tweet_ids": [
+    "2115786013352378712"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/HyperliquidX/s…",
+      "end": 300,
+      "expanded_url": "https://twitter.com/HyperliquidX/status/2115782848192118861",
+      "start": 277,
+      "url": "https://t.co/UCD7ceUP3U"
+     }
+    ]
+   },
+   "id": "2115786013352378712",
+   "lang": "en",
+   "note_tweet": {
+    "text": "Growing up in the United States, NYSE was synonymous with the story of American capitalism. I vividly remember learning about the Buttonwood agreement in 9th grade history class. 24 stockbrokers met under a tree on Wall Street and formed the beginning of what would become the world's financial center. From pits to computers to now onchain markets, America has always led the way in innovating markets to improve price discovery and capital formation. Today the next chapter begins with ICE, trade[XYZ], and Hyperliquid.\n\nICE started as an electricity-trading platform in 2000, growing to acquire NYSE itself in only 13 years. It is a key infrastructure provider of America’s energy, bond, and mortgage markets. ICE is a rare story of exponential growth of a financial giant over decades, continually embracing innovation and technology.\n\ntrade[XYZ] was the first HIP-3 deployer and responsible for spearheading the flourishing global RWA perpetual market today. Only a year ago, trade[XYZ] launched its first RWA perpetual markets. They took a bet on HIP-3, which had just launched after months of tireless development. Having followed their journey from day 1, I cannot overstate how much Shoku and the team have poured into growing these markets to a genuine source of price discovery for the most important assets in the world.\n\nOver the past three years, Hyperliquid has pioneered onchain infrastructure to house all of finance. Hyperliquid is nothing without its world-class builders. I am honored that trade[XYZ] and ICE have chosen to build on Hyperliquid to bring perpetual contracts to America.\n\nWhen I first spoke to Jeff Sprecher around a year ago, he asked what success looks like to me. I thought for some time and joked that it would be seeing ICE building on Hyperliquid's technology. I could never have predicted the progress that we've made as a community in a single year to make this come true. Excited to see what we can build together next."
+   },
+   "public_metrics": {
+    "bookmark_count": 737,
+    "impression_count": 347761,
+    "like_count": 6820,
+    "quote_count": 215,
+    "reply_count": 649,
+    "retweet_count": 1100
+   },
+   "text": "Growing up in the United States, NYSE was synonymous with the story of American capitalism. I vividly remember learning about the Buttonwood agreement in 9th grade history class. 24 stockbrokers met under a tree on Wall Street and formed the beginning of what would become the https://t.co/UCD7ceUP3U",
+   "url": "https://x.com/i/status/2115786013352378712",
+   "full_text": "Growing up in the United States, NYSE was synonymous with the story of American capitalism. I vividly remember learning about the Buttonwood agreement in 9th grade history class. 24 stockbrokers met under a tree on Wall Street and formed the beginning of what would become the world's financial center. From pits to computers to now onchain markets, America has always led the way in innovating markets to improve price discovery and capital formation. Today the next chapter begins with ICE, trade[XYZ], and Hyperliquid.\n\nICE started as an electricity-trading platform in 2000, growing to acquire NYSE itself in only 13 years. It is a key infrastructure provider of America’s energy, bond, and mortgage markets. ICE is a rare story of exponential growth of a financial giant over decades, continually embracing innovation and technology.\n\ntrade[XYZ] was the first HIP-3 deployer and responsible for spearheading the flourishing global RWA perpetual market today. Only a year ago, trade[XYZ] launched its first RWA perpetual markets. They took a bet on HIP-3, which had just launched after months of tireless development. Having followed their journey from day 1, I cannot overstate how much Shoku and the team have poured into growing these markets to a genuine source of price discovery for the most important assets in the world.\n\nOver the past three years, Hyperliquid has pioneered onchain infrastructure to house all of finance. Hyperliquid is nothing without its world-class builders. I am honored that trade[XYZ] and ICE have chosen to build on Hyperliquid to bring perpetual contracts to America.\n\nWhen I first spoke to Jeff Sprecher around a year ago, he asked what success looks like to me. I thought for some time and joked that it would be seeing ICE building on Hyperliquid's technology. I could never have predicted the progress that we've made as a community in a single year to make this come true. Excited to see what we can build together next."
+  },
+  {
+   "conversation_id": "2121135231482896500",
+   "created_at": "2026-11-13T06:57:02.000Z",
+   "edit_history_tweet_ids": [
+    "2121135231482896500"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/Bitso/status/2…",
+      "end": 301,
+      "expanded_url": "https://twitter.com/Bitso/status/2119900353713840198",
+      "start": 278,
+      "url": "https://t.co/F8mxHRMVuE"
+     }
+    ]
+   },
+   "id": "2121135231482896500",
+   "lang": "en",
+   "note_tweet": {
+    "text": "Congratulations to Bitso on their Hyperliquid integration! Bitso is the largest crypto platform in Latin America with over 10M users and serves as a major onramp for these users into crypto. Historically, users often came for the onramp but traded elsewhere. Now they can trade onchain perpetuals on the world’s most liquid markets without leaving Bitso.\n\nI hope this is a story that continues to play out across the globe. Platforms that onboard new users should be able to serve them end-to-end. Hyperliquid is neutral infrastructure that makes it easy for anyone to tap into world-class liquidity and technology for their users.\n\nPersonally, Latin America has a special place in my heart. I’ve spent time in many of the countries that Bitso serves, where I met some of the kindest people I know. It’s an honor to be able to build technology for these communities. Thank you to Bitso for bringing the world’s markets to your users.\n\nY gracias a todos por confiar en Hyperliquid. Vamos a construir juntos la casa de todas las finanzas."
+   },
+   "public_metrics": {
+    "bookmark_count": 100,
+    "impression_count": 120018,
+    "like_count": 2187,
+    "quote_count": 58,
+    "reply_count": 215,
+    "retweet_count": 249
+   },
+   "text": "Congratulations to Bitso on their Hyperliquid integration! Bitso is the largest crypto platform in Latin America with over 10M users and serves as a major onramp for these users into crypto. Historically, users often came for the onramp but traded elsewhere. Now they can trade https://t.co/F8mxHRMVuE",
+   "url": "https://x.com/i/status/2121135231482896500",
+   "full_text": "Congratulations to Bitso on their Hyperliquid integration! Bitso is the largest crypto platform in Latin America with over 10M users and serves as a major onramp for these users into crypto. Historically, users often came for the onramp but traded elsewhere. Now they can trade onchain perpetuals on the world’s most liquid markets without leaving Bitso.\n\nI hope this is a story that continues to play out across the globe. Platforms that onboard new users should be able to serve them end-to-end. Hyperliquid is neutral infrastructure that makes it easy for anyone to tap into world-class liquidity and technology for their users.\n\nPersonally, Latin America has a special place in my heart. I’ve spent time in many of the countries that Bitso serves, where I met some of the kindest people I know. It’s an honor to be able to build technology for these communities. Thank you to Bitso for bringing the world’s markets to your users.\n\nY gracias a todos por confiar en Hyperliquid. Vamos a construir juntos la casa de todas las finanzas."
+  },
+  {
+   "conversation_id": "2123423417773043804",
+   "created_at": "2026-11-19T14:29:28.000Z",
+   "edit_history_tweet_ids": [
+    "2123423417773043804"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/ripiohq/status…",
+      "end": 304,
+      "expanded_url": "https://twitter.com/ripiohq/status/2122676364885282960",
+      "start": 281,
+      "url": "https://t.co/XZko5hktd0"
+     }
+    ]
+   },
+   "id": "2123423417773043804",
+   "lang": "en",
+   "note_tweet": {
+    "text": "Congratulations to Ripio on their integration of Hyperliquid! Ripio is one of the largest exchanges in LATAM, with over 8M users.\n\nI’m excited to see the local currency onboarding to Hyperliquid through wARS and wBRL, directly deployed on HyperCore. A big part of the builder code vision is meeting users where they are, both geographically and in choice of denomination. Thank you to Ripio for the hard work to build this kind of seamless user experience."
+   },
+   "public_metrics": {
+    "bookmark_count": 68,
+    "impression_count": 69418,
+    "like_count": 1299,
+    "quote_count": 25,
+    "reply_count": 148,
+    "retweet_count": 148
+   },
+   "text": "Congratulations to Ripio on their integration of Hyperliquid! Ripio is one of the largest exchanges in LATAM, with over 8M users.\n\nI’m excited to see the local currency onboarding to Hyperliquid through wARS and wBRL, directly deployed on HyperCore. A big part of the builder code https://t.co/XZko5hktd0",
+   "url": "https://x.com/i/status/2123423417773043804",
+   "full_text": "Congratulations to Ripio on their integration of Hyperliquid! Ripio is one of the largest exchanges in LATAM, with over 8M users.\n\nI’m excited to see the local currency onboarding to Hyperliquid through wARS and wBRL, directly deployed on HyperCore. A big part of the builder code vision is meeting users where they are, both geographically and in choice of denomination. Thank you to Ripio for the hard work to build this kind of seamless user experience."
+  }
+ ],
+ "media": {
+  "3_2015819457671614464": {
+   "height": 1926,
+   "media_key": "3_2015819457671614464",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G_mhHdHWUAAt2tv.jpg",
+   "width": 2360
+  }
+ },
+ "pull_notes": "Highlights pull: monthly search windows, query from:chameleon_jeff -is:retweet -is:reply, up to 25 most recent posts per window (original posts and quotes). Plus a replies backfill on 2026-12-20: 12 monthly searches with query from:chameleon_jeff -is:retweet (originals, quotes and replies, no reposts), up to 25 per month, no pagination. The backfill returned the same originals plus 1 reply. Not a complete archive."
+}

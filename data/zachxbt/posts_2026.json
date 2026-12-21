@@ -1,0 +1,1356 @@
+{
+ "user": {
+  "created_at": "2015-02-08T02:00:26.000Z",
+  "description": "Scam survivor turned 2D investigator, Advisor @paradigm",
+  "entities": {
+   "description": {
+    "mentions": [
+     {
+      "end": 55,
+      "start": 46,
+      "username": "paradigm"
+     }
+    ]
+   },
+   "url": {
+    "urls": [
+     {
+      "display_url": "t.me/investigations",
+      "end": 23,
+      "expanded_url": "https://t.me/investigations",
+      "start": 0,
+      "url": "https://t.co/QQUVAtXi35"
+     }
+    ]
+   }
+  },
+  "id": "3012852462",
+  "name": "ZachXBT",
+  "pinned_post_id": "1836752923830702392",
+  "profile_banner_url": "https://pbs.twimg.com/profile_banners/3012852462/1775659280",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/2130288711107850240/PCJnM0Vx_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+   "followers_count": 1121600,
+   "following_count": 1850,
+   "like_count": 246804,
+   "listed_count": 10310,
+   "media_count": 6824,
+   "post_count": 23881
+  },
+  "url": "https://t.co/QQUVAtXi35",
+  "username": "zachxbt",
+  "verified": false
+ },
+ "total_posts": 26,
+ "pull_mode": "highlights",
+ "posts": [
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2008139045633732608"
+    ]
+   },
+   "created_at": "2026-01-05T11:30:34.000Z",
+   "edit_history_tweet_ids": [
+    "2008139053544194545"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/RKVbv6BTGO",
+      "end": 233,
+      "expanded_url": "https://x.com/zachxbt/status/2008139053544194545/photo/1",
+      "media_key": "3_2008139045633732608",
+      "start": 210,
+      "url": "https://t.co/RKVbv6BTGO"
+     }
+    ]
+   },
+   "id": "2008139053544194545",
+   "public_metrics": {
+    "bookmark_count": 652,
+    "impression_count": 1224435,
+    "like_count": 5434,
+    "quote_count": 518,
+    "reply_count": 1062,
+    "retweet_count": 955
+   },
+   "text": "Community alert: Ledger had another data breach via payment processor Global-e leaking the personal data of customers (name &amp; other contact information). \n\nEarlier today customers received the email below. https://t.co/RKVbv6BTGO",
+   "url": "https://x.com/i/status/2008139053544194545",
+   "full_text": "Community alert: Ledger had another data breach via payment processor Global-e leaking the personal data of customers (name &amp; other contact information). \n\nEarlier today customers received the email below. https://t.co/RKVbv6BTGO"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2011842347072667648",
+     "3_2011842347114643463",
+     "3_2011842347106197504",
+     "3_2011842347081089025"
+    ]
+   },
+   "created_at": "2026-01-15T16:46:10.000Z",
+   "edit_history_tweet_ids": [
+    "2011842355633275090"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/9ECfOG3b7W",
+      "end": 246,
+      "expanded_url": "https://x.com/zachxbt/status/2011842355633275090/photo/1",
+      "media_key": "3_2011842347072667648",
+      "start": 223,
+      "url": "https://t.co/9ECfOG3b7W"
+     },
+     {
+      "display_url": "pic.x.com/9ECfOG3b7W",
+      "end": 246,
+      "expanded_url": "https://x.com/zachxbt/status/2011842355633275090/photo/2",
+      "media_key": "3_2011842347114643463",
+      "start": 223,
+      "url": "https://t.co/9ECfOG3b7W"
+     },
+     {
+      "display_url": "pic.x.com/9ECfOG3b7W",
+      "end": 246,
+      "expanded_url": "https://x.com/zachxbt/status/2011842355633275090/photo/3",
+      "media_key": "3_2011842347106197504",
+      "start": 223,
+      "url": "https://t.co/9ECfOG3b7W"
+     },
+     {
+      "display_url": "pic.x.com/9ECfOG3b7W",
+      "end": 246,
+      "expanded_url": "https://x.com/zachxbt/status/2011842355633275090/photo/4",
+      "media_key": "3_2011842347081089025",
+      "start": 223,
+      "url": "https://t.co/9ECfOG3b7W"
+     }
+    ]
+   },
+   "id": "2011842355633275090",
+   "public_metrics": {
+    "bookmark_count": 453,
+    "impression_count": 497365,
+    "like_count": 5701,
+    "quote_count": 140,
+    "reply_count": 891,
+    "retweet_count": 572
+   },
+   "text": "A short story.\n\nShame on all of the projects that ran AI slop campaigns via InfoFi platforms.\n\nThe inorganic activity / fake metrics was obvious if you have common sense and it made X borderline unusable for everyone else. https://t.co/9ECfOG3b7W",
+   "url": "https://x.com/i/status/2011842355633275090",
+   "full_text": "A short story.\n\nShame on all of the projects that ran AI slop campaigns via InfoFi platforms.\n\nThe inorganic activity / fake metrics was obvious if you have common sense and it made X borderline unusable for everyone else. https://t.co/9ECfOG3b7W"
+  },
+  {
+   "created_at": "2026-01-16T17:18:43.000Z",
+   "edit_history_tweet_ids": [
+    "2012212936735912351"
+   ],
+   "id": "2012212936735912351",
+   "note_tweet": {
+    "text": "On January 10, 2026 at around 11 pm UTC a victim lost $282M+ worth of LTC & BTC due to a hardware wallet social engineering scam.\n\nThe attacker began converting the stolen LTC & BTC to Monero via multiple instant exchanges causing the XMR price to sharply increase.\n\nBTC was also bridged to Ethereum, Ripple, & Litecoin via Thorchain. \n\nTheft addresses (2.05M LTC, 1459 BTC):\nbc1qluxw46r55wf3dnk9c652vrt4duadm3hpuktf86\nbc1qpsmh26ja0fzzf286zulmt9eywujc2pggj40wzm\nltc1qly43c2prj4c2e85dcspzpjd36jnapnenldnr70"
+   },
+   "public_metrics": {
+    "bookmark_count": 1538,
+    "impression_count": 2787618,
+    "like_count": 7936,
+    "quote_count": 527,
+    "reply_count": 1106,
+    "retweet_count": 844
+   },
+   "text": "On January 10, 2026 at around 11 pm UTC a victim lost $282M+ worth of LTC &amp; BTC due to a hardware wallet social engineering scam.\n\nThe attacker began converting the stolen LTC &amp; BTC to Monero via multiple instant exchanges causing the XMR price to sharply increase.\n\nBTC was also",
+   "url": "https://x.com/i/status/2012212936735912351",
+   "full_text": "On January 10, 2026 at around 11 pm UTC a victim lost $282M+ worth of LTC & BTC due to a hardware wallet social engineering scam.\n\nThe attacker began converting the stolen LTC & BTC to Monero via multiple instant exchanges causing the XMR price to sharply increase.\n\nBTC was also bridged to Ethereum, Ripple, & Litecoin via Thorchain. \n\nTheft addresses (2.05M LTC, 1459 BTC):\nbc1qluxw46r55wf3dnk9c652vrt4duadm3hpuktf86\nbc1qpsmh26ja0fzzf286zulmt9eywujc2pggj40wzm\nltc1qly43c2prj4c2e85dcspzpjd36jnapnenldnr70"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2014661866425868288",
+     "3_2014661893994983424",
+     "3_2014661913389453312"
+    ]
+   },
+   "created_at": "2026-01-23T13:02:52.000Z",
+   "edit_history_tweet_ids": [
+    "2014685263327351116"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/SBAFU5hTnE",
+      "end": 251,
+      "expanded_url": "https://x.com/zachxbt/status/2014685263327351116/photo/1",
+      "media_key": "3_2014661866425868288",
+      "start": 228,
+      "url": "https://t.co/SBAFU5hTnE"
+     },
+     {
+      "display_url": "pic.x.com/SBAFU5hTnE",
+      "end": 251,
+      "expanded_url": "https://x.com/zachxbt/status/2014685263327351116/photo/2",
+      "media_key": "3_2014661893994983424",
+      "start": 228,
+      "url": "https://t.co/SBAFU5hTnE"
+     },
+     {
+      "display_url": "pic.x.com/SBAFU5hTnE",
+      "end": 251,
+      "expanded_url": "https://x.com/zachxbt/status/2014685263327351116/photo/3",
+      "media_key": "3_2014661913389453312",
+      "start": 228,
+      "url": "https://t.co/SBAFU5hTnE"
+     }
+    ]
+   },
+   "id": "2014685263327351116",
+   "public_metrics": {
+    "bookmark_count": 1590,
+    "impression_count": 2473104,
+    "like_count": 6069,
+    "quote_count": 177,
+    "reply_count": 528,
+    "retweet_count": 590
+   },
+   "text": "1/ Meet the threat actor John (Lick), who was caught flexing $23M in a wallet address directly tied to $90M+  in suspected thefts from the US Government in 2024 and multiple other unidentified victims from Nov 2025 to Dec 2025. https://t.co/SBAFU5hTnE",
+   "url": "https://x.com/i/status/2014685263327351116",
+   "full_text": "1/ Meet the threat actor John (Lick), who was caught flexing $23M in a wallet address directly tied to $90M+  in suspected thefts from the US Government in 2024 and multiple other unidentified victims from Nov 2025 to Dec 2025. https://t.co/SBAFU5hTnE"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2015430531928801280",
+     "3_2015430531920306177",
+     "3_2015430531916169216"
+    ]
+   },
+   "created_at": "2026-01-25T14:24:22.000Z",
+   "edit_history_tweet_ids": [
+    "2015430549846777964"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/PV0IkSuhVy",
+      "end": 299,
+      "expanded_url": "https://x.com/zachxbt/status/2015430549846777964/photo/1",
+      "media_key": "3_2015430531928801280",
+      "start": 276,
+      "url": "https://t.co/PV0IkSuhVy"
+     },
+     {
+      "display_url": "pic.x.com/PV0IkSuhVy",
+      "end": 299,
+      "expanded_url": "https://x.com/zachxbt/status/2015430549846777964/photo/2",
+      "media_key": "3_2015430531920306177",
+      "start": 276,
+      "url": "https://t.co/PV0IkSuhVy"
+     },
+     {
+      "display_url": "pic.x.com/PV0IkSuhVy",
+      "end": 299,
+      "expanded_url": "https://x.com/zachxbt/status/2015430549846777964/photo/3",
+      "media_key": "3_2015430531916169216",
+      "start": 276,
+      "url": "https://t.co/PV0IkSuhVy"
+     },
+     {
+      "display_url": "x.com/zachxbt/status…",
+      "end": 323,
+      "expanded_url": "https://twitter.com/zachxbt/status/2014685263327351116",
+      "start": 300,
+      "url": "https://t.co/lzR2a1aidA"
+     }
+    ]
+   },
+   "id": "2015430549846777964",
+   "note_tweet": {
+    "text": "In case you are curious how John Daghita (Lick) was able to steal $40M+ from US government seizure addresses. \n\nJohn’s dad owns CMDSS, which currently has an active IT government contract in Virginia. \n\nCMMDS was awarded a contract to assist the USMS in managing/disposing of seized/forfeited crypto assets. \n\nIt still remains unclear at this point how John obtained access from his dad."
+   },
+   "public_metrics": {
+    "bookmark_count": 1897,
+    "impression_count": 4170775,
+    "like_count": 8969,
+    "quote_count": 336,
+    "reply_count": 618,
+    "retweet_count": 1254
+   },
+   "referenced_tweets": [
+    {
+     "id": "2014685263327351116",
+     "type": "quoted"
+    }
+   ],
+   "text": "In case you are curious how John Daghita (Lick) was able to steal $40M+ from US government seizure addresses. \n\nJohn’s dad owns CMDSS, which currently has an active IT government contract in Virginia. \n\nCMMDS was awarded a contract to assist the USMS in managing/disposing of https://t.co/PV0IkSuhVy https://t.co/lzR2a1aidA",
+   "url": "https://x.com/i/status/2015430549846777964",
+   "full_text": "In case you are curious how John Daghita (Lick) was able to steal $40M+ from US government seizure addresses. \n\nJohn’s dad owns CMDSS, which currently has an active IT government contract in Virginia. \n\nCMMDS was awarded a contract to assist the USMS in managing/disposing of seized/forfeited crypto assets. \n\nIt still remains unclear at this point how John obtained access from his dad."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2019225661160734720",
+     "3_2019225661148184576",
+     "3_2019225661143990272"
+    ]
+   },
+   "created_at": "2026-02-05T01:44:48.000Z",
+   "edit_history_tweet_ids": [
+    "2019225664549998889"
+   ],
+   "id": "2019225664549998889",
+   "public_metrics": {
+    "bookmark_count": 221,
+    "impression_count": 427844,
+    "like_count": 3010,
+    "quote_count": 48,
+    "reply_count": 332,
+    "retweet_count": 216
+   },
+   "text": "Shoutout to Circle co-founder @jerallaire for the exit liquidity. https://t.co/UqjO92kekR",
+   "url": "https://x.com/i/status/2019225664549998889",
+   "full_text": "Shoutout to Circle co-founder @jerallaire for the exit liquidity. https://t.co/UqjO92kekR"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2025917884674039808"
+    ]
+   },
+   "created_at": "2026-02-23T12:57:19.000Z",
+   "edit_history_tweet_ids": [
+    "2025917891678523644"
+   ],
+   "id": "2025917891678523644",
+   "public_metrics": {
+    "bookmark_count": 2641,
+    "impression_count": 13839703,
+    "like_count": 28513,
+    "quote_count": 3675,
+    "reply_count": 5507,
+    "retweet_count": 2986
+   },
+   "text": "NEW: Major investigation dropping February 26 on one of crypto’s most profitable businesses where multiple employees abused internal data to insider trade over a prolonged period of time. https://t.co/Losou2CZ2N",
+   "url": "https://x.com/i/status/2025917891678523644",
+   "full_text": "NEW: Major investigation dropping February 26 on one of crypto’s most profitable businesses where multiple employees abused internal data to insider trade over a prolonged period of time. https://t.co/Losou2CZ2N"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2027016055814844417",
+     "3_2027016059853926400",
+     "3_2027016062181720064"
+    ]
+   },
+   "created_at": "2026-02-26T13:41:04.000Z",
+   "edit_history_tweet_ids": [
+    "2027016064534757659"
+   ],
+   "id": "2027016064534757659",
+   "public_metrics": {
+    "bookmark_count": 2472,
+    "impression_count": 7251523,
+    "like_count": 16412,
+    "quote_count": 3192,
+    "reply_count": 3678,
+    "retweet_count": 2548
+   },
+   "text": "1/ Meet @WheresBroox (Broox Bauer), one of the multiple @AxiomExchange employees allegedly abusing the lack of access controls for internal tools to lookup sensitive user details to insider trade by tracking private wallet activity since early 2025. https://t.co/KwICQMJL1q",
+   "url": "https://x.com/i/status/2027016064534757659",
+   "full_text": "1/ Meet @WheresBroox (Broox Bauer), one of the multiple @AxiomExchange employees allegedly abusing the lack of access controls for internal tools to lookup sensitive user details to insider trade by tracking private wallet activity since early 2025. https://t.co/KwICQMJL1q"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2029577364670390272",
+     "3_2029577364657913857",
+     "3_2029577364687171584"
+    ]
+   },
+   "created_at": "2026-03-05T15:18:48.000Z",
+   "edit_history_tweet_ids": [
+    "2029577374057296175"
+   ],
+   "id": "2029577374057296175",
+   "public_metrics": {
+    "bookmark_count": 1147,
+    "impression_count": 1173244,
+    "like_count": 10286,
+    "quote_count": 184,
+    "reply_count": 1088,
+    "retweet_count": 913
+   },
+   "text": "John Daghita (Lick) was arrested in the Caribbean yesterday as a direct result of my investigation.\n\nIn late January 2026, I exposed how John stole $ 46M+ in seized crypto assets from the US government by abusing access at CMDSS, his father's company, which held a USMS contract. https://t.co/iqnoQXKJqZ",
+   "url": "https://x.com/i/status/2029577374057296175",
+   "note_tweet": {
+    "text": "John Daghita (Lick) was arrested in the Caribbean yesterday as a direct result of my investigation.\n\nIn late January 2026, I exposed how John stole $ 46M+ in seized crypto assets from the US government by abusing access at CMDSS, his father's company, which held a USMS contract.\n\nJohn then taunted me multiple times via his Telegram channel and dust attacked my public wallet address with stolen funds. \n\nThanks for the last laugh, John."
+   },
+   "full_text": "John Daghita (Lick) was arrested in the Caribbean yesterday as a direct result of my investigation.\n\nIn late January 2026, I exposed how John stole $ 46M+ in seized crypto assets from the US government by abusing access at CMDSS, his father's company, which held a USMS contract.\n\nJohn then taunted me multiple times via his Telegram channel and dust attacked my public wallet address with stolen funds. \n\nThanks for the last laugh, John."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2035968025011326976"
+    ]
+   },
+   "created_at": "2026-03-23T07:57:19.000Z",
+   "edit_history_tweet_ids": [
+    "2035989255395082589"
+   ],
+   "id": "2035989255395082589",
+   "public_metrics": {
+    "bookmark_count": 1345,
+    "impression_count": 1179211,
+    "like_count": 7829,
+    "quote_count": 259,
+    "reply_count": 717,
+    "retweet_count": 1180
+   },
+   "text": "1/ I uncovered a coordinated network of 10+ accounts manufacturing viral panic about war and politics to drive traffic to crypto scams.\n\nStrategy:\n&gt;Purchase accounts with followers\n&gt;Doompost multiple times per day\n&gt;Repost content from alt accounts\n&gt;Promote fake giveaway or scam https://t.co/uMjCSQUzwp",
+   "url": "https://x.com/i/status/2035989255395082589",
+   "note_tweet": {
+    "text": "1/ I uncovered a coordinated network of 10+ accounts manufacturing viral panic about war and politics to drive traffic to crypto scams.\n\nStrategy:\n>Purchase accounts with followers\n>Doompost multiple times per day\n>Repost content from alt accounts\n>Promote fake giveaway or scam\n>Change username"
+   },
+   "full_text": "1/ I uncovered a coordinated network of 10+ accounts manufacturing viral panic about war and politics to drive traffic to crypto scams.\n\nStrategy:\n>Purchase accounts with followers\n>Doompost multiple times per day\n>Repost content from alt accounts\n>Promote fake giveaway or scam\n>Change username"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2036430844005588994"
+    ]
+   },
+   "created_at": "2026-03-24T13:12:03.000Z",
+   "edit_history_tweet_ids": [
+    "2036430847986003992"
+   ],
+   "id": "2036430847986003992",
+   "public_metrics": {
+    "bookmark_count": 678,
+    "impression_count": 492029,
+    "like_count": 3299,
+    "quote_count": 49,
+    "reply_count": 304,
+    "retweet_count": 330
+   },
+   "text": "1/ Meet Aleksandr (Aleks) Khinkis, a Russian OTC broker who has allegedly helped a ransomware group launder $4.7M+ via a single crypto exchange account since July 2025, across three suspected ransom payments totaling 796 BTC. https://t.co/GpOjAvtaAd",
+   "url": "https://x.com/i/status/2036430847986003992",
+   "full_text": "1/ Meet Aleksandr (Aleks) Khinkis, a Russian OTC broker who has allegedly helped a ransomware group launder $4.7M+ via a single crypto exchange account since July 2025, across three suspected ransom payments totaling 796 BTC. https://t.co/GpOjAvtaAd"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2040055752254164993"
+    ]
+   },
+   "created_at": "2026-04-03T13:16:09.000Z",
+   "edit_history_tweet_ids": [
+    "2040055757211885953"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 30,
+      "start": 25,
+      "tag": "USDC"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/OiWZz5MrVM",
+      "end": 219,
+      "expanded_url": "https://x.com/zachxbt/status/2040055757211885953/photo/1",
+      "media_key": "3_2040055752254164993",
+      "start": 196,
+      "url": "https://t.co/OiWZz5MrVM"
+     }
+    ]
+   },
+   "id": "2040055757211885953",
+   "public_metrics": {
+    "bookmark_count": 1576,
+    "impression_count": 1046592,
+    "like_count": 7308,
+    "quote_count": 332,
+    "reply_count": 630,
+    "retweet_count": 1141
+   },
+   "text": "1/ Welcome to the Circle $USDC files.\n\n$420M+ in alleged compliance failures since 2022, including fifteen cases of the US-regulated stablecoin issuer taking minimal action against illicit funds. https://t.co/OiWZz5MrVM",
+   "url": "https://x.com/i/status/2040055757211885953",
+   "full_text": "1/ Welcome to the Circle $USDC files.\n\n$420M+ in alleged compliance failures since 2022, including fifteen cases of the US-regulated stablecoin issuer taking minimal action against illicit funds. https://t.co/OiWZz5MrVM"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2041870124085608448"
+    ]
+   },
+   "created_at": "2026-04-08T13:39:15.000Z",
+   "edit_history_tweet_ids": [
+    "2041873508180095032"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/aTybOrwMHq",
+      "end": 297,
+      "expanded_url": "https://x.com/zachxbt/status/2041873508180095032/photo/1",
+      "media_key": "3_2041870124085608448",
+      "start": 274,
+      "url": "https://t.co/aTybOrwMHq"
+     }
+    ]
+   },
+   "id": "2041873508180095032",
+   "note_tweet": {
+    "text": "1/ Recently an unnamed source shared data exfiltrated from an internal North Korean payment server containing 390 accounts, chat logs, crypto transactions.\n\nI spent long hours going through all of it, none of which has ever been publicly released.\n\nIt revealed an intricate ~$1M/month scheme of fraudulent identities, forged legal documents, and crypto-to-fiat conversion.\n\nEnjoy the findings!"
+   },
+   "public_metrics": {
+    "bookmark_count": 1994,
+    "impression_count": 1163643,
+    "like_count": 6124,
+    "quote_count": 114,
+    "reply_count": 335,
+    "retweet_count": 873
+   },
+   "text": "1/ Recently an unnamed source shared data exfiltrated from an internal North Korean payment server containing 390 accounts, chat logs, crypto transactions.\n\nI spent long hours going through all of it, none of which has ever been publicly released.\n\nIt revealed an intricate https://t.co/aTybOrwMHq",
+   "url": "https://x.com/i/status/2041873508180095032",
+   "full_text": "1/ Recently an unnamed source shared data exfiltrated from an internal North Korean payment server containing 390 accounts, chat logs, crypto transactions.\n\nI spent long hours going through all of it, none of which has ever been publicly released.\n\nIt revealed an intricate ~$1M/month scheme of fraudulent identities, forged legal documents, and crypto-to-fiat conversion.\n\nEnjoy the findings!"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2045818309095088128"
+    ]
+   },
+   "created_at": "2026-04-19T11:03:44.000Z",
+   "edit_history_tweet_ids": [
+    "2045820638355693683"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/mivKcdyBrw",
+      "end": 304,
+      "expanded_url": "https://x.com/zachxbt/status/2045820638355693683/photo/1",
+      "media_key": "3_2045818309095088128",
+      "start": 281,
+      "url": "https://t.co/mivKcdyBrw"
+     }
+    ]
+   },
+   "id": "2045820638355693683",
+   "note_tweet": {
+    "text": "A summary of the RAVE -95% price fluctuation from $26 to $1 over the past 24 hours.\n\nRAVE Timeline: April 18, 2026\n\n7:26 am UTC: I posted a call to action for Binance, Bitget, & Gate to investigate RAVE market manipulation and offered a $10K bounty.\n\n10:56 am UTC: I posted an update increasing the bounty to $25K.\n\n11:18 am UTC: Bitget publicly acknowledged the call to action.\n\n2:08 pm UTC: Binance publicly acknowledged the call to action.\n\n3:06 pm UTC: RaveDAO posted claiming they have no involvement.\n\n4:19 pm UTC: Gate publicly acknowledged the call to action.\n\nIn the days leading up, on April 13 & 14, I confronted RaveDAO co-founder Yemu Xu (wildwoomoo) but have yet to receive an answer.\n\nRAVE launched in Dec 2025 on Binance Alpha with a 1B total supply. The addresses below, linked to the initial distribution, control ~95% of the RAVE supply (h/t Mlm):\n\n0x9831156F1a6E506Fca41503590b42F07c2e80f54\n0x8Ed6245C3276307E1A9D9Dc872E98A0E770070fd\n0x6020656d1EF182173E45D4Fc375BDD5a48c674B0\n0x2664cB80a5ee7D8EC05fe7C752dD62E078056E6d\n0x2D81F8AeBf3e58A5e638006c9fd8F38C5220ecab\n0x31694d761A8e851cFFbCd286aC54D01e5Ce5aFe6\n0x0A1F07993a51CcEb4f52CA67765AECeADDA790d7\n0xEB74Df8588cFC1C179Df4bd96C0bB8B227B9bE92\n0x53d7d52301366DC14E1916b14eFeC1aDD8F3487b\n\nI found suspicious CEX activity in April 2026 tied to RaveDAO team addresses onchain, which potentially contradicts their recent statement:\nBitget\n0x2dc20f2180582172f5450c5d71e23fa438a7031b\n0xa3a02aeb97fc1737c66f50d07d024799c137891d\n0x2d95eb42525e6087e0cb7869f98da6838ed2e743\nGate\n0x31711246b05d71e9eda5e38a3abb654020ee3353\n\nGiven the supply concentration, the team at minimum knows who is responsible for this price action.\n\nA simple litmus test: $6B in market cap was wiped out on just $52M of 24hr liquidations (h/t CoinGlass). That ratio points to a manipulated and unsustainable valuation.\n\nRAVE is not the only token with manipulation we have seen on major centralized exchanges. It's just the most blatant, reaching a top 15 market cap within 10 days before dropping 95% in hours.\n\nOther projects with highly questionable price action recently include: SIREN, MYX, COAI, M, PIPPIN, RIVER.\n\nExchanges need faster intervention on manipulation. Detection at scale isn't easy, but each day of delay means retail traders absorb losses while platforms collect fees on the volume. The outcome is the same regardless of intent.\n\nWhile it's good the exchanges responded, I find it unlikely this activity wasn't spotted internally before I raised it publicly.\n\nI recognize how much this behavior takes from retail traders, and I plan to investigate similar movements in hopes of identifying the responsible parties.\n\nI want to reiterate that I did not take a position. If I had, I would have been liquidated myself. I also could not anticipate if or when the exchanges would comment publicly.\n\nMy $25K bounty will remain active since the only DMs received were unverified claims rather than non-public information with supporting evidence as requested."
+   },
+   "public_metrics": {
+    "bookmark_count": 934,
+    "impression_count": 1222655,
+    "like_count": 6964,
+    "quote_count": 292,
+    "reply_count": 1123,
+    "retweet_count": 1114
+   },
+   "text": "A summary of the RAVE -95% price fluctuation from $26 to $1 over the past 24 hours.\n\nRAVE Timeline: April 18, 2026\n\n7:26 am UTC: I posted a call to action for Binance, Bitget, &amp; Gate to investigate RAVE market manipulation and offered a $10K bounty.\n\n10:56 am UTC: I posted an https://t.co/mivKcdyBrw",
+   "url": "https://x.com/i/status/2045820638355693683",
+   "full_text": "A summary of the RAVE -95% price fluctuation from $26 to $1 over the past 24 hours.\n\nRAVE Timeline: April 18, 2026\n\n7:26 am UTC: I posted a call to action for Binance, Bitget, & Gate to investigate RAVE market manipulation and offered a $10K bounty.\n\n10:56 am UTC: I posted an update increasing the bounty to $25K.\n\n11:18 am UTC: Bitget publicly acknowledged the call to action.\n\n2:08 pm UTC: Binance publicly acknowledged the call to action.\n\n3:06 pm UTC: RaveDAO posted claiming they have no involvement.\n\n4:19 pm UTC: Gate publicly acknowledged the call to action.\n\nIn the days leading up, on April 13 & 14, I confronted RaveDAO co-founder Yemu Xu (wildwoomoo) but have yet to receive an answer.\n\nRAVE launched in Dec 2025 on Binance Alpha with a 1B total supply. The addresses below, linked to the initial distribution, control ~95% of the RAVE supply (h/t Mlm):\n\n0x9831156F1a6E506Fca41503590b42F07c2e80f54\n0x8Ed6245C3276307E1A9D9Dc872E98A0E770070fd\n0x6020656d1EF182173E45D4Fc375BDD5a48c674B0\n0x2664cB80a5ee7D8EC05fe7C752dD62E078056E6d\n0x2D81F8AeBf3e58A5e638006c9fd8F38C5220ecab\n0x31694d761A8e851cFFbCd286aC54D01e5Ce5aFe6\n0x0A1F07993a51CcEb4f52CA67765AECeADDA790d7\n0xEB74Df8588cFC1C179Df4bd96C0bB8B227B9bE92\n0x53d7d52301366DC14E1916b14eFeC1aDD8F3487b\n\nI found suspicious CEX activity in April 2026 tied to RaveDAO team addresses onchain, which potentially contradicts their recent statement:\nBitget\n0x2dc20f2180582172f5450c5d71e23fa438a7031b\n0xa3a02aeb97fc1737c66f50d07d024799c137891d\n0x2d95eb42525e6087e0cb7869f98da6838ed2e743\nGate\n0x31711246b05d71e9eda5e38a3abb654020ee3353\n\nGiven the supply concentration, the team at minimum knows who is responsible for this price action.\n\nA simple litmus test: $6B in market cap was wiped out on just $52M of 24hr liquidations (h/t CoinGlass). That ratio points to a manipulated and unsustainable valuation.\n\nRAVE is not the only token with manipulation we have seen on major centralized exchanges. It's just the most blatant, reaching a top 15 market cap within 10 days before dropping 95% in hours.\n\nOther projects with highly questionable price action recently include: SIREN, MYX, COAI, M, PIPPIN, RIVER.\n\nExchanges need faster intervention on manipulation. Detection at scale isn't easy, but each day of delay means retail traders absorb losses while platforms collect fees on the volume. The outcome is the same regardless of intent.\n\nWhile it's good the exchanges responded, I find it unlikely this activity wasn't spotted internally before I raised it publicly.\n\nI recognize how much this behavior takes from retail traders, and I plan to investigate similar movements in hopes of identifying the responsible parties.\n\nI want to reiterate that I did not take a position. If I had, I would have been liquidated myself. I also could not anticipate if or when the exchanges would comment publicly.\n\nMy $25K bounty will remain active since the only DMs received were unverified claims rather than non-public information with supporting evidence as requested."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2046911562213154817",
+     "3_2046911562217316352"
+    ]
+   },
+   "created_at": "2026-04-22T11:18:42.000Z",
+   "edit_history_tweet_ids": [
+    "2046911569532231725"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/8SasirtMN9",
+      "end": 304,
+      "expanded_url": "https://x.com/zachxbt/status/2046911569532231725/photo/1",
+      "media_key": "3_2046911562213154817",
+      "start": 281,
+      "url": "https://t.co/8SasirtMN9"
+     },
+     {
+      "display_url": "pic.x.com/8SasirtMN9",
+      "end": 304,
+      "expanded_url": "https://x.com/zachxbt/status/2046911569532231725/photo/2",
+      "media_key": "3_2046911562217316352",
+      "start": 281,
+      "url": "https://t.co/8SasirtMN9"
+     }
+    ]
+   },
+   "id": "2046911569532231725",
+   "note_tweet": {
+    "text": "In late 2023, French streamer TeufeurS was extorted for a ransom after a family member was kidnapped in France.\n\nI can finally share that I helped lead efforts that resulted in an ~$800K freeze with the Binance Security team after a $2M ransom was paid. \n\nSix suspects tied to the incident were later arrested. Given the sensitivity of the case, I held off commenting until now.\n\nI have since assisted with asset freezes and identifying culprits in several of the recent France home invasion robberies, and hope to share details in the coming months.\n\nIf you or someone you know falls victim, reach out as soon as possible rather than delay. \n\nI prioritize these types of cases as they have grown more frequent amidst this disturbing trend."
+   },
+   "public_metrics": {
+    "bookmark_count": 620,
+    "impression_count": 1220328,
+    "like_count": 7256,
+    "quote_count": 76,
+    "reply_count": 674,
+    "retweet_count": 652
+   },
+   "text": "In late 2023, French streamer TeufeurS was extorted for a ransom after a family member was kidnapped in France.\n\nI can finally share that I helped lead efforts that resulted in an ~$800K freeze with the Binance Security team after a $2M ransom was paid. \n\nSix suspects tied to the https://t.co/8SasirtMN9",
+   "url": "https://x.com/i/status/2046911569532231725",
+   "full_text": "In late 2023, French streamer TeufeurS was extorted for a ransom after a family member was kidnapped in France.\n\nI can finally share that I helped lead efforts that resulted in an ~$800K freeze with the Binance Security team after a $2M ransom was paid. \n\nSix suspects tied to the incident were later arrested. Given the sensitivity of the case, I held off commenting until now.\n\nI have since assisted with asset freezes and identifying culprits in several of the recent France home invasion robberies, and hope to share details in the coming months.\n\nIf you or someone you know falls victim, reach out as soon as possible rather than delay. \n\nI prioritize these types of cases as they have grown more frequent amidst this disturbing trend."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2051629394905669632"
+    ]
+   },
+   "created_at": "2026-05-05T12:51:02.000Z",
+   "edit_history_tweet_ids": [
+    "2051645845993648517"
+   ],
+   "id": "2051645845993648517",
+   "public_metrics": {
+    "bookmark_count": 319,
+    "impression_count": 648701,
+    "like_count": 2089,
+    "quote_count": 38,
+    "reply_count": 321,
+    "retweet_count": 269
+   },
+   "text": "1/ The $150M+ DSJ Exchange (DSJEX) / BG Wealth Sharing Ponzi scheme collapsed last week. From April 27 – May 3, illicit actors laundered $92M+ across chains to obscure the trail.\n\nI helped lead an initiative with @Tether_to, @Binance Security Team, @OKX, &amp; US law enforcement that https://t.co/h85hQ5IeRD",
+   "url": "https://x.com/i/status/2051645845993648517",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 233,
+       "id": "877807935493033984",
+       "start": 225,
+       "username": "Binance"
+      },
+      {
+       "end": 253,
+       "id": "867617849208037377",
+       "start": 249,
+       "username": "OKX"
+      }
+     ]
+    },
+    "text": "1/ The $150M+ DSJ Exchange (DSJEX) / BG Wealth Sharing Ponzi scheme collapsed last week. From April 27 – May 3, illicit actors laundered $92M+ across chains to obscure the trail.\n\nI helped lead an initiative with @Tether_to, @Binance Security Team, @OKX, & US law enforcement that has since frozen $41.5M+."
+   },
+   "full_text": "1/ The $150M+ DSJ Exchange (DSJEX) / BG Wealth Sharing Ponzi scheme collapsed last week. From April 27 – May 3, illicit actors laundered $92M+ across chains to obscure the trail.\n\nI helped lead an initiative with @Tether_to, @Binance Security Team, @OKX, & US law enforcement that has since frozen $41.5M+."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2054164596479721472",
+     "13_2054164633955753985",
+     "13_2054164695444332544",
+     "13_2054164725496520705"
+    ]
+   },
+   "created_at": "2026-05-12T12:01:07.000Z",
+   "edit_history_tweet_ids": [
+    "2054170002945987029"
+   ],
+   "id": "2054170002945987029",
+   "public_metrics": {
+    "bookmark_count": 2080,
+    "impression_count": 1752016,
+    "like_count": 7537,
+    "quote_count": 267,
+    "reply_count": 805,
+    "retweet_count": 666
+   },
+   "text": "1/ Meet Dritan Kapllani Jr, a US based threat actor tied to $19M from social engineering thefts targeting crypto holders.\n\nDritan flexes luxury cars, watches, private jets, &amp; clubs all over social media.\n\nRecently he was recorded on a call showing off a wallet with stolen funds. https://t.co/iDKyUjUm4M",
+   "url": "https://x.com/i/status/2054170002945987029",
+   "full_text": "1/ Meet Dritan Kapllani Jr, a US based threat actor tied to $19M from social engineering thefts targeting crypto holders.\n\nDritan flexes luxury cars, watches, private jets, &amp; clubs all over social media.\n\nRecently he was recorded on a call showing off a wallet with stolen funds. https://t.co/iDKyUjUm4M"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2054898744144072704",
+     "3_2054898747390451713"
+    ]
+   },
+   "created_at": "2026-05-14T12:16:54.000Z",
+   "edit_history_tweet_ids": [
+    "2054898749923860819"
+   ],
+   "id": "2054898749923860819",
+   "public_metrics": {
+    "bookmark_count": 723,
+    "impression_count": 1347869,
+    "like_count": 4047,
+    "quote_count": 208,
+    "reply_count": 666,
+    "retweet_count": 589
+   },
+   "text": "1/ An investigation into the opaque private loans/OTC, unilateral vesting changes, market maker coordination, unknown float, and &gt;95% supply control behind $LAB's recent pump to $6B FDV.\n\nHere's why @LABtrade_ represents everything wrong with the current meta of retail extraction https://t.co/L2U5kW1EUd",
+   "url": "https://x.com/i/status/2054898749923860819",
+   "note_tweet": {
+    "entities": {
+     "cashtags": [
+      {
+       "end": 160,
+       "start": 156,
+       "tag": "LAB"
+      }
+     ],
+     "mentions": [
+      {
+       "end": 209,
+       "id": "1797551190814691329",
+       "start": 199,
+       "username": "LABtrade_"
+      }
+     ]
+    },
+    "text": "1/ An investigation into the opaque private loans/OTC, unilateral vesting changes, market maker coordination, unknown float, and >95% supply control behind $LAB's recent pump to $6B FDV.\n\nHere's why @LABtrade_ represents everything wrong with the current meta of retail extraction on major centralized exchanges."
+   },
+   "full_text": "1/ An investigation into the opaque private loans/OTC, unilateral vesting changes, market maker coordination, unknown float, and >95% supply control behind $LAB's recent pump to $6B FDV.\n\nHere's why @LABtrade_ represents everything wrong with the current meta of retail extraction on major centralized exchanges."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2067938509453701120",
+     "3_2067938509457915904",
+     "3_2067938509470482432",
+     "3_2067938509445312512"
+    ]
+   },
+   "created_at": "2026-06-19T11:52:19.000Z",
+   "edit_history_tweet_ids": [
+    "2067938523986932005"
+   ],
+   "id": "2067938523986932005",
+   "public_metrics": {
+    "bookmark_count": 684,
+    "impression_count": 794227,
+    "like_count": 3856,
+    "quote_count": 78,
+    "reply_count": 542,
+    "retweet_count": 358
+   },
+   "text": "A short story about Indian scammers who called the cops on themselves:\n\nEarlier this week a follower DM'd me from his personal account complaining that 5.73 BTC ($475K) of his was 'unjustly' frozen at Changelly in Mar 2025.\n\nSo I went and plotted the Bitcoin transaction in my https://t.co/gZxM4dRCW3",
+   "url": "https://x.com/i/status/2067938523986932005",
+   "note_tweet": {
+    "text": "A short story about Indian scammers who called the cops on themselves:\n\nEarlier this week a follower DM'd me from his personal account complaining that 5.73 BTC ($475K) of his was 'unjustly' frozen at Changelly in Mar 2025.\n\nSo I went and plotted the Bitcoin transaction in my compliance tools.\n\nThe inflows trace back to illicit sources via social engineering thefts targeting Americans through US exchanges and Bitcoin ATMs.\n\nThe broader cluster of high confidence thefts has taken $1M+ from victims since 2025, with several of them elderly.\n\nHis story kept changing. It was a loan. No, his boss sent it. No, his boss invested in Bitcoin \"during 2014 and 2015\" through a friend in the US.\n\nThe best part? In Dec 2025 he claims to have filed a police report in India over these frozen funds (3207-P/2025).\n\nIn our DMs he shared email screenshots which I queried to surface more data points and map his group out.\n\nI suspect AmanKesar11 is a mule for his boss 'Mr Parveen,' as the 'proof' he sent included bank statements under a different name / location.\n\nWhile you can message me for help and I'll respect your privacy, at least use common sense and don't contact me with stolen funds.\n\n5.73 BTC frozen order: fb931baac66bfc116deb10fa81417fb3da61e4362cd2997ee1eaa577e96272f3\nAmanKesar11 BTC address: bc1q5yjxzcvfswvyx9y6cvlc3xe4laqqnqsjp3f9t2\nAmanKesar11 Tron address: TQkEVXjtvSbigGa5fqFUpcYJnGvpKPPBEm"
+   },
+   "full_text": "A short story about Indian scammers who called the cops on themselves:\n\nEarlier this week a follower DM'd me from his personal account complaining that 5.73 BTC ($475K) of his was 'unjustly' frozen at Changelly in Mar 2025.\n\nSo I went and plotted the Bitcoin transaction in my compliance tools.\n\nThe inflows trace back to illicit sources via social engineering thefts targeting Americans through US exchanges and Bitcoin ATMs.\n\nThe broader cluster of high confidence thefts has taken $1M+ from victims since 2025, with several of them elderly.\n\nHis story kept changing. It was a loan. No, his boss sent it. No, his boss invested in Bitcoin \"during 2014 and 2015\" through a friend in the US.\n\nThe best part? In Dec 2025 he claims to have filed a police report in India over these frozen funds (3207-P/2025).\n\nIn our DMs he shared email screenshots which I queried to surface more data points and map his group out.\n\nI suspect AmanKesar11 is a mule for his boss 'Mr Parveen,' as the 'proof' he sent included bank statements under a different name / location.\n\nWhile you can message me for help and I'll respect your privacy, at least use common sense and don't contact me with stolen funds.\n\n5.73 BTC frozen order: fb931baac66bfc116deb10fa81417fb3da61e4362cd2997ee1eaa577e96272f3\nAmanKesar11 BTC address: bc1q5yjxzcvfswvyx9y6cvlc3xe4laqqnqsjp3f9t2\nAmanKesar11 Tron address: TQkEVXjtvSbigGa5fqFUpcYJnGvpKPPBEm"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2086766503437930496",
+     "13_2086766648154046464"
+    ]
+   },
+   "created_at": "2026-08-10T12:03:24.000Z",
+   "edit_history_tweet_ids": [
+    "2086785482487456201"
+   ],
+   "id": "2086785482487456201",
+   "public_metrics": {
+    "bookmark_count": 3397,
+    "impression_count": 3131429,
+    "like_count": 10466,
+    "quote_count": 356,
+    "reply_count": 1079,
+    "retweet_count": 957
+   },
+   "text": "1/ Meet Tiffany Milanovich, a US based threat actor tied to at least $5M in thefts from hardware wallet and centralized exchange support impersonation scams.\n\nShe's recorded herself taunting victims on calls after draining their funds.\n\nTiffany openly flaunts luxury purchases, https://t.co/mRMD4yhWiz",
+   "url": "https://x.com/i/status/2086785482487456201",
+   "note_tweet": {
+    "text": "1/ Meet Tiffany Milanovich, a US based threat actor tied to at least $5M in thefts from hardware wallet and centralized exchange support impersonation scams.\n\nShe's recorded herself taunting victims on calls after draining their funds.\n\nTiffany openly flaunts luxury purchases, stolen funds, and casino gambling on social media."
+   },
+   "full_text": "1/ Meet Tiffany Milanovich, a US based threat actor tied to at least $5M in thefts from hardware wallet and centralized exchange support impersonation scams.\n\nShe's recorded herself taunting victims on calls after draining their funds.\n\nTiffany openly flaunts luxury purchases, stolen funds, and casino gambling on social media."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2091853368843198464",
+     "13_2091856828540039170"
+    ]
+   },
+   "created_at": "2026-08-24T11:59:50.000Z",
+   "edit_history_tweet_ids": [
+    "2091858014236295170"
+   ],
+   "id": "2091858014236295170",
+   "public_metrics": {
+    "bookmark_count": 2046,
+    "impression_count": 1639251,
+    "like_count": 8886,
+    "quote_count": 169,
+    "reply_count": 623,
+    "retweet_count": 820
+   },
+   "text": "1/ Meet M1llionz (RichMilly666), a French cybercriminal allegedly laundering assets from two violent home invasion robberies in France in April 2026 that netted $667K total, with a history of openly posting about bank and retail fraud on social media.\n\nMy work has led to a $93K https://t.co/0jIhg89aEW",
+   "url": "https://x.com/i/status/2091858014236295170",
+   "note_tweet": {
+    "text": "1/ Meet M1llionz (RichMilly666), a French cybercriminal allegedly laundering assets from two violent home invasion robberies in France in April 2026 that netted $667K total, with a history of openly posting about bank and retail fraud on social media.\n\nMy work has led to a $93K Tether freeze directly tied to these attacks so far."
+   },
+   "full_text": "1/ Meet M1llionz (RichMilly666), a French cybercriminal allegedly laundering assets from two violent home invasion robberies in France in April 2026 that netted $667K total, with a history of openly posting about bank and retail fraud on social media.\n\nMy work has led to a $93K Tether freeze directly tied to these attacks so far."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2104528024217821184",
+     "3_2104528076030009344",
+     "3_2104528103485915136"
+    ]
+   },
+   "created_at": "2026-09-28T11:08:34.000Z",
+   "edit_history_tweet_ids": [
+    "2104528688469647700"
+   ],
+   "id": "2104528688469647700",
+   "public_metrics": {
+    "bookmark_count": 1569,
+    "impression_count": 2610603,
+    "like_count": 6899,
+    "quote_count": 233,
+    "reply_count": 669,
+    "retweet_count": 873
+   },
+   "text": "BREAKING: Chinese illicit actors laundering funds from the $387M Bitget exploit on behalf of the alleged DPRK attackers are openly asking for support with orders in public Discord servers and Telegram channels of services they use. \n\nNotably, Alias 4 (below) was also seen https://t.co/KfdTo51M2o",
+   "url": "https://x.com/i/status/2104528688469647700",
+   "note_tweet": {
+    "text": "BREAKING: Chinese illicit actors laundering funds from the $387M Bitget exploit on behalf of the alleged DPRK attackers are openly asking for support with orders in public Discord servers and Telegram channels of services they use. \n\nNotably, Alias 4 (below) was also seen laundering funds from the Kelp DAO $292M exploit earlier this year.\n\nI've observed the same pattern after multiple TraderTraitor attributed exploits, and I've closely tracked these groups. I plan to share more of my data on them in coming weeks.  \n\nCurrently, funds are being chain-hopped via bridges and being deposited into mixing services such as Wasabi.\n\nAlias 1 - Cc\nDiscord: cc02006\nDiscord ID: 1351486674386948148\nTxn: F08657EFAEAE7B58217CD17A22BF4779582E5D080C2E92E173BC239A5D828363\n\nAlias 2 - jack\nDiscord: jack_34808\nDiscord ID: 1553705721768714377\nTxn: 68583D313A0CCC99F2702D61D05A242A69C86CAE09ED252B65F34B677C377F69\n\nAlias 3 - Melon\nDiscord: under0346\nDiscord ID: 1394240539108573215\nTxn 1: ABE2AEF8B10057E60F8259CA2CA2CD5D71D38D254960FEEE89CB3C95A964873F\nTxn 2: 7BE290865901DEB1680A6D692A11392D1FDDACA0D31C48F26DCB249F2444BD6B\n\nAlias 4 - lolo / Marin\nTG: pvpcz\nTGID: 6223514198\nDiscord: losern\nDiscord ID: 1024415186527985704\nTxn: 8E935C19D00F40639B78BF1FD094FE48C92118F3E586AB52DF93851080CCCE15\n\nAlias 5 - HELP ME\nDiscord: helpme031897\nDiscord ID: 1554035533817188384\nTxn: 7C58CAD760EBBED54F2CA4D2146D056910B7B6688B4F524396DC8807353C2379"
+   },
+   "full_text": "BREAKING: Chinese illicit actors laundering funds from the $387M Bitget exploit on behalf of the alleged DPRK attackers are openly asking for support with orders in public Discord servers and Telegram channels of services they use. \n\nNotably, Alias 4 (below) was also seen laundering funds from the Kelp DAO $292M exploit earlier this year.\n\nI've observed the same pattern after multiple TraderTraitor attributed exploits, and I've closely tracked these groups. I plan to share more of my data on them in coming weeks.  \n\nCurrently, funds are being chain-hopped via bridges and being deposited into mixing services such as Wasabi.\n\nAlias 1 - Cc\nDiscord: cc02006\nDiscord ID: 1351486674386948148\nTxn: F08657EFAEAE7B58217CD17A22BF4779582E5D080C2E92E173BC239A5D828363\n\nAlias 2 - jack\nDiscord: jack_34808\nDiscord ID: 1553705721768714377\nTxn: 68583D313A0CCC99F2702D61D05A242A69C86CAE09ED252B65F34B677C377F69\n\nAlias 3 - Melon\nDiscord: under0346\nDiscord ID: 1394240539108573215\nTxn 1: ABE2AEF8B10057E60F8259CA2CA2CD5D71D38D254960FEEE89CB3C95A964873F\nTxn 2: 7BE290865901DEB1680A6D692A11392D1FDDACA0D31C48F26DCB249F2444BD6B\n\nAlias 4 - lolo / Marin\nTG: pvpcz\nTGID: 6223514198\nDiscord: losern\nDiscord ID: 1024415186527985704\nTxn: 8E935C19D00F40639B78BF1FD094FE48C92118F3E586AB52DF93851080CCCE15\n\nAlias 5 - HELP ME\nDiscord: helpme031897\nDiscord ID: 1554035533817188384\nTxn: 7C58CAD760EBBED54F2CA4D2146D056910B7B6688B4F524396DC8807353C2379"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2107077198742224896",
+     "3_2107077228135878656"
+    ]
+   },
+   "created_at": "2026-10-05T12:13:04.000Z",
+   "edit_history_tweet_ids": [
+    "2107081638073319437"
+   ],
+   "id": "2107081638073319437",
+   "public_metrics": {
+    "bookmark_count": 11001,
+    "impression_count": 5064062,
+    "like_count": 30628,
+    "quote_count": 1319,
+    "reply_count": 1951,
+    "retweet_count": 4188
+   },
+   "text": "1/ How I infiltrated a Chinese organized crime syndicate that has laundered $1B+ across multiple exploits for Lazarus Group.\n\nPosing as a client, I gathered intel that helped action freezes for the Feb 2025 Bybit exploit and attribute illicit activity onchain. https://t.co/jauRRt8875",
+   "url": "https://x.com/i/status/2107081638073319437",
+   "full_text": "1/ How I infiltrated a Chinese organized crime syndicate that has laundered $1B+ across multiple exploits for Lazarus Group.\n\nPosing as a client, I gathered intel that helped action freezes for the Feb 2025 Bybit exploit and attribute illicit activity onchain. https://t.co/jauRRt8875"
+  },
+  {
+   "created_at": "2026-10-30T00:14:50.000Z",
+   "edit_history_tweet_ids": [
+    "2115960582230913357"
+   ],
+   "id": "2115960582230913357",
+   "public_metrics": {
+    "bookmark_count": 476,
+    "impression_count": 1432467,
+    "like_count": 7193,
+    "quote_count": 108,
+    "reply_count": 486,
+    "retweet_count": 609
+   },
+   "text": "BREAKING: Arbitrum Security Council has executed a transaction to freeze ~$30.5M from the Binance Exploit.  \n\nThanks to all other signers involved. \n\nExploiter address \n0x3E2bf1ac6bf0934BBba6456C341c2EcbCED632d5\n\nTrsanction hash:",
+   "url": "https://x.com/i/status/2115960582230913357",
+   "full_text": "BREAKING: Arbitrum Security Council has executed a transaction to freeze ~$30.5M from the Binance Exploit.  \n\nThanks to all other signers involved. \n\nExploiter address \n0x3E2bf1ac6bf0934BBba6456C341c2EcbCED632d5\n\nTrsanction hash:"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2122641369516916736",
+     "3_2122649891847426048",
+     "3_2122650136270561281",
+     "3_2122650677700612096",
+     "3_2122650737238843392",
+     "3_2122650769417469952"
+    ]
+   },
+   "created_at": "2026-11-17T12:33:35.000Z",
+   "edit_history_tweet_ids": [
+    "2122669479700099192"
+   ],
+   "id": "2122669479700099192",
+   "public_metrics": {
+    "bookmark_count": 947,
+    "impression_count": 1398813,
+    "like_count": 5263,
+    "quote_count": 249,
+    "reply_count": 797,
+    "retweet_count": 655
+   },
+   "text": "Indian law enforcement froze $3M from an innocent Chinese investor after mistaking a crypto bridge for a pig butchering scam. Now an Indian court has ordered Gate to hand his funds to a person they never belonged to.\n\nMy analysis of how Indian LE traced through an unlabeled https://t.co/F2brHOyDpG",
+   "url": "https://x.com/i/status/2122669479700099192",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 309,
+       "id": "738183538185408512",
+       "start": 301,
+       "username": "xxxkeym"
+      }
+     ]
+    },
+    "text": "Indian law enforcement froze $3M from an innocent Chinese investor after mistaking a crypto bridge for a pig butchering scam. Now an Indian court has ordered Gate to hand his funds to a person they never belonged to.\n\nMy analysis of how Indian LE traced through an unlabeled service and wrongly froze @xxxkeym's Gate account:\n\nThe case stems from a pig butchering victim who allegedly lost $1.7M of BTC, USDT, DOGE & SOL in May 2025.\n\nAndhra Pradesh CID registered it as Cr. No. 10/2025 and filed a charge sheet in March 2026.\n\nIn July 2025, xxxkeym had Gate deposit address 17mpajZ6Nq3dG3T6wUhaXxYF4Qy9HJnYx5 frozen after depositing 15 BTC from 3NcBhqK in the following transaction:\n885f3afab562251b222363cf12095e864ddb94636674b01f0cdb05997e5a54a0\n\nThis is one transaction Indian LE cites in its notice. 3NcBhqK was funded by xxxkeym's own OKX & Binance withdrawals in Jan 2023 and the coins sat dormant for years until the Gate deposit. \n\nIndian LE never froze his OKX or Binance accounts, the actual source of the 15 BTC, which tells you how flawed their justification is.\n\nGate froze his entire account, which held roughly $3M at the time and about $1.5M today.\n\nThe Indian court order hands all of it to the complainant.\n\nGate deposit address 17mpajZ also received two deposits for 15 BTC total in 2025 from bc1pkkwqyxn3rm608ryuqg9hyqna0syq4jx5pxkr7pzg8n3usx6tyqfst5u966, which is also controlled by xxxkeym.\n\nShortly before the deposits to Gate, bc1pkkw was funded in three transactions by bc1quzwkggdf6ly06mrrnnled0qdr57w770k45n5n7 & bc1qtu66zfqxj6pam6e0zunwnggh87f5pjr7vdr5cd.\n\nbc1quzw & bc1qtu66z were reported as alibarbit[.]bit, the same scam named in Indian LE's press release. \n\nThat was a mistake. Both belong to the Merlin Chain bridge, which is unlabeled in most compliance tools. \n\nxxxkeym is simply a normal Merlin user trading tokens on the L2. This wrong label is the only place the scam touches his transaction history.\n\nBelow is the blockchain data showing each Merlin withdrawal by xxxkeym matched to a BTC payout from those addresses, plus screenshots of the bridge activity.\n\nxxxkeym bridged 50 BTC into Merlin on March 28, 2024, over a year before the alleged May 2025 theft. \n\nHis three withdrawals came out of that balance. I found zero onchain connections between xxxkeym and the theft.\n\nSeparately on July 15, 2025 xxxkeym had a 7 BTC private key compromise theft which was reported to local police and also SlowMist was engaged. His stolen funds flowed to Wasabi. \n\nThis is embarrassing incompetence by Indian LE, who seem incapable of reviewing basic blockchain data.\n\nIndian LE, the prosecutor and the judge all signed off on this, Gate froze the account, and LE did a full press release about it recently, while the real victim here (the Gate user) hasn't had access to his funds for nearly 16 months.\n\nMy hot take is VASPs need to challenge weak jurisdictions like India, Canada, etc due to repeated negligence in criminal cases.\n\nMerlin source transactions from xxxkeym\n10.1368 BTC - March 25, 2025\n0x975081c2a62355019561c3ec0d01c72bf0dadf7121d46764bbb13ac0013a9a06\n4.9071 BTC - May 6, 2025\n0xa30f7b770e2e8e2e2d0fc0d390aa800e7f880e8e129d1b705dbc4167fc878769\n9.9796 BTC - June 17, 2025\n0x147429d324520c9ebee8015b0214dbd7bdce97ee37ad25e11819f4b04aecc049\n\nBitcoin destination transactions to xxxkeym\n10.1367 BTC - March 28, 2025\n55ab5373c2daa69b1728e6551b59f9dc661d1d78786face798d5251ccbe4685a\n4.907 BTC - May 9, 2025\nb2222fe38856e65420f15051a4cc419a92868803dec69a218f007948972ea367\n9.9795 BTC - June 19, 2025\n094f01388638523fb29aac0a0d4f70adf6949fede0847a45cef2c3f930692c73\n\nMerlin Chain bridge\nbc1quzwkggdf6ly06mrrnnled0qdr57w770k45n5n7\nbc1qtu66zfqxj6pam6e0zunwnggh87f5pjr7vdr5cd\n\nGate deposit address - xxxkeym\n17mpajZ6Nq3dG3T6wUhaXxYF4Qy9HJnYx5\nOther addresses - xxxkeym\n3NcBhqKnyo8dfzqfG1p5rbaKJFV8yLnx3u\nbc1pkkwqyxn3rm608ryuqg9hyqna0syq4jx5pxkr7pzg8n3usx6tyqfst5u966\n0x59fd8E3aEca4FAbb53ef6078D2319Dc174fb66a6\n\nJuly 15, 2025 BTC theft addresses \nbc1qjmf2e4fc2r97rq762055ag3g9uhypavta0payq\nbc1q80gq7ctfsm6p9h9jh2k45da87jy6s7a87pj3h0\n\nMarch 28, 2024 50 M-BTC destination transaction to xxxkeym\n0xf1ee67ba1d3f97fb2d4776fa8ffc90f0b7ba7d116de3bf510a2c6aeae7d80def"
+   },
+   "full_text": "Indian law enforcement froze $3M from an innocent Chinese investor after mistaking a crypto bridge for a pig butchering scam. Now an Indian court has ordered Gate to hand his funds to a person they never belonged to.\n\nMy analysis of how Indian LE traced through an unlabeled service and wrongly froze @xxxkeym's Gate account:\n\nThe case stems from a pig butchering victim who allegedly lost $1.7M of BTC, USDT, DOGE & SOL in May 2025.\n\nAndhra Pradesh CID registered it as Cr. No. 10/2025 and filed a charge sheet in March 2026.\n\nIn July 2025, xxxkeym had Gate deposit address 17mpajZ6Nq3dG3T6wUhaXxYF4Qy9HJnYx5 frozen after depositing 15 BTC from 3NcBhqK in the following transaction:\n885f3afab562251b222363cf12095e864ddb94636674b01f0cdb05997e5a54a0\n\nThis is one transaction Indian LE cites in its notice. 3NcBhqK was funded by xxxkeym's own OKX & Binance withdrawals in Jan 2023 and the coins sat dormant for years until the Gate deposit. \n\nIndian LE never froze his OKX or Binance accounts, the actual source of the 15 BTC, which tells you how flawed their justification is.\n\nGate froze his entire account, which held roughly $3M at the time and about $1.5M today.\n\nThe Indian court order hands all of it to the complainant.\n\nGate deposit address 17mpajZ also received two deposits for 15 BTC total in 2025 from bc1pkkwqyxn3rm608ryuqg9hyqna0syq4jx5pxkr7pzg8n3usx6tyqfst5u966, which is also controlled by xxxkeym.\n\nShortly before the deposits to Gate, bc1pkkw was funded in three transactions by bc1quzwkggdf6ly06mrrnnled0qdr57w770k45n5n7 & bc1qtu66zfqxj6pam6e0zunwnggh87f5pjr7vdr5cd.\n\nbc1quzw & bc1qtu66z were reported as alibarbit[.]bit, the same scam named in Indian LE's press release. \n\nThat was a mistake. Both belong to the Merlin Chain bridge, which is unlabeled in most compliance tools. \n\nxxxkeym is simply a normal Merlin user trading tokens on the L2. This wrong label is the only place the scam touches his transaction history.\n\nBelow is the blockchain data showing each Merlin withdrawal by xxxkeym matched to a BTC payout from those addresses, plus screenshots of the bridge activity.\n\nxxxkeym bridged 50 BTC into Merlin on March 28, 2024, over a year before the alleged May 2025 theft. \n\nHis three withdrawals came out of that balance. I found zero onchain connections between xxxkeym and the theft.\n\nSeparately on July 15, 2025 xxxkeym had a 7 BTC private key compromise theft which was reported to local police and also SlowMist was engaged. His stolen funds flowed to Wasabi. \n\nThis is embarrassing incompetence by Indian LE, who seem incapable of reviewing basic blockchain data.\n\nIndian LE, the prosecutor and the judge all signed off on this, Gate froze the account, and LE did a full press release about it recently, while the real victim here (the Gate user) hasn't had access to his funds for nearly 16 months.\n\nMy hot take is VASPs need to challenge weak jurisdictions like India, Canada, etc due to repeated negligence in criminal cases.\n\nMerlin source transactions from xxxkeym\n10.1368 BTC - March 25, 2025\n0x975081c2a62355019561c3ec0d01c72bf0dadf7121d46764bbb13ac0013a9a06\n4.9071 BTC - May 6, 2025\n0xa30f7b770e2e8e2e2d0fc0d390aa800e7f880e8e129d1b705dbc4167fc878769\n9.9796 BTC - June 17, 2025\n0x147429d324520c9ebee8015b0214dbd7bdce97ee37ad25e11819f4b04aecc049\n\nBitcoin destination transactions to xxxkeym\n10.1367 BTC - March 28, 2025\n55ab5373c2daa69b1728e6551b59f9dc661d1d78786face798d5251ccbe4685a\n4.907 BTC - May 9, 2025\nb2222fe38856e65420f15051a4cc419a92868803dec69a218f007948972ea367\n9.9795 BTC - June 19, 2025\n094f01388638523fb29aac0a0d4f70adf6949fede0847a45cef2c3f930692c73\n\nMerlin Chain bridge\nbc1quzwkggdf6ly06mrrnnled0qdr57w770k45n5n7\nbc1qtu66zfqxj6pam6e0zunwnggh87f5pjr7vdr5cd\n\nGate deposit address - xxxkeym\n17mpajZ6Nq3dG3T6wUhaXxYF4Qy9HJnYx5\nOther addresses - xxxkeym\n3NcBhqKnyo8dfzqfG1p5rbaKJFV8yLnx3u\nbc1pkkwqyxn3rm608ryuqg9hyqna0syq4jx5pxkr7pzg8n3usx6tyqfst5u966\n0x59fd8E3aEca4FAbb53ef6078D2319Dc174fb66a6\n\nJuly 15, 2025 BTC theft addresses \nbc1qjmf2e4fc2r97rq762055ag3g9uhypavta0payq\nbc1q80gq7ctfsm6p9h9jh2k45da87jy6s7a87pj3h0\n\nMarch 28, 2024 50 M-BTC destination transaction to xxxkeym\n0xf1ee67ba1d3f97fb2d4776fa8ffc90f0b7ba7d116de3bf510a2c6aeae7d80def"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2128807595989491712",
+     "3_2128807595976851457",
+     "3_2128807595989422080",
+     "13_2128807868573110273",
+     "3_2128807595985326081"
+    ]
+   },
+   "created_at": "2026-12-04T12:41:56.000Z",
+   "edit_history_tweet_ids": [
+    "2128832171704213716"
+   ],
+   "id": "2128832171704213716",
+   "public_metrics": {
+    "bookmark_count": 431,
+    "impression_count": 488056,
+    "like_count": 4027,
+    "quote_count": 54,
+    "reply_count": 441,
+    "retweet_count": 311
+   },
+   "text": "I’m pleased to share that Daytwo aka PawsOnHips (Christian Nieves) was finally arrested and indicted by US law enforcement yesterday. \n\nIn June 2025 I published my investigation detailing how he stole at least $4M from 30+ victims and openly spent the funds on luxury cars, https://t.co/0pv75GnTcv",
+   "url": "https://x.com/i/status/2128832171704213716",
+   "note_tweet": {
+    "text": "I’m pleased to share that Daytwo aka PawsOnHips (Christian Nieves) was finally arrested and indicted by US law enforcement yesterday. \n\nIn June 2025 I published my investigation detailing how he stole at least $4M from 30+ victims and openly spent the funds on luxury cars, watches, bottle service, and gambling in New York. \n\nDaytwo then proceeded to publicly troll me on social media.\n\nAlso, yes, he is a furry."
+   },
+   "full_text": "I’m pleased to share that Daytwo aka PawsOnHips (Christian Nieves) was finally arrested and indicted by US law enforcement yesterday. \n\nIn June 2025 I published my investigation detailing how he stole at least $4M from 30+ victims and openly spent the funds on luxury cars, watches, bottle service, and gambling in New York. \n\nDaytwo then proceeded to publicly troll me on social media.\n\nAlso, yes, he is a furry."
+  }
+ ],
+ "media": {
+  "3_2008139045633732608": {
+   "height": 926,
+   "media_key": "3_2008139045633732608",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G95X0oqXMAANUlU.jpg",
+   "width": 1320
+  },
+  "3_2011842347072667648": {
+   "height": 4096,
+   "media_key": "3_2011842347072667648",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G-t_9JlawAAJavR.jpg",
+   "width": 1155
+  },
+  "3_2011842347114643463": {
+   "height": 1091,
+   "media_key": "3_2011842347114643463",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G-t_9JvbQAcy67L.jpg",
+   "width": 1320
+  },
+  "3_2011842347106197504": {
+   "height": 1936,
+   "media_key": "3_2011842347106197504",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G-t_9JtaYAAsN1a.jpg",
+   "width": 1289
+  },
+  "3_2011842347081089025": {
+   "height": 2807,
+   "media_key": "3_2011842347081089025",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G-t_9JnbQAEHdgT.jpg",
+   "width": 1320
+  },
+  "3_2014661866425868288": {
+   "height": 1122,
+   "media_key": "3_2014661866425868288",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G_WESxrW4AAWmIF.jpg",
+   "width": 1380
+  },
+  "3_2014661893994983424": {
+   "height": 1462,
+   "media_key": "3_2014661893994983424",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G_WEUYYWMAAu9aP.jpg",
+   "width": 2328
+  },
+  "3_2014661913389453312": {
+   "height": 1388,
+   "media_key": "3_2014661913389453312",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G_WEVgoWUAAo7A8.jpg",
+   "width": 2136
+  },
+  "3_2015430531928801280": {
+   "height": 1711,
+   "media_key": "3_2015430531928801280",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G_g_Y_0XwAAxgvq.jpg",
+   "width": 1320
+  },
+  "3_2015430531920306177": {
+   "height": 508,
+   "media_key": "3_2015430531920306177",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G_g_Y_yWIAEN6ag.jpg",
+   "width": 1320
+  },
+  "3_2015430531916169216": {
+   "height": 1220,
+   "media_key": "3_2015430531916169216",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/G_g_Y_xXAAA2nDO.jpg",
+   "width": 1496
+  },
+  "3_2019225661160734720": {
+   "height": 1719,
+   "media_key": "3_2019225661160734720",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HAW7Cl7WwAA8Ser.jpg",
+   "width": 1320
+  },
+  "3_2019225661148184576": {
+   "height": 1692,
+   "media_key": "3_2019225661148184576",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HAW7Cl4XQAAlbe9.jpg",
+   "width": 1320
+  },
+  "3_2019225661143990272": {
+   "height": 1663,
+   "media_key": "3_2019225661143990272",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HAW7Cl3XQAAe_Ff.jpg",
+   "width": 1163
+  },
+  "3_2025917884674039808": {
+   "height": 350,
+   "media_key": "3_2025917884674039808",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HB2BlRQbYAAvHfw.jpg",
+   "width": 622
+  },
+  "3_2027016055814844417": {
+   "height": 1566,
+   "media_key": "3_2027016055814844417",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HCFoXPjbcAECPLs.jpg",
+   "width": 1860
+  },
+  "3_2027016059853926400": {
+   "height": 692,
+   "media_key": "3_2027016059853926400",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HCFoXema8AAybCD.jpg",
+   "width": 1320
+  },
+  "3_2027016062181720064": {
+   "height": 714,
+   "media_key": "3_2027016062181720064",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HCFoXnRaQAARDVn.png",
+   "width": 632
+  },
+  "3_2029577364670390272": {
+   "height": 1206,
+   "media_key": "3_2029577364670390272",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HCqB3ClaIAATHF-.jpg",
+   "width": 1320
+  },
+  "3_2029577364657913857": {
+   "height": 1872,
+   "media_key": "3_2029577364657913857",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HCqB3CibwAEBom8.jpg",
+   "width": 1320
+  },
+  "3_2029577364687171584": {
+   "height": 2822,
+   "media_key": "3_2029577364687171584",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HCqB3CpaMAA4q_E.jpg",
+   "width": 1320
+  },
+  "3_2035968025011326976": {
+   "height": 4096,
+   "media_key": "3_2035968025011326976",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HEE2IbjakAA56wH.jpg",
+   "width": 1663
+  },
+  "3_2036430844005588994": {
+   "height": 1652,
+   "media_key": "3_2036430844005588994",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HELbECqaIAIuzPN.jpg",
+   "width": 2404
+  },
+  "3_2040055752254164993": {
+   "height": 983,
+   "media_key": "3_2040055752254164993",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HE-75eMaEAENTkZ.jpg",
+   "width": 1200
+  },
+  "3_2041870124085608448": {
+   "height": 1624,
+   "media_key": "3_2041870124085608448",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HFYuDz-bAAAHCuq.jpg",
+   "width": 2432
+  },
+  "3_2045818309095088128": {
+   "height": 1794,
+   "media_key": "3_2045818309095088128",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HGQ06bSaYAAPNW3.jpg",
+   "width": 3118
+  },
+  "3_2046911562213154817": {
+   "height": 636,
+   "media_key": "3_2046911562213154817",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HGgXOIha4AE15lc.jpg",
+   "width": 898
+  },
+  "3_2046911562217316352": {
+   "height": 1692,
+   "media_key": "3_2046911562217316352",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HGgXOIiaYAAKzpq.jpg",
+   "width": 1568
+  },
+  "3_2051629394905669632": {
+   "height": 1022,
+   "media_key": "3_2051629394905669632",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HHjaEI4aIAAHeba.jpg",
+   "width": 1532
+  },
+  "3_2054164596479721472": {
+   "height": 947,
+   "media_key": "3_2054164596479721472",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HIHb0StbgAAEHHD.jpg",
+   "width": 1263
+  },
+  "13_2054164633955753985": {
+   "height": 848,
+   "media_key": "13_2054164633955753985",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2054164633955753985/img/KQuRuViPP3JiMY7O.jpg",
+   "type": "video",
+   "width": 464
+  },
+  "13_2054164695444332544": {
+   "height": 624,
+   "media_key": "13_2054164695444332544",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2054164695444332544/img/IYrkdKpVvT1QC3GU.jpg",
+   "type": "video",
+   "width": 352
+  },
+  "13_2054164725496520705": {
+   "height": 848,
+   "media_key": "13_2054164725496520705",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2054164725496520705/img/G1J-GYyQFpkxHIuR.jpg",
+   "type": "video",
+   "width": 464
+  },
+  "3_2054898744144072704": {
+   "height": 1628,
+   "media_key": "3_2054898744144072704",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HIR3hT4akAAXleL.jpg",
+   "width": 1320
+  },
+  "3_2054898747390451713": {
+   "height": 1589,
+   "media_key": "3_2054898747390451713",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HIR3hf-aYAE8A7q.jpg",
+   "width": 1320
+  },
+  "3_2067938509453701120": {
+   "height": 1200,
+   "media_key": "3_2067938509453701120",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HLLLHjFWsAANG_G.jpg",
+   "width": 1076
+  },
+  "3_2067938509457915904": {
+   "height": 624,
+   "media_key": "3_2067938509457915904",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HLLLHjGXAAAmlBv.jpg",
+   "width": 1200
+  },
+  "3_2067938509470482432": {
+   "height": 1200,
+   "media_key": "3_2067938509470482432",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HLLLHjJWwAArvDa.jpg",
+   "width": 704
+  },
+  "3_2067938509445312512": {
+   "height": 1078,
+   "media_key": "3_2067938509445312512",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HLLLHjDWsAAGfdL.jpg",
+   "width": 1200
+  },
+  "3_2086766503437930496": {
+   "height": 1390,
+   "media_key": "3_2086766503437930496",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HPWvFCaaEAAaH-3.jpg",
+   "width": 1694
+  },
+  "13_2086766648154046464": {
+   "height": 1280,
+   "media_key": "13_2086766648154046464",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2086766648154046464/img/BDzSw10nOppcNL4q.jpg",
+   "type": "video",
+   "width": 784
+  },
+  "3_2091853368843198464": {
+   "height": 1634,
+   "media_key": "3_2091853368843198464",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HQfBjkwaYAAEJAU.jpg",
+   "width": 1718
+  },
+  "13_2091856828540039170": {
+   "height": 1886,
+   "media_key": "13_2091856828540039170",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2091856828540039170/img/xPqUz-6Oc7Hnh9QH.jpg",
+   "type": "video",
+   "width": 1098
+  },
+  "3_2104528024217821184": {
+   "height": 2476,
+   "media_key": "3_2104528024217821184",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HTTJFndboAAB-Ku.jpg",
+   "width": 1320
+  },
+  "3_2104528076030009344": {
+   "height": 1238,
+   "media_key": "3_2104528076030009344",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HTTJIoea4AAZDoo.jpg",
+   "width": 2206
+  },
+  "3_2104528103485915136": {
+   "height": 2046,
+   "media_key": "3_2104528103485915136",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HTTJKOwawAAKu3d.jpg",
+   "width": 1320
+  },
+  "3_2107077198742224896": {
+   "height": 1958,
+   "media_key": "3_2107077198742224896",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HT3XjGlbAAAtzfe.jpg",
+   "width": 1892
+  },
+  "3_2107077228135878656": {
+   "height": 2236,
+   "media_key": "3_2107077228135878656",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HT3Xk0FakAAo7QC.jpg",
+   "width": 1320
+  },
+  "3_2122641369516916736": {
+   "height": 1340,
+   "media_key": "3_2122641369516916736",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HXUjFE-awAAY8al.jpg",
+   "width": 3154
+  },
+  "3_2122649891847426048": {
+   "height": 1498,
+   "media_key": "3_2122649891847426048",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HXUq1JIWUAAbGW0.jpg",
+   "width": 1696
+  },
+  "3_2122650136270561281": {
+   "height": 1238,
+   "media_key": "3_2122650136270561281",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HXUrDXrXYAEuWLb.jpg",
+   "width": 994
+  },
+  "3_2122650677700612096": {
+   "height": 1256,
+   "media_key": "3_2122650677700612096",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HXUri4qWUAANPE9.jpg",
+   "width": 1408
+  },
+  "3_2122650737238843392": {
+   "height": 850,
+   "media_key": "3_2122650737238843392",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HXUrmWdXoAApuWn.png",
+   "width": 898
+  },
+  "3_2122650769417469952": {
+   "height": 813,
+   "media_key": "3_2122650769417469952",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HXUroOVWgAAzpc-.jpg",
+   "width": 1320
+  },
+  "3_2128807595989491712": {
+   "height": 958,
+   "media_key": "3_2128807595989491712",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HYsLOsobYAAU3xM.jpg",
+   "width": 1200
+  },
+  "3_2128807595976851457": {
+   "height": 1199,
+   "media_key": "3_2128807595976851457",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HYsLOslagAEyyuq.jpg",
+   "width": 1011
+  },
+  "3_2128807595989422080": {
+   "height": 549,
+   "media_key": "3_2128807595989422080",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HYsLOsoaUAAYp8O.jpg",
+   "width": 412
+  },
+  "13_2128807868573110273": {
+   "height": 1280,
+   "media_key": "13_2128807868573110273",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128807868573110273/img/JrCAto9qL2R7_YjE.jpg",
+   "type": "video",
+   "width": 720
+  },
+  "3_2128807595985326081": {
+   "height": 1200,
+   "media_key": "3_2128807595985326081",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HYsLOsnb0AEn39N.jpg",
+   "width": 983
+  }
+ },
+ "pull_notes": "Highlights pull: monthly search windows (plus backfill windows where needed), query from:zachxbt -is:retweet -is:reply, up to 25 most recent posts per window. Original posts and quotes only. Not a complete archive."
+}

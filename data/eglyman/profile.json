@@ -1,0 +1,45 @@
+{
+ "created_at": "2014-10-16T00:36:03.000Z",
+ "description": "Co-Founder at Ramp (@tryramp). New York City. Previously co-founded Paribus (Acq. by Capital One).",
+ "entities": {
+  "description": {
+   "mentions": [
+    {
+     "end": 28,
+     "start": 20,
+     "username": "tryramp"
+    }
+   ]
+  },
+  "url": {
+   "urls": [
+    {
+     "display_url": "ramp.com",
+     "end": 23,
+     "expanded_url": "https://ramp.com",
+     "start": 0,
+     "url": "https://t.co/A7DbukHKBO"
+    }
+   ]
+  }
+ },
+ "id": "2832896673",
+ "location": "New York, NY",
+ "name": "Eric Glyman",
+ "pinned_post_id": "2133205388413558896",
+ "profile_banner_url": "https://pbs.twimg.com/profile_banners/2832896673/1719845902",
+ "profile_image_url": "https://pbs.twimg.com/profile_images/1911178684322439168/I2bOxs5p_normal.jpg",
+ "protected": false,
+ "public_metrics": {
+  "followers_count": 393074,
+  "following_count": 2016,
+  "like_count": 19347,
+  "listed_count": 359,
+  "media_count": 366,
+  "post_count": 2232
+ },
+ "url": "https://t.co/A7DbukHKBO",
+ "username": "eglyman",
+ "verified": true,
+ "verified_type": "blue"
+}

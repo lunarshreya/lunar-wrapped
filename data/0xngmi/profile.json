@@ -1,0 +1,43 @@
+{
+ "created_at": "2021-03-20T16:03:52.000Z",
+ "description": "Building a transparent defi dashboard at @defillama.\n\nWould rather be right than make money",
+ "entities": {
+  "description": {
+   "mentions": [
+    {
+     "end": 51,
+     "start": 41,
+     "username": "defillama"
+    }
+   ]
+  },
+  "url": {
+   "urls": [
+    {
+     "display_url": "defillama.com",
+     "end": 23,
+     "expanded_url": "https://defillama.com/",
+     "start": 0,
+     "url": "https://t.co/i7mdWH9C11"
+    }
+   ]
+  }
+ },
+ "id": "1373304198448709632",
+ "name": "0xngmi",
+ "profile_banner_url": "https://pbs.twimg.com/profile_banners/1373304198448709632/1651875593",
+ "profile_image_url": "https://pbs.twimg.com/profile_images/1653148127623249924/E5-smZYA_normal.jpg",
+ "protected": false,
+ "public_metrics": {
+  "followers_count": 198998,
+  "following_count": 326,
+  "like_count": 50766,
+  "listed_count": 2433,
+  "media_count": 2548,
+  "tweet_count": 30092
+ },
+ "url": "https://t.co/i7mdWH9C11",
+ "username": "0xngmi",
+ "verified": true,
+ "verified_type": "blue"
+}

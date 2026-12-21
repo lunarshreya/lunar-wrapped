@@ -1,0 +1,48 @@
+{
+ "created_at": "2018-04-11T09:01:15.000Z",
+ "description": "Arthur Hayes, CEO of @Flop_Labs & CIO @Maelstromfund",
+ "entities": {
+  "description": {
+   "mentions": [
+    {
+     "end": 31,
+     "start": 21,
+     "username": "Flop_Labs"
+    },
+    {
+     "end": 52,
+     "start": 38,
+     "username": "Maelstromfund"
+    }
+   ]
+  },
+  "url": {
+   "urls": [
+    {
+     "display_url": "flop.finance",
+     "end": 23,
+     "expanded_url": "https://flop.finance",
+     "start": 0,
+     "url": "https://t.co/i9CkXPc44B"
+    }
+   ]
+  }
+ },
+ "id": "983993370048630785",
+ "name": "Arthur Hayes",
+ "pinned_post_id": "2134401327858061697",
+ "profile_banner_url": "https://pbs.twimg.com/profile_banners/983993370048630785/1787049293",
+ "profile_image_url": "https://pbs.twimg.com/profile_images/2089662301268025344/yc8Jl5zr_normal.jpg",
+ "protected": false,
+ "public_metrics": {
+  "followers_count": 824871,
+  "following_count": 32,
+  "like_count": 75,
+  "listed_count": 12759,
+  "media_count": 1023,
+  "post_count": 3084
+ },
+ "url": "https://t.co/i9CkXPc44B",
+ "username": "CryptoHayes",
+ "verified": false
+}

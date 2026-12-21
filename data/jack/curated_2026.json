@@ -1,0 +1,3050 @@
+{
+  "2026-01": {
+    "month_num": 1,
+    "posts": 183,
+    "active_days": 29,
+    "media_days": 22,
+    "views": 169743,
+    "likes": 5189,
+    "replies": 2928,
+    "bookmarks": 214,
+    "top_post": {
+      "day": "2026-01-24",
+      "views": 6602,
+      "likes": 76,
+      "bookmarks": 0,
+      "text": "feels good when your stablecoin sits not at $1 but at $0.77 always do research on ur stables"
+    },
+    "picked_photos": [
+      {
+        "day": 19,
+        "path": "/workspace/jack-magazine/media/2026-01/2026-01-19_2013223300437033003_0_photo.jpg",
+        "score": 464700,
+        "txt": "out touching grass this weekend now at the battle station lo"
+      },
+      {
+        "day": 9,
+        "path": "/workspace/jack-magazine/media/2026-01/2026-01-09_2009540566296695120_0_photo.jpg",
+        "score": 458700,
+        "txt": "gm home workout, a bit of work, coffee let\u2019s go after things"
+      },
+      {
+        "day": 10,
+        "path": "/workspace/jack-magazine/media/2026-01/2026-01-10_2009922374104191185_0_photo.jpg",
+        "score": 378475,
+        "txt": "gm in algarve over the weekend, with my family touching some"
+      },
+      {
+        "day": 3,
+        "path": "/workspace/jack-magazine/media/2026-01/2026-01-03_2007403704170025449_0_photo.jpg",
+        "score": 372774,
+        "txt": "gm gym, work, go touch some grass \u26a1\ufe0f"
+      },
+      {
+        "day": 8,
+        "path": "/workspace/jack-magazine/media/2026-01/2026-01-08_2009274608118006054_0_photo.jpg",
+        "score": 368168,
+        "txt": "see you all tonight at our office Lunar Strategy at our BASE"
+      },
+      {
+        "day": 11,
+        "path": "/workspace/jack-magazine/media/2026-01/2026-01-11_2010318164727611892_0_photo.jpg",
+        "score": 348884,
+        "txt": "gm spent the weekend in Algarve with my family, working abit"
+      },
+      {
+        "day": 4,
+        "path": "/workspace/jack-magazine/media/2026-01/2026-01-04_2007830791116788180_0_photo.jpg",
+        "score": 318284,
+        "txt": "gm started to setup a new home office in the apartment how\u2019s"
+      },
+      {
+        "day": 6,
+        "path": "/workspace/jack-magazine/media/2026-01/2026-01-06_2008575894810751443_0_photo.jpg",
+        "score": 314040,
+        "txt": "kicking off the year big Lunar Strategy we're doing a base a"
+      },
+      {
+        "day": 5,
+        "path": "/workspace/jack-magazine/media/2026-01/2026-01-05_2008100456611106904_0_photo.jpg",
+        "score": 313634,
+        "txt": "gm happy monday gym, back to business, let\u2019s go after it \u26a1\ufe0f"
+      },
+      {
+        "day": 13,
+        "path": "/workspace/jack-magazine/media/2026-01/2026-01-13_2011006410499256709_0_photo.jpg",
+        "score": 305189,
+        "txt": "some of the leading VCs are going risk on 2026 on AI &amp; b"
+      }
+    ],
+    "days": {
+      "1": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-01_2006792434080981228_0_photo.jpg",
+        "note": "the pre-TGE arena is"
+      },
+      "2": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-02_2007053120086704200_0_photo.png",
+        "note": "big week ahead excited"
+      },
+      "3": {
+        "has_post": true,
+        "post_count": 9,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-03_2007403704170025449_0_photo.jpg",
+        "note": "just got myself a"
+      },
+      "4": {
+        "has_post": true,
+        "post_count": 9,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-04_2007830791116788180_0_photo.jpg",
+        "note": "sentient the AI giant"
+      },
+      "5": {
+        "has_post": true,
+        "post_count": 8,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-05_2008100456611106904_0_photo.jpg",
+        "note": "gm happy monday gym,"
+      },
+      "6": {
+        "has_post": true,
+        "post_count": 14,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-06_2008575894810751443_0_photo.jpg",
+        "note": "gm let\u2019s go after"
+      },
+      "7": {
+        "has_post": true,
+        "post_count": 6,
+        "media": null,
+        "note": "pre market vs prediction"
+      },
+      "8": {
+        "has_post": true,
+        "post_count": 11,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-08_2009274608118006054_0_photo.jpg",
+        "note": "see you all tonight"
+      },
+      "9": {
+        "has_post": true,
+        "post_count": 13,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-09_2009540566296695120_0_photo.jpg",
+        "note": "gm home workout, a"
+      },
+      "10": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-10_2009922374104191185_0_photo.jpg",
+        "note": "gm in algarve over"
+      },
+      "11": {
+        "has_post": true,
+        "post_count": 7,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-11_2010318164727611892_0_photo.jpg",
+        "note": "gm spent the weekend"
+      },
+      "12": {
+        "has_post": true,
+        "post_count": 10,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-12_2010704003252756965_0_photo.jpg",
+        "note": "standX just launched on"
+      },
+      "13": {
+        "has_post": true,
+        "post_count": 9,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-13_2011006410499256709_0_photo.jpg",
+        "note": "been working alot behind"
+      },
+      "14": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "polygon comeback arc hon\u2026"
+      },
+      "15": {
+        "has_post": true,
+        "post_count": 5,
+        "media": null,
+        "note": "sentient was set to"
+      },
+      "16": {
+        "has_post": true,
+        "post_count": 5,
+        "media": null,
+        "note": "the best opportunity now"
+      },
+      "17": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "was scrolling X almost"
+      },
+      "18": {
+        "has_post": true,
+        "post_count": 8,
+        "media": null,
+        "note": "at Lunar we've over"
+      },
+      "19": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-19_2013223300437033003_0_photo.jpg",
+        "note": "as a creator agency"
+      },
+      "20": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-20_2013532854966247515_0_photo.jpg",
+        "note": "about to ship some"
+      },
+      "21": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-21_2013843777069146161_0_video.jpg",
+        "note": "been seeing Lunar Strategy"
+      },
+      "22": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-22_2014356354568265844_0_photo.jpg",
+        "note": "we're soon going to"
+      },
+      "23": {
+        "has_post": false
+      },
+      "24": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-24_2014988042105245979_0_photo.jpg",
+        "note": "feels good when your"
+      },
+      "25": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-25_2015359681498173542_0_video.jpg",
+        "note": "glad to see continue"
+      },
+      "26": {
+        "has_post": true,
+        "post_count": 8,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-26_2015694093360189667_0_video.jpg",
+        "note": "we've been growing Lunar"
+      },
+      "27": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "after working with content"
+      },
+      "28": {
+        "has_post": false
+      },
+      "29": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-29_2016779811910221861_0_photo.jpg",
+        "note": "why should you work"
+      },
+      "30": {
+        "has_post": true,
+        "post_count": 7,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-30_2017110716566687920_0_photo.jpg",
+        "note": "ouf rough day for"
+      },
+      "31": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-01/2026-01-31_2017649192399978784_0_photo.jpg",
+        "note": "$inx has been one"
+      }
+    }
+  },
+  "2026-02": {
+    "month_num": 2,
+    "posts": 102,
+    "active_days": 25,
+    "media_days": 17,
+    "views": 123185,
+    "likes": 3791,
+    "replies": 1687,
+    "bookmarks": 189,
+    "top_post": {
+      "day": "2026-02-02",
+      "views": 4244,
+      "likes": 39,
+      "bookmarks": 0,
+      "text": "the rainbow $RNBW launch is now coming launching with a Uniswap CCA auction and then the token becomes tradeable on exchanges right now it's expected to trade below $100m fdv at day one (their recent "
+    },
+    "picked_photos": [
+      {
+        "day": 15,
+        "path": "/workspace/jack-magazine/media/2026-02/2026-02-15_2022993744728150521_0_photo.jpg",
+        "score": 462664,
+        "txt": "gm sending my tweets from here today \u26a1\ufe0f"
+      },
+      {
+        "day": 3,
+        "path": "/workspace/jack-magazine/media/2026-02/2026-02-03_2018567462888092019_0_photo.jpg",
+        "score": 405482,
+        "txt": "gm let\u2019s go after it today \u26a1\ufe0f"
+      },
+      {
+        "day": 11,
+        "path": "/workspace/jack-magazine/media/2026-02/2026-02-11_2021478934685286589_0_photo.jpg",
+        "score": 403067,
+        "txt": "gm let\u2019s go after it today \u26a1\ufe0f"
+      },
+      {
+        "day": 6,
+        "path": "/workspace/jack-magazine/media/2026-02/2026-02-06_2019761037134688349_0_photo.jpg",
+        "score": 395369,
+        "txt": "gm market is down? good time to go after it today regardless"
+      },
+      {
+        "day": 1,
+        "path": "/workspace/jack-magazine/media/2026-02/2026-02-01_2017985544202904031_0_photo.jpg",
+        "score": 307472,
+        "txt": "when u get roasted in the group chat for saying copper is a "
+      },
+      {
+        "day": 17,
+        "path": "/workspace/jack-magazine/media/2026-02/2026-02-17_2023709251768885724_0_photo.jpg",
+        "score": 289243,
+        "txt": "been reading quite abit lately right now reading \u201creality tr"
+      },
+      {
+        "day": 18,
+        "path": "/workspace/jack-magazine/media/2026-02/2026-02-18_2024153497898197281_0_photo.jpg",
+        "score": 270829,
+        "txt": "0 \u2014\u2014&gt; shipped product has never been easier we\u2019re hosting"
+      },
+      {
+        "day": 12,
+        "path": "/workspace/jack-magazine/media/2026-02/2026-02-12_2021845414819823990_0_photo.jpg",
+        "score": 265680,
+        "txt": "I'm a certified creator on big moves from our friends at Xee"
+      },
+      {
+        "day": 13,
+        "path": "/workspace/jack-magazine/media/2026-02/2026-02-13_2022223420881305762_0_photo.jpg",
+        "score": 255400,
+        "txt": "got a stacked deck so far with legends time to collect a few"
+      },
+      {
+        "day": 3,
+        "path": "/workspace/jack-magazine/media/2026-02/2026-02-03_2018609728402735527_0_photo.jpg",
+        "score": 249944,
+        "txt": "been a crazy year building Creator Wire which is our flagshi"
+      }
+    ],
+    "days": {
+      "1": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-02/2026-02-01_2017985544202904031_0_photo.jpg",
+        "note": "feelings: infinex bad fa\u2026"
+      },
+      "2": {
+        "has_post": true,
+        "post_count": 8,
+        "media": "/workspace/jack-magazine/media/2026-02/2026-02-02_2018345715961852011_0_video.jpg",
+        "note": "so many brands butcher"
+      },
+      "3": {
+        "has_post": true,
+        "post_count": 11,
+        "media": "/workspace/jack-magazine/media/2026-02/2026-02-03_2018567462888092019_0_photo.jpg",
+        "note": "our goal with Creator"
+      },
+      "4": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-02/2026-02-04_2018958689621987478_0_video.jpg",
+        "note": "selecting creators is a"
+      },
+      "5": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-02/2026-02-05_2019311787863068823_0_photo.jpg",
+        "note": "the new infofi meta"
+      },
+      "6": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-02/2026-02-06_2019761037134688349_0_photo.jpg",
+        "note": "gm market is down?"
+      },
+      "7": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-02/2026-02-07_2020127405516451898_0_video.jpg",
+        "note": "very proud of the"
+      },
+      "8": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-02/2026-02-08_2020467678394106148_0_video.jpg",
+        "note": "I see soo many"
+      },
+      "9": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "I\u2019m getting a lot"
+      },
+      "10": {
+        "has_post": true,
+        "post_count": 5,
+        "media": null,
+        "note": "as a creator agency"
+      },
+      "11": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-02/2026-02-11_2021478934685286589_0_photo.jpg",
+        "note": "gm let\u2019s go after"
+      },
+      "12": {
+        "has_post": true,
+        "post_count": 8,
+        "media": "/workspace/jack-magazine/media/2026-02/2026-02-12_2021845414819823990_0_photo.jpg",
+        "note": "I'm a certified creator"
+      },
+      "13": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-02/2026-02-13_2022223420881305762_0_photo.jpg",
+        "note": "was looking into Infinex"
+      },
+      "14": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "I probably wouldn\u2019t have"
+      },
+      "15": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-02/2026-02-15_2022993744728150521_0_photo.jpg",
+        "note": "gm sending my tweets"
+      },
+      "16": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-02/2026-02-16_2023350705759945083_0_photo.jpg",
+        "note": "our vision with blixt"
+      },
+      "17": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-02/2026-02-17_2023709251768885724_0_photo.jpg",
+        "note": "post infofi crypto marke\u2026"
+      },
+      "18": {
+        "has_post": true,
+        "post_count": 1,
+        "media": "/workspace/jack-magazine/media/2026-02/2026-02-18_2024153497898197281_0_photo.jpg",
+        "note": "0 \u2014\u2014&gt; shipped product"
+      },
+      "19": {
+        "has_post": false
+      },
+      "20": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "YieldRun epoch 1 closed"
+      },
+      "21": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "should we make a"
+      },
+      "22": {
+        "has_post": false
+      },
+      "23": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "looks like and the"
+      },
+      "24": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-02/2026-02-24_2026323452718657723_0_video.jpg",
+        "note": "we're launching GrowthDe\u2026"
+      },
+      "25": {
+        "has_post": false
+      },
+      "26": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "big things changing on"
+      },
+      "27": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "I've been big on"
+      },
+      "28": {
+        "has_post": true,
+        "post_count": 1,
+        "media": "/workspace/jack-magazine/media/2026-02/2026-02-28_2027796186933944448_0_photo.jpg",
+        "note": "I've had some personal"
+      }
+    }
+  },
+  "2026-03": {
+    "month_num": 3,
+    "posts": 90,
+    "active_days": 28,
+    "media_days": 19,
+    "views": 120449,
+    "likes": 2764,
+    "replies": 1137,
+    "bookmarks": 393,
+    "top_post": {
+      "day": "2026-03-03",
+      "views": 26034,
+      "likes": 207,
+      "bookmarks": 231,
+      "text": "$100m GTM framework and GTM fundamentals that works in crypto I've been working with GTMs for over 6 years, and our firm Lunar Strategy have done over 100 launches made a video going over some of the "
+    },
+    "picked_photos": [
+      {
+        "day": 31,
+        "path": "/workspace/jack-magazine/media/2026-03/2026-03-31_2038880232388641062_0_photo.jpg",
+        "score": 476400,
+        "txt": "gm time to go after it today \u26a1\ufe0f"
+      },
+      {
+        "day": 5,
+        "path": "/workspace/jack-magazine/media/2026-03/2026-03-05_2029473221582459224_0_photo.jpg",
+        "score": 369598,
+        "txt": "gm let\u2019s go after it today \u26a1\ufe0f"
+      },
+      {
+        "day": 30,
+        "path": "/workspace/jack-magazine/media/2026-03/2026-03-30_2038502864570450257_0_photo.jpg",
+        "score": 358109,
+        "txt": "gm lets go after it today \u26a1\ufe0f"
+      },
+      {
+        "day": 23,
+        "path": "/workspace/jack-magazine/media/2026-03/2026-03-23_2036017945701183498_0_photo.jpg",
+        "score": 353952,
+        "txt": "gm time to go after it today \u26a1\ufe0f"
+      },
+      {
+        "day": 22,
+        "path": "/workspace/jack-magazine/media/2026-03/2026-03-22_2035706681024278590_0_photo.jpg",
+        "score": 347636,
+        "txt": "this is me yesterday I've now been in marketing for 7+ years"
+      },
+      {
+        "day": 29,
+        "path": "/workspace/jack-magazine/media/2026-03/2026-03-29_2038181356182626521_0_photo.jpg",
+        "score": 316663,
+        "txt": "gm having a classic Swedish breakfast today \ud83c\uddf8\ud83c\uddea"
+      },
+      {
+        "day": 10,
+        "path": "/workspace/jack-magazine/media/2026-03/2026-03-10_2031267417645596760_0_photo.jpg",
+        "score": 304451,
+        "txt": "gm time to build the future of ai \u26a1\ufe0f"
+      },
+      {
+        "day": 28,
+        "path": "/workspace/jack-magazine/media/2026-03/2026-03-28_2037957573530300464_0_photo.jpg",
+        "score": 278414,
+        "txt": "just published another youtube video on my channel $100m soc"
+      },
+      {
+        "day": 10,
+        "path": "/workspace/jack-magazine/media/2026-03/2026-03-10_2031292262202724574_0_photo.jpg",
+        "score": 273369,
+        "txt": "me and are going live on Thursday! Hamza is one of the most "
+      },
+      {
+        "day": 10,
+        "path": "/workspace/jack-magazine/media/2026-03/2026-03-10_2031268767561330750_0_photo.jpg",
+        "score": 272008,
+        "txt": "my brother Vide just build this Creator Wire Score took him "
+      }
+    ],
+    "days": {
+      "1": {
+        "has_post": false
+      },
+      "2": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "been chatting with Gyo"
+      },
+      "3": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "$100m GTM framework and"
+      },
+      "4": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "been getting almost 200"
+      },
+      "5": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-03/2026-03-05_2029473221582459224_0_photo.jpg",
+        "note": "gm let\u2019s go after"
+      },
+      "6": {
+        "has_post": false
+      },
+      "7": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "good defi opportunity ri\u2026"
+      },
+      "8": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-03/2026-03-08_2030634163137581313_0_photo.jpg",
+        "note": "excited to share Liquidity"
+      },
+      "9": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-03/2026-03-09_2030973178030252426_0_photo.jpg",
+        "note": "gm distribution and cont\u2026"
+      },
+      "10": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-03/2026-03-10_2031267417645596760_0_photo.jpg",
+        "note": "gm time to build"
+      },
+      "11": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "I see people say"
+      },
+      "12": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-03/2026-03-12_2032110097367744737_0_video.jpg",
+        "note": "$100m GTM framework in"
+      },
+      "13": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-03/2026-03-13_2032438874283065643_0_video.jpg",
+        "note": "introducing our Research\u2026"
+      },
+      "14": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-03/2026-03-14_2032810822922109142_0_video.jpg",
+        "note": "cook or cooked I"
+      },
+      "15": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "I'm working on releasing"
+      },
+      "16": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-03/2026-03-16_2033592120511021275_0_video.jpg",
+        "note": "did a breakdown of"
+      },
+      "17": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-03/2026-03-17_2033955004118073758_0_photo.jpg",
+        "note": "signal 4 months ago"
+      },
+      "18": {
+        "has_post": true,
+        "post_count": 1,
+        "media": "/workspace/jack-magazine/media/2026-03/2026-03-18_2034185102612115864_0_video.jpg",
+        "note": "why people get 0"
+      },
+      "19": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "what's your marketing pe\u2026"
+      },
+      "20": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "are you this old?"
+      },
+      "21": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-03/2026-03-21_2035329891680264216_0_video.jpg",
+        "note": "we\u2019re live in our"
+      },
+      "22": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-03/2026-03-22_2035706681024278590_0_photo.jpg",
+        "note": "this is me yesterday"
+      },
+      "23": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-03/2026-03-23_2036017945701183498_0_photo.jpg",
+        "note": "gm time to go"
+      },
+      "24": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "we all thought chatbots"
+      },
+      "25": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-03/2026-03-25_2036751113894945140_0_video.jpg",
+        "note": "introducing our new Soft\u2026"
+      },
+      "26": {
+        "has_post": false
+      },
+      "27": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-03/2026-03-27_2037580420921860280_0_video.jpg",
+        "note": "gm lets go ship"
+      },
+      "28": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-03/2026-03-28_2037957573530300464_0_photo.jpg",
+        "note": "just published another y\u2026"
+      },
+      "29": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-03/2026-03-29_2038181356182626521_0_photo.jpg",
+        "note": "gm having a classic"
+      },
+      "30": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-03/2026-03-30_2038502864570450257_0_photo.jpg",
+        "note": "gm lets go after"
+      },
+      "31": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-03/2026-03-31_2038880232388641062_0_photo.jpg",
+        "note": "gm time to go"
+      }
+    }
+  },
+  "2026-04": {
+    "month_num": 4,
+    "posts": 80,
+    "active_days": 29,
+    "media_days": 23,
+    "views": 594929,
+    "likes": 5672,
+    "replies": 2481,
+    "bookmarks": 389,
+    "top_post": {
+      "day": "2026-04-21",
+      "views": 288482,
+      "likes": 247,
+      "bookmarks": 40,
+      "text": "I'm selling my apartment in Portugal \ud83c\uddf5\ud83c\uddf9 it's a incredible loft (lived here for 1 year) in Central, Lisbon - 2x bedroom - 2x balcony with sun all day - 80 m2 if you\u2019re interested and want more details "
+    },
+    "picked_photos": [
+      {
+        "day": 15,
+        "path": "/workspace/jack-magazine/media/2026-04/2026-04-15_2044296943266861233_0_photo.jpg",
+        "score": 466800,
+        "txt": "dinner yesterday at chateau de versailles today we will be i"
+      },
+      {
+        "day": 18,
+        "path": "/workspace/jack-magazine/media/2026-04/2026-04-18_2045457713325363468_1_photo.jpg",
+        "score": 460433,
+        "txt": "gm im at the airport about to fly back to portugal great few"
+      },
+      {
+        "day": 27,
+        "path": "/workspace/jack-magazine/media/2026-04/2026-04-27_2048662362979225649_1_photo.jpg",
+        "score": 433558,
+        "txt": "gm coffee run, big week ahead \u26a1\ufe0f"
+      },
+      {
+        "day": 20,
+        "path": "/workspace/jack-magazine/media/2026-04/2026-04-20_2046124019246596249_0_photo.jpg",
+        "score": 415392,
+        "txt": "recap of retail: not so bullish institutions: more confident"
+      },
+      {
+        "day": 22,
+        "path": "/workspace/jack-magazine/media/2026-04/2026-04-22_2046859457947140448_0_photo.jpg",
+        "score": 412118,
+        "txt": "gm time to go after it kicking of with a new prediction mark"
+      },
+      {
+        "day": 28,
+        "path": "/workspace/jack-magazine/media/2026-04/2026-04-28_2049031676592812357_0_photo.jpg",
+        "score": 411565,
+        "txt": "gm a great day to go after it today \u26a1\ufe0f"
+      },
+      {
+        "day": 16,
+        "path": "/workspace/jack-magazine/media/2026-04/2026-04-16_2044676656057495897_1_photo.jpg",
+        "score": 409992,
+        "txt": "what a week so far &gt; dinner at chateau de versailles &gt;"
+      },
+      {
+        "day": 21,
+        "path": "/workspace/jack-magazine/media/2026-04/2026-04-21_2046484194998591526_0_photo.jpg",
+        "score": 401802,
+        "txt": "gm let\u2019s go after it \u26a1\ufe0f"
+      },
+      {
+        "day": 29,
+        "path": "/workspace/jack-magazine/media/2026-04/2026-04-29_2049400174611513641_1_photo.jpg",
+        "score": 391131,
+        "txt": "gm the great lock in is forever, time to go after it today \u26a1"
+      },
+      {
+        "day": 24,
+        "path": "/workspace/jack-magazine/media/2026-04/2026-04-24_2047582075629215975_0_photo.jpg",
+        "score": 377272,
+        "txt": "gm friday, great day to go after it shipping stuff with Crea"
+      }
+    ],
+    "days": {
+      "1": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-01_2039288253136658714_0_video.jpg",
+        "note": ""
+      },
+      "2": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "first eco project of"
+      },
+      "3": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-03_2040057510397181994_0_video.jpg",
+        "note": "we just closed Epoch"
+      },
+      "4": {
+        "has_post": false
+      },
+      "5": {
+        "has_post": true,
+        "post_count": 1,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-05_2040800022850105725_0_photo.jpg",
+        "note": "gm spent some time"
+      },
+      "6": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-06_2041052853221851310_0_video.jpg",
+        "note": "we\u2019re launching a \u201dgrowth\u201d"
+      },
+      "7": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-07_2041427992681816528_0_photo.png",
+        "note": "woow been getting alot"
+      },
+      "8": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-08_2041832280251924697_0_photo.jpg",
+        "note": "Growth Squad is live"
+      },
+      "9": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-09_2042194671837782038_0_photo.jpg",
+        "note": "our ''Growth Squad'' app\u2026"
+      },
+      "10": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-10_2042547205924393284_0_photo.jpg",
+        "note": "the growth squad group"
+      },
+      "11": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-11_2042924822976430472_0_photo.jpg",
+        "note": "gm vibing codeing some"
+      },
+      "12": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-12_2043336205526253882_0_photo.jpg",
+        "note": "gm cooking something big"
+      },
+      "13": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "It\u2019s hard to make"
+      },
+      "14": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "gm sitting at the"
+      },
+      "15": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-15_2044296943266861233_0_photo.jpg",
+        "note": "dinner yesterday at chat\u2026"
+      },
+      "16": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-16_2044676656057495897_1_photo.jpg",
+        "note": "what a week so"
+      },
+      "17": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-17_2045058864375046644_0_photo.jpg",
+        "note": "introducing Media Kit ge\u2026"
+      },
+      "18": {
+        "has_post": true,
+        "post_count": 1,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-18_2045457713325363468_1_photo.jpg",
+        "note": "gm im at the"
+      },
+      "19": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-19_2045778700864496044_0_photo.jpg",
+        "note": "gm - coffee in"
+      },
+      "20": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-20_2046124019246596249_0_photo.jpg",
+        "note": "recap of retail: not"
+      },
+      "21": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-21_2046484194998591526_0_photo.jpg",
+        "note": "I'm selling my apartment"
+      },
+      "22": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-22_2046859457947140448_0_photo.jpg",
+        "note": "with Creator Wire we've"
+      },
+      "23": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "baby whale \ud83d\ude02 I"
+      },
+      "24": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-24_2047582075629215975_0_photo.jpg",
+        "note": "gm friday, great day"
+      },
+      "25": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "creator wire ai, coming"
+      },
+      "26": {
+        "has_post": true,
+        "post_count": 1,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-26_2048454456233132142_1_photo.jpg",
+        "note": "gm spending my weekend"
+      },
+      "27": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-27_2048662362979225649_1_photo.jpg",
+        "note": "web3 marketing needs to"
+      },
+      "28": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-28_2049031676592812357_0_photo.jpg",
+        "note": "gm a great day"
+      },
+      "29": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-04/2026-04-29_2049400174611513641_1_photo.jpg",
+        "note": "gm the great lock"
+      },
+      "30": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "web3 user journey: user:"
+      }
+    }
+  },
+  "2026-05": {
+    "month_num": 5,
+    "posts": 83,
+    "active_days": 28,
+    "media_days": 19,
+    "views": 176971,
+    "likes": 5438,
+    "replies": 1943,
+    "bookmarks": 497,
+    "top_post": {
+      "day": "2026-05-20",
+      "views": 26388,
+      "likes": 235,
+      "bookmarks": 130,
+      "text": "x.com/i/article/2057\u2026"
+    },
+    "picked_photos": [
+      {
+        "day": 23,
+        "path": "/workspace/jack-magazine/media/2026-05/2026-05-23_2058135386161873220_1_photo.jpg",
+        "score": 466232,
+        "txt": "gm touching grass big week ahead \u26a1\ufe0f"
+      },
+      {
+        "day": 10,
+        "path": "/workspace/jack-magazine/media/2026-05/2026-05-10_2053478897317023993_0_photo.jpg",
+        "score": 454717,
+        "txt": "gm working on some deals today, big things coming up for us "
+      },
+      {
+        "day": 26,
+        "path": "/workspace/jack-magazine/media/2026-05/2026-05-26_2059220495438864440_0_photo.jpg",
+        "score": 453571,
+        "txt": "4 coffees 2 bottles of water lock in"
+      },
+      {
+        "day": 24,
+        "path": "/workspace/jack-magazine/media/2026-05/2026-05-24_2058640119410954505_0_photo.jpg",
+        "score": 440836,
+        "txt": "on Sundays I like to plan my week ahead go over some of the "
+      },
+      {
+        "day": 20,
+        "path": "/workspace/jack-magazine/media/2026-05/2026-05-20_2057001412169531667_0_photo.jpg",
+        "score": 397998,
+        "txt": "gm push ups, answering dms and doing some research let\u2019s go "
+      },
+      {
+        "day": 3,
+        "path": "/workspace/jack-magazine/media/2026-05/2026-05-03_2050875181640437900_1_photo.jpg",
+        "score": 387753,
+        "txt": "gm let\u2019s go after it today recharge, plan and prep for the w"
+      },
+      {
+        "day": 17,
+        "path": "/workspace/jack-magazine/media/2026-05/2026-05-17_2056019448235020640_0_photo.jpg",
+        "score": 385653,
+        "txt": "gm working, playing some padel with Turtle &amp; Lunar Strat"
+      },
+      {
+        "day": 21,
+        "path": "/workspace/jack-magazine/media/2026-05/2026-05-21_2057394517569946033_0_photo.jpg",
+        "score": 363544,
+        "txt": "excited to be collaborating with Monad foundation to bring t"
+      },
+      {
+        "day": 10,
+        "path": "/workspace/jack-magazine/media/2026-05/2026-05-10_2053478897317023993_1_photo.jpg",
+        "score": 338630,
+        "txt": "gm working on some deals today, big things coming up for us "
+      },
+      {
+        "day": 5,
+        "path": "/workspace/jack-magazine/media/2026-05/2026-05-05_2051568178640122069_0_photo.jpg",
+        "score": 299505,
+        "txt": "gm let\u2019s go after it today \u26a1\ufe0f"
+      }
+    ],
+    "days": {
+      "1": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "gm lovely friday &gt;"
+      },
+      "2": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "business is not a"
+      },
+      "3": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-05/2026-05-03_2050875181640437900_1_photo.jpg",
+        "note": "gm let\u2019s go after"
+      },
+      "4": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-05/2026-05-04_2051324004548407410_0_photo.jpg",
+        "note": "gm referrals are one"
+      },
+      "5": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-05/2026-05-05_2051568178640122069_0_photo.jpg",
+        "note": "gm let\u2019s go after"
+      },
+      "6": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-05/2026-05-06_2052007735881830834_0_photo.jpg",
+        "note": "$100m GTM campaigns /"
+      },
+      "7": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "people don't really unde\u2026"
+      },
+      "8": {
+        "has_post": false
+      },
+      "9": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-05/2026-05-09_2053073443579408623_0_photo.jpg",
+        "note": "for influencers - as"
+      },
+      "10": {
+        "has_post": true,
+        "post_count": 1,
+        "media": "/workspace/jack-magazine/media/2026-05/2026-05-10_2053478897317023993_0_photo.jpg",
+        "note": "gm working on some"
+      },
+      "11": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-05/2026-05-11_2053770861333627096_0_photo.jpg",
+        "note": "gm big week for"
+      },
+      "12": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-05/2026-05-12_2054223748979429569_0_photo.jpg",
+        "note": "just added another chrome"
+      },
+      "13": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "excited for this one"
+      },
+      "14": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-05/2026-05-14_2054908134779486490_0_photo.jpg",
+        "note": "had our first Growth"
+      },
+      "15": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-05/2026-05-15_2055274668555108714_0_video.jpg",
+        "note": "gm ship it \u26f4\ufe0f"
+      },
+      "16": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "we're looking for develo\u2026"
+      },
+      "17": {
+        "has_post": true,
+        "post_count": 1,
+        "media": "/workspace/jack-magazine/media/2026-05/2026-05-17_2056019448235020640_0_photo.jpg",
+        "note": "gm working, playing some"
+      },
+      "18": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "crypto will become the"
+      },
+      "19": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-05/2026-05-19_2056704593157829083_0_video.jpg",
+        "note": "how to get users"
+      },
+      "20": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-05/2026-05-20_2057001412169531667_0_photo.jpg",
+        "note": "x.com/i/article/2057\u2026"
+      },
+      "21": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-05/2026-05-21_2057394517569946033_0_photo.jpg",
+        "note": "excited to be collaborat\u2026"
+      },
+      "22": {
+        "has_post": true,
+        "post_count": 7,
+        "media": "/workspace/jack-magazine/media/2026-05/2026-05-22_2057774870977540392_0_photo.jpg",
+        "note": ""
+      },
+      "23": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-05/2026-05-23_2058135386161873220_1_photo.jpg",
+        "note": "gm touching grass big"
+      },
+      "24": {
+        "has_post": true,
+        "post_count": 1,
+        "media": "/workspace/jack-magazine/media/2026-05/2026-05-24_2058640119410954505_0_photo.jpg",
+        "note": "on Sundays I like"
+      },
+      "25": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "hello is kaito still"
+      },
+      "26": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-05/2026-05-26_2059220495438864440_0_photo.jpg",
+        "note": "4 coffees 2 bottles"
+      },
+      "27": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "the problem I see"
+      },
+      "28": {
+        "has_post": false
+      },
+      "29": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-05/2026-05-29_2060347718157955303_0_photo.jpg",
+        "note": "for the Saturday Hackathon"
+      },
+      "30": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "I might get a"
+      },
+      "31": {
+        "has_post": false
+      }
+    }
+  },
+  "2026-06": {
+    "month_num": 6,
+    "posts": 68,
+    "active_days": 24,
+    "media_days": 17,
+    "views": 265589,
+    "likes": 4709,
+    "replies": 1596,
+    "bookmarks": 645,
+    "top_post": {
+      "day": "2026-06-23",
+      "views": 60215,
+      "likes": 380,
+      "bookmarks": 342,
+      "text": "x.com/i/article/2069\u2026"
+    },
+    "picked_photos": [
+      {
+        "day": 19,
+        "path": "/workspace/jack-magazine/media/2026-06/2026-06-19_2067998052011421860_0_photo.jpg",
+        "score": 509700,
+        "txt": "celebrating Swedish midsommar with my brother \ud83c\uddf8\ud83c\uddea"
+      },
+      {
+        "day": 7,
+        "path": "/workspace/jack-magazine/media/2026-06/2026-06-07_2063577155351589148_1_photo.jpg",
+        "score": 487800,
+        "txt": "we hosted the first Monad Blitz Hackathon yesterday in our o"
+      },
+      {
+        "day": 26,
+        "path": "/workspace/jack-magazine/media/2026-06/2026-06-26_2070451585713361168_0_photo.jpg",
+        "score": 413245,
+        "txt": "spending today in Copenhagen \ud83c\udde9\ud83c\uddf0 lock in!"
+      },
+      {
+        "day": 6,
+        "path": "/workspace/jack-magazine/media/2026-06/2026-06-06_2063171594919301126_0_photo.jpg",
+        "score": 392835,
+        "txt": "big day for us in Lisbon \ud83c\uddf5\ud83c\uddf9 we\u2019re kicking off our Hackathon "
+      },
+      {
+        "day": 13,
+        "path": "/workspace/jack-magazine/media/2026-06/2026-06-13_2065712105370607896_0_photo.jpg",
+        "score": 363236,
+        "txt": "gm let\u2019s go after it today \u26a1\ufe0f"
+      },
+      {
+        "day": 1,
+        "path": "/workspace/jack-magazine/media/2026-06/2026-06-01_2061347434450636905_0_photo.jpg",
+        "score": 251188,
+        "txt": "gm me and the team are about to release another article \u270d\ufe0f L"
+      },
+      {
+        "day": 11,
+        "path": "/workspace/jack-magazine/media/2026-06/2026-06-11_2065014937856958606_0_photo.jpg",
+        "score": 246572,
+        "txt": "founders lose more then $1,000,000 every year just because t"
+      },
+      {
+        "day": 23,
+        "path": "/workspace/jack-magazine/media/2026-06/2026-06-23_2069368652592222517_0_photo.jpg",
+        "score": 244210,
+        "txt": "last day of the FLM cohort \u26a1\ufe0f over the last 4 weeks we've be"
+      },
+      {
+        "day": 18,
+        "path": "/workspace/jack-magazine/media/2026-06/2026-06-18_2067512436823924873_0_photo.jpg",
+        "score": 241492,
+        "txt": "excited for Prime recently did an interview with their found"
+      },
+      {
+        "day": 22,
+        "path": "/workspace/jack-magazine/media/2026-06/2026-06-22_2068990381480358024_0_photo.jpg",
+        "score": 235871,
+        "txt": "a new Neobank report coming later today \u270d\ufe0f"
+      }
+    ],
+    "days": {
+      "1": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-06/2026-06-01_2061347434450636905_0_photo.jpg",
+        "note": "gm me and the"
+      },
+      "2": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "earn 50% of your"
+      },
+      "3": {
+        "has_post": false
+      },
+      "4": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "proud of the Creator"
+      },
+      "5": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-06/2026-06-05_2062856276501995754_0_video.jpg",
+        "note": "MARGARITAS IN BAHAMAS FR\u2026"
+      },
+      "6": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-06/2026-06-06_2063171594919301126_0_photo.jpg",
+        "note": "today we\u2019re hosting a"
+      },
+      "7": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-06/2026-06-07_2063577155351589148_1_photo.jpg",
+        "note": "we hosted the first"
+      },
+      "8": {
+        "has_post": false
+      },
+      "9": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-06/2026-06-09_2064313989404803309_0_video.jpg",
+        "note": "marketing is not easy"
+      },
+      "10": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "me and are going"
+      },
+      "11": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-06/2026-06-11_2065014937856958606_0_photo.jpg",
+        "note": "looking to connect with"
+      },
+      "12": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-06/2026-06-12_2065340483572736020_0_photo.png",
+        "note": "gm ship it \ud83d\udea2"
+      },
+      "13": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-06/2026-06-13_2065712105370607896_0_photo.jpg",
+        "note": "gm let\u2019s go after"
+      },
+      "14": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-06/2026-06-14_2066188676921475097_0_video.jpg",
+        "note": "the ecosystem flywheel as"
+      },
+      "15": {
+        "has_post": false
+      },
+      "16": {
+        "has_post": false
+      },
+      "17": {
+        "has_post": false
+      },
+      "18": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-06/2026-06-18_2067512436823924873_0_photo.jpg",
+        "note": "excited for Prime recently"
+      },
+      "19": {
+        "has_post": true,
+        "post_count": 1,
+        "media": "/workspace/jack-magazine/media/2026-06/2026-06-19_2067998052011421860_0_photo.jpg",
+        "note": "celebrating Swedish mids\u2026"
+      },
+      "20": {
+        "has_post": true,
+        "post_count": 1,
+        "media": "/workspace/jack-magazine/media/2026-06/2026-06-20_2068359717374615981_0_photo.jpg",
+        "note": "going out to watch"
+      },
+      "21": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "I got a new"
+      },
+      "22": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-06/2026-06-22_2068990381480358024_0_photo.jpg",
+        "note": "a new Neobank report"
+      },
+      "23": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-06/2026-06-23_2069368652592222517_0_photo.jpg",
+        "note": "x.com/i/article/2069\u2026"
+      },
+      "24": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-06/2026-06-24_2069733905683325174_0_photo.jpg",
+        "note": "i've hired maybe 3-4"
+      },
+      "25": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "I've been working with"
+      },
+      "26": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-06/2026-06-26_2070451585713361168_0_photo.jpg",
+        "note": "spending today in Copenh\u2026"
+      },
+      "27": {
+        "has_post": false
+      },
+      "28": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "should we launch some"
+      },
+      "29": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "we're hiring Lunar Strat\u2026"
+      },
+      "30": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-06/2026-06-30_2071883448126681144_0_video.jpg",
+        "note": "we spoke with 1,000"
+      }
+    }
+  },
+  "2026-07": {
+    "month_num": 7,
+    "posts": 78,
+    "active_days": 29,
+    "media_days": 13,
+    "views": 214930,
+    "likes": 3803,
+    "replies": 1217,
+    "bookmarks": 283,
+    "top_post": {
+      "day": "2026-07-23",
+      "views": 17846,
+      "likes": 146,
+      "bookmarks": 35,
+      "text": "as a founder I get it hire a growth marketeer that will do it all with AI one man show this is not how good marketing works, or ever will AI is cool, its good and all I agree but what you really need "
+    },
+    "picked_photos": [
+      {
+        "day": 12,
+        "path": "/workspace/jack-magazine/media/2026-07/2026-07-12_2076281610127761674_0_photo.jpg",
+        "score": 465900,
+        "txt": "gm watching the UFC at the beach, later home to prep for a p"
+      },
+      {
+        "day": 22,
+        "path": "/workspace/jack-magazine/media/2026-07/2026-07-22_2079977833401659424_0_photo.jpg",
+        "score": 431168,
+        "txt": "POV: you\u2019re front row at Lunar Strategy x event in Lisbon \ud83c\uddf5\ud83c\uddf9"
+      },
+      {
+        "day": 9,
+        "path": "/workspace/jack-magazine/media/2026-07/2026-07-09_2075126181913845807_0_photo.jpg",
+        "score": 369442,
+        "txt": "gm let\u2019s go after it today \u26a1\ufe0f"
+      },
+      {
+        "day": 26,
+        "path": "/workspace/jack-magazine/media/2026-07/2026-07-26_2081347521650041115_1_photo.jpg",
+        "score": 329071,
+        "txt": "gm some French toast, workout, work prepping for the week bi"
+      },
+      {
+        "day": 19,
+        "path": "/workspace/jack-magazine/media/2026-07/2026-07-19_2078838302816235958_0_photo.jpg",
+        "score": 315899,
+        "txt": "gm spending some time at the beach today, and prepping for t"
+      },
+      {
+        "day": 8,
+        "path": "/workspace/jack-magazine/media/2026-07/2026-07-08_2074867791912419413_0_video.jpg",
+        "score": 234875,
+        "txt": "launching another Founder Cohort with Shann coming soon.... "
+      },
+      {
+        "day": 3,
+        "path": "/workspace/jack-magazine/media/2026-07/2026-07-03_2072985002959053212_0_photo.jpg",
+        "score": 220505,
+        "txt": "grvt bull case: strong early traction > launched 2025, hit $"
+      },
+      {
+        "day": 16,
+        "path": "/workspace/jack-magazine/media/2026-07/2026-07-16_2077708298216669606_0_video.jpg",
+        "score": 144670,
+        "txt": "Vault Founder Cohort proud to launch our next cohort togethe"
+      },
+      {
+        "day": 18,
+        "path": "/workspace/jack-magazine/media/2026-07/2026-07-18_2078461434149712251_0_video.jpg",
+        "score": 136600,
+        "txt": "been a crazy Q1-Q2 at Lunar Strategy even though it's been r"
+      },
+      {
+        "day": 8,
+        "path": "/workspace/jack-magazine/media/2026-07/2026-07-08_2074804802643546550_0_video.jpg",
+        "score": 108274,
+        "txt": "agency circle Creator Wire we\u2019re bringing on a select few ag"
+      }
+    ],
+    "days": {
+      "1": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "KOLs, creators, Influenc\u2026"
+      },
+      "2": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-07/2026-07-02_2072600052325839098_0_photo.jpg",
+        "note": "what a Q2 launched"
+      },
+      "3": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-07/2026-07-03_2072985002959053212_0_photo.jpg",
+        "note": "grvt bull case: strong"
+      },
+      "4": {
+        "has_post": false
+      },
+      "5": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "vaults / defi /"
+      },
+      "6": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "big week for Creator"
+      },
+      "7": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "we've got alot of"
+      },
+      "8": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-07/2026-07-08_2074867791912419413_0_video.jpg",
+        "note": "hey everyone we're now"
+      },
+      "9": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-07/2026-07-09_2075126181913845807_0_photo.jpg",
+        "note": "gm let\u2019s go after"
+      },
+      "10": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "if you\u2019re an agency"
+      },
+      "11": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "we're running all our"
+      },
+      "12": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-07/2026-07-12_2076281610127761674_0_photo.jpg",
+        "note": "robinhood chain just lau\u2026"
+      },
+      "13": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "we spend around $10,000"
+      },
+      "14": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "the last few weeks"
+      },
+      "15": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "is ICO season making"
+      },
+      "16": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-07/2026-07-16_2077708298216669606_0_video.jpg",
+        "note": "Vault Founder Cohort proud"
+      },
+      "17": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "excited for this one"
+      },
+      "18": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-07/2026-07-18_2078461434149712251_0_video.jpg",
+        "note": "been a crazy Q1-Q2"
+      },
+      "19": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-07/2026-07-19_2078838302816235958_0_photo.jpg",
+        "note": "gm spending some time"
+      },
+      "20": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "working on another banger"
+      },
+      "21": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "''your users got a"
+      },
+      "22": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-07/2026-07-22_2079977833401659424_0_photo.jpg",
+        "note": "POV: you\u2019re front row"
+      },
+      "23": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "as a founder I"
+      },
+      "24": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "who right now got"
+      },
+      "25": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-07/2026-07-25_2080975047255068994_0_video.jpg",
+        "note": "some recent results for"
+      },
+      "26": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-07/2026-07-26_2081347521650041115_1_photo.jpg",
+        "note": "gm some French toast,"
+      },
+      "27": {
+        "has_post": false
+      },
+      "28": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-07/2026-07-28_2082110945858314337_0_video.jpg",
+        "note": "some recent motion designs"
+      },
+      "29": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-07/2026-07-29_2082482201568874865_0_video.jpg",
+        "note": "had a chat with"
+      },
+      "30": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "ever since X hired"
+      },
+      "31": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "very bullish on our"
+      }
+    }
+  },
+  "2026-08": {
+    "month_num": 8,
+    "posts": 102,
+    "active_days": 30,
+    "media_days": 17,
+    "views": 224592,
+    "likes": 4143,
+    "replies": 1362,
+    "bookmarks": 281,
+    "top_post": {
+      "day": "2026-08-31",
+      "views": 15514,
+      "likes": 152,
+      "bookmarks": 16,
+      "text": "if I was a creator I would keep an eye out for this tab ''opportunities'' over the next weeks Creator Wire \ud83d\udc40"
+    },
+    "picked_photos": [
+      {
+        "day": 2,
+        "path": "/workspace/jack-magazine/media/2026-08/2026-08-02_2083852695752909311_1_photo.jpg",
+        "score": 452280,
+        "txt": "gm padel, abit of work and prep for the week \u26a1\ufe0f"
+      },
+      {
+        "day": 21,
+        "path": "/workspace/jack-magazine/media/2026-08/2026-08-21_2090716758994780556_1_photo.jpg",
+        "score": 405975,
+        "txt": "gm morning gym sesh with time to go after it today \u26a1\ufe0f"
+      },
+      {
+        "day": 8,
+        "path": "/workspace/jack-magazine/media/2026-08/2026-08-08_2086063716437463334_0_photo.jpg",
+        "score": 327640,
+        "txt": "gm spending the day on the beach recharging abit then back h"
+      },
+      {
+        "day": 5,
+        "path": "/workspace/jack-magazine/media/2026-08/2026-08-05_2084967736162001194_0_photo.jpg",
+        "score": 298743,
+        "txt": "this year I've spoken with 100's of founders every week I sp"
+      },
+      {
+        "day": 20,
+        "path": "/workspace/jack-magazine/media/2026-08/2026-08-20_2090401380200530031_0_photo.jpg",
+        "score": 233409,
+        "txt": "\uac70\ubd81\uc774 \uadf8\ub8f9\uc774 \ud55c\uad6d\uc5d0 \uc628\ub2e4 \ud83c\uddf0\ud83c\uddf7 Turtle Lunar Strategy"
+      },
+      {
+        "day": 6,
+        "path": "/workspace/jack-magazine/media/2026-08/2026-08-06_2085375782864519332_0_photo.jpg",
+        "score": 229960,
+        "txt": "we just kicked off our Founder Vault Cohort + 30 teams showe"
+      },
+      {
+        "day": 7,
+        "path": "/workspace/jack-magazine/media/2026-08/2026-08-07_2085738136290648118_0_photo.jpg",
+        "score": 228693,
+        "txt": "current state of RWAs: 2026 about to release another article"
+      },
+      {
+        "day": 15,
+        "path": "/workspace/jack-magazine/media/2026-08/2026-08-15_2088593648019505453_0_photo.jpg",
+        "score": 225161,
+        "txt": "robinhood chain has had a massive launch big shoutout to the"
+      },
+      {
+        "day": 21,
+        "path": "/workspace/jack-magazine/media/2026-08/2026-08-21_2090681284343349575_0_photo.jpg",
+        "score": 222409,
+        "txt": "gm working on another X article dropping soon \u270d\ufe0f"
+      },
+      {
+        "day": 10,
+        "path": "/workspace/jack-magazine/media/2026-08/2026-08-10_2086813410503557529_0_photo.jpg",
+        "score": 209945,
+        "txt": "getting great feedback on our ''Vault Founder Cohort'' we've"
+      }
+    ],
+    "days": {
+      "1": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "this next cycle will"
+      },
+      "2": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-08/2026-08-02_2083852695752909311_1_photo.jpg",
+        "note": "gm padel, abit of"
+      },
+      "3": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "AI SEO is key"
+      },
+      "4": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "Proud to kick off"
+      },
+      "5": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-08/2026-08-05_2084967736162001194_0_photo.jpg",
+        "note": "this year I've spoken"
+      },
+      "6": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-08/2026-08-06_2085375782864519332_0_photo.jpg",
+        "note": "we just kicked off"
+      },
+      "7": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-08/2026-08-07_2085738136290648118_0_photo.jpg",
+        "note": "most people do not"
+      },
+      "8": {
+        "has_post": true,
+        "post_count": 1,
+        "media": "/workspace/jack-magazine/media/2026-08/2026-08-08_2086063716437463334_0_photo.jpg",
+        "note": "gm spending the day"
+      },
+      "9": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "we just did our"
+      },
+      "10": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-08/2026-08-10_2086813410503557529_0_photo.jpg",
+        "note": "x.com/i/article/2085\u2026"
+      },
+      "11": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-08/2026-08-11_2087081243917615116_0_photo.jpg",
+        "note": "hot take: you\u2019re better"
+      },
+      "12": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-08/2026-08-12_2087445289019777292_0_photo.jpg",
+        "note": "next cycle will be"
+      },
+      "13": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "x.com/i/article/2086\u2026"
+      },
+      "14": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-08/2026-08-14_2088188533877944384_0_photo.png",
+        "note": "r2d2 is is one"
+      },
+      "15": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-08/2026-08-15_2088593648019505453_0_photo.jpg",
+        "note": "robinhood chain has had"
+      },
+      "16": {
+        "has_post": false
+      },
+      "17": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "big week ahead for"
+      },
+      "18": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "make marketing fun and"
+      },
+      "19": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "most common reasons why"
+      },
+      "20": {
+        "has_post": true,
+        "post_count": 1,
+        "media": "/workspace/jack-magazine/media/2026-08/2026-08-20_2090401380200530031_0_photo.jpg",
+        "note": "\uac70\ubd81\uc774 \uadf8\ub8f9\uc774 \ud55c\uad6d\uc5d0 \uc628\ub2e4"
+      },
+      "21": {
+        "has_post": true,
+        "post_count": 8,
+        "media": "/workspace/jack-magazine/media/2026-08/2026-08-21_2090716758994780556_1_photo.jpg",
+        "note": "x.com/i/article/2090\u2026"
+      },
+      "22": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "I was out for"
+      },
+      "23": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-08/2026-08-23_2091513940882727239_1_photo.jpg",
+        "note": "are you guys on"
+      },
+      "24": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "our team is filled"
+      },
+      "25": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-08/2026-08-25_2092366238257197245_0_photo.jpg",
+        "note": "thank you all for"
+      },
+      "26": {
+        "has_post": true,
+        "post_count": 7,
+        "media": "/workspace/jack-magazine/media/2026-08/2026-08-26_2092577104185504091_0_video.jpg",
+        "note": "we launched creator wire"
+      },
+      "27": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-08/2026-08-27_2092998813489177036_0_video.jpg",
+        "note": "some recent campaign vid\u2026"
+      },
+      "28": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-08/2026-08-28_2093291898735587417_0_video.jpg",
+        "note": "we've gotten almost 2,000"
+      },
+      "29": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "I don't think most"
+      },
+      "30": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "Creators on X has"
+      },
+      "31": {
+        "has_post": true,
+        "post_count": 5,
+        "media": null,
+        "note": "if I was a"
+      }
+    }
+  },
+  "2026-09": {
+    "month_num": 9,
+    "posts": 99,
+    "active_days": 28,
+    "media_days": 14,
+    "views": 187900,
+    "likes": 4593,
+    "replies": 1510,
+    "bookmarks": 224,
+    "top_post": {
+      "day": "2026-09-08",
+      "views": 8938,
+      "likes": 81,
+      "bookmarks": 4,
+      "text": "We have been investing in our SEO for years we get around 30 leads per month via our website alone SEO / AI SEO is one of the most underrated marketing channels out there as a business you need multip"
+    },
+    "picked_photos": [
+      {
+        "day": 1,
+        "path": "/workspace/jack-magazine/media/2026-09/2026-09-01_2094699311384682759_0_photo.jpg",
+        "score": 475800,
+        "txt": "gm morning padel with the team Lunar Strategy let\u2019s go after"
+      },
+      {
+        "day": 12,
+        "path": "/workspace/jack-magazine/media/2026-09/2026-09-12_2098746964074447352_0_photo.jpg",
+        "score": 461400,
+        "txt": "performance optimized diet: 2 coffees 1 steak 3 oysters lock"
+      },
+      {
+        "day": 29,
+        "path": "/workspace/jack-magazine/media/2026-09/2026-09-29_2104782425184444555_0_photo.jpg",
+        "score": 405601,
+        "txt": "just arrived in Korea \ud83c\uddf0\ud83c\uddf7 2 hours of sleep fully locked in pr"
+      },
+      {
+        "day": 21,
+        "path": "/workspace/jack-magazine/media/2026-09/2026-09-21_2101955334533190099_0_photo.jpg",
+        "score": 298943,
+        "txt": "gm big week ahead, ico season is starting again deal flow is"
+      },
+      {
+        "day": 9,
+        "path": "/workspace/jack-magazine/media/2026-09/2026-09-09_2097606305661751612_0_photo.jpg",
+        "score": 288326,
+        "txt": "went to Finland with my brothers over the weekend on a fishi"
+      },
+      {
+        "day": 8,
+        "path": "/workspace/jack-magazine/media/2026-09/2026-09-08_2097259530518163859_0_photo.jpg",
+        "score": 276084,
+        "txt": "We have been investing in our SEO for years we get around 30"
+      },
+      {
+        "day": 16,
+        "path": "/workspace/jack-magazine/media/2026-09/2026-09-16_2100162095161434529_0_photo.jpg",
+        "score": 273802,
+        "txt": "how to send cold dms and get replies 2026 I wrote this X art"
+      },
+      {
+        "day": 28,
+        "path": "/workspace/jack-magazine/media/2026-09/2026-09-28_2104480125483938048_0_photo.jpg",
+        "score": 261418,
+        "txt": "gm just at the airport to go to Korea \ud83c\uddf0\ud83c\uddf7 for big week ahead,"
+      },
+      {
+        "day": 23,
+        "path": "/workspace/jack-magazine/media/2026-09/2026-09-23_2102680821916389668_0_photo.jpg",
+        "score": 251893,
+        "txt": "I'll be going to Seoul on Monday \ud83c\uddf0\ud83c\uddf7 see you at next week we'"
+      },
+      {
+        "day": 16,
+        "path": "/workspace/jack-magazine/media/2026-09/2026-09-16_2100128712574251131_0_photo.jpg",
+        "score": 241043,
+        "txt": "started to work alot more on my Youtube channel got a few vi"
+      }
+    ],
+    "days": {
+      "1": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-09/2026-09-01_2094699311384682759_0_photo.jpg",
+        "note": "gm morning padel with"
+      },
+      "2": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-09/2026-09-02_2095194486456406075_0_photo.jpg",
+        "note": "we approved some creators"
+      },
+      "3": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "make creator deals fun"
+      },
+      "4": {
+        "has_post": true,
+        "post_count": 6,
+        "media": null,
+        "note": "we\u2019ve been running Creator"
+      },
+      "5": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "just launched our badge"
+      },
+      "6": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "It\u2019s very hard to"
+      },
+      "7": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "we just released the"
+      },
+      "8": {
+        "has_post": true,
+        "post_count": 9,
+        "media": "/workspace/jack-magazine/media/2026-09/2026-09-08_2097259530518163859_0_photo.jpg",
+        "note": "last month we've distrib\u2026"
+      },
+      "9": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-09/2026-09-09_2097606305661751612_0_photo.jpg",
+        "note": "we've got 3,000 creators"
+      },
+      "10": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "every single chain right"
+      },
+      "11": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "just made some updates"
+      },
+      "12": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-09/2026-09-12_2098746964074447352_0_photo.jpg",
+        "note": "gm spending my weekend"
+      },
+      "13": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "just bought the new"
+      },
+      "14": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "\ud83d\udc40 x.com/creator_wire/s\u2026"
+      },
+      "15": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-09/2026-09-15_2099888238408216925_0_video.jpg",
+        "note": "we've invested over $20m"
+      },
+      "16": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-09/2026-09-16_2100162095161434529_0_photo.jpg",
+        "note": "how to send cold"
+      },
+      "17": {
+        "has_post": true,
+        "post_count": 9,
+        "media": "/workspace/jack-magazine/media/2026-09/2026-09-17_2100636839929356597_0_photo.jpg",
+        "note": "this is my go-to-marketing"
+      },
+      "18": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "POV: ur a creator"
+      },
+      "19": {
+        "has_post": false
+      },
+      "20": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "been working with market\u2026"
+      },
+      "21": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-09/2026-09-21_2101955334533190099_0_photo.jpg",
+        "note": "gm big week ahead,"
+      },
+      "22": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "this is incredibly bullish"
+      },
+      "23": {
+        "has_post": true,
+        "post_count": 1,
+        "media": "/workspace/jack-magazine/media/2026-09/2026-09-23_2102680821916389668_0_photo.jpg",
+        "note": "I'll be going to"
+      },
+      "24": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-09/2026-09-24_2103211320170643859_0_video.jpg",
+        "note": "these Creator Badges for"
+      },
+      "25": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "everyone is going all"
+      },
+      "26": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "Capital follows attentio\u2026"
+      },
+      "27": {
+        "has_post": false
+      },
+      "28": {
+        "has_post": true,
+        "post_count": 1,
+        "media": "/workspace/jack-magazine/media/2026-09/2026-09-28_2104480125483938048_0_photo.jpg",
+        "note": "gm just at the"
+      },
+      "29": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-09/2026-09-29_2104782425184444555_0_photo.jpg",
+        "note": "just arrived in Korea"
+      },
+      "30": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-09/2026-09-30_2105187389568401870_0_video.jpg",
+        "note": "just went to the"
+      }
+    }
+  },
+  "2026-10": {
+    "month_num": 10,
+    "posts": 93,
+    "active_days": 29,
+    "media_days": 13,
+    "views": 133923,
+    "likes": 4001,
+    "replies": 1444,
+    "bookmarks": 162,
+    "top_post": {
+      "day": "2026-10-06",
+      "views": 4819,
+      "likes": 82,
+      "bookmarks": 8,
+      "text": "recent win for a client: &gt; 20,000 signup on their waitlist &gt; 1,000 investors into project &gt; around 4,000,000 impressions how did we achieve this? &gt; build socials from scratch &gt; GTM stra"
+    },
+    "picked_photos": [
+      {
+        "day": 27,
+        "path": "/workspace/jack-magazine/media/2026-10/2026-10-27_2114902586717356415_1_photo.jpg",
+        "score": 431764,
+        "txt": "gm spending a few days in Japan with my girlfriend \ud83c\uddef\ud83c\uddf5 rechar"
+      },
+      {
+        "day": 2,
+        "path": "/workspace/jack-magazine/media/2026-10/2026-10-02_2105992849468920128_1_photo.jpg",
+        "score": 372840,
+        "txt": "Korea has been delivering what a week it\u2019s been from our Liq"
+      },
+      {
+        "day": 11,
+        "path": "/workspace/jack-magazine/media/2026-10/2026-10-11_2109236752875683877_1_photo.jpg",
+        "score": 352124,
+        "txt": "gm bbq with friends and recharging with the dogs this weeken"
+      },
+      {
+        "day": 15,
+        "path": "/workspace/jack-magazine/media/2026-10/2026-10-15_2110770896340168715_0_photo.jpg",
+        "score": 330974,
+        "txt": "happy to be one of the hosts \u26a1\ufe0f tomorrow we're doing our fir"
+      },
+      {
+        "day": 22,
+        "path": "/workspace/jack-magazine/media/2026-10/2026-10-22_2113209710140899781_0_photo.jpg",
+        "score": 307727,
+        "txt": "gm the great lock in is forever we\u2019ve been cooking extremely"
+      },
+      {
+        "day": 31,
+        "path": "/workspace/jack-magazine/media/2026-10/2026-10-31_2116419018559275339_0_photo.jpg",
+        "score": 280811,
+        "txt": "whats your moat?"
+      },
+      {
+        "day": 7,
+        "path": "/workspace/jack-magazine/media/2026-10/2026-10-07_2107840406448947502_0_photo.jpg",
+        "score": 269539,
+        "txt": "$100m marketing funnels these are the funnels and strategies"
+      },
+      {
+        "day": 1,
+        "path": "/workspace/jack-magazine/media/2026-10/2026-10-01_2105539615482671307_0_photo.jpg",
+        "score": 266688,
+        "txt": "Korea has been delivering so far \ud83c\uddf0\ud83c\uddf7 right now at the HSC\u201926 "
+      },
+      {
+        "day": 27,
+        "path": "/workspace/jack-magazine/media/2026-10/2026-10-27_2114902586717356415_0_photo.jpg",
+        "score": 265552,
+        "txt": "gm spending a few days in Japan with my girlfriend \ud83c\uddef\ud83c\uddf5 rechar"
+      },
+      {
+        "day": 2,
+        "path": "/workspace/jack-magazine/media/2026-10/2026-10-02_2105992849468920128_2_photo.jpg",
+        "score": 263421,
+        "txt": "Korea has been delivering what a week it\u2019s been from our Liq"
+      }
+    ],
+    "days": {
+      "1": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-10/2026-10-01_2105539615482671307_0_photo.jpg",
+        "note": "getting ready for Liqudity"
+      },
+      "2": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-10/2026-10-02_2105992849468920128_1_photo.jpg",
+        "note": "we've wasted $100,000 on"
+      },
+      "3": {
+        "has_post": false
+      },
+      "4": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "we're been cooking so"
+      },
+      "5": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "gm big week ahead"
+      },
+      "6": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "recent win for a"
+      },
+      "7": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-10/2026-10-07_2107840406448947502_0_photo.jpg",
+        "note": "$100m marketing funnels\u2026"
+      },
+      "8": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-10/2026-10-08_2108115508725735702_0_photo.jpg",
+        "note": "content is king we\u2019re"
+      },
+      "9": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "me and Shann are"
+      },
+      "10": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "\ud83d\udc40 x.com/nilatoken/stat\u2026"
+      },
+      "11": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-10/2026-10-11_2109236752875683877_1_photo.jpg",
+        "note": "gm bbq with friends"
+      },
+      "12": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-10/2026-10-12_2109656473571664346_0_video.jpg",
+        "note": "our goal now with"
+      },
+      "13": {
+        "has_post": false
+      },
+      "14": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-10/2026-10-14_2110395159859064981_0_video.jpg",
+        "note": "What is this? \ud83d\udc40"
+      },
+      "15": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-10/2026-10-15_2110770896340168715_0_photo.jpg",
+        "note": "happy to be one"
+      },
+      "16": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-10/2026-10-16_2111081329362092214_0_photo.jpg",
+        "note": "we\u2019ve been cooking extre\u2026"
+      },
+      "17": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "I saw another agency\u2019s"
+      },
+      "18": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "you have $150k budget"
+      },
+      "19": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "gm big week for"
+      },
+      "20": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "we get alot of"
+      },
+      "21": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "GRVT just bought back"
+      },
+      "22": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-10/2026-10-22_2113209710140899781_0_photo.jpg",
+        "note": "we just launched insights"
+      },
+      "23": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "very excited to have"
+      },
+      "24": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "ambassador and creator p\u2026"
+      },
+      "25": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "over the last 48"
+      },
+      "26": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "smart follower + CPM"
+      },
+      "27": {
+        "has_post": true,
+        "post_count": 7,
+        "media": "/workspace/jack-magazine/media/2026-10/2026-10-27_2114902586717356415_1_photo.jpg",
+        "note": "gm spending a few"
+      },
+      "28": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "time to ship some"
+      },
+      "29": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-10/2026-10-29_2115695804962816416_0_photo.jpg",
+        "note": "we've got some dex"
+      },
+      "30": {
+        "has_post": true,
+        "post_count": 5,
+        "media": null,
+        "note": "introducing: Jack Haldor\u2026"
+      },
+      "31": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-10/2026-10-31_2116419018559275339_0_photo.jpg",
+        "note": "whats your moat?"
+      }
+    }
+  },
+  "2026-11": {
+    "month_num": 11,
+    "posts": 102,
+    "active_days": 29,
+    "media_days": 14,
+    "views": 453059,
+    "likes": 9447,
+    "replies": 3648,
+    "bookmarks": 3048,
+    "top_post": {
+      "day": "2026-11-27",
+      "views": 51772,
+      "likes": 401,
+      "bookmarks": 484,
+      "text": "Introducing: an open-sourced tool for cracked marketeers, right now I've launched the first module, which is the funnel builder. funnels for venture-backed start ups, these funnels we use for our clie"
+    },
+    "picked_photos": [
+      {
+        "day": 8,
+        "path": "/workspace/jack-magazine/media/2026-11/2026-11-08_2119386211425157351_3_photo.jpg",
+        "score": 423859,
+        "txt": "gm Japan was beautiful \ud83c\uddef\ud83c\uddf5 Now back in Portugal and back to t"
+      },
+      {
+        "day": 21,
+        "path": "/workspace/jack-magazine/media/2026-11/2026-11-21_2124133489482039469_0_photo.jpg",
+        "score": 419763,
+        "txt": "gm me and just went and bought Christmas tree each, my only "
+      },
+      {
+        "day": 29,
+        "path": "/workspace/jack-magazine/media/2026-11/2026-11-29_2127005194244522399_1_photo.jpg",
+        "score": 375265,
+        "txt": "gm just recorded another video, had some breakfast, time to "
+      },
+      {
+        "day": 16,
+        "path": "/workspace/jack-magazine/media/2026-11/2026-11-16_2122260567381733381_1_photo.jpg",
+        "score": 373982,
+        "txt": "gm spend this weekend working, recharging, celebrating a lit"
+      },
+      {
+        "day": 11,
+        "path": "/workspace/jack-magazine/media/2026-11/2026-11-11_2120440373663465732_0_photo.jpg",
+        "score": 289876,
+        "txt": "join me and Shann live on Friday building marketing funnels "
+      },
+      {
+        "day": 2,
+        "path": "/workspace/jack-magazine/media/2026-11/2026-11-02_2117210519576739961_0_photo.jpg",
+        "score": 284248,
+        "txt": "gm sending my tweets from here this week"
+      },
+      {
+        "day": 25,
+        "path": "/workspace/jack-magazine/media/2026-11/2026-11-25_2125599867942617497_0_photo.jpg",
+        "score": 253116,
+        "txt": "employee marketing is the most underrated channel you got as"
+      },
+      {
+        "day": 7,
+        "path": "/workspace/jack-magazine/media/2026-11/2026-11-07_2118997518696525917_0_photo.png",
+        "score": 237721,
+        "txt": "if you don't know what is yet I got you tldr: Elysium goes l"
+      },
+      {
+        "day": 5,
+        "path": "/workspace/jack-magazine/media/2026-11/2026-11-05_2118477386211831858_0_photo.jpg",
+        "score": 215751,
+        "txt": "big quarter for Turtle Group Creator wire has been a crazy s"
+      },
+      {
+        "day": 9,
+        "path": "/workspace/jack-magazine/media/2026-11/2026-11-09_2119808911737774362_0_photo.png",
+        "score": 202321,
+        "txt": "mainnet went live today for , the first L2 for Hyperliquid, "
+      }
+    ],
+    "days": {
+      "1": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "time to build our"
+      },
+      "2": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-11/2026-11-02_2117210519576739961_0_photo.jpg",
+        "note": "gm sending my tweets"
+      },
+      "3": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "we\u2019re about to send"
+      },
+      "4": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "is it HARAM to"
+      },
+      "5": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-11/2026-11-05_2118477386211831858_0_photo.jpg",
+        "note": "every marketplace has the"
+      },
+      "6": {
+        "has_post": true,
+        "post_count": 5,
+        "media": null,
+        "note": "I\u2019ve started to build"
+      },
+      "7": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-11/2026-11-07_2118997518696525917_0_photo.png",
+        "note": "if you don't know"
+      },
+      "8": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-11/2026-11-08_2119386211425157351_3_photo.jpg",
+        "note": "just hit 13,000 followers"
+      },
+      "9": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-11/2026-11-09_2119808911737774362_0_photo.png",
+        "note": "New Creator Wire community"
+      },
+      "10": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "X just introduced Native"
+      },
+      "11": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-11/2026-11-11_2120440373663465732_0_photo.jpg",
+        "note": "not cracked marketeer: -"
+      },
+      "12": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "very proud to be"
+      },
+      "13": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "what we're building with"
+      },
+      "14": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "those Creator Wire stats"
+      },
+      "15": {
+        "has_post": true,
+        "post_count": 5,
+        "media": null,
+        "note": "big new X Algo"
+      },
+      "16": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-11/2026-11-16_2122260567381733381_1_photo.jpg",
+        "note": "gm spend this weekend"
+      },
+      "17": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-11/2026-11-17_2122725197929140709_0_photo.jpg",
+        "note": "on Creator Wire we"
+      },
+      "18": {
+        "has_post": false
+      },
+      "19": {
+        "has_post": true,
+        "post_count": 5,
+        "media": null,
+        "note": "to all Creator Wire"
+      },
+      "20": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "bad marketeer: - ships"
+      },
+      "21": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-11/2026-11-21_2124133489482039469_0_photo.jpg",
+        "note": "HUGE X News X"
+      },
+      "22": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "big parts of growing"
+      },
+      "23": {
+        "has_post": true,
+        "post_count": 3,
+        "media": null,
+        "note": "x.com/i/article/2124\u2026"
+      },
+      "24": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "venice just doubled their"
+      },
+      "25": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-11/2026-11-25_2125599867942617497_0_photo.jpg",
+        "note": "cracked marketeers build\u2026"
+      },
+      "26": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-11/2026-11-26_2125926226007400796_0_photo.jpg",
+        "note": "very excited to support"
+      },
+      "27": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-11/2026-11-27_2126208865129599309_0_video.jpg",
+        "note": "Introducing: an open-sou\u2026"
+      },
+      "28": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "which are the most"
+      },
+      "29": {
+        "has_post": true,
+        "post_count": 4,
+        "media": "/workspace/jack-magazine/media/2026-11/2026-11-29_2127005194244522399_1_photo.jpg",
+        "note": "GTM channels ranked: 1,"
+      },
+      "30": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-11/2026-11-30_2127313165390078391_0_video.jpg",
+        "note": "how to convert all"
+      }
+    }
+  },
+  "2026-12": {
+    "month_num": 12,
+    "posts": 66,
+    "active_days": 19,
+    "media_days": 11,
+    "views": 447219,
+    "likes": 4543,
+    "replies": 1291,
+    "bookmarks": 1967,
+    "top_post": {
+      "day": "2026-12-14",
+      "views": 200770,
+      "likes": 563,
+      "bookmarks": 455,
+      "text": "you can now track all YC companies marketing from 2025 - 2026 and their X performance thank me later yctracker.marketing"
+    },
+    "picked_photos": [
+      {
+        "day": 13,
+        "path": "/workspace/jack-magazine/media/2026-12/2026-12-13_2132191635115311431_1_photo.jpg",
+        "score": 470100,
+        "txt": "spend the weekend on the beach in Portugal \ud83c\uddf5\ud83c\uddf9 now prepping a"
+      },
+      {
+        "day": 6,
+        "path": "/workspace/jack-magazine/media/2026-12/2026-12-06_2129576707598274714_2_photo.jpg",
+        "score": 468900,
+        "txt": "gm spend the weekend in Madrid touching grass for my birthda"
+      },
+      {
+        "day": 2,
+        "path": "/workspace/jack-magazine/media/2026-12/2026-12-02_2128137396948435053_0_photo.jpg",
+        "score": 327891,
+        "txt": "hot take: this is the worst content format on X this year"
+      },
+      {
+        "day": 16,
+        "path": "/workspace/jack-magazine/media/2026-12/2026-12-16_2133196842489807334_0_photo.jpg",
+        "score": 308397,
+        "txt": "this is INSANE This format is smashing it right now. TLDR: -"
+      },
+      {
+        "day": 1,
+        "path": "/workspace/jack-magazine/media/2026-12/2026-12-01_2127682546276372714_0_photo.jpg",
+        "score": 286435,
+        "txt": "stockholm (silicone valhalla) VS rest of europe very proud t"
+      },
+      {
+        "day": 11,
+        "path": "/workspace/jack-magazine/media/2026-12/2026-12-11_2131376385289850971_0_photo.jpg",
+        "score": 276539,
+        "txt": "Poker evening with Lunar &amp; friends tonite at our HQ"
+      },
+      {
+        "day": 14,
+        "path": "/workspace/jack-magazine/media/2026-12/2026-12-14_2132588026056622284_0_photo.jpg",
+        "score": 273540,
+        "txt": "track all YC combinator batches and their X performance yctr"
+      },
+      {
+        "day": 15,
+        "path": "/workspace/jack-magazine/media/2026-12/2026-12-15_2132797596620009596_0_photo.jpg",
+        "score": 271624,
+        "txt": "I track 1,098 YC companies on X, went through 30 days of dat"
+      },
+      {
+        "day": 1,
+        "path": "/workspace/jack-magazine/media/2026-12/2026-12-01_2127788568202346777_0_photo.jpg",
+        "score": 257789,
+        "txt": "i ranked europe by the combined value of its AI startups wor"
+      },
+      {
+        "day": 13,
+        "path": "/workspace/jack-magazine/media/2026-12/2026-12-13_2132191635115311431_3_photo.jpg",
+        "score": 257634,
+        "txt": "spend the weekend on the beach in Portugal \ud83c\uddf5\ud83c\uddf9 now prepping a"
+      }
+    ],
+    "days": {
+      "1": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-12/2026-12-01_2127682546276372714_0_photo.jpg",
+        "note": "stockholm (silicone valh\u2026"
+      },
+      "2": {
+        "has_post": true,
+        "post_count": 7,
+        "media": "/workspace/jack-magazine/media/2026-12/2026-12-02_2128137396948435053_0_photo.jpg",
+        "note": "hot take: this is"
+      },
+      "3": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "boom \u26a1"
+      },
+      "4": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "We added $1m ARR"
+      },
+      "5": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "X is quickly becoming"
+      },
+      "6": {
+        "has_post": true,
+        "post_count": 7,
+        "media": "/workspace/jack-magazine/media/2026-12/2026-12-06_2129576707598274714_2_photo.jpg",
+        "note": "X updated the algo"
+      },
+      "7": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-12/2026-12-07_2129850991948464584_0_video.jpg",
+        "note": "Introducing: 2.0 new upd\u2026"
+      },
+      "8": {
+        "has_post": false
+      },
+      "9": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "the 6 GTM channels"
+      },
+      "10": {
+        "has_post": true,
+        "post_count": 2,
+        "media": null,
+        "note": "Introducing: you can now"
+      },
+      "11": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-12/2026-12-11_2131376385289850971_0_photo.jpg",
+        "note": "best formats right now"
+      },
+      "12": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "the biggest issue we"
+      },
+      "13": {
+        "has_post": true,
+        "post_count": 1,
+        "media": "/workspace/jack-magazine/media/2026-12/2026-12-13_2132191635115311431_1_photo.jpg",
+        "note": "spend the weekend on"
+      },
+      "14": {
+        "has_post": true,
+        "post_count": 6,
+        "media": "/workspace/jack-magazine/media/2026-12/2026-12-14_2132588026056622284_0_photo.jpg",
+        "note": "you can now track"
+      },
+      "15": {
+        "has_post": true,
+        "post_count": 5,
+        "media": "/workspace/jack-magazine/media/2026-12/2026-12-15_2132797596620009596_0_photo.jpg",
+        "note": "we made the news"
+      },
+      "16": {
+        "has_post": true,
+        "post_count": 7,
+        "media": "/workspace/jack-magazine/media/2026-12/2026-12-16_2133196842489807334_0_photo.jpg",
+        "note": "I get so many"
+      },
+      "17": {
+        "has_post": true,
+        "post_count": 4,
+        "media": null,
+        "note": "join our cracked marketeer"
+      },
+      "18": {
+        "has_post": true,
+        "post_count": 3,
+        "media": "/workspace/jack-magazine/media/2026-12/2026-12-18_2133935104904839488_0_video.jpg",
+        "note": "one of the biggest"
+      },
+      "19": {
+        "has_post": true,
+        "post_count": 1,
+        "media": null,
+        "note": "I analyzed 1,082 YC"
+      },
+      "20": {
+        "has_post": true,
+        "post_count": 2,
+        "media": "/workspace/jack-magazine/media/2026-12/2026-12-20_2134602341563142155_0_video.jpg",
+        "note": "very proud to be"
+      },
+      "21": {
+        "has_post": false
+      },
+      "22": {
+        "has_post": false
+      },
+      "23": {
+        "has_post": false
+      },
+      "24": {
+        "has_post": false
+      },
+      "25": {
+        "has_post": false
+      },
+      "26": {
+        "has_post": false
+      },
+      "27": {
+        "has_post": false
+      },
+      "28": {
+        "has_post": false
+      },
+      "29": {
+        "has_post": false
+      },
+      "30": {
+        "has_post": false
+      },
+      "31": {
+        "has_post": false
+      }
+    }
+  }
+}

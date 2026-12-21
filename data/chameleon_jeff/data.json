@@ -1,0 +1,718 @@
+{
+  "slug": "chameleon_jeff",
+  "handle": "chameleon_jeff",
+  "category": "founder_exec",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Jeff Yan",
+    "first_name": "Jeff",
+    "monogram": "JY",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "hyperliquidx": "Hyperliquid",
+    "HyperliquidPC": "Hyperliquid Policy Center",
+    "hyperliquidpc": "Hyperliquid Policy Center",
+    "jchervinsky": "Jake Chervinsky",
+    "KevinWSHPod": "Kevin's podcast",
+    "domcooke": "Dom Cooke",
+    "patrick_oshag": "Patrick O'Shaughnessy",
+    "Nativemarkets": "Native Markets",
+    "Coinbase": "Coinbase",
+    "Circle": "Circle",
+    "RitzCarlton": "Ritz-Carlton",
+    "TheStalwart": "Joe Weisenthal",
+    "tracyalloway": "Tracy Alloway"
+  },
+  "cover": {
+    "photo": "media/profile_pic.jpg",
+    "photo_position": "center 30%",
+    "headline_lines": [
+      "Quietly",
+      "Housing",
+      "All Finance"
+    ],
+    "callouts": [
+      "Building a house for all finance.",
+      "Credibly neutral, from day one.",
+      "Quietly, the most liquid venue.",
+      "Builders chose to build here.",
+      "Nothing else is worth building.",
+      "{posts} pulled posts · {views} views"
+    ],
+    "edition_label": "Jeff Yan · (2026 Edition)"
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · {month_posts:01} PULLED POSTS",
+        "blurb": "OPENED 2026 ON JAN 1 WITH A STATEMENT OF PRINCIPLE: \"THE HOUSE OF ALL FINANCE MUST BE CREDIBLY NEUTRAL.\" ON JAN 26 HE WROTE THAT HYPERLIQUID HAD \"QUIETLY\" BECOME THE MOST LIQUID VENUE FOR CRYPTO PRICE DISCOVERY, HIS MOST VIEWED PULLED POST AT 1.30M VIEWS.",
+        "script_left": "meet",
+        "script_right": "Jeff",
+        "photo": "media/profile_pic.jpg",
+        "photo_position": "center 30%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-01/2026-01-26_2015820241524379991_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "The house of all finance must be credibly neutral.",
+            "sticky": true
+          },
+          "26": {
+            "media": "media/2026-01/2026-01-26_2015820241524379991_0_photo.jpg",
+            "caption": "order books",
+            "fit": "contain",
+            "note": "Most liquid venue for crypto price discovery",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "a voice for Hyperliquid in Washington.",
+        "sub": "february: two long posts, both about being heard",
+        "hero_num": "{month_views:02}",
+        "hero_label": "views across {month_posts:02} pulled posts · {month_likes:02} likes",
+        "rows": [
+          {
+            "lead": "Feb 18",
+            "title": "Hyperliquid Policy Center launches",
+            "detail": "\"The Hyperliquid ecosystem needs a policy voice that represents our core values in DC.\""
+          },
+          {
+            "lead": "Feb 18",
+            "title": "American values, onchain",
+            "detail": "HPC will champion transparency, fairness, and financial freedom for all"
+          },
+          {
+            "lead": "Feb 18",
+            "title": "More than a tagline",
+            "detail": "\"Housing all of finance\" is more than a tagline, he wrote"
+          },
+          {
+            "lead": "Feb 20",
+            "title": "Second conversation, a year on",
+            "detail": "A deeper, more technical follow-up, more than a year after the first"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Feb 18 views",
+            "229,188 · 2,075 likes"
+          ],
+          [
+            "Feb 20 views",
+            "248,667 · 276 bookmarks"
+          ],
+          [
+            "Active days",
+            "{month_active_days:02} of 28"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/profile_pic.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "18": {
+            "note": "Excited to support the Hyperliquid Policy Center launch",
+            "sticky": true
+          },
+          "20": {
+            "note": "Second conversation, more than a year after the first",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "stagger",
+      "left": {
+        "kicker": "MARCH 2026 · HE WATCHED THE MARKET LEARN TO TRADE 24/7",
+        "lines": [
+          "The S&P500 is",
+          "synonymous with",
+          "\"the market,\"",
+          "a single number."
+        ],
+        "detail_photo": "media/profile_pic.jpg",
+        "main_photo": "media/derived/orderbook_mar_fit.jpg",
+        "main_position": "center center"
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-01/2026-01-26_2015820241524379991_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "18": {
+            "note": "S&P 500 perps launch exclusively on Hyperliquid",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "a writer made the mission easy to understand.",
+        "sub": "april: one post, a thank-you to a writer",
+        "hero_num": "639",
+        "hero_label": "bookmarks, the second most of any pulled 2026 post",
+        "hits": [
+          {
+            "meta": "Apr 13 · 488,431 views",
+            "text": "Thanks Dom Cooke for spending months on researching and writing this piece.",
+            "stat": "3,734 likes · 326 replies"
+          },
+          {
+            "meta": "Einstein, quoted by Jeff",
+            "text": "\"If you can't explain it simply, you don't understand it well enough.\"",
+            "stat": "By that measure, Dom \"has blown me away\""
+          }
+        ],
+        "mantra": {
+          "quote": "When someone asks what \"housing all of finance\" means, I'm proud to point them to this piece.",
+          "meta": "Jeff · Apr 13, 2026"
+        },
+        "footer_rows": [
+          [
+            "Also thanked",
+            "Patrick O'Shaughnessy"
+          ],
+          [
+            "Active days",
+            "{month_active_days:04} of 30"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/profile_pic.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "13": {
+            "note": "Thanks Dom Cooke for this piece",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "may · stablecoins, then Washington",
+        "top_right": "2 pulled posts · 1.35M views",
+        "photo": "media/derived/solid_indigo.jpg",
+        "mid_caption": "Alignment came onchain on May 14, and on May 15 he took Hyperliquid to Washington.",
+        "center_quote": "It was encouraging to see bipartisan support for thoughtful regulation of crypto.",
+        "bot_label": "Jeff · May 15, 2026 · meeting policymakers during the Clarity Act · 895,788 views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/profile_pic.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "14": {
+            "note": "AQAv2: liquidity and alignment, together",
+            "sticky": false
+          },
+          "15": {
+            "note": "In Washington during the Clarity Act",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/derived/solid_indigo_deep.jpg",
+        "headline1": "june went quiet,",
+        "headline2": "but the first half had already spoken",
+        "widget_title": "JAN TO MAY IN THE PULL",
+        "big_stat": "5.11M views",
+        "rows": [
+          [
+            "Pulled posts, Jan to May",
+            "8"
+          ],
+          [
+            "Likes, Jan to May",
+            "31,940"
+          ],
+          [
+            "Bookmarks, Jan to May",
+            "2,758"
+          ],
+          [
+            "Pulled posts in June",
+            "0"
+          ]
+        ],
+        "bottom_note": "No pulled posts in June, so here is the half year that came before it.",
+        "kicker": "JUNE 2026 · NO PULLED POSTS · A LOOK BACK AT THE HALF YEAR",
+        "headline": "june went quiet, but the first half had already spoken.",
+        "deck": "No pulled posts in June. From Jan 1 to May 15, 8 pulled posts gathered 5.11M views, 31,940 likes and 2,758 bookmarks.",
+        "items": [
+          "Jan 1: \"The house of all finance must be credibly neutral.\"",
+          "Jan 26: quietly the most liquid venue for crypto price discovery, 1.30M views",
+          "Feb 18: Hyperliquid Policy Center launches as a policy voice in DC",
+          "Mar 18: official S&P 500 perpetual futures launch exclusively on Hyperliquid",
+          "May 14: AQAv2 brings USDC into the aligned model",
+          "May 15: in Washington during the Clarity Act, 895,788 views"
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/profile_pic.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "offline_notes": {
+          "1": "no pulled posts in june",
+          "15": "quiet on the timeline",
+          "30": "halfway through 2026"
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "stagger",
+      "left": {
+        "kicker": "JULY 2026 · HE THANKED THE BUILDERS WHO PLUGGED IN",
+        "lines": [
+          "Huge",
+          "congratulations",
+          "to the VALR",
+          "team."
+        ],
+        "detail_photo": "media/profile_pic.jpg",
+        "main_photo": "media/profile_pic.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/profile_pic.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "Africa's largest exchange builds on Hyperliquid",
+            "sticky": true
+          },
+          "10": {
+            "note": "Podcast on a new category of integration",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/profile_pic.jpg",
+        "kicker": "AUGUST 2026 · 3 PULLED POSTS · 688.6K VIEWS · RESEARCH TESTED HIS CLAIMS",
+        "title_html": "the data came back, and it agreed with him.",
+        "notes": [
+          "shared the ASXN dashboard comparing liquidity across venues, historical and realtime",
+          "said Hyperliquid is \"more liquid by an *order of magnitude*\" for some markets like the S&P500",
+          "thanked the ASXN team for building the dashboard",
+          "shared a paper by Davide Barone and Fabrizio Lillo on visible TWAPs, 401,895 views",
+          "called it \"a deeply personal question for me\"",
+          "the paper found liquidity net tightens as onchain TWAPs surface"
+        ],
+        "bg_position": "center 25%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-26_2015820241524379991_0_photo.jpg",
+          "media/profile_pic.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "12": {
+            "note": "ASXN liquidity dashboard across venues",
+            "sticky": false
+          },
+          "19": {
+            "note": "Paper on visible TWAPs on Hyperliquid",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "log",
+      "left": {
+        "tone": "secondary",
+        "title": "one post, and a quiet case for doing one thing well.",
+        "sub": "september: one post, a design philosophy",
+        "hero_num": "528",
+        "hero_label": "bookmarks on the Sep 18 post · 377,590 views",
+        "rows": [
+          {
+            "lead": "Analogy",
+            "title": "Amazon separated out AWS",
+            "detail": "\"Hyperliquid is built with the same philosophy.\""
+          },
+          {
+            "lead": "Principle",
+            "title": "The Unix principle",
+            "detail": "\"Do one thing and do it well.\""
+          },
+          {
+            "lead": "Example",
+            "title": "HyperCore borrowing",
+            "detail": "Every borrowed asset is sourced from a supplier"
+          },
+          {
+            "lead": "Day one",
+            "title": "400M and growing",
+            "detail": "Supplied liquidity open to borrowers on day one"
+          }
+        ],
+        "mantra": {
+          "quote": "\"Composable designs just feel right.\"",
+          "meta": "Jeff · Sep 18, 2026 · 3,550 likes"
+        },
+        "footer_rows": [
+          [
+            "Active days",
+            "{month_active_days:09} of 30"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/profile_pic.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "18": {
+            "note": "Composable design, the AWS philosophy",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/solid_indigo_deep.jpg",
+        "search_text": "october, his busiest pulled month",
+        "search_query": "october carried four moments.",
+        "stops": [
+          {
+            "num": "01",
+            "date": "oct 6",
+            "title": "Singapore, at the Ritz-Carlton",
+            "detail": "\"The best event that I and many others have ever experienced.\"",
+            "label": "oct 6 · Singapore event",
+            "photo": "media/profile_pic.jpg"
+          },
+          {
+            "num": "02",
+            "date": "oct 16",
+            "title": "On with Joe Weisenthal and Tracy Alloway",
+            "detail": "Live results on how mechanisms such as HIP-3 ought to work.",
+            "label": "oct 16 · podcast conversation",
+            "photo": "media/2026-01/2026-01-26_2015820241524379991_0_photo.jpg",
+            "fit": "contain",
+            "x": 735,
+            "y": 440
+          },
+          {
+            "num": "03",
+            "date": "oct 27",
+            "title": "Payward and Kraken build on Hyperliquid",
+            "detail": "Onchain derivatives built on Hyperliquid's infrastructure.",
+            "label": "oct 27 · Payward and Kraken",
+            "photo": "media/profile_pic.jpg"
+          },
+          {
+            "num": "04",
+            "date": "oct 29",
+            "title": "ICE, trade[XYZ] and Hyperliquid",
+            "detail": "6,820 likes and 737 bookmarks, his most bookmarked pulled post.",
+            "label": "oct 29 · ICE and trade[XYZ]",
+            "photo": "media/2026-01/2026-01-26_2015820241524379991_0_photo.jpg",
+            "fit": "contain"
+          }
+        ],
+        "leg_labels": [
+          "Singapore to the podcast",
+          "Payward to ICE"
+        ],
+        "mantra_note": "\"Hyperliquid is nothing without its world-class builders.\" Jeff · Oct 29, 2026"
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/profile_pic.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "6": {
+            "note": "Thanks after the Singapore event",
+            "sticky": false
+          },
+          "16": {
+            "note": "Thanks for having me on",
+            "sticky": true
+          },
+          "27": {
+            "note": "Payward and Kraken build on Hyperliquid",
+            "sticky": false
+          },
+          "29": {
+            "note": "ICE and trade[XYZ]: the next chapter",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/solid_ink.jpg",
+        "kicker": "NOVEMBER 2026 · 2 PULLED POSTS · LATIN AMERICA, ONCHAIN",
+        "title_html": "in november, he wrote to Latin America like someone who had been there.",
+        "notes": [
+          "congratulated Bitso, the largest crypto platform in Latin America, on its Hyperliquid integration",
+          "wrote that \"Latin America has a special place in my heart\"",
+          "closed in Spanish: \"Vamos a construir juntos la casa de todas las finanzas.\"",
+          "congratulated Ripio, with over 8M users, on bringing wARS and wBRL to HyperCore",
+          "described the builder code vision as meeting users where they are",
+          "his Nov 19 post to Ripio was the year's last pulled post"
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/profile_pic.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "13": {
+            "note": "Congratulations to Bitso",
+            "sticky": true
+          },
+          "19": {
+            "note": "Congratulations to Ripio",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "rows": [
+          "Q W 2 0 2 6 X M P R K V A",
+          "F H Y P E R L I Q U I D X",
+          "I O N C H A I N 7 . 6 1 M",
+          "N U S E R S K J 1 5 8 K Q",
+          "A F I N A N C E Q 2 0 Z W",
+          "N L I Q U I D I T Y X P K",
+          "C B U I L D E R S 6 1 K W",
+          "E H I P 3 Q 1 9 D A Y S Z",
+          "P E R P S K 5 , 7 4 2 X Q",
+          "A M E R I C A W N Q Z V P",
+          "H O U S E Q K V W P X Z A"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 11,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 8,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 8,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 9,
+            "len": 2,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "len": 9,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 9,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 6,
+            "len": 2,
+            "kind": "num"
+          },
+          {
+            "row": 8,
+            "col": 0,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 6,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 9,
+            "col": 0,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 0,
+            "len": 5,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 1,
+          "col": 0,
+          "len": 7
+        },
+        "title": "the year, in his words",
+        "legend_words": "HYPERLIQUID (48) · USERS (16) · FINANCIAL (15) · ONCHAIN (14) · FINANCE (11) · LIQUIDITY (7) · BUILDERS (6) · HIP-3 (4) · PERPS (5) · AMERICA (9) · HOUSE",
+        "legend_numbers": "20 pulled posts · 7.61M views · 61.1K likes · 5,742 bookmarks · 158K followers · 2026",
+        "strip_left": "No pulled posts in December through Dec 20. The year's last pulled post: Nov 19, Ripio integrates Hyperliquid.",
+        "strip_right": "{posts} pulled posts<br/>{views} views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-01/2026-01-26_2015820241524379991_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "offline_notes": {
+          "1": "no pulled posts in december",
+          "10": "a quiet close to the year",
+          "20": "2026 in review"
+        }
+      }
+    }
+  ],
+  "closing": {
+    "photos": [
+      "media/profile_pic.jpg",
+      "media/derived/orderbook_cp2_fit.jpg",
+      "media/derived/profile_pic_copy_a.jpg",
+      "media/2026-01/2026-01-26_2015820241524379991_0_photo.jpg",
+      "media/derived/profile_pic_copy_b.jpg"
+    ],
+    "headline_html": "nothing else is worth [[building]]",
+    "subhead": "Twenty pulled posts, one mission: a credibly neutral house for all finance.",
+    "stats": [
+      {
+        "value": "{posts}",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "{views}",
+        "label": "Views"
+      },
+      {
+        "value": "{likes}",
+        "label": "Likes"
+      },
+      {
+        "value": "{bookmarks}",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 1 TO DEC 20, 2026 · {active_days} ACTIVE DAYS · {replies} REPLIES · HIGHLIGHTS PULL"
+  }
+}

@@ -1,0 +1,1240 @@
+{
+  "slug": "eglyman",
+  "handle": "eglyman",
+  "category": "founder_exec",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Eric Glyman",
+    "first_name": "Eric",
+    "monogram": "EG",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "tryramp": "Ramp",
+    "RampLabs": "Ramp Labs",
+    "ramplabs": "Ramp Labs",
+    "karimatiyeh": "Karim Atiyeh",
+    "davidsenra": "David Senra",
+    "DavidSenra": "David Senra",
+    "tbpn": "TBPN",
+    "pedroh96": "Pedro",
+    "CNBC": "CNBC",
+    "BBBaumgartner": "Brian Baumgartner",
+    "perplexity_ai": "Perplexity",
+    "statesidevodka": "Stateside Vodka",
+    "collision": "Collision",
+    "arampell": "Alex Rampell",
+    "stripe": "Stripe",
+    "FastCompany": "Fast Company",
+    "rick_gerson": "Rick Gerson",
+    "pontusab": "Pontus",
+    "viktorhofte": "Viktor",
+    "carlquintanilla": "Carl Quintanilla",
+    "SaraEisen": "Sara Eisen",
+    "cognition": "Cognition",
+    "ScottWu46": "Scott Wu",
+    "Fortune": "Fortune",
+    "FoundersPodcast": "Founders Podcast",
+    "BrevilleUSA": "Breville",
+    "vral": "Veeral",
+    "pimdewitte": "Pim",
+    "medal_tv": "Medal",
+    "gen_intuition": "General Intuition",
+    "NVIDIAAI": "NVIDIA AI",
+    "tonyhawk": "Tony Hawk",
+    "bendopfner": "Ben Döpfner",
+    "sytaylor": "Sonia",
+    "garrytan": "Garry Tan",
+    "rahulgs": "Rahul",
+    "OpenAI": "OpenAI"
+  },
+  "cover": {
+    "photo": "media/derived/cover_eric_x4.jpg",
+    "photo_position": "center 18%",
+    "headline_lines": [
+      "Save Companies",
+      "Time and Money"
+    ],
+    "callouts": [
+      "CO-FOUNDER & CO-CEO, RAMP",
+      "AI AGENTS FOR FINANCE TEAMS",
+      "GLASS, STACK, INSPECT, ROUTER",
+      "A BROADWAY MUSICAL ABOUT BILLS",
+      "NEW YORK CITY",
+      "{posts} HIGHLIGHT POSTS · {views} VIEWS"
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · {month_posts:01} HIGHLIGHT POSTS · {month_views:01} VIEWS",
+        "blurb": "HE OPENED THE YEAR WISHING EVERYONE THE CONFIDENCE OF AN AI THAT THINKS ITS COMPANY IS UNDERVALUED, CALLED RAMP A PROSPERITY MACHINE, AND WATCHED INSPECT WRITE ABOUT 30% OF MERGED PRS. THEN, ON JAN 27, HE INTRODUCED BRIAN, AN ACCOUNTANT CARRYING THE BOOKS ON HIS BACK, AND 1.07M PEOPLE MET HIM TOO.",
+        "script_left": "meet",
+        "script_right": "Eric",
+        "photo": "media/profile_pic.jpg",
+        "photo_position": "center 20%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-27_2016217577010221499_0_video.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-01/2026-01-28_2016527074811314640_0_video.jpg"
+        ],
+        "days": {
+          "7": {
+            "media": "",
+            "note": "the confidence of an AI model"
+          },
+          "8": {
+            "media": "media/derived/jan08_vf_fit.jpg",
+            "note": "capitalism is not zero-sum",
+            "sticky": true,
+            "caption": "Vanity Fair on TBPN"
+          },
+          "12": {
+            "media": "",
+            "note": "agents are control systems"
+          },
+          "18": {
+            "media": "",
+            "note": "the Broncos advance, maybe thanks to Ramp"
+          },
+          "22": {
+            "media": "media/derived/jan22_fogo_fit.jpg",
+            "note": "congrats to Brex, with love for Capital One",
+            "sticky": true,
+            "caption": "congrats to Brex"
+          },
+          "26": {
+            "media": "",
+            "note": "Talent follows ambition."
+          },
+          "27": {
+            "media": "media/2026-01/2026-01-27_2016217577010221499_0_video.jpg",
+            "note": "Meet Brian. Super Bowl Sunday, he gets backup.",
+            "sticky": true
+          },
+          "28": {
+            "media": "media/derived/jan28_brian_fit.jpg",
+            "note": "you thought the box stunt was nuts?",
+            "sticky": true,
+            "caption": "the Brian box stunt"
+          },
+          "31": {
+            "media": "media/derived/jan31_baldcap_fit.jpg",
+            "note": "2,000+ bald caps shipped for the tailgate",
+            "caption": "bald caps for the tailgate"
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "february sent brian to the super bowl",
+        "sub": "bald caps, a tailgate in SF, and an accounting agent that closes as the business runs",
+        "hero_num": "{month_views:02}",
+        "hero_label": "february views across {month_posts:02} highlight posts",
+        "rows": [
+          {
+            "lead": "Feb 2",
+            "title": "On CNBC with Brian",
+            "detail": "Shaving heads, drinking beer, and sending people to the Super Bowl"
+          },
+          {
+            "lead": "Feb 9",
+            "title": "A Brian lookalike in the stands",
+            "detail": "Customers showed up to support the marketing team (thank you, he wrote)"
+          },
+          {
+            "lead": "Feb 12",
+            "title": "An Accounting Agent arrives",
+            "detail": "Bookkeeping as the business operates, so close starts on day one, not day thirty"
+          },
+          {
+            "lead": "Feb 17",
+            "title": "Finance that decides",
+            "detail": "\"Finance software used to record what happened. AI lets it decide what should happen.\""
+          }
+        ],
+        "footer_rows": [
+          [
+            "February likes",
+            "{month_likes:02}"
+          ],
+          [
+            "February bookmarks",
+            "{month_bookmarks:02}"
+          ],
+          [
+            "Active days",
+            "{month_active_days:02} of 28"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-09_2020966477273465022_0_photo.jpg",
+          "media/2026-01/2026-01-28_2016527074811314640_0_video.jpg",
+          "media/2026-02/2026-02-17_2023803445183213936_0_video.jpg"
+        ],
+        "days": {
+          "2": {
+            "media": "media/derived/feb02_poster_fit.jpg",
+            "note": "on CNBC with Brian: shaving heads, drinking beer",
+            "sticky": true,
+            "caption": "spotted in SF"
+          },
+          "9": {
+            "media": "media/derived/feb09_selfie_fit.jpg",
+            "note": "Brian lookalike spotted at the Super Bowl",
+            "caption": "bald caps at the Super Bowl"
+          },
+          "12": {
+            "media": "media/derived/feb12_odds_fit.jpg",
+            "note": "introducing the Accounting Agent",
+            "sticky": true,
+            "caption": "Accounting Agent odds"
+          },
+          "17": {
+            "media": "media/derived/feb17_guinness_fit.jpg",
+            "note": "the guy who preps the Guinness before the podcast",
+            "caption": "Guinness prep before the podcast"
+          },
+          "24": {
+            "media": "",
+            "note": "Cognition keeps putting up absurd numbers"
+          },
+          "27": {
+            "media": "",
+            "note": "pour one out for our guy in the comments",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "log",
+      "left": {
+        "title": "march let agents spend money, then went hiring",
+        "sub": "a lemonade stand in the FT, Europe on the horizon, and a call for builders",
+        "tone": "primary",
+        "hero_num": "{month_views:03}",
+        "hero_label": "march views across {month_posts:03} highlight posts",
+        "rows": [
+          {
+            "lead": "Mar 11",
+            "title": "Agents could already do work. Now they can spend money.",
+            "detail": "Ramp Labs gives agents a way to pay (84,126 views)"
+          },
+          {
+            "lead": "Mar 21",
+            "title": "The lemonade stand analogy",
+            "detail": "His reply to the FT on Ramp data reached 702,615 views"
+          },
+          {
+            "lead": "Mar 25",
+            "title": "The AI spending gap",
+            "detail": "Top quartile of AI spenders more than doubled revenue since 2023, bottom quartile flat"
+          },
+          {
+            "lead": "Mar 27",
+            "title": "We only hire builders",
+            "detail": "\"Reply with something you've built. I'll read them personally.\" (2,134 bookmarks)"
+          }
+        ],
+        "footer_rows": [
+          [
+            "March likes",
+            "{month_likes:03}"
+          ],
+          [
+            "March bookmarks",
+            "{month_bookmarks:03}"
+          ],
+          [
+            "Active days",
+            "{month_active_days:03} of 31"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-22_2046962371877306828_0_photo.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-04/2026-04-01_2039415948159979932_0_video.jpg"
+        ],
+        "days": {
+          "11": {
+            "media": "",
+            "note": "agents could already do work, now they can spend",
+            "sticky": true
+          },
+          "13": {
+            "media": "media/derived/mar13_beret_fit.jpg",
+            "note": "Ramp launches locally in Europe and the UK this summer",
+            "caption": "European expansion prep"
+          },
+          "16": {
+            "media": "",
+            "note": "the month of March at Ramp"
+          },
+          "21": {
+            "media": "media/derived/mar21_ft_fit.jpg",
+            "note": "the lemonade stand analogy, 703K views",
+            "sticky": true,
+            "caption": "the lemonade stand analogy"
+          },
+          "24": {
+            "media": "",
+            "note": "honored to see our little lemonade stand included"
+          },
+          "25": {
+            "media": "media/derived/mar25_chart_fit.jpg",
+            "note": "top AI spenders more than doubled revenue",
+            "sticky": true,
+            "caption": "the AI spending gap"
+          },
+          "26": {
+            "media": "",
+            "note": "Ramp, the tool that AI agents use"
+          },
+          "27": {
+            "media": "media/derived/mar27_hiring_fit.jpg",
+            "note": "We only hire builders. Reply with something you built.",
+            "sticky": true,
+            "caption": "we only hire builders"
+          },
+          "29": {
+            "media": "",
+            "note": "some investors are great at being visible"
+          },
+          "30": {
+            "media": "",
+            "note": "our best engineer came from Minecraft modding",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "april, when 99% of ramp went ai daily",
+        "sub": "Glass gave every employee an AI workspace on day one",
+        "hero_num": "99%",
+        "hero_label": "of Ramp uses AI daily, his most viewed post of the year",
+        "hits": [
+          {
+            "meta": "APR 12 · 1,382,227 VIEWS",
+            "text": "99% of Ramp uses AI daily. So we built Glass.",
+            "stat": "3,616 likes · 5,395 bookmarks"
+          },
+          {
+            "meta": "APR 09 · 203,183 VIEWS",
+            "text": "A year ago we said we would become the most productive company in the world.",
+            "stat": "revenue growth accelerated four quarters in a row"
+          },
+          {
+            "meta": "APR 16 · 606 BOOKMARKS",
+            "text": "Token-level AI spend, pulled straight from Anthropic, OpenAI and OpenRouter.",
+            "stat": "free for all Ramp customers"
+          },
+          {
+            "meta": "APR 30 · 306 BOOKMARKS",
+            "text": "70% of merged PRs are written by the in-house agent.",
+            "stat": "the org chart is the next thing to redesign"
+          }
+        ],
+        "mantra": {
+          "quote": "the best experience of ramp has always been the one you don't see.",
+          "meta": "APR 23, 2026"
+        },
+        "footer_rows": [
+          [
+            "April likes",
+            "{month_likes:04}"
+          ],
+          [
+            "April bookmarks",
+            "{month_bookmarks:04}"
+          ],
+          [
+            "Active days",
+            "{month_active_days:04} of 30"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-01_2039415948159979932_0_video.jpg",
+          "media/2026-04/2026-04-01_2039367950319206593_0_video.jpg",
+          "media/2026-04/2026-04-22_2046962371877306828_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "media/derived/apr01_eric_fit.jpg",
+            "note": "April Fools: the Ramp Fax Agent and Rampwards",
+            "sticky": true,
+            "caption": "April Fools, looking back"
+          },
+          "3": {
+            "media": "",
+            "note": "from quill pens to quantum computers"
+          },
+          "5": {
+            "media": "media/derived/apr05_jeep_fit.jpg",
+            "note": "finance still runs on a system from 1494",
+            "sticky": true,
+            "caption": "steering vectors for AI"
+          },
+          "9": {
+            "media": "",
+            "note": "the most productive company in the world"
+          },
+          "11": {
+            "media": "",
+            "note": "agents got cards, a CLI, and now telepathy",
+            "sticky": true
+          },
+          "12": {
+            "media": "",
+            "note": "99% of Ramp uses AI daily. So we built Glass.",
+            "sticky": true
+          },
+          "14": {
+            "media": "",
+            "note": "YC's first stablecoin investment, held in Ramp"
+          },
+          "16": {
+            "media": "",
+            "note": "AI spend, visible down to the token",
+            "sticky": true
+          },
+          "18": {
+            "media": "",
+            "note": "the economy is splitting. AI is the fault line."
+          },
+          "21": {
+            "media": "",
+            "note": "an agent managing its own token budget",
+            "sticky": true
+          },
+          "22": {
+            "media": "media/derived/apr22_chlk_fit.jpg",
+            "note": "Claude Shannon was a New Yorker, he tells the office",
+            "caption": "Claude Shannon in the office"
+          },
+          "23": {
+            "media": "",
+            "note": "ship an MCP, then assume users never see your UI"
+          },
+          "29": {
+            "media": "",
+            "note": "the quiet AI story is the back office",
+            "sticky": true
+          },
+          "30": {
+            "media": "",
+            "note": "the org chart is next to be redesigned"
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "may 2026 · {month_posts:05} highlight posts",
+        "top_right": "{month_views:05} views",
+        "mid_caption": "a quieter may, spent finding the missing piece: two designers from stockholm",
+        "center_quote": "I beat him at N64 Smash once. nobody's writing a Colossus piece about it, but I'd like it in the record.",
+        "photo": "media/2026-05/2026-05-11_2053884434684772536_0_photo.jpg",
+        "bot_label": "may 11 · eric on scott wu, 234,802 views",
+        "photo_position": "center 38%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-11_2053884434684772536_1_photo.jpg",
+          "media/2026-05/2026-05-11_2053884434684772536_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "7": {
+            "media": "",
+            "note": "a tiny model that navigates spreadsheets",
+            "sticky": true
+          },
+          "9": {
+            "media": "",
+            "note": "two designers from Stockholm join Ramp"
+          },
+          "11": {
+            "media": "media/2026-05/2026-05-11_2053884434684772536_0_photo.jpg",
+            "note": "I beat Scott Wu at N64 Smash once",
+            "sticky": true,
+            "caption": "N64 Smash story"
+          },
+          "19": {
+            "media": "media/derived/may19_cnbc_fit.jpg",
+            "note": "CNBC Disruptor 50: growth re-accelerated",
+            "sticky": true,
+            "caption": "CNBC Disruptor 50"
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "log",
+      "left": {
+        "title": "june brought stack, a raise, and two co-ceos",
+        "sub": "the biggest month of the year by views, 3M across 8 highlight posts",
+        "tone": "ink",
+        "hero_num": "{month_views:06}",
+        "hero_label": "june views, his highest month of 2026",
+        "rows": [
+          {
+            "lead": "Jun 3",
+            "title": "Introducing Stack",
+            "detail": "The AI operating system for accounting firms (944,390 views)"
+          },
+          {
+            "lead": "Jun 4",
+            "title": "$750M raised at a $44B valuation",
+            "detail": "\"For 2000 years, business was built on two pillars. Today, a third: intelligence.\""
+          },
+          {
+            "lead": "Jun 5",
+            "title": "Blind spending is the real problem",
+            "detail": "All a token tells you is the meter ran, not whether the work was worth it"
+          },
+          {
+            "lead": "Jun 25",
+            "title": "Eric and Karim become Co-CEOs",
+            "detail": "\"Everyone is a builder.\" Twelve years of building together, made formal"
+          }
+        ],
+        "footer_rows": [
+          [
+            "June likes",
+            "{month_likes:06}"
+          ],
+          [
+            "June bookmarks",
+            "{month_bookmarks:06}"
+          ],
+          [
+            "Active days",
+            "{month_active_days:06} of 30"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-12_2076375177760297359_0_photo.jpg",
+          "media/2026-04/2026-04-22_2046962371877306828_1_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "2": {
+            "media": "media/derived/jun02_colossus_fit.jpg",
+            "note": "notes of automation, closed books, zero receipts",
+            "caption": "notes of automation"
+          },
+          "3": {
+            "media": "media/derived/jun03_pasta_fit.jpg",
+            "note": "Introducing Stack, 944K views",
+            "sticky": true,
+            "caption": "Introducing Stack"
+          },
+          "4": {
+            "media": "media/derived/jun04_a_fit.jpg",
+            "note": "Ramp raised $750M at a $44B valuation",
+            "sticky": true,
+            "caption": "$750M at $44B"
+          },
+          "5": {
+            "media": "media/derived/jun05_task_fit.jpg",
+            "note": "the problem is blind spending, not spending",
+            "caption": "same task, two bills"
+          },
+          "8": {
+            "media": "",
+            "note": "we raised because customers keep pulling us further",
+            "sticky": true
+          },
+          "12": {
+            "media": "",
+            "note": "every company running on AI needs its own benchmark"
+          },
+          "25": {
+            "media": "",
+            "note": "Eric and Karim become Co-CEOs of Ramp",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the people eric backed out loud in july",
+        "sub": "friends, founders, and a 14-year-old who shipped his first PR",
+        "hero_num": "{month_posts:07}",
+        "hero_label": "july highlight posts across {month_active_days:07} active days",
+        "rows": [
+          {
+            "lead": "Jul 5",
+            "title": "David Senra",
+            "detail": "Backed Founders when it had fewer than 1,000 listeners: \"Trust me on this one.\""
+          },
+          {
+            "lead": "Jul 21",
+            "title": "Danielle",
+            "detail": "\"One of the best entrepreneurs in the country,\" far less known than she deserves"
+          },
+          {
+            "lead": "Jul 31",
+            "title": "Michael, age 14",
+            "detail": "Built Kodo, drove about 1M views, now interning at Ramp: \"proof of work\""
+          },
+          {
+            "lead": "Jul 20",
+            "title": "Veeral and the Ramp Labs team",
+            "detail": "Ramp Router cuts AI costs by 30%+ with output the same or better"
+          }
+        ],
+        "footer_rows": [
+          [
+            "July views",
+            "{month_views:07}"
+          ],
+          [
+            "July likes",
+            "{month_likes:07}"
+          ],
+          [
+            "Active days",
+            "{month_active_days:07} of 31"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-12_2076375177760297359_0_photo.jpg",
+          "media/2026-07/2026-07-16_2077755173032599830_0_video.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "note": "a finetune that transfers between models",
+            "sticky": true
+          },
+          "5": {
+            "media": "media/derived/jul05_senra_fit.jpg",
+            "note": "backing David Senra, completely",
+            "caption": "backing David Senra"
+          },
+          "7": {
+            "media": "",
+            "note": "finance orgs will be organized differently"
+          },
+          "12": {
+            "media": "media/derived/jul12_engines_fit.jpg",
+            "note": "Raptor 3 is most of Raptor 1 deleted",
+            "caption": "Raptor 3, most of Raptor 1 deleted"
+          },
+          "14": {
+            "media": "",
+            "note": "tolerating B and C work isn't kindness",
+            "sticky": true
+          },
+          "15": {
+            "media": "",
+            "note": "if you're going to make a video, make it beautiful"
+          },
+          "16": {
+            "media": "media/derived/jul16_video_fit.jpg",
+            "note": "AI is extremely good at spending your money quietly",
+            "sticky": true,
+            "caption": "spending quietly"
+          },
+          "20": {
+            "media": "",
+            "note": "ramp router: the cheapest model that clears the bar",
+            "sticky": true
+          },
+          "21": {
+            "media": "",
+            "note": "Danielle is one of the best entrepreneurs"
+          },
+          "24": {
+            "media": "",
+            "note": "the most trusted software isn't the most secret",
+            "sticky": true
+          },
+          "27": {
+            "media": "",
+            "note": "Ramp and open source"
+          },
+          "30": {
+            "media": "",
+            "note": "price cuts make new products worth building"
+          },
+          "31": {
+            "media": "media/derived/jul31_michael_fit.jpg",
+            "note": "Michael is 14, and this is proof of work",
+            "sticky": true,
+            "caption": "Michael, 14, proof of work"
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "august taught every ai dollar to earn its keep",
+        "sub": "router, gong-love, and a growth curve as steep as any he had seen",
+        "hero_num": "{month_views:08}",
+        "hero_label": "august views across {month_posts:08} highlight posts",
+        "rows": [
+          {
+            "lead": "Aug 3",
+            "title": "Build what comes next",
+            "detail": "\"There is no possible protection from technology except by technology.\""
+          },
+          {
+            "lead": "Aug 10",
+            "title": "The gong-love channel",
+            "detail": "A sentiment bot reads customer calls nightly and surfaces the quotes that bring them to life"
+          },
+          {
+            "lead": "Aug 19",
+            "title": "Return on what you spend",
+            "detail": "\"in the end, AI comes down to one number\" (253,870 views)"
+          },
+          {
+            "lead": "Aug 26",
+            "title": "Router compounds",
+            "detail": "Traffic growing roughly 34% per weekday: \"the growth curve is as steep as any I've seen\""
+          }
+        ],
+        "footer_rows": [
+          [
+            "August likes",
+            "{month_likes:08}"
+          ],
+          [
+            "August bookmarks",
+            "{month_bookmarks:08}"
+          ],
+          [
+            "Active days",
+            "{month_active_days:08} of 31"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-16_2077755173032599830_0_video.jpg",
+          "media/2026-10/2026-10-02_2106095498704851419_0_video.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "2": {
+            "media": "",
+            "note": "the banks asked about a wire to Get Wrecked",
+            "sticky": true
+          },
+          "3": {
+            "media": "",
+            "note": "build what comes next"
+          },
+          "4": {
+            "media": "",
+            "note": "a product story should feel like the product"
+          },
+          "10": {
+            "media": "media/derived/aug10_gong_fit.jpg",
+            "note": "gong-love, where customer calls come alive",
+            "sticky": true,
+            "caption": "the gong-love channel"
+          },
+          "11": {
+            "media": "",
+            "note": "NVIDIA AI cut observed costs by 59%"
+          },
+          "19": {
+            "media": "",
+            "note": "AI comes down to return on what you spend",
+            "sticky": true
+          },
+          "20": {
+            "media": "media/derived/aug20_gpt_fit.jpg",
+            "note": "the frontier just got more affordable",
+            "caption": "frontier, 50% off"
+          },
+          "26": {
+            "media": "",
+            "note": "router traffic compounding 34% per weekday",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · A MUSICAL ABOUT BILLS, THE UK, AND GETTING PAID",
+        "lines": [
+          "a show",
+          "about bills,",
+          "live in",
+          "the UK."
+        ],
+        "detail_photo": "media/2026-09/2026-09-10_2098049270553383031_0_video.jpg",
+        "main_photo": "media/2026-09/2026-09-15_2099845210666574073_0_video.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-15_2099845210666574073_0_video.jpg",
+          "media/2026-10/2026-10-02_2106095498704851419_0_video.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "8": {
+            "media": "media/derived/sep08_math_fit.jpg",
+            "note": "Cognition's round was a perfect 46",
+            "sticky": true,
+            "caption": "a perfect 46"
+          },
+          "10": {
+            "media": "",
+            "note": "Ramp made a real Broadway musical",
+            "sticky": true
+          },
+          "15": {
+            "media": "",
+            "note": "Ramp is now live in the UK. Sorry we're late.",
+            "sticky": true
+          },
+          "18": {
+            "media": "",
+            "note": "the most insane thing we've ever done"
+          },
+          "22": {
+            "media": "media/derived/sep22_insights_fit.jpg",
+            "note": "launching Ramp Accounts Receivable",
+            "sticky": true,
+            "caption": "Accounts Receivable launch"
+          },
+          "29": {
+            "media": "",
+            "note": "admiring a different model for PE"
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/2026-10/2026-10-12_2109738036338758079_0_video.jpg",
+        "search_text": "october: from broadway to the nyse floor",
+        "stops": [
+          {
+            "num": "01",
+            "label": "OCT 2 · a musical about bills",
+            "photo": "media/2026-10/2026-10-02_2106095498704851419_0_video.jpg",
+            "x": 70,
+            "y": 190
+          },
+          {
+            "num": "02",
+            "label": "OCT 7 · tony hawk loves ramps",
+            "photo": "media/2026-10/2026-10-07_2107884518900470149_0_video.jpg",
+            "x": 640,
+            "y": 250
+          },
+          {
+            "num": "03",
+            "label": "OCT 8 · bam is in finance now",
+            "photo": "media/2026-10/2026-10-08_2108234528372277511_0_photo.jpg",
+            "x": 150,
+            "y": 640
+          },
+          {
+            "num": "04",
+            "label": "OCT 18 · one of my favorite nights",
+            "photo": "media/2026-10/2026-10-18_2111833539511730439_0_video.jpg",
+            "x": 660,
+            "y": 760
+          }
+        ],
+        "leg_labels": [
+          "tony and bam, four episodes",
+          "74% of merged code from Inspect"
+        ],
+        "mantra_note": "\"Seven years ago, Karim and I wrote our mission on a Post-it: Save companies time and money.\""
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-18_2111833539511730439_0_video.jpg",
+          "media/2026-10/2026-10-07_2107884518900470149_0_video.jpg",
+          "media/2026-10/2026-10-12_2109645281088483659_0_video.jpg"
+        ],
+        "days": {
+          "2": {
+            "media": "",
+            "note": "a broadway musical about accounts payable, and the most fun yet",
+            "sticky": true
+          },
+          "7": {
+            "media": "",
+            "note": "tony hawk loves ramps. we love ramp.",
+            "sticky": true
+          },
+          "8": {
+            "media": "",
+            "note": "bam's doing great, he's in finance now"
+          },
+          "12": {
+            "media": "media/derived/oct12_tux_fit.jpg",
+            "note": "tomorrow. Ep. 2: Getting snaked.",
+            "sticky": true,
+            "caption": "tomorrow, Ep. 2"
+          },
+          "13": {
+            "media": "",
+            "note": "a long read, 3,671 bookmarks"
+          },
+          "15": {
+            "media": "media/derived/oct15_letter_fit.jpg",
+            "note": "Ramp raised $1.85B at a $60B valuation",
+            "sticky": true,
+            "caption": "$1.85B at $60B"
+          },
+          "16": {
+            "media": "media/derived/oct16_bino_fit.jpg",
+            "note": "another tony and bam commercial, escalating",
+            "caption": "tony and bam escalate"
+          },
+          "18": {
+            "media": "",
+            "note": "one of my favorite nights ever",
+            "sticky": true
+          },
+          "21": {
+            "media": "",
+            "note": "final episode, live from the NYSE floor"
+          },
+          "23": {
+            "media": "",
+            "note": "shipped first, announced later: welcome, Ben",
+            "sticky": true
+          },
+          "27": {
+            "media": "media/derived/oct27_chart_fit.jpg",
+            "note": "74% of merged code now comes from Inspect",
+            "caption": "74% built with Inspect"
+          },
+          "28": {
+            "media": "",
+            "note": "non-engineers wrote 7,000 pull requests",
+            "sticky": true
+          },
+          "30": {
+            "media": "media/derived/oct30_berk_fit.jpg",
+            "note": "got a call from grandpa and mr. market",
+            "caption": "grandpa and mr. market"
+          },
+          "31": {
+            "media": "",
+            "note": "the ROI era of AI can't come soon enough",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/nov_editorial_bg.jpg",
+        "kicker": "NOVEMBER 2026 · WHAT FOLLOWING ERIC ACTUALLY GETS YOU",
+        "title_html": "reasons to follow (or unfollow) eric",
+        "notes": [
+          "he reads the founders who built slowly and obsessively, from Oda to the biographies David Senra loves",
+          "he admits when AI was breaking Ramp, and how the company stopped hiring for a quarter",
+          "he wants every dollar spent on tokens to be visible, attributable, and controllable",
+          "he still opens Glass before Slack, because it brings him what needs his attention",
+          "he remembers Paribus, the refund bot that could see waste but could not stop it",
+          "he roots for teams who ship first and announce later, like Ben and the Vesto team"
+        ],
+        "bg_position": "center 0%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-24_2125276358775611843_0_photo.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-10/2026-10-30_2116240229262630956_0_video.jpg"
+        ],
+        "days": {
+          "3": {
+            "media": "",
+            "note": "nobody expects the credit card company",
+            "sticky": true
+          },
+          "4": {
+            "media": "",
+            "note": "models that know what only your business knows"
+          },
+          "5": {
+            "media": "media/derived/nov05_chart_fit.jpg",
+            "note": "the accounting platform for inference",
+            "sticky": true,
+            "caption": "token spend, made visible"
+          },
+          "9": {
+            "media": "",
+            "note": "the Oda episode, 700 days in the asking"
+          },
+          "18": {
+            "media": "",
+            "note": "most companies are Paribus with AI",
+            "sticky": true
+          },
+          "23": {
+            "media": "",
+            "note": "opening Glass instead of Slack"
+          },
+          "24": {
+            "media": "media/derived/nov24_books_fit.jpg",
+            "note": "working through David Senra's reading list",
+            "sticky": true,
+            "caption": "Senra reading list"
+          },
+          "25": {
+            "media": "",
+            "note": "never pay for the same work twice",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "words eric kept coming back to",
+        "rows": [
+          "Q T E A M X R A M P 1 2 5",
+          "B Y A I Z F I N A N C E W",
+          "U B U I L T Q A G E N T S",
+          "I P M O N E Y X W Q Z R K",
+          "L A C C O U N T I N G J 9",
+          "D I N S P E C T 1 8 . 7 M",
+          "E Q A W O R K Z P L K R T",
+          "R X M O D E L 6 7 . 7 K Z",
+          "S C O M P A N Y 3 4 . 9 K",
+          "Z P E O P L E Q W X K R T",
+          "Q W T I M E Z X 2 0 2 6 R"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 1,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 0,
+            "col": 6,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 0,
+            "col": 10,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "len": 2,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 5,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 7,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "len": 10,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 8,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 6,
+            "col": 3,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 7,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 8,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 2,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 8,
+            "len": 4,
+            "kind": "num"
+          }
+        ],
+        "vertical": {
+          "row": 1,
+          "col": 0,
+          "len": 8
+        },
+        "legend_words": "RAMP (87) · AI (55) · TEAM (43) · COMPANY (37) · MODEL (35) · WORK (34) · PEOPLE (25) · BUILT (21) · FINANCE (18) · AGENTS (14) · MONEY (14) · ACCOUNTING (13) · INSPECT (8)",
+        "legend_numbers": "125 highlight posts · 18.7M views · 67.7K likes · 34.9K bookmarks · 2026",
+        "strip_left": "Vertical: BUILDERS, as in \"We only hire builders.\" December through Dec 20: 4 highlight posts, incl. $3B raised at a $78B valuation",
+        "strip_right": "{month_posts:12} posts<br/>{month_views:12} views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-10/2026-10-18_2111833539511730439_0_video.jpg",
+          "media/2026-11/2026-11-24_2125276358775611843_0_photo.jpg"
+        ],
+        "days": {
+          "8": {
+            "media": "",
+            "note": "introducing Canvas, and a West End question",
+            "sticky": true
+          },
+          "16": {
+            "media": "",
+            "note": "Ramp raised $3B at a $78B valuation. Job's not finished.",
+            "sticky": true
+          }
+        },
+        "offline_notes": {
+          "21": "on to 2027"
+        }
+      }
+    }
+  ],
+  "closing": {
+    "photos": [
+      "media/profile_pic.jpg",
+      "media/2026-01/2026-01-27_2016217577010221499_0_video.jpg",
+      "media/2026-05/2026-05-11_2053884434684772536_0_photo.jpg",
+      "media/2026-09/2026-09-15_2099845210666574073_0_video.jpg",
+      "media/derived/closing_cp5_oct18_fit.jpg"
+    ],
+    "headline_html": "job's not [[finished]]",
+    "subhead": "Three raises, a Broadway musical about bills, and agents that learned to spend. Save companies time and money, again in 2027.",
+    "stats": [
+      {
+        "value": "{posts}",
+        "label": "Highlight Posts"
+      },
+      {
+        "value": "18.7M",
+        "label": "Views"
+      },
+      {
+        "value": "67.7K",
+        "label": "Likes"
+      },
+      {
+        "value": "{bookmarks}",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 7 TO DEC 16, 2026 · {active_days} ACTIVE DAYS · {replies} REPLIES · HIGHLIGHTS PULL"
+  }
+}

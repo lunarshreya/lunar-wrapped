@@ -1,0 +1,1515 @@
+{
+  "slug": "vitalikbuterin",
+  "handle": "VitalikButerin",
+  "category": "founder_exec",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "vitalik.eth",
+    "first_name": "Vitalik",
+    "monogram": "VE",
+    "portrait": "media/2026-01/2026-01-18_2012819160426807639_0_photo.png"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "SimpleXChat": "SimpleX",
+    "ralexstokes": "Alex Stokes",
+    "Anthropic": "Anthropic",
+    "DarioAmodei": "Dario Amodei",
+    "raulvk": "Raul",
+    "leanethereum": "Lean Ethereum",
+    "gballet": "Guillaume Ballet",
+    "ncsgy": "Kohaku",
+    "slatestarcodex": "Slate Star Codex",
+    "yq_acc": "YQ",
+    "AyaMiyagotchi": "Aya Miyagotchi",
+    "devanshmehta": "Devansh Mehta",
+    "FLI_org": "the Future of Life Institute",
+    "CryptoRelief_": "Crypto Relief",
+    "sandeep": "Sandeep",
+    "ethnimbus": "Nimbus",
+    "eth_limo": "eth.limo",
+    "ethereumfndn": "Ethereum Foundation",
+    "aerugoettinea": "aerugoettinea",
+    "kassandraETH": "Kassandra",
+    "vyperlang": "Vyper",
+    "Fricoben": "Fricoben",
+    "hwwonx": "Hsiao-Wei",
+    "tkstanczak": "Tomasz",
+    "elonmusk": "Elon Musk",
+    "session_app": "Session",
+    "TencentHunyuan": "Tencent Hunyuan",
+    "zksync": "ZKsync",
+    "ethlabs_org": "Ethlabs",
+    "axic": "Alex Beregszaszi",
+    "chfast": "Paweł",
+    "lightclient": "lightclient",
+    "cdetrio": "Chris",
+    "jwasinger": "Justin",
+    "greg_colvin": "Greg Colvin",
+    "zknoxhq": "ZKNox",
+    "ignaciohagopian": "Ignacio Hagopian",
+    "VladZamfir": "Vlad Zamfir"
+  },
+  "cover": {
+    "photo": "media/derived/cover_jan18_rocket_sharp.png",
+    "photo_position": "center 40%",
+    "headline_lines": [
+      "Created to",
+      "Set People",
+      "Free"
+    ],
+    "callouts": [
+      "CO-FOUNDER, ETHEREUM",
+      "THE WORLD COMPUTER",
+      "PRIVACY & SELF-SOVEREIGNTY",
+      "LOCAL AND OPEN AI",
+      "QUANTUM RESISTANCE",
+      "{posts} PULLED POSTS · {views} VIEWS"
+    ],
+    "edition_label": "vitalik.eth · (2026 Edition)"
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · {month_posts:01} PULLED POSTS",
+        "blurb": "OPENED 2026 WITH \"WELCOME TO 2026! MILADY IS BACK.\" AND A MISSION: THE WORLD COMPUTER AS INFRASTRUCTURE FOR A MORE FREE AND OPEN INTERNET. ON JAN 16 HE WROTE THAT 2026 IS THE YEAR TO TAKE BACK LOST GROUND IN SELF-SOVEREIGNTY AND TRUSTLESSNESS.",
+        "script_left": "meet",
+        "script_right": "Vitalik",
+        "photo": "media/derived/jan18_rocket_card_fit.jpg",
+        "photo_position": "center 40%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-18_2012819160426807639_0_photo.png",
+          "media/2026-08/2026-08-07_2085719700823327102_0_photo.png",
+          "media/2026-05/2026-05-17_2056007531764261354_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "note": "Welcome to 2026! Milady is back.",
+            "sticky": true
+          },
+          "3": {
+            "media": "",
+            "note": "The trilemma has been solved, with live running code.",
+            "sticky": false
+          },
+          "5": {
+            "media": "",
+            "note": "It was created to set people free.",
+            "sticky": true
+          },
+          "8": {
+            "media": "",
+            "note": "Ethereum as BitTorrent, and as Linux.",
+            "sticky": false
+          },
+          "10": {
+            "media": "",
+            "note": "The sovereign web, set apart from the corposlop web.",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "note": "Algorithmic transparency, done verifiably.",
+            "sticky": false
+          },
+          "12": {
+            "media": "",
+            "note": "Ethereum itself must pass the walkaway test.",
+            "sticky": false
+          },
+          "14": {
+            "media": "",
+            "note": "The 2014 dream of an entire alternative web.",
+            "sticky": false
+          },
+          "16": {
+            "media": "",
+            "note": "Taking back lost ground in self-sovereignty.",
+            "sticky": true
+          },
+          "19": {
+            "media": "",
+            "note": "We need more DAOs, but better DAOs.",
+            "sticky": false
+          },
+          "21": {
+            "media": "",
+            "note": "In 2026, fully back to decentralized social.",
+            "sticky": false
+          },
+          "22": {
+            "media": "",
+            "note": "Computing self-sovereignty, far beyond blockchains.",
+            "sticky": false
+          },
+          "23": {
+            "media": "",
+            "note": "Institutions and cypherpunk, friend or foe?",
+            "sticky": false
+          },
+          "26": {
+            "media": "",
+            "note": "Now a much more willing connoisseur of mountains.",
+            "sticky": false
+          },
+          "27": {
+            "media": "",
+            "note": "Computation scales easier than data, then state.",
+            "sticky": false
+          },
+          "28": {
+            "media": "",
+            "note": "Checking his multisig signers from his phone.",
+            "sticky": false
+          },
+          "30": {
+            "media": "",
+            "note": "The EF enters a period of mild austerity.",
+            "sticky": false
+          },
+          "18": {
+            "media": "media/derived/jan18_rocket_cell_fit.jpg",
+            "caption": "simplicity"
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "february carried the year's loudest argument",
+        "sub": "the role of L2s, roadmaps in series, and a quantum resistance plan",
+        "hero_num": "{month_views:02}",
+        "hero_label": "february views, the most of any pulled month, across {month_posts:02} pulled posts",
+        "rows": [
+          {
+            "lead": "Feb 3",
+            "title": "The ongoing role of L2s",
+            "detail": "His most viewed pulled post of 2026 (6,430,094 views, 2,992 bookmarks)"
+          },
+          {
+            "lead": "Feb 8",
+            "title": "\"I am capitulating\"",
+            "detail": "He will call Twitter \"X\" from now on, and \"tweet\" becomes a generic term"
+          },
+          {
+            "lead": "Feb 14",
+            "title": "Worries about prediction markets",
+            "detail": "Posted twice, and the bigger copy drew 1,014,963 views"
+          },
+          {
+            "lead": "Feb 26",
+            "title": "\"Now, the quantum resistance roadmap.\"",
+            "detail": "Four quantum-vulnerable parts of Ethereum, named one by one (5,629 likes)"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Feb 24",
+            "7 pulled posts in one day, his busiest pulled day"
+          ],
+          [
+            "Active days",
+            "{month_active_days:02} of 28"
+          ],
+          [
+            "Bookmarks",
+            "{month_bookmarks:02} across February"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-07_2085719700823327102_0_photo.png",
+          "media/2026-01/2026-01-18_2012819160426807639_0_photo.png",
+          "media/2026-05/2026-05-17_2056007531764261354_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "note": "How I would do creator coins.",
+            "sticky": false
+          },
+          "2": {
+            "media": "",
+            "note": "Onchain mechanism design, mostly one pattern.",
+            "sticky": false
+          },
+          "3": {
+            "media": "",
+            "note": "The ongoing role of L2s in Ethereum.",
+            "sticky": false
+          },
+          "5": {
+            "media": "media/derived/feb05a_table_cell_fit.jpg",
+            "note": "New forms of state to hyper-scale Ethereum.",
+            "sticky": false,
+            "caption": "state roadmap",
+            "fit": "contain"
+          },
+          "6": {
+            "media": "",
+            "note": "ENS names should stay easy to reach.",
+            "sticky": false
+          },
+          "8": {
+            "media": "",
+            "note": "\"I am capitulating, I will call Twitter X.\"",
+            "sticky": true
+          },
+          "9": {
+            "media": "media/derived/feb09_survive_cell_fit.jpg",
+            "note": "Where Ethereum and AI actually meet.",
+            "sticky": false,
+            "caption": "survive or thrive",
+            "fit": "contain"
+          },
+          "10": {
+            "media": "",
+            "note": "Nothing critical should be a black box.",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "note": "The right way to make Ethereum home for AI.",
+            "sticky": false
+          },
+          "12": {
+            "media": "",
+            "note": "Four years since the full-scale invasion of Ukraine.",
+            "sticky": false
+          },
+          "13": {
+            "media": "",
+            "note": "Welcome, Bastian!",
+            "sticky": false
+          },
+          "14": {
+            "media": "",
+            "note": "Starting to worry about prediction markets.",
+            "sticky": false
+          },
+          "16": {
+            "media": "",
+            "note": "You do not have to agree with me to use Ethereum.",
+            "sticky": false
+          },
+          "18": {
+            "media": "",
+            "note": "Surveillance in Iran, and why it is not just dystopian.",
+            "sticky": false
+          },
+          "19": {
+            "media": "",
+            "note": "L1 research: scale, improve UX, harden.",
+            "sticky": false
+          },
+          "21": {
+            "media": "",
+            "note": "\"AI becomes the government\" is dystopian.",
+            "sticky": false
+          },
+          "22": {
+            "media": "",
+            "note": "Security means the system does what the user meant.",
+            "sticky": false
+          },
+          "24": {
+            "media": "",
+            "note": "Seven posts, from defi to private property.",
+            "sticky": false
+          },
+          "25": {
+            "media": "",
+            "note": "Fast slots and fast finality, step by step.",
+            "sticky": false
+          },
+          "26": {
+            "media": "",
+            "note": "\"Now, the quantum resistance roadmap.\"",
+            "sticky": true
+          },
+          "27": {
+            "media": "",
+            "note": "Now, scaling: short term and long term.",
+            "sticky": false
+          },
+          "28": {
+            "media": "",
+            "note": "Now, account abstraction, finally.",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "log",
+      "tone": "primary",
+      "left": {
+        "title": "march gave the Foundation a mandate",
+        "sub": "austerity turned into direction, plus finality gadgets and open-source vaccines",
+        "hero_num": "{month_posts:03}",
+        "hero_label": "march pulled posts across {month_active_days:03} active days",
+        "rows": [
+          {
+            "lead": "Mar 9",
+            "title": "72,000 ETH staked with DVT-lite",
+            "detail": "The EF stakes in a distributed way, hoping to make it one-click for institutions"
+          },
+          {
+            "lead": "Mar 12",
+            "title": "Real World Crypto",
+            "detail": "\"That's crypto as in cryptography.\" A clarifying trip about what blockchains are for"
+          },
+          {
+            "lead": "Mar 13",
+            "title": "The new EF Mandate",
+            "detail": "A clarification of the direction the Foundation had been thinking through"
+          },
+          {
+            "lead": "Mar 18",
+            "title": "Open-source vaccines",
+            "detail": "Funded by Balvi. \"The full-stack d/acc roadmap is shipping.\""
+          },
+          {
+            "lead": "Mar 21",
+            "title": "Affirming the mandate",
+            "detail": "\"[X] I affirm the direction set out in the mandate\""
+          }
+        ],
+        "footer_rows": [
+          [
+            "Views",
+            "{month_views:03} across March"
+          ],
+          [
+            "Likes",
+            "{month_likes:03} across March"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-18_2012819160426807639_0_photo.png",
+          "media/2026-05/2026-05-17_2056007531764261354_0_photo.jpg",
+          "media/2026-08/2026-08-07_2085719700823327102_0_photo.png"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "note": "Now, execution layer changes.",
+            "sticky": false
+          },
+          "2": {
+            "media": "",
+            "note": "Finally, the block building pipeline.",
+            "sticky": false
+          },
+          "3": {
+            "media": "",
+            "note": "Two worries many people keep raising.",
+            "sticky": false
+          },
+          "5": {
+            "media": "",
+            "note": "Bold and open, without compromising CROPS.",
+            "sticky": false
+          },
+          "6": {
+            "media": "",
+            "note": "Minimmit proposed as the finality gadget.",
+            "sticky": false
+          },
+          "8": {
+            "media": "",
+            "note": "When, and how, to build democratic things.",
+            "sticky": false
+          },
+          "9": {
+            "media": "",
+            "note": "The EF stakes 72,000 ETH with DVT-lite.",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "note": "Deep funding finished a major round.",
+            "sticky": false
+          },
+          "12": {
+            "media": "media/derived/mar12_svg_cell_fit.jpg",
+            "note": "\"Friendship ended with drawio.\"",
+            "sticky": true,
+            "caption": "vibecoded svg",
+            "fit": "contain"
+          },
+          "13": {
+            "media": "",
+            "note": "The new EF Mandate.",
+            "sticky": true
+          },
+          "15": {
+            "media": "",
+            "note": "One daemon is easier to run than two.",
+            "sticky": false
+          },
+          "18": {
+            "media": "",
+            "note": "Open-source vaccines, funded by Balvi.",
+            "sticky": false
+          },
+          "21": {
+            "media": "",
+            "note": "Affirming the direction in the mandate.",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "april went quiet, and stayed useful",
+        "sub": "three pulled posts: a local AI setup people saved, and a warning that ended well",
+        "hero_num": "{month_posts:04}",
+        "hero_label": "april pulled posts, the fewest of any month, across {month_active_days:04} active days",
+        "hits": [
+          {
+            "meta": "Apr 2 · Local AI",
+            "text": "\"My self-sovereign / local / private / secure LLM setup, April 2026\"",
+            "stat": "1,348,153 views · 5,044 bookmarks, his second most bookmarked pulled post"
+          },
+          {
+            "meta": "Apr 18 · Warning",
+            "text": "A DNS registrar attack on eth.limo: please do not visit his blog pages until it is fixed",
+            "stat": "389,230 views · 1,003 likes"
+          },
+          {
+            "meta": "Apr 19 · Relief",
+            "text": "\"All resolved now\"",
+            "stat": "198,711 views · 649 likes"
+          }
+        ],
+        "mantra": {
+          "quote": "Self-sovereign, local, private, secure.",
+          "meta": "April 2, 2026"
+        },
+        "footer_rows": [
+          [
+            "Views",
+            "{month_views:04} across April"
+          ],
+          [
+            "Bookmarks",
+            "{month_bookmarks:04} across April"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-17_2056007531764261354_0_photo.jpg",
+          "media/2026-08/2026-08-07_2085719700823327102_0_photo.png",
+          "media/2026-01/2026-01-18_2012819160426807639_0_photo.png"
+        ],
+        "days": {
+          "2": {
+            "media": "",
+            "note": "My local, private, secure LLM setup.",
+            "sticky": true
+          },
+          "18": {
+            "media": "",
+            "note": "A warning about an attack on eth.limo.",
+            "sticky": false
+          },
+          "19": {
+            "media": "",
+            "note": "\"All resolved now.\"",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "log",
+      "tone": "ink",
+      "left": {
+        "title": "may asked where the Foundation was heading",
+        "sub": "a personal view on the EF, privacy at the access layer, and gifts to animal welfare",
+        "hero_num": "{month_views:05}",
+        "hero_label": "may views across {month_posts:05} pulled posts",
+        "rows": [
+          {
+            "lead": "May 12",
+            "title": "Another 64 ETH for animal welfare",
+            "detail": "\"Sent another 64 ETH to the Animal Welfare Fund.\" (4,670 likes)"
+          },
+          {
+            "lead": "May 18",
+            "title": "Optimism about secure code",
+            "detail": "AI-assisted formal verification as a reason trustless code can survive AI bug finding"
+          },
+          {
+            "lead": "May 20",
+            "title": "Native privacy, step by step",
+            "detail": "AA + FOCIL, keyed nonces, and access-layer work on Kohaku"
+          },
+          {
+            "lead": "May 24",
+            "title": "Where the EF is going",
+            "detail": "\"This is only my own view.\" His second most viewed pulled post (4,224,244 views)"
+          },
+          {
+            "lead": "May 28",
+            "title": "The Interfold arrives",
+            "detail": "The MACI ideas he had pushed for almost a decade, now built in a generalized form"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Active days",
+            "{month_active_days:05} of 31"
+          ],
+          [
+            "Likes",
+            "{month_likes:05} across May"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-17_2056007531764261354_0_photo.jpg",
+          "media/2026-01/2026-01-18_2012819160426807639_0_photo.png",
+          "media/2026-08/2026-08-07_2085719700823327102_0_photo.png"
+        ],
+        "days": {
+          "5": {
+            "media": "",
+            "note": "Keyed nonces, and a new way to scale state.",
+            "sticky": false
+          },
+          "6": {
+            "media": "",
+            "note": "\"A prediction market is only as good as its oracle.\"",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "note": "Increasingly bullish on vibe-coding in Lean.",
+            "sticky": false
+          },
+          "12": {
+            "media": "",
+            "note": "Another 64 ETH to the Animal Welfare Fund.",
+            "sticky": true
+          },
+          "18": {
+            "media": "",
+            "note": "Secure code can survive AI bug finding.",
+            "sticky": false
+          },
+          "20": {
+            "media": "",
+            "note": "Moving Ethereum toward native privacy.",
+            "sticky": false
+          },
+          "24": {
+            "media": "",
+            "note": "His perspective on where the EF is going.",
+            "sticky": true
+          },
+          "26": {
+            "media": "",
+            "note": "Kohaku: security and privacy at the access layer.",
+            "sticky": false
+          },
+          "27": {
+            "media": "",
+            "note": "\"Nutrition labels\" for software trust.",
+            "sticky": false
+          },
+          "28": {
+            "media": "",
+            "note": "More people should know about the Interfold.",
+            "sticky": false
+          },
+          "29": {
+            "media": "",
+            "note": "Vyper devs keep doing impressive things.",
+            "sticky": false
+          },
+          "17": {
+            "media": "media/derived/may17_notes_cell_fit.jpg",
+            "caption": "math notes",
+            "fit": "contain"
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "log",
+      "tone": "primary",
+      "left": {
+        "title": "june tucked a secret into an essay",
+        "sub": "options as the base of defi, an anonymity experiment, and a ten-thousand word essay",
+        "hero_num": "{month_posts:06}",
+        "hero_label": "june pulled posts across {month_active_days:06} active days",
+        "rows": [
+          {
+            "lead": "Jun 1",
+            "title": "Options instead of debt",
+            "detail": "Index-tracking assets built on options instead of CDPs and liquidations"
+          },
+          {
+            "lead": "Jun 22",
+            "title": "An anonymity experiment",
+            "detail": "Testing whether AI text analysis makes online anonymity untenable (1,322,229 views)"
+          },
+          {
+            "lead": "Jun 23",
+            "title": "A leaner Foundation budget",
+            "detail": "\"The EF is decreasing its budget by roughly 40%\""
+          },
+          {
+            "lead": "Jun 29",
+            "title": "The obfuscation tech tree",
+            "detail": "\"A ten-thousand word monster post\" covering the lineage of iO protocols"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Views",
+            "{month_views:06} across June"
+          ],
+          [
+            "Bookmarks",
+            "{month_bookmarks:06} across June"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-07_2085719700823327102_0_photo.png",
+          "media/2026-05/2026-05-17_2056007531764261354_0_photo.jpg",
+          "media/2026-01/2026-01-18_2012819160426807639_0_photo.png"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "note": "Self-sovereign identity, data and money.",
+            "sticky": false
+          },
+          "2": {
+            "media": "",
+            "note": "What should a synthetic stable be stable to?",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "note": "\"Looks like the options thing is happening already!\"",
+            "sticky": false
+          },
+          "18": {
+            "media": "",
+            "note": "A decade of steadfast contribution to Ethereum.",
+            "sticky": false
+          },
+          "22": {
+            "media": "",
+            "note": "An experiment: can AI unmask anonymous writing?",
+            "sticky": true
+          },
+          "23": {
+            "media": "",
+            "note": "The EF cuts its budget by roughly 40%.",
+            "sticky": false
+          },
+          "29": {
+            "media": "media/derived/jun29a_cell_fit.jpg",
+            "note": "A ten-thousand word post on obfuscation.",
+            "sticky": false,
+            "caption": "obfuscation map",
+            "fit": "contain"
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the builders he cheered on through 2026",
+        "sub": "teams and projects he credited, from client developers to local AI",
+        "hero_num": "{month_likes:07}",
+        "hero_label": "july likes across {month_posts:07} pulled posts, led by one salmon joke",
+        "rows": [
+          {
+            "lead": "May 26",
+            "title": "Kohaku",
+            "detail": "Nearly a year of work to make security and privacy real at the access layer"
+          },
+          {
+            "lead": "Sep 26",
+            "title": "Ethereum client developers",
+            "detail": "PeerDAS running nearly a year with basically no problems, an underappreciated triumph"
+          },
+          {
+            "lead": "Oct 6",
+            "title": "Nethermind",
+            "detail": "\"Nethermind continues doing excellent work and making Ethereum more efficient\""
+          },
+          {
+            "lead": "Oct 15",
+            "title": "ZKsync airbender team",
+            "detail": "Speed won, so the top priority for zkEVMs shifts fully to security"
+          },
+          {
+            "lead": "Dec 17",
+            "title": "The PQAI transition teams",
+            "detail": "At least three separate efforts across the Foundation, Ethlabs and client teams"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Jul 2",
+            "47,185 likes on the salmon joke, his most liked pulled post"
+          ],
+          [
+            "Active days",
+            "{month_active_days:07} of 31"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-18_2012819160426807639_0_photo.png",
+          "media/2026-08/2026-08-07_2085719700823327102_0_photo.png",
+          "media/2026-05/2026-05-17_2056007531764261354_0_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "media": "",
+            "note": "\"Salmon\" is short for \"saltwater monsters\".",
+            "sticky": true
+          },
+          "4": {
+            "media": "media/derived/jul04_strawmap_cell_fit.jpg",
+            "note": "The updated strawmap, after Berlin.",
+            "sticky": false,
+            "caption": "updated strawmap",
+            "fit": "contain"
+          },
+          "5": {
+            "media": "",
+            "note": "13 days. So far no one has found it.",
+            "sticky": false
+          },
+          "6": {
+            "media": "",
+            "note": "\"And we have a winner!\"",
+            "sticky": true
+          },
+          "8": {
+            "media": "",
+            "note": "They are trying to push Chat Control again.",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "note": "Two worldviews of how big AI progress is.",
+            "sticky": false
+          },
+          "19": {
+            "media": "media/derived/jul19b_billboard_cell_fit.jpg",
+            "note": "A toy demo of the anon billboard on Aztec.",
+            "sticky": false,
+            "caption": "anon billboard",
+            "fit": "contain"
+          },
+          "20": {
+            "media": "media/derived/jul20_curve_cell_fit.jpg",
+            "note": "How he thinks about growing AI capabilities.",
+            "sticky": false,
+            "caption": "capability curve",
+            "fit": "contain"
+          },
+          "21": {
+            "media": "",
+            "note": "A language that compiles down to Lean.",
+            "sticky": false
+          },
+          "27": {
+            "media": "",
+            "note": "How the cubic formula connects to symmetries.",
+            "sticky": false
+          },
+          "28": {
+            "media": "",
+            "note": "Obfuscation protocols, part two: diamond iO.",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "august was quiet, and quietly hopeful for open models",
+        "sub": "Signal without phone numbers, an open video model, and a roadmap laid over the strawmap",
+        "hero_num": "{month_posts:08}",
+        "hero_label": "august pulled posts across {month_active_days:08} active days",
+        "rows": [
+          {
+            "lead": "Aug 7",
+            "title": "Signal without a phone number",
+            "detail": "Very welcome news, with a careful note on what it would and would not accomplish"
+          },
+          {
+            "lead": "Aug 7",
+            "title": "An open video model pulls ahead",
+            "detail": "Minimax H3, the first open video model he saw beat HunyuanVideo 1.5"
+          },
+          {
+            "lead": "Aug 10",
+            "title": "The 2023 roadmap, overlaid",
+            "detail": "Laid over the current Strawmap: much overlap, with quantum safety moved up"
+          },
+          {
+            "lead": "Aug 16",
+            "title": "The best of UTXO-style state",
+            "detail": "Credit to Bitcoiners for pioneering ideas like Utreexo"
+          },
+          {
+            "lead": "Aug 21",
+            "title": "Local mixing",
+            "detail": "The third and last post in his series on obfuscation"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Views",
+            "{month_views:08} across August"
+          ],
+          [
+            "Likes",
+            "{month_likes:08} across August"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-07_2085719700823327102_0_photo.png",
+          "media/2026-01/2026-01-18_2012819160426807639_0_photo.png",
+          "media/2026-05/2026-05-17_2056007531764261354_0_photo.jpg"
+        ],
+        "days": {
+          "7": {
+            "media": "",
+            "note": "Signal plans accounts without a phone number.",
+            "sticky": true
+          },
+          "10": {
+            "media": "media/derived/aug10a_roadmap_cell_fit.jpg",
+            "note": "His 2023 roadmap, laid over the Strawmap.",
+            "sticky": false,
+            "caption": "roadmap overlay",
+            "fit": "contain"
+          },
+          "11": {
+            "media": "",
+            "note": "Local inference speeds, compared with an H100.",
+            "sticky": false
+          },
+          "16": {
+            "media": "",
+            "note": "The best of UTXO-style state, on Ethereum.",
+            "sticky": false
+          },
+          "21": {
+            "media": "",
+            "note": "Local mixing, the last obfuscation post.",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "log",
+      "tone": "ink",
+      "left": {
+        "title": "september refused to give up on privacy",
+        "sub": "defense-favoring security, local models on a laptop, and the cryptographic world computer",
+        "hero_num": "{month_views:09}",
+        "hero_label": "september views across {month_posts:09} pulled posts",
+        "rows": [
+          {
+            "lead": "Sep 16",
+            "title": "Cybersecurity favors defense",
+            "detail": "He disagrees that AI hacking means cybersecurity is doomed, and sees it as naturally defense-favoring"
+          },
+          {
+            "lead": "Sep 19",
+            "title": "\"It's only dead if you give up\"",
+            "detail": "\"I'm not giving up on privacy. I'm doubling down.\""
+          },
+          {
+            "lead": "Sep 26",
+            "title": "Local knowledge on a laptop",
+            "detail": "A local Ethereum client plus 100+ GB of downloaded Wikipedia, Gutenberg and science articles"
+          },
+          {
+            "lead": "Sep 27",
+            "title": "The cryptographic world computer",
+            "detail": "What Ethereum becomes after Hegota: \"not just a blockchain anymore\" (1,518,728 views)"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Active days",
+            "{month_active_days:09} of 30"
+          ],
+          [
+            "Bookmarks",
+            "{month_bookmarks:09} across September"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-17_2056007531764261354_0_photo.jpg",
+          "media/2026-01/2026-01-18_2012819160426807639_0_photo.png",
+          "media/2026-08/2026-08-07_2085719700823327102_0_photo.png"
+        ],
+        "days": {
+          "5": {
+            "media": "",
+            "note": "Quiet progress on Frames, EIP-8141.",
+            "sticky": false
+          },
+          "6": {
+            "media": "",
+            "note": "Poseidon hashes, and a bet on future cryptography.",
+            "sticky": false
+          },
+          "9": {
+            "media": "",
+            "note": "Recursive STARK mempools, EIP-8288.",
+            "sticky": false
+          },
+          "13": {
+            "media": "",
+            "note": "Adversarial governance meets AI safety.",
+            "sticky": false
+          },
+          "16": {
+            "media": "",
+            "note": "Cybersecurity favors defense.",
+            "sticky": false
+          },
+          "17": {
+            "media": "media/derived/sep17_mozi_cell_fit.jpg",
+            "note": "Mozi, a proto-effective-altruist of ancient China.",
+            "sticky": false,
+            "caption": "mozi on care",
+            "fit": "contain"
+          },
+          "18": {
+            "media": "media/derived/sep18_pmi_cell_fit.jpg",
+            "note": "Soundproof walls and the d/acc thesis.",
+            "sticky": false,
+            "caption": "marketing standards",
+            "fit": "contain"
+          },
+          "19": {
+            "media": "",
+            "note": "\"I'm not giving up on privacy.\"",
+            "sticky": true
+          },
+          "21": {
+            "media": "",
+            "note": "A new prediction market contender on L1.",
+            "sticky": false
+          },
+          "25": {
+            "media": "",
+            "note": "\"new solidity compiler dropped\"",
+            "sticky": false
+          },
+          "26": {
+            "media": "media/derived/sep26_node_cell_fit.jpg",
+            "note": "Sync an Ethereum node within half a day.",
+            "sticky": false,
+            "caption": "node status",
+            "fit": "contain"
+          },
+          "27": {
+            "media": "",
+            "note": "\"The cryptographic world computer.\"",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "log",
+      "tone": "primary",
+      "left": {
+        "title": "october took AI risk seriously, then flew to Mumbai",
+        "sub": "cryptography under AI-accelerated math, a paranoid local setup, and digital minimalism",
+        "hero_num": "{month_bookmarks:10}",
+        "hero_label": "october bookmarks across {month_posts:10} pulled posts",
+        "rows": [
+          {
+            "lead": "Oct 4",
+            "title": "A private health experiment",
+            "detail": "Personal diet advice from frontier models, without leaking private information to them"
+          },
+          {
+            "lead": "Oct 7",
+            "title": "AI-accelerated math and cryptography",
+            "detail": "Take the risks seriously. His most bookmarked pulled post (6,001 bookmarks)"
+          },
+          {
+            "lead": "Oct 16",
+            "title": "A paranoid mode for his agent",
+            "detail": "zkAPI, Tor, cover traffic and local prompt rewriting in one daemon"
+          },
+          {
+            "lead": "Oct 31",
+            "title": "Digital minimalism, then Mumbai",
+            "detail": "A blog post saved 3,072 times, and \"Just arrived in Mumbai!\" the same day"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Views",
+            "{month_views:10} across October"
+          ],
+          [
+            "Active days",
+            "{month_active_days:10} of 31"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-18_2012819160426807639_0_photo.png",
+          "media/2026-05/2026-05-17_2056007531764261354_0_photo.jpg",
+          "media/2026-08/2026-08-07_2085719700823327102_0_photo.png"
+        ],
+        "days": {
+          "4": {
+            "media": "",
+            "note": "Private diet advice from frontier models.",
+            "sticky": false
+          },
+          "6": {
+            "media": "",
+            "note": "Nethermind keeps making Ethereum faster.",
+            "sticky": false
+          },
+          "7": {
+            "media": "",
+            "note": "AI-accelerated math puts cryptography at risk.",
+            "sticky": true
+          },
+          "8": {
+            "media": "",
+            "note": "Each multisig signer should change keys.",
+            "sticky": false
+          },
+          "12": {
+            "media": "",
+            "note": "Vaccines made with open science.",
+            "sticky": false
+          },
+          "15": {
+            "media": "",
+            "note": "zkEVM speed is won, now comes security.",
+            "sticky": false
+          },
+          "16": {
+            "media": "media/derived/oct16_terminal_cell_fit.jpg",
+            "note": "A paranoid mode for his agent harness.",
+            "sticky": false,
+            "caption": "agent terminal",
+            "fit": "contain"
+          },
+          "17": {
+            "media": "media/derived/oct17_costs_cell_fit.jpg",
+            "note": "Bitcoin mining costs versus AI inference.",
+            "sticky": false,
+            "caption": "mining costs",
+            "fit": "contain"
+          },
+          "19": {
+            "media": "",
+            "note": "Precompiles are the wrong home for cryptography.",
+            "sticky": false
+          },
+          "26": {
+            "media": "",
+            "note": "Discriminating against uses, not users.",
+            "sticky": false
+          },
+          "27": {
+            "media": "",
+            "note": "Take airborne disease resistance seriously.",
+            "sticky": false
+          },
+          "31": {
+            "media": "",
+            "note": "\"Just arrived in Mumbai!\"",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/nov_editorial_bg.jpg",
+        "kicker": "NOVEMBER 2026 · {month_posts:11} PULLED POSTS · {month_likes:11} LIKES · {month_bookmarks:11} BOOKMARKS",
+        "title_html": "reasons to follow (or unfollow) me",
+        "notes": [
+          "writes ten-thousand word posts on cryptographic obfuscation",
+          "calls a salmon a saltwater monster, and gets 47,185 likes",
+          "runs local models on his own laptop and shares the speeds",
+          "keeps saying he is not giving up on privacy",
+          "hides puzzles in his posts and waits for someone to find them",
+          "argues that ETH makes more sense as a store of value"
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-07_2085719700823327102_0_photo.png",
+          "media/2026-05/2026-05-17_2056007531764261354_0_photo.jpg",
+          "media/2026-01/2026-01-18_2012819160426807639_0_photo.png"
+        ],
+        "days": {
+          "8": {
+            "media": "",
+            "note": "ETH as store of value, not fee-burning token.",
+            "sticky": true
+          },
+          "16": {
+            "media": "media/derived/nov16_eip_cell_fit.jpg",
+            "caption": "feature shortlist",
+            "fit": "contain",
+            "note": "From doubting leanPCS to being a total bull.",
+            "sticky": false
+          },
+          "17": {
+            "media": "",
+            "note": "Canada's C-22 bill, and encryption without backdoors.",
+            "sticky": false
+          },
+          "18": {
+            "media": "",
+            "note": "Younger investors, stonks and housing.",
+            "sticky": false
+          },
+          "26": {
+            "media": "",
+            "note": "A shallow dive into open-source chip design.",
+            "sticky": false
+          },
+          "27": {
+            "media": "media/derived/nov27_rhino_cell_fit.jpg",
+            "note": "\"TIL: rhinodinos\"",
+            "sticky": false,
+            "caption": "rhinodinos",
+            "fit": "contain"
+          },
+          "28": {
+            "media": "",
+            "note": "\"we need to make our digital landscape more mountainous\"",
+            "sticky": true
+          },
+          "29": {
+            "media": "",
+            "note": "Scott's reply to him.",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "rows": [
+          "Q W 2 0 2 6 X M P 1 9 6 K",
+          "V X E T H E R E U M 3 6 6",
+          "I Z A I J 1 2 1 Q W P Z K",
+          "T Q P R I V A C Y K 1 1 7",
+          "A K W O R L D Q 1 0 4 X Z",
+          "L W S E C U R I T Y X P K",
+          "I Q O P E N K V W 7 5 P Z",
+          "K W Z K Q P 5 4 X M V R Z",
+          "P Q U A N T U M K 4 1 W X",
+          "W L O C A L X 3 9 K P Q Z",
+          "9 9 M X 5 5 6 . 4 K Q Z W"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 0,
+            "col": 9,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 10,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 2,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 5,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 10,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 8,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 9,
+            "len": 2,
+            "kind": "num"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "len": 2,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 6,
+            "len": 2,
+            "kind": "num"
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 9,
+            "len": 2,
+            "kind": "num"
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 7,
+            "len": 2,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 0,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 4,
+            "len": 6,
+            "kind": "num"
+          }
+        ],
+        "vertical": {
+          "row": 1,
+          "col": 0,
+          "len": 7
+        },
+        "title": "words Vitalik kept coming back to",
+        "legend_words": "ETHEREUM (366) · AI (121) · PRIVACY (117) · WORLD (104) · SECURITY (85) · OPEN (75) · ZK (54) · QUANTUM (41) · LOCAL (39) · Vertical: VITALIK",
+        "legend_numbers": "196 pulled posts · 99M views · 556.4K likes · 99K bookmarks · 134 active days · 2026",
+        "strip_left": "December, to Dec 19: 18 pulled posts, closing with thanks to everyone working on the PQAI transition.",
+        "strip_right": "{month_posts:12} posts<br/>{month_views:12} views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-18_2012819160426807639_0_photo.png",
+          "media/2026-08/2026-08-07_2085719700823327102_0_photo.png",
+          "media/2026-05/2026-05-17_2056007531764261354_0_photo.jpg"
+        ],
+        "days": {
+          "7": {
+            "media": "",
+            "note": "Aztec's extra layer of defense with TEEs.",
+            "sticky": false
+          },
+          "8": {
+            "media": "media/derived/dec08_summary_cell_fit.jpg",
+            "note": "A local AI summary of yesterday's ACDT.",
+            "sticky": false,
+            "caption": "ACDT summary",
+            "fit": "contain"
+          },
+          "10": {
+            "media": "",
+            "note": "Clearing the way for a fast path to PQAI.",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "note": "Anyone can pop in and offer helpful analysis.",
+            "sticky": false
+          },
+          "12": {
+            "media": "",
+            "note": "Quantum and AI-safe privacy.",
+            "sticky": false
+          },
+          "13": {
+            "media": "",
+            "note": "\"I am not selling.\"",
+            "sticky": true
+          },
+          "14": {
+            "media": "",
+            "note": "A target security level of 160 bits.",
+            "sticky": false
+          },
+          "15": {
+            "media": "media/derived/dec15_tor_cell_fit.jpg",
+            "note": "Improving lunarproxy, still very alpha.",
+            "sticky": false,
+            "caption": "lunarproxy alpha",
+            "fit": "contain"
+          },
+          "16": {
+            "media": "",
+            "note": "Defense is bottlenecked by wide adoption.",
+            "sticky": false
+          },
+          "17": {
+            "media": "",
+            "note": "Thanks to everyone working on the PQAI transition.",
+            "sticky": true
+          },
+          "19": {
+            "media": "",
+            "note": "Honoring protocol work that was never accepted.",
+            "sticky": false
+          }
+        },
+        "offline_notes": {
+          "20": "on to 2027"
+        }
+      }
+    }
+  ],
+  "closing": {
+    "photos": [
+      "media/derived/closing_cp1_fit.jpg",
+      "media/derived/closing_cp2_fit.jpg",
+      "media/derived/closing_cp3_fit.jpg",
+      "media/derived/closing_cp4_fit.jpg",
+      "media/derived/closing_cp5_fit.jpg"
+    ],
+    "headline_html": "i'm not giving up on [[privacy]]",
+    "subhead": "The cryptographic world computer, local AI, and a year of taking back lost ground.",
+    "stats": [
+      {
+        "value": "{posts}",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "{views}",
+        "label": "Views"
+      },
+      {
+        "value": "{likes}",
+        "label": "Likes"
+      },
+      {
+        "value": "{bookmarks}",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 1 TO DEC 19, 2026 · {active_days} ACTIVE DAYS · {replies} REPLIES · HIGHLIGHTS PULL"
+  }
+}

@@ -1,0 +1,43 @@
+{
+ "created_at": "2014-11-11T17:41:10.000Z",
+ "description": "founder | daily x news | partner @rainbetcom | @avaxteam1 member | avg bro @noturavgbros | inquiries: malek@ashleydcan.com",
+ "entities": {
+  "description": {
+   "mentions": [
+    {
+     "end": 44,
+     "start": 33,
+     "username": "rainbetcom"
+    },
+    {
+     "end": 57,
+     "start": 47,
+     "username": "avaxteam1"
+    },
+    {
+     "end": 88,
+     "start": 75,
+     "username": "noturavgbros"
+    }
+   ]
+  }
+ },
+ "id": "2872584449",
+ "location": "the internet",
+ "name": "Ashley",
+ "pinned_post_id": "2085387408493736124",
+ "profile_banner_url": "https://pbs.twimg.com/profile_banners/2872584449/1764366191",
+ "profile_image_url": "https://pbs.twimg.com/profile_images/1921951149361442817/ETZ5P-CY_normal.jpg",
+ "protected": false,
+ "public_metrics": {
+  "followers_count": 198532,
+  "following_count": 11611,
+  "like_count": 791744,
+  "listed_count": 1266,
+  "media_count": 19799,
+  "post_count": 247521
+ },
+ "url": "",
+ "username": "AshleyDCan",
+ "verified": false
+}

@@ -1,0 +1,1493 @@
+{
+  "slug": "erikalee",
+  "handle": "erikalee",
+  "category": "creator_analyst",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Erika Lee",
+    "first_name": "Erika",
+    "monogram": "EL",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "12founders": "12 Founders",
+    "223w0rld": "223WRLD",
+    "alumniventures": "Alumni Ventures",
+    "ashebytes": "Ashe",
+    "babykeem": "Baby Keem",
+    "barrysuny": "Barry",
+    "benroy": "Ben Roy",
+    "bryanbrinkman": "Bryan Brinkman",
+    "brycent": "Brycent",
+    "business": "Bloomberg",
+    "cboe": "Cboe",
+    "deel": "Deel",
+    "emily_yuan_": "Emily Yuan",
+    "fluidstack": "Fluidstack",
+    "gwr": "Guinness World Records",
+    "hliriani": "Lightfield co-founder",
+    "ishverduzco": "Ish Verduzco",
+    "jackyhuang": "Jacky",
+    "joinef": "Entrepreneurs First",
+    "keithpeiris": "Keith Peiris",
+    "lightfld": "Lightfield",
+    "mattbergland": "Matt Bergland",
+    "meekmill": "Meek Mill",
+    "mercury": "Mercury",
+    "mtheory": "a friend",
+    "muse": "Muse",
+    "naval": "Naval",
+    "nicolaqua": "Nico Laqua",
+    "niftygateway": "Nifty Gateway",
+    "nikkei": "Nikkei",
+    "notionhq": "Notion",
+    "okx": "OKX",
+    "paulg": "Paul Graham",
+    "ponkehq": "Ponke",
+    "pudgypenguins": "Pudgy Penguins",
+    "raisi_ai": "Raisi",
+    "rhobusiness": "Rho",
+    "sfballet": "SF Ballet",
+    "snowmaker": "Snowmaker",
+    "solana": "Solana",
+    "stripepress": "Stripe Press",
+    "suinetwork": "Sui",
+    "supabase": "Supabase",
+    "tbpn": "TBPN",
+    "theateliersf": "The Atelier SF",
+    "thecorgicompany": "The Corgi Company",
+    "trudythecorgi": "Trudy the Corgi",
+    "trustvanta": "Vanta",
+    "usecorgi": "Corgi",
+    "vorflux": "Vorflux",
+    "yvtweets": "a friend we lost",
+    "usc": "USC",
+    "vaynermedia": "VaynerMedia",
+    "cbsnews": "CBS News",
+    "decryptmedia": "Decrypt",
+    "erikalee": "Erika Lee"
+  },
+  "cover": {
+    "photo": "media/derived/profile_pic_esrgan_x4.png",
+    "photo_position": "center 22%",
+    "headline_lines": [
+      "Whimsy in a",
+      "City of Ambition"
+    ],
+    "edition_label": "ERIKA LEE · 2026 WRAPPED",
+    "callouts": [
+      "HEAD OF BRAND MARKETING, LIGHTFIELD",
+      "INTERNET CULTURE + EMERGING TECH",
+      "SF VIA LA · USC ALUM",
+      "254 HIGHLIGHT POSTS",
+      "4.28M VIEWS · 106.4K LIKES",
+      "TOP POST: 518K VIEWS, JAN 29"
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · 23 HIGHLIGHTS · 601.8K VIEWS",
+        "blurb": "SHE OPENED THE YEAR SWITCHING BACK TO A REAL LIFE PFP, THEN WROTE ABOUT CRYING OVER MATH WITH HER DAD AT THE KITCHEN TABLE. THAT ONE MEMORY DREW 518K VIEWS AND 18.9K LIKES, HER MOST SEEN POST OF 2026.",
+        "script_left": "meet",
+        "script_right": "Erika",
+        "photo": "media/derived/profile_pic_esrgan_x4.png",
+        "photo_position": "center 18%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/profile_pic_esrgan_x4.png",
+          "media/2026-01/2026-01-22_2014472224498188616_0_photo.jpg",
+          "media/2026-01/2026-01-23_2014798507333583262_1_photo.jpg"
+        ],
+        "days": {
+          "22": {
+            "has_post": true,
+            "media": "media/2026-01/2026-01-22_2014472224498188616_0_photo.jpg",
+            "note": "How KOLs walk in",
+            "caption": "Runway walk"
+          },
+          "23": {
+            "has_post": true,
+            "media": "media/2026-01/2026-01-23_2014798507333583262_1_photo.jpg",
+            "note": "Back to a real life pfp",
+            "caption": "Real life pfp"
+          },
+          "25": {
+            "has_post": true,
+            "media": "media/2026-01/2026-01-25_2015253330365481392_0_photo.jpg",
+            "note": "Alex Honnold mode",
+            "caption": "Alex Honnold"
+          },
+          "26": {
+            "has_post": true,
+            "media": "",
+            "note": "Nifty Gateway closing up shop"
+          },
+          "27": {
+            "has_post": true,
+            "media": "media/2026-01/2026-01-27_2016183478044479966_0_photo.jpg",
+            "note": "AI slopping the Taipei 101 climb",
+            "caption": "Taipei 101"
+          },
+          "28": {
+            "has_post": true,
+            "media": "",
+            "note": "Your deleted tweets were masterpieces"
+          },
+          "29": {
+            "has_post": true,
+            "media": "",
+            "note": "Cried doing math with dad, 518K views"
+          },
+          "30": {
+            "has_post": true,
+            "media": "",
+            "note": "Low effort posts win, overthought flop"
+          }
+        },
+        "offline_notes": {
+          "8": "Substack since 2020"
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "what she kept noticing",
+        "sub": "the threads running through her february highlights",
+        "hero_num": "272.7K",
+        "hero_label": "february views across 24 highlights · 8,481 likes",
+        "rows": [
+          {
+            "lead": "Feb 18",
+            "title": "Lunar New Year, and the new Chinese identifiers",
+            "detail": "Wished everyone prosperity, including all the new people who identify as Chinese"
+          },
+          {
+            "lead": "Feb 21",
+            "title": "A 12th century poem she loved twice",
+            "detail": "She had commented on the same poem in 2022 and 2026 without knowing"
+          },
+          {
+            "lead": "Feb 22",
+            "title": "Storytellers and empathy maxxers, our time",
+            "detail": "Plus a simple good day: ice cream, sunshine, a bookstore on Larchmont"
+          },
+          {
+            "lead": "Feb 27",
+            "title": "Her first X Article, on what Sui needs to win",
+            "detail": "Argued winning in crypto is usually defined far too narrowly"
+          }
+        ],
+        "footer_rows": [
+          [
+            "February top post",
+            "hell yeah (102.7K views)"
+          ],
+          [
+            "Made it on TBPN",
+            "Feb 26, her post featured on the show"
+          ],
+          [
+            "February totals",
+            "24 highlights across {month_active_days:02} active days · 322 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-18_2023933286167507435_0_photo.jpg",
+          "media/2026-02/2026-02-17_2023891830837002306_0_photo.jpg",
+          "media/2026-02/2026-02-27_2027491894398460357_0_photo.jpg"
+        ],
+        "days": {
+          "16": {
+            "has_post": true,
+            "media": "",
+            "note": "Lunar New Year, Ramadan and Lent together"
+          },
+          "17": {
+            "has_post": true,
+            "media": "media/2026-02/2026-02-17_2023891830837002306_1_photo.jpg",
+            "note": "Visited the 24/7 Corgi Cafe",
+            "caption": "Corgi Cafe"
+          },
+          "18": {
+            "has_post": true,
+            "media": "media/2026-02/2026-02-18_2023933286167507435_0_photo.jpg",
+            "note": "Happy New Year, year of the horse",
+            "caption": "Lunar New Year"
+          },
+          "19": {
+            "has_post": true,
+            "media": "",
+            "note": "Alysa Liu, Chloe Kim, Eileen Gu"
+          },
+          "20": {
+            "has_post": true,
+            "media": "media/2026-02/2026-02-20_2024949861582602534_0_video.jpg",
+            "note": "The evolution of xD to crying emoji",
+            "caption": "Year of horse"
+          },
+          "21": {
+            "has_post": true,
+            "media": "",
+            "note": "Loved the same 12th century poem twice"
+          },
+          "22": {
+            "has_post": true,
+            "media": "media/2026-02/2026-02-22_2025395548430450725_0_video.jpg",
+            "note": "Storytellers and empathy maxxers, our time",
+            "caption": "Storytellers"
+          },
+          "23": {
+            "has_post": true,
+            "media": "",
+            "note": "What writers must do to make it now"
+          },
+          "25": {
+            "has_post": true,
+            "media": "",
+            "note": "The internet force feeds an obsession"
+          },
+          "26": {
+            "has_post": true,
+            "media": "media/derived/cal_02_26_tbpn_clean_fit.jpg",
+            "note": "My post made it on TBPN",
+            "caption": "On TBPN"
+          },
+          "27": {
+            "has_post": true,
+            "media": "media/2026-02/2026-02-27_2027491894398460357_0_photo.jpg",
+            "note": "Wrote about what Sui needs to win",
+            "caption": "Alfred coffee"
+          },
+          "28": {
+            "has_post": true,
+            "media": "",
+            "note": "Changing the world, or needing restroom"
+          }
+        },
+        "offline_notes": {
+          "11": "Internet culture and Corgi days"
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · 20 HIGHLIGHTS",
+        "bot_label": "718.3K VIEWS · HER BIGGEST MONTH",
+        "photo1": "media/2026-03/2026-03-26_2037040318097612914_0_photo.jpg",
+        "tape1": "GOLDEN GATE",
+        "photo2": "media/2026-03/2026-03-24_2036283652443906334_0_video.jpg",
+        "tape2": "REUNITED",
+        "notes": [
+          [
+            "MAR 20",
+            "JOINING A CLOSE TEAM IS LIKE BEING THE NEW CHARACTER IN SEASON 5 (17K VIEWS)"
+          ],
+          [
+            "MAR 30",
+            "PUBLISHED ON REJECTION, WRITTEN WHEN THINGS WERE NOT GOING HER WAY"
+          ],
+          [
+            "MAR 31",
+            "I'M AT MY LIMIT, EMOTIONAL OR CLAUDE? DREW 502.6K VIEWS AND 714 BOOKMARKS"
+          ]
+        ],
+        "title": "march, finding her people"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-26_2037040318097612914_0_photo.jpg",
+          "media/2026-03/2026-03-24_2036283652443906334_0_video.jpg",
+          "media/2026-03/2026-03-31_2039066089548845478_1_photo.jpg"
+        ],
+        "days": {
+          "19": {
+            "has_post": true,
+            "media": "media/derived/cal_03_19_fit.jpg",
+            "note": "Sam Altman quote btw",
+            "caption": "Sam Altman quote"
+          },
+          "20": {
+            "has_post": true,
+            "media": "media/2026-03/2026-03-20_2035101427857518736_3_photo.jpg",
+            "note": "The new character in season 5",
+            "caption": "Very Online"
+          },
+          "21": {
+            "has_post": true,
+            "media": "",
+            "note": "A 4 year old with his own Rimowa"
+          },
+          "23": {
+            "has_post": true,
+            "media": "",
+            "note": "Rip Tolstoy, you would have hated AGI"
+          },
+          "24": {
+            "has_post": true,
+            "media": "media/2026-03/2026-03-24_2036283652443906334_0_video.jpg",
+            "note": "Always good to reunite with a friend",
+            "caption": "Reunited"
+          },
+          "25": {
+            "has_post": true,
+            "media": "",
+            "note": "LA pays for FaceTune, SF pays for Claude"
+          },
+          "26": {
+            "has_post": true,
+            "media": "media/2026-03/2026-03-26_2037040318097612914_0_photo.jpg",
+            "note": "Call your mom every day",
+            "caption": "Golden Gate"
+          },
+          "27": {
+            "has_post": true,
+            "media": "media/2026-03/2026-03-27_2037409440455151627_0_photo.jpg",
+            "note": "After a day of shareholder value",
+            "caption": "Nap time"
+          },
+          "29": {
+            "has_post": true,
+            "media": "",
+            "note": "I'm a big fan of this"
+          },
+          "30": {
+            "has_post": true,
+            "media": "",
+            "note": "Wrote On Rejection, 28.6K views"
+          },
+          "31": {
+            "has_post": true,
+            "media": "media/derived/cal_03_31_darkcap.jpg",
+            "note": "I'm at my limit, emotional or Claude?",
+            "caption": "Camera roll"
+          }
+        },
+        "offline_notes": {
+          "13": "On Rejection, written a while back"
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "finding home in san francisco",
+        "sub": "milk tea, mutuals met in real life, and a city that felt like a town hall",
+        "hero_num": "132.1K",
+        "hero_label": "views on her april top post · 523 bookmarks for HK milk tea",
+        "hits": [
+          {
+            "date": "APR 19",
+            "text": "\"found the best HK milk tea and rice noodles in SF i'm levitating\"",
+            "stat": "132,117 views · 2,210 likes · 523 bookmarks"
+          },
+          {
+            "date": "APR 25",
+            "text": "\"I love meeting someone IRL and finding out we already follow each other on X, it really is a little town hall here\"",
+            "stat": "35,762 views · 205 likes"
+          },
+          {
+            "date": "APR 24",
+            "text": "\"move to sf and enjoy your life\"",
+            "stat": "12,855 views · 180 likes"
+          }
+        ],
+        "mantra": {
+          "quote": "\"Twitter is feeling a lot more like Reddit these days and I don't know how I feel about it\"",
+          "meta": "April 25"
+        },
+        "footer_rows": [
+          [
+            "April 22",
+            "Met mutuals, ate Peking duck pizza, had the best night"
+          ],
+          [
+            "April 27",
+            "Visited the very first Blue Bottle coffee"
+          ],
+          [
+            "April totals",
+            "22 highlights · 269.4K views · 602 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-19_2046005040704573757_0_photo.jpg",
+          "media/2026-04/2026-04-24_2047821457506590982_0_photo.jpg",
+          "media/2026-04/2026-04-22_2046811226383217132_0_photo.jpg"
+        ],
+        "days": {
+          "18": {
+            "has_post": true,
+            "media": "",
+            "note": "When ARR was just something pirates said"
+          },
+          "19": {
+            "has_post": true,
+            "media": "media/2026-04/2026-04-19_2046005040704573757_0_photo.jpg",
+            "note": "Best HK milk tea and rice noodles in SF",
+            "caption": "HK milk tea"
+          },
+          "21": {
+            "has_post": true,
+            "media": "",
+            "note": "How it feels to be a woman over 26 on X"
+          },
+          "22": {
+            "has_post": true,
+            "media": "media/2026-04/2026-04-22_2046811226383217132_0_photo.jpg",
+            "note": "Met mutuals, ate Peking duck pizza",
+            "caption": "Jazz night"
+          },
+          "23": {
+            "has_post": true,
+            "media": "media/2026-04/2026-04-23_2047186261409210370_0_photo.jpg",
+            "note": "Only person talking in the group chat",
+            "caption": "Group chat"
+          },
+          "24": {
+            "has_post": true,
+            "media": "media/2026-04/2026-04-24_2047821457506590982_0_photo.jpg",
+            "note": "Move to SF and enjoy your life",
+            "caption": "Corgi neon"
+          },
+          "25": {
+            "has_post": true,
+            "media": "",
+            "note": "X is a little town hall, meeting IRL"
+          },
+          "27": {
+            "has_post": true,
+            "media": "media/2026-04/2026-04-27_2048581810217796077_0_photo.jpg",
+            "note": "Went to the very first Blue Bottle",
+            "caption": "Blue Bottle"
+          },
+          "28": {
+            "has_post": true,
+            "media": "",
+            "note": "Ways to say someone has it: aura"
+          },
+          "29": {
+            "has_post": true,
+            "media": "",
+            "note": "Love this photo of the Corgi crew"
+          },
+          "30": {
+            "has_post": true,
+            "media": "media/2026-04/2026-04-30_2049705570312364221_0_photo.jpg",
+            "note": "Holding down the ratio at an SF event",
+            "caption": "SF event"
+          }
+        },
+        "offline_notes": {
+          "12": "SF milk tea and Corgi neon"
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "MAY 2026 · 23 HIGHLIGHTS",
+        "top_right": "366.1K VIEWS · 3,821 LIKES",
+        "photo": "media/2026-05/2026-05-20_2056935252745200119_0_photo.jpg",
+        "mid_caption": "Corgi started free bus lines in SF, and on May 20 she told everyone it was a permanent shuttle.",
+        "bot_label": "MAY 31 · 36.5K VIEWS · 423 LIKES",
+        "center_quote": "\"I just want to be rich so i can run a cute bookstore that loses 10k a month and not care\""
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-20_2056935252745200119_0_photo.jpg",
+          "media/2026-05/2026-05-16_2055783387919741027_0_video.jpg",
+          "media/2026-05/2026-05-28_2059801781216158173_1_photo.jpg"
+        ],
+        "days": {
+          "16": {
+            "has_post": true,
+            "media": "media/2026-05/2026-05-16_2055783387919741027_0_video.jpg",
+            "note": "Top down, perfect weather, great day",
+            "caption": "Top down day"
+          },
+          "18": {
+            "has_post": true,
+            "media": "media/2026-05/2026-05-18_2056433412890861844_0_photo.jpg",
+            "note": "Grocery stores need boba straws",
+            "caption": "Boba straws"
+          },
+          "19": {
+            "has_post": true,
+            "media": "media/2026-05/2026-05-19_2056809479438745642_0_photo.jpg",
+            "note": "The art museum will heal you",
+            "caption": "Art museum"
+          },
+          "20": {
+            "has_post": true,
+            "media": "media/2026-05/2026-05-20_2056935252745200119_0_photo.jpg",
+            "note": "Corgi free bus lines in SF, 164K views",
+            "caption": "Corgi bus"
+          },
+          "21": {
+            "has_post": true,
+            "media": "",
+            "note": "You never know who is reading your posts"
+          },
+          "22": {
+            "has_post": true,
+            "media": "media/2026-05/2026-05-22_2057658563934523679_0_photo.jpg",
+            "note": "A friend from LA meets my SF people",
+            "caption": "Tenderloin take"
+          },
+          "23": {
+            "has_post": true,
+            "media": "",
+            "note": "Talent is common, urgency and loyalty rare"
+          },
+          "25": {
+            "has_post": true,
+            "media": "media/2026-05/2026-05-25_2058751840070811789_2_photo.jpg",
+            "note": "All the Tumblr girls have Substacks now",
+            "caption": "Art everywhere"
+          },
+          "26": {
+            "has_post": true,
+            "media": "",
+            "note": "Bids, the unit of emotional connection"
+          },
+          "27": {
+            "has_post": true,
+            "media": "media/2026-05/2026-05-27_2059424353868194202_0_photo.jpg",
+            "note": "Hosting an event with Solana at Corgi",
+            "caption": "Solana x Corgi"
+          },
+          "28": {
+            "has_post": true,
+            "media": "media/2026-05/2026-05-28_2059801781216158173_1_photo.jpg",
+            "note": "Genuinely love my job and my people",
+            "caption": "Our team"
+          },
+          "30": {
+            "has_post": true,
+            "media": "",
+            "note": "This will heal me"
+          },
+          "31": {
+            "has_post": true,
+            "media": "media/2026-05/2026-05-31_2060968132999872912_0_photo.jpg",
+            "note": "Rich enough for a cute bookstore",
+            "caption": "EF group photo"
+          }
+        },
+        "offline_notes": {
+          "11": "Free Corgi buses across SF"
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/2026-06/2026-06-21_2068543538233491712_1_photo.jpg",
+        "headline1": "june, looking back",
+        "headline2": "to family roots and out to the world cup",
+        "widget_title": "JUNE 2026 · HIGHLIGHTS",
+        "big_stat": "20 posts",
+        "rows": [
+          [
+            "Jun 18",
+            "Rang the Closing Bell at Cboe with Corgi Funds"
+          ],
+          [
+            "Jun 21",
+            "Family ancestral home listed as UNESCO site (32.3K views)"
+          ],
+          [
+            "Jun 23",
+            "First time watching the World Cup live"
+          ],
+          [
+            "June totals",
+            "156.0K views · 2,728 likes · 13 active days"
+          ]
+        ],
+        "bottom_note": "roots in china, a bell in new york, a world cup in the stands"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-21_2068543538233491712_1_photo.jpg",
+          "media/2026-06/2026-06-23_2069347118729609312_0_photo.jpg",
+          "media/2026-06/2026-06-18_2067727537766044045_1_photo.jpg"
+        ],
+        "days": {
+          "14": {
+            "has_post": true,
+            "media": "",
+            "note": "Taylor Swift launching her own label soon"
+          },
+          "15": {
+            "has_post": true,
+            "media": "",
+            "note": "Overheard at Corgi Cafe, Fable returns"
+          },
+          "16": {
+            "has_post": true,
+            "media": "media/2026-06/2026-06-16_2066780489953026149_0_photo.jpg",
+            "note": "An old couple at the art museum",
+            "caption": "Museum couple"
+          },
+          "17": {
+            "has_post": true,
+            "media": "media/2026-06/2026-06-17_2067042583633940968_0_photo.jpg",
+            "note": "Board games as vintage bookshelves",
+            "caption": "Board games"
+          },
+          "18": {
+            "has_post": true,
+            "media": "media/2026-06/2026-06-18_2067727537766044045_1_photo.jpg",
+            "note": "Rang the Closing Bell at Cboe",
+            "caption": "Closing Bell"
+          },
+          "21": {
+            "has_post": true,
+            "media": "media/2026-06/2026-06-21_2068543538233491712_1_photo.jpg",
+            "note": "Ancestral home is a UNESCO site",
+            "caption": "Ancestral home"
+          },
+          "22": {
+            "has_post": true,
+            "media": "",
+            "note": "Calling friends out of the blue"
+          },
+          "23": {
+            "has_post": true,
+            "media": "media/2026-06/2026-06-23_2069347118729609312_0_photo.jpg",
+            "note": "First time watching the World Cup live",
+            "caption": "World Cup live"
+          },
+          "24": {
+            "has_post": true,
+            "media": "media/derived/cal_06_24_watchparty_fit.jpg",
+            "note": "Hosting a World Cup watch party",
+            "caption": "Watch party"
+          },
+          "26": {
+            "has_post": true,
+            "media": "media/derived/cal_06_26_tomosapien_fit.jpg",
+            "note": "In a citizen of Tomo",
+            "caption": "Tomosapien"
+          },
+          "28": {
+            "has_post": true,
+            "media": "media/2026-06/2026-06-28_2071318246175973500_0_photo.jpg",
+            "note": "A photobooth hates to see us coming",
+            "caption": "Photobooth"
+          },
+          "29": {
+            "has_post": true,
+            "media": "",
+            "note": "Charlie's angel investors"
+          },
+          "30": {
+            "has_post": true,
+            "media": "media/2026-06/2026-06-30_2071825292184981801_0_photo.jpg",
+            "note": "Baby Napoleon in the Chicago office",
+            "caption": "Baby Napoleon"
+          }
+        },
+        "offline_notes": {
+          "10": "Ancestral home, UNESCO listed"
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the people she built beside",
+        "sub": "coworkers, founders and mutuals she thanked out loud",
+        "hero_num": "355.9K",
+        "hero_label": "july views · 23 highlights · 190 bookmarks",
+        "rows": [
+          {
+            "lead": "Corgi team",
+            "title": "The coworkers she genuinely loved",
+            "detail": "May 28: genuinely love my job and all the people i work with"
+          },
+          {
+            "lead": "Founders",
+            "title": "Nico, Emily and the three corgis at HQ",
+            "detail": "Hosting YC S26, events and the Corgi Times all summer"
+          },
+          {
+            "lead": "Mutuals",
+            "title": "The online friends she met in real life",
+            "detail": "April 22: met twitter mutuals and had the best night"
+          },
+          {
+            "lead": "Events",
+            "title": "Curated events and the people who tell stories",
+            "detail": "July 28: i love curated events and i love storytellers"
+          }
+        ],
+        "footer_rows": [
+          [
+            "July top post",
+            "Make time for wellness, or be forced to make time for illness (49.2K views)"
+          ],
+          [
+            "July 29",
+            "X Article: the race beneath the same sun. (35.1K views)"
+          ],
+          [
+            "July totals",
+            "{month_active_days:07} active days · 4,133 likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-22_2079808110777307608_2_photo.jpg",
+          "media/2026-07/2026-07-27_2081560024481218808_1_photo.jpg",
+          "media/2026-07/2026-07-30_2082664784256967050_2_photo.jpg"
+        ],
+        "days": {
+          "21": {
+            "has_post": true,
+            "media": "",
+            "note": "We want to uplift local artists"
+          },
+          "22": {
+            "has_post": true,
+            "media": "media/2026-07/2026-07-22_2079808110777307608_2_photo.jpg",
+            "note": "What was life before Luma",
+            "caption": "Fluidstack"
+          },
+          "24": {
+            "has_post": true,
+            "media": "",
+            "note": "I'm the fastest replier I know"
+          },
+          "25": {
+            "has_post": true,
+            "media": "",
+            "note": "Make time for wellness, or illness will"
+          },
+          "26": {
+            "has_post": true,
+            "media": "media/2026-07/2026-07-26_2081169945778688254_0_photo.jpg",
+            "note": "Come say hi at YC Startup School",
+            "caption": "YC badge"
+          },
+          "27": {
+            "has_post": true,
+            "media": "media/2026-07/2026-07-27_2081560024481218808_0_photo.jpg",
+            "note": "Browsed the Geffen Galleries at LACMA",
+            "caption": "LACMA"
+          },
+          "28": {
+            "has_post": true,
+            "media": "media/2026-07/2026-07-28_2081974508324557000_0_photo.jpg",
+            "note": "I love curated events and storytellers",
+            "caption": "Curated events"
+          },
+          "29": {
+            "has_post": true,
+            "media": "",
+            "note": "Wrote the race beneath the same sun"
+          },
+          "30": {
+            "has_post": true,
+            "media": "media/2026-07/2026-07-30_2082664784256967050_2_photo.jpg",
+            "note": "Who said there isn't good food in SF?",
+            "caption": "SF food"
+          },
+          "31": {
+            "has_post": true,
+            "media": "media/2026-07/2026-07-31_2083075291128480006_0_video.jpg",
+            "note": "Work is never normal, and I love it",
+            "caption": "Mini golf"
+          }
+        },
+        "offline_notes": {
+          "14": "Curated events and storytellers"
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "august, the brand builder at work",
+        "sub": "openings, features and a claw machine full of penguins",
+        "hero_num": "220.5K",
+        "hero_label": "august views · 19 highlights · 3,732 likes",
+        "rows": [
+          {
+            "lead": "Aug 22",
+            "title": "Corgi NY opening drew a crazy line",
+            "detail": "Live music, free merch and an open tab next door (35.6K views)"
+          },
+          {
+            "lead": "Aug 23",
+            "title": "Nikkei came to the office",
+            "detail": "Featuring the founders on rebuilding the insurance industry"
+          },
+          {
+            "lead": "Aug 27",
+            "title": "Explaining insurance and cafes, again",
+            "detail": "me telling people about the insurance side and how it's related to cafes"
+          },
+          {
+            "lead": "Aug 28",
+            "title": "Pudgy Penguins x Corgi claw machine",
+            "detail": "Come adopt a pengu (21.8K views)"
+          }
+        ],
+        "footer_rows": [
+          [
+            "August top post",
+            "white guys in sf be like (55.9K views)"
+          ],
+          [
+            "August totals",
+            "{month_active_days:08} active days · 142 bookmarks"
+          ],
+          [
+            "Replies received",
+            "{month_replies:08}"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-22_2091178644689293789_0_photo.jpg",
+          "media/2026-08/2026-08-26_2092478543058120894_0_photo.jpg",
+          "media/2026-08/2026-08-28_2093433877872484531_0_photo.jpg"
+        ],
+        "days": {
+          "22": {
+            "has_post": true,
+            "media": "media/2026-08/2026-08-22_2091178644689293789_0_photo.jpg",
+            "note": "Corgi NY opening line was crazy",
+            "caption": "NYC opening"
+          },
+          "23": {
+            "has_post": true,
+            "media": "media/derived/cal_08_23_nikkei_fit.jpg",
+            "note": "Call your parents, tell them you love them",
+            "caption": "Nikkei feature"
+          },
+          "24": {
+            "has_post": true,
+            "media": "",
+            "note": "Happy birthday to our top closer"
+          },
+          "25": {
+            "has_post": true,
+            "media": "",
+            "note": "The best and worst place to be online"
+          },
+          "26": {
+            "has_post": true,
+            "media": "media/2026-08/2026-08-26_2092478543058120894_0_photo.jpg",
+            "note": "Walked past Pokemon World Championships",
+            "caption": "Pokemon Worlds"
+          },
+          "27": {
+            "has_post": true,
+            "media": "media/2026-08/2026-08-27_2092950766499610633_0_photo.jpg",
+            "note": "I really love cancelling async meetings",
+            "caption": "Dostoevsky quote"
+          },
+          "28": {
+            "has_post": true,
+            "media": "media/2026-08/2026-08-28_2093433877872484531_0_photo.jpg",
+            "note": "Pudgy Penguins x Corgi claw machine",
+            "caption": "Claw machine"
+          },
+          "31": {
+            "has_post": true,
+            "media": "",
+            "note": "Happy last day at Apple, Tim"
+          }
+        },
+        "offline_notes": {
+          "15": "NY opening and Pokemon Worlds"
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "lines": [
+          "model in LA",
+          "and model",
+          "in SF are two",
+          "wildly different",
+          "things"
+        ],
+        "detail_photo": "media/2026-09/2026-09-18_2100983043091571081_0_photo.jpg",
+        "main_photo": "media/2026-09/2026-09-20_2101767075907723375_0_photo.jpg",
+        "kicker": "SEPTEMBER 2026 · 23 HIGHLIGHTS · 576.6K VIEWS"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-20_2101767075907723375_0_photo.jpg",
+          "media/2026-09/2026-09-18_2100983043091571081_0_photo.jpg",
+          "media/2026-09/2026-09-23_2102629388466770249_2_photo.jpg"
+        ],
+        "days": {
+          "14": {
+            "has_post": true,
+            "media": "",
+            "note": "I used to be so bad with change"
+          },
+          "15": {
+            "has_post": true,
+            "media": "",
+            "note": "Pepe the frog is so millennial"
+          },
+          "16": {
+            "has_post": true,
+            "media": "",
+            "note": "One wild and precious life on Telegram"
+          },
+          "17": {
+            "has_post": true,
+            "media": "",
+            "note": "Serious places, unserious wifi passwords"
+          },
+          "18": {
+            "has_post": true,
+            "media": "media/2026-09/2026-09-18_2100983043091571081_0_photo.jpg",
+            "note": "Brief mission in NY",
+            "caption": "NY mission"
+          },
+          "19": {
+            "has_post": true,
+            "media": "media/derived/cal_09_19_tolstoy_fit.jpg",
+            "note": "Decided that one must love and work",
+            "caption": "Tolstoy"
+          },
+          "20": {
+            "has_post": true,
+            "media": "media/2026-09/2026-09-20_2101767075907723375_0_photo.jpg",
+            "note": "Taiwanese food is OP",
+            "caption": "Soup dumplings"
+          },
+          "21": {
+            "has_post": true,
+            "media": "",
+            "note": "Barely seeing hashtags anymore, grateful"
+          },
+          "23": {
+            "has_post": true,
+            "media": "media/2026-09/2026-09-23_2102629388466770249_2_photo.jpg",
+            "note": "London days and the Muse squiggle",
+            "caption": "London"
+          },
+          "24": {
+            "has_post": true,
+            "media": "media/2026-09/2026-09-24_2103270434561245220_2_photo.jpg",
+            "note": "Model in LA and model in SF differ",
+            "caption": "Corgi plushies"
+          },
+          "28": {
+            "has_post": true,
+            "media": "media/2026-09/2026-09-28_2104663252877910194_0_photo.jpg",
+            "note": "KFC matcha on the menu is crazy",
+            "caption": "Gorilla mode"
+          },
+          "29": {
+            "has_post": true,
+            "media": "",
+            "note": "Six cities in under two weeks, tired"
+          },
+          "30": {
+            "has_post": true,
+            "media": "media/derived/cal_09_30_pmf_fit.jpg",
+            "note": "Co-hosting a PMF panel at SF Tech Week",
+            "caption": "PMF panel"
+          }
+        },
+        "offline_notes": {
+          "10": "SF, NY, LDN, LA, SF, ATL"
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/2026-10/2026-10-23_2113430525297963426_0_photo.jpg",
+        "search_text": "what did october look like?",
+        "stops": [
+          {
+            "num": "01",
+            "label": "corgi buses",
+            "photo": "media/2026-10/2026-10-23_2113430525297963426_0_photo.jpg"
+          },
+          {
+            "num": "02",
+            "label": "two corgis",
+            "photo": "media/2026-10/2026-10-26_2114698860954279965_0_video.jpg"
+          },
+          {
+            "num": "03",
+            "label": "pancake stack",
+            "photo": "media/2026-10/2026-10-29_2115900406434050157_0_photo.jpg"
+          },
+          {
+            "num": "04",
+            "label": "din tai fung run",
+            "photo": "media/2026-10/2026-10-31_2116374459640943035_0_photo.jpg"
+          }
+        ],
+        "leg_labels": [
+          "Oct 18: things change fast",
+          "grateful, and tired"
+        ],
+        "mantra_note": "Oct 19: \"finally making time to write again :)\""
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-29_2115900406434050157_1_photo.jpg",
+          "media/2026-10/2026-10-23_2113430525297963426_0_photo.jpg",
+          "media/2026-10/2026-10-26_2114698860954279965_0_video.jpg"
+        ],
+        "days": {
+          "18": {
+            "has_post": true,
+            "media": "",
+            "note": "Wrote things change fast, by the window"
+          },
+          "19": {
+            "has_post": true,
+            "media": "",
+            "note": "Finally making time to write again"
+          },
+          "21": {
+            "has_post": true,
+            "media": "",
+            "note": "Let your Instinct be your Muse"
+          },
+          "23": {
+            "has_post": true,
+            "media": "media/2026-10/2026-10-23_2113430525297963426_0_photo.jpg",
+            "note": "Our buses through thick and thin",
+            "caption": "Corgi buses"
+          },
+          "24": {
+            "has_post": true,
+            "media": "",
+            "note": "Closer to mutuals than people I know IRL"
+          },
+          "26": {
+            "has_post": true,
+            "media": "media/2026-10/2026-10-26_2114698860954279965_0_video.jpg",
+            "note": "Miss these two young bucks frolicking",
+            "caption": "Two corgis"
+          },
+          "27": {
+            "has_post": true,
+            "media": "",
+            "note": "Why can't the queen also be a jester?"
+          },
+          "28": {
+            "has_post": true,
+            "media": "",
+            "note": "Drake covering Choosin Texas, crossover"
+          },
+          "29": {
+            "has_post": true,
+            "media": "media/2026-10/2026-10-29_2115900406434050157_1_photo.jpg",
+            "note": "Guinness World Record attempt ready",
+            "caption": "Pancake stack"
+          },
+          "30": {
+            "has_post": true,
+            "media": "media/2026-10/2026-10-30_2116025608526561447_0_photo.jpg",
+            "note": "Stop DMing me about your startup",
+            "caption": "Record attempt"
+          },
+          "31": {
+            "has_post": true,
+            "media": "media/2026-10/2026-10-31_2116374459640943035_0_photo.jpg",
+            "note": "White ppl after eating at Din Tai Fung",
+            "caption": "XLB XLB"
+          }
+        },
+        "offline_notes": {
+          "13": "Making time to write again"
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/nov_reasons_indigo_bg.jpg",
+        "kicker": "NOVEMBER 2026 · 21 HIGHLIGHTS · 13,342 LIKES · 471 BOOKMARKS",
+        "notes": [
+          "will do the whole group project by herself",
+          "thinks wired headphones have infinite aura",
+          "cancels every meeting that could be async",
+          "calls her mom, and wants you to call yours",
+          "dreams of a cute bookstore that loses money",
+          "finds whimsy in a city of ambition"
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-24_2125129350408491295_1_photo.jpg",
+          "media/2026-11/2026-11-27_2126143298830221381_0_photo.jpg",
+          "media/2026-11/2026-11-16_2122422168252199117_0_photo.jpg"
+        ],
+        "days": {
+          "15": {
+            "has_post": true,
+            "media": "media/2026-11/2026-11-15_2122105677560910272_0_video.jpg",
+            "note": "Stars and sparkles on the timeline",
+            "caption": "Starry night"
+          },
+          "16": {
+            "has_post": true,
+            "media": "media/2026-11/2026-11-16_2122422168252199117_0_photo.jpg",
+            "note": "Coffee pop-up at Slush in Helsinki",
+            "caption": "Corgi Cafe"
+          },
+          "17": {
+            "has_post": true,
+            "media": "media/2026-11/2026-11-17_2122672531014386010_0_photo.jpg",
+            "note": "Our pop-up is so cozy",
+            "caption": "Cozy pop-up"
+          },
+          "18": {
+            "has_post": true,
+            "media": "",
+            "note": "Stared at the plane menu for 10 hours"
+          },
+          "19": {
+            "has_post": true,
+            "media": "media/2026-11/2026-11-19_2123353949717799286_0_photo.jpg",
+            "note": "Three startup cafes in under 10 minutes",
+            "caption": "Stripe Press"
+          },
+          "20": {
+            "has_post": true,
+            "media": "media/2026-11/2026-11-20_2123570925752992162_0_video.jpg",
+            "note": "Slush is a megachurch rave",
+            "caption": "Slush lights"
+          },
+          "21": {
+            "has_post": true,
+            "media": "",
+            "note": "Hey man in my inbox means an AI agent"
+          },
+          "22": {
+            "has_post": true,
+            "media": "",
+            "note": "These are just songs i like"
+          },
+          "24": {
+            "has_post": true,
+            "media": "media/2026-11/2026-11-24_2125129350408491295_1_photo.jpg",
+            "note": "Do not listen, SF is gorgeous as always",
+            "caption": "Golden Gate"
+          },
+          "27": {
+            "has_post": true,
+            "media": "media/2026-11/2026-11-27_2126143298830221381_0_photo.jpg",
+            "note": "Joined the patron circle of SF Ballet",
+            "caption": "Ballet"
+          },
+          "28": {
+            "has_post": true,
+            "media": "media/2026-11/2026-11-28_2126535017149112706_1_photo.jpg",
+            "note": "The Lucas Museum is stunning",
+            "caption": "Lucas Museum"
+          },
+          "29": {
+            "has_post": true,
+            "media": "",
+            "note": "Logged on for memes, got ragebaited"
+          },
+          "30": {
+            "has_post": true,
+            "media": "media/derived/cal_11_30_groupproject_fit.jpg",
+            "note": "Whenever I do a group project by myself",
+            "caption": "Group project"
+          }
+        },
+        "offline_notes": {
+          "10": "Slush pop-up in Helsinki"
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "Erika's 2026 in Letters",
+        "rows": [
+          "Q W 2 0 2 6 X E R I K A K",
+          "E C O R G I B L 2 5 4 D M",
+          "R W H I M S Y H 4 . 2 8 M",
+          "I A U R A W J S F L 9 Q P",
+          "K N O O D L E S K 1 0 6 K",
+          "A C L A U D E Y B R A N D",
+          "W L I G H T F I E L D X V",
+          "P T D A D Y 1 3 5 X W D F",
+          "Q B O O K S T O R E M N P",
+          "K V R E J E C T I O N 8 K",
+          "P L S T O L E N D A T A G"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 0,
+            "col": 7,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 8,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 8,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 7,
+            "len": 2,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 9,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 8,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "len": 10,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 6,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "len": 9,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 2,
+            "len": 9,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 8,
+            "len": 4,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 1,
+          "col": 0,
+          "len": 5
+        },
+        "legend_words": "ERIKA · CORGI · WHIMSY · AURA · SF · NOODLES · CLAUDE · BRAND · LIGHTFIELD · BOOKSTORE · REJECTION · STOLEN DATA",
+        "legend_numbers": "254 posts · 135 active days · 4.28M views · 106.4K likes · 4,780 bookmarks · 2026",
+        "strip_left": "December highlights: stolen data love note (156.2K views), joined Lightfield as head of brand marketing, and 8 ways to preserve whimsy.",
+        "strip_right": "17 posts<br/>325.8K views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-19_2134104413849743706_3_photo.jpg",
+          "media/2026-12/2026-12-13_2132021205351932213_0_video.jpg",
+          "media/2026-12/2026-12-04_2128648711727370625_0_photo.jpg"
+        ],
+        "days": {
+          "3": {
+            "has_post": true,
+            "media": "",
+            "note": "Amazing to have 900+ people on here"
+          },
+          "4": {
+            "has_post": true,
+            "media": "media/2026-12/2026-12-04_2128648711727370625_0_photo.jpg",
+            "note": "Wow thanks, the Corgi bus rolls on",
+            "caption": "Corgi bus"
+          },
+          "6": {
+            "has_post": true,
+            "media": "",
+            "note": "Rest in peace Jacky Liang"
+          },
+          "7": {
+            "has_post": true,
+            "media": "",
+            "note": "Porkbun is an insane name for a company"
+          },
+          "8": {
+            "has_post": true,
+            "media": "media/2026-12/2026-12-08_2130159019025375701_0_video.jpg",
+            "note": "The Atelier SF launch",
+            "caption": "Red lounge"
+          },
+          "9": {
+            "has_post": true,
+            "media": "media/2026-12/2026-12-09_2130515141506760988_0_animated_gif.jpg",
+            "note": "Stolen data next to each other, 156K views",
+            "caption": "Neon lights"
+          },
+          "10": {
+            "has_post": true,
+            "media": "media/2026-12/2026-12-10_2131096154410721529_0_photo.jpg",
+            "note": "Thanks to those who saw potential early",
+            "caption": "Early believers"
+          },
+          "11": {
+            "has_post": true,
+            "media": "",
+            "note": "Joined Lightfield as head of brand"
+          },
+          "13": {
+            "has_post": true,
+            "media": "media/2026-12/2026-12-13_2132021205351932213_0_video.jpg",
+            "note": "The water glitters",
+            "caption": "Water glitters"
+          },
+          "15": {
+            "has_post": true,
+            "media": "",
+            "note": "Wrote 8 ways to preserve whimsy"
+          },
+          "18": {
+            "has_post": true,
+            "media": "",
+            "note": "Sick for the fun stuff, healthy otherwise"
+          },
+          "19": {
+            "has_post": true,
+            "media": "media/derived/cal_12_19_darkcap.jpg",
+            "note": "My necklace, made from a Dior charm",
+            "caption": "My necklace"
+          }
+        },
+        "offline_notes": {
+          "21": "Joined Lightfield Dec 11"
+        }
+      }
+    }
+  ],
+  "closing": {
+    "headline_html": "keep the [[whimsy]], keep noticing",
+    "subhead": "From a kitchen table math lesson to a new brand chapter, a year of paying attention.",
+    "photos": [
+      "media/derived/profile_pic_esrgan_x4.png",
+      "media/2026-02/2026-02-18_2023933286167507435_0_photo.jpg",
+      "media/2026-04/2026-04-19_2046005040704573757_0_photo.jpg",
+      "media/2026-11/2026-11-24_2125129350408491295_1_photo.jpg",
+      "media/2026-12/2026-12-19_2134104413849743706_0_photo.jpg"
+    ],
+    "stats": [
+      {
+        "value": "254",
+        "label": "Posts"
+      },
+      {
+        "value": "4.28M",
+        "label": "Views"
+      },
+      {
+        "value": "106.4K",
+        "label": "Likes"
+      },
+      {
+        "value": "4,780",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 22 TO DEC 19, 2026 · 8,580 REPLIES · HIGHLIGHTS"
+  }
+}

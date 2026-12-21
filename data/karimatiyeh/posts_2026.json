@@ -1,0 +1,1756 @@
+{
+ "user": {
+  "created_at": "2009-06-04T21:47:15.000Z",
+  "description": "Cofounder at Ramp (@tryramp) 💳",
+  "entities": {
+   "description": {
+    "mentions": [
+     {
+      "end": 27,
+      "start": 19,
+      "username": "tryramp"
+     }
+    ]
+   },
+   "url": {
+    "urls": [
+     {
+      "display_url": "ramp.com",
+      "end": 23,
+      "expanded_url": "https://ramp.com",
+      "start": 0,
+      "url": "https://t.co/jRulx7bJnF"
+     }
+    ]
+   }
+  },
+  "id": "44734310",
+  "location": "Miami, FL",
+  "name": "Karim Atiyeh",
+  "pinned_post_id": "2079268900215070783",
+  "profile_banner_url": "https://pbs.twimg.com/profile_banners/44734310/1621517847",
+  "profile_image_url": "https://pbs.twimg.com/profile_images/2133346577632645120/Wgi9xLBR_normal.jpg",
+  "protected": false,
+  "public_metrics": {
+   "followers_count": 199573,
+   "following_count": 2205,
+   "like_count": 22158,
+   "listed_count": 204,
+   "media_count": 108,
+   "post_count": 1554
+  },
+  "url": "https://t.co/jRulx7bJnF",
+  "username": "karimatiyeh",
+  "verified": true,
+  "verified_type": "blue"
+ },
+ "total_posts": 49,
+ "pull_mode": "highlights",
+ "posts": [
+  {
+   "created_at": "2026-01-07T16:50:43.000Z",
+   "edit_history_tweet_ids": [
+    "2008944398260949142"
+   ],
+   "id": "2008944398260949142",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 7210,
+    "like_count": 32,
+    "quote_count": 1,
+    "reply_count": 1,
+    "retweet_count": 7
+   },
+   "referenced_tweets": [
+    {
+     "id": "2008924441305043195",
+     "type": "quoted"
+    }
+   ],
+   "text": "Congratulations to the @Lux_Capital crew! We’ve been very lucky to work with them at Ramp over the past couple of years 👌 https://t.co/62QaAFfFuI",
+   "url": "https://x.com/i/status/2008944398260949142",
+   "full_text": "Congratulations to the @Lux_Capital crew! We’ve been very lucky to work with them at Ramp over the past couple of years 👌 https://t.co/62QaAFfFuI"
+  },
+  {
+   "created_at": "2026-01-07T20:41:22.000Z",
+   "edit_history_tweet_ids": [
+    "2009002444697797080"
+   ],
+   "id": "2009002444697797080",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 6532,
+    "like_count": 35,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 1
+   },
+   "referenced_tweets": [
+    {
+     "id": "2008941081971609640",
+     "type": "quoted"
+    }
+   ],
+   "text": "LFG! Very excited to see @GuptaRK22 back on the field &lt;3 https://t.co/DV46iNAHww",
+   "url": "https://x.com/i/status/2009002444697797080",
+   "full_text": "LFG! Very excited to see @GuptaRK22 back on the field &lt;3 https://t.co/DV46iNAHww"
+  },
+  {
+   "created_at": "2026-01-12T21:04:55.000Z",
+   "edit_history_tweet_ids": [
+    "2010820307062345817"
+   ],
+   "id": "2010820307062345817",
+   "public_metrics": {
+    "bookmark_count": 62,
+    "impression_count": 24798,
+    "like_count": 155,
+    "quote_count": 0,
+    "reply_count": 6,
+    "retweet_count": 3
+   },
+   "referenced_tweets": [
+    {
+     "id": "2010728444771074493",
+     "type": "quoted"
+    }
+   ],
+   "text": "Multiplayer by default, Transparent (all threads accessible to all builders), each inspect agent with its own VM, trigger it from wherever you work: Slack, browser, github etc. https://t.co/TayVElQm9n",
+   "url": "https://x.com/i/status/2010820307062345817",
+   "full_text": "Multiplayer by default, Transparent (all threads accessible to all builders), each inspect agent with its own VM, trigger it from wherever you work: Slack, browser, github etc. https://t.co/TayVElQm9n"
+  },
+  {
+   "created_at": "2026-01-22T22:44:51.000Z",
+   "edit_history_tweet_ids": [
+    "2014469335394218154"
+   ],
+   "id": "2014469335394218154",
+   "public_metrics": {
+    "bookmark_count": 68,
+    "impression_count": 121261,
+    "like_count": 890,
+    "quote_count": 4,
+    "reply_count": 38,
+    "retweet_count": 22
+   },
+   "referenced_tweets": [
+    {
+     "id": "2014464614470451527",
+     "type": "quoted"
+    }
+   ],
+   "text": "Presented by Ramp https://t.co/7GopdZsHsR",
+   "url": "https://x.com/i/status/2014469335394218154",
+   "full_text": "Presented by Ramp https://t.co/7GopdZsHsR"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2015532061239435265"
+    ]
+   },
+   "created_at": "2026-01-25T21:08:26.000Z",
+   "edit_history_tweet_ids": [
+    "2015532236959858943"
+   ],
+   "id": "2015532236959858943",
+   "public_metrics": {
+    "bookmark_count": 75,
+    "impression_count": 24997,
+    "like_count": 166,
+    "quote_count": 3,
+    "reply_count": 9,
+    "retweet_count": 8
+   },
+   "text": "1. Finance creates a budget spreadsheet\n2. Spend happens across multiple systems\n3. Someone manually exports data from those systems\n4. They reconcile it against the budget by hand\n5. After a week, the data is already outdated\n👆This is over. Ramp Budgets is here. https://t.co/FWQWHk7lwX",
+   "url": "https://x.com/i/status/2015532236959858943",
+   "full_text": "1. Finance creates a budget spreadsheet\n2. Spend happens across multiple systems\n3. Someone manually exports data from those systems\n4. They reconcile it against the budget by hand\n5. After a week, the data is already outdated\n👆This is over. Ramp Budgets is here. https://t.co/FWQWHk7lwX"
+  },
+  {
+   "created_at": "2026-01-30T17:24:40.000Z",
+   "edit_history_tweet_ids": [
+    "2017287862681567576"
+   ],
+   "id": "2017287862681567576",
+   "public_metrics": {
+    "bookmark_count": 83,
+    "impression_count": 35401,
+    "like_count": 182,
+    "quote_count": 1,
+    "reply_count": 8,
+    "retweet_count": 10
+   },
+   "referenced_tweets": [
+    {
+     "id": "2017126004180078729",
+     "type": "quoted"
+    }
+   ],
+   "text": "We're hiring Team A --&gt; team-a@ramp.com https://t.co/FQz3R7WHkj",
+   "url": "https://x.com/i/status/2017287862681567576",
+   "full_text": "We're hiring Team A --&gt; team-a@ramp.com https://t.co/FQz3R7WHkj"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2020709422469902336"
+    ]
+   },
+   "created_at": "2026-02-09T04:00:44.000Z",
+   "edit_history_tweet_ids": [
+    "2020709425749889200"
+   ],
+   "id": "2020709425749889200",
+   "public_metrics": {
+    "bookmark_count": 4,
+    "impression_count": 23557,
+    "like_count": 167,
+    "quote_count": 0,
+    "reply_count": 5,
+    "retweet_count": 3
+   },
+   "referenced_tweets": [
+    {
+     "id": "2020699266495471659",
+     "type": "quoted"
+    }
+   ],
+   "text": "Here we go! Fixed it for you :) Thanks for making it @zoink https://t.co/cz8CMSa6HS https://t.co/IVMrqLvAMV",
+   "url": "https://x.com/i/status/2020709425749889200",
+   "full_text": "Here we go! Fixed it for you :) Thanks for making it @zoink https://t.co/cz8CMSa6HS https://t.co/IVMrqLvAMV"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2021773358501965826"
+    ]
+   },
+   "created_at": "2026-02-12T02:29:30.000Z",
+   "edit_history_tweet_ids": [
+    "2021773628308664525"
+   ],
+   "id": "2021773628308664525",
+   "public_metrics": {
+    "bookmark_count": 22,
+    "impression_count": 9503,
+    "like_count": 152,
+    "quote_count": 1,
+    "reply_count": 7,
+    "retweet_count": 7
+   },
+   "text": "From a 2015 post by @waitbutwhy. Incredibly prescient https://t.co/wIitY12m4i",
+   "url": "https://x.com/i/status/2021773628308664525",
+   "full_text": "From a 2015 post by @waitbutwhy. Incredibly prescient https://t.co/wIitY12m4i"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2025181362651611136"
+    ]
+   },
+   "created_at": "2026-02-21T12:10:50.000Z",
+   "edit_history_tweet_ids": [
+    "2025181417500541141"
+   ],
+   "id": "2025181417500541141",
+   "public_metrics": {
+    "bookmark_count": 24,
+    "impression_count": 28559,
+    "like_count": 115,
+    "quote_count": 0,
+    "reply_count": 3,
+    "retweet_count": 2
+   },
+   "referenced_tweets": [
+    {
+     "id": "2024936195881570620",
+     "type": "quoted"
+    }
+   ],
+   "text": "Silicon Valley was so ahead of its time 😂 https://t.co/luuvUtqpxw https://t.co/SfNLuFKI7M",
+   "url": "https://x.com/i/status/2025181417500541141",
+   "full_text": "Silicon Valley was so ahead of its time 😂 https://t.co/luuvUtqpxw https://t.co/SfNLuFKI7M"
+  },
+  {
+   "created_at": "2026-02-24T17:49:51.000Z",
+   "edit_history_tweet_ids": [
+    "2026353895690105152"
+   ],
+   "id": "2026353895690105152",
+   "public_metrics": {
+    "bookmark_count": 18,
+    "impression_count": 22769,
+    "like_count": 153,
+    "quote_count": 2,
+    "reply_count": 10,
+    "retweet_count": 3
+   },
+   "text": "We have AGI. But GitHub can’t stay up.\n92.7% uptime over the past 90 days = ~6.5 days down.\nIs it just us, or has reliability deteriorated significantly? https://t.co/falSAv2ENG",
+   "url": "https://x.com/i/status/2026353895690105152",
+   "full_text": "We have AGI. But GitHub can’t stay up.\n92.7% uptime over the past 90 days = ~6.5 days down.\nIs it just us, or has reliability deteriorated significantly? https://t.co/falSAv2ENG"
+  },
+  {
+   "created_at": "2026-03-04T18:07:18.000Z",
+   "edit_history_tweet_ids": [
+    "2029257392819478923"
+   ],
+   "id": "2029257392819478923",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 6591,
+    "like_count": 57,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 1
+   },
+   "referenced_tweets": [
+    {
+     "id": "2029220898302033948",
+     "type": "quoted"
+    }
+   ],
+   "text": "Congrats to the relentless @m_franceschetti and  @eightsleep team and a big thank you for contributions to @tryramp though your incredible contributions to my quality of sleep ❤️ https://t.co/Lk2TLjcYRO",
+   "url": "https://x.com/i/status/2029257392819478923",
+   "full_text": "Congrats to the relentless @m_franceschetti and  @eightsleep team and a big thank you for contributions to @tryramp though your incredible contributions to my quality of sleep ❤️ https://t.co/Lk2TLjcYRO"
+  },
+  {
+   "created_at": "2026-03-11T20:48:16.000Z",
+   "edit_history_tweet_ids": [
+    "2031834616869306861"
+   ],
+   "id": "2031834616869306861",
+   "public_metrics": {
+    "bookmark_count": 15,
+    "impression_count": 42530,
+    "like_count": 70,
+    "quote_count": 0,
+    "reply_count": 8,
+    "retweet_count": 3
+   },
+   "referenced_tweets": [
+    {
+     "id": "2031792565066891555",
+     "type": "quoted"
+    }
+   ],
+   "text": "curl -X POST https://t.co/v2PFjPOwwp -d website=https://t.co/yzcMih9vWg -d email=you@yoursite.com https://t.co/HADTbqksAJ",
+   "url": "https://x.com/i/status/2031834616869306861",
+   "full_text": "curl -X POST https://t.co/v2PFjPOwwp -d website=https://t.co/yzcMih9vWg -d email=you@yoursite.com https://t.co/HADTbqksAJ"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2032919382373113856"
+    ]
+   },
+   "created_at": "2026-03-14T20:40:47.000Z",
+   "edit_history_tweet_ids": [
+    "2032919894962876484"
+   ],
+   "id": "2032919894962876484",
+   "public_metrics": {
+    "bookmark_count": 24,
+    "impression_count": 31147,
+    "like_count": 221,
+    "quote_count": 3,
+    "reply_count": 17,
+    "retweet_count": 9
+   },
+   "referenced_tweets": [
+    {
+     "id": "2032426459500024237",
+     "type": "quoted"
+    }
+   ],
+   "text": "I grew up in Lebanon. My wife is Swiss. Half my family is French🥖  + Swiss🫕 and I spend a lot of time in Europe.\nEurope has incredible builders — many of them work at Ramp.\n\nBut building companies there is still far more painful than it should be.\nI’ve always wanted to see https://t.co/Bgit8SrpYF https://t.co/wawws5LAt7",
+   "url": "https://x.com/i/status/2032919894962876484",
+   "note_tweet": {
+    "text": "I grew up in Lebanon. My wife is Swiss. Half my family is French🥖  + Swiss🫕 and I spend a lot of time in Europe.\nEurope has incredible builders — many of them work at Ramp.\n\nBut building companies there is still far more painful than it should be.\nI’ve always wanted to see Europe move as fast as the US.\n\nYesterday we announced Ramp’s expansion into the UK and EU with the acquisition of Billhop.\n\nLet’s help make that happen."
+   },
+   "full_text": "I grew up in Lebanon. My wife is Swiss. Half my family is French🥖  + Swiss🫕 and I spend a lot of time in Europe.\nEurope has incredible builders — many of them work at Ramp.\n\nBut building companies there is still far more painful than it should be.\nI’ve always wanted to see Europe move as fast as the US.\n\nYesterday we announced Ramp’s expansion into the UK and EU with the acquisition of Billhop.\n\nLet’s help make that happen."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2033537387469438977"
+    ]
+   },
+   "created_at": "2026-03-16T13:36:00.000Z",
+   "edit_history_tweet_ids": [
+    "2033537770665181630",
+    "2033538960736034908"
+   ],
+   "id": "2033537770665181630",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 225,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "text": "&gt; Find a team that’s been obsessively solving a painful problem for years (guest travel)\n&gt; Give them a bigger platform\n&gt; Let them keep building\nThat's the whole playbook. Welcome to Ramp, Juno! @juno https://t.co/cMdwuPhIOK",
+   "url": "https://x.com/i/status/2033537770665181630",
+   "full_text": "&gt; Find a team that’s been obsessively solving a painful problem for years (guest travel)\n&gt; Give them a bigger platform\n&gt; Let them keep building\nThat's the whole playbook. Welcome to Ramp, Juno! @juno https://t.co/cMdwuPhIOK"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2033537387469438977"
+    ]
+   },
+   "created_at": "2026-03-16T13:40:44.000Z",
+   "edit_history_tweet_ids": [
+    "2033537770665181630",
+    "2033538960736034908"
+   ],
+   "id": "2033538960736034908",
+   "public_metrics": {
+    "bookmark_count": 90,
+    "impression_count": 44981,
+    "like_count": 380,
+    "quote_count": 8,
+    "reply_count": 14,
+    "retweet_count": 14
+   },
+   "text": "&gt; Find a team that’s been obsessively solving a painful problem for years (guest travel)\n&gt; Give them a bigger platform\n&gt; Let them keep building\nThat's the whole playbook. Welcome to Ramp, Juno! https://t.co/w8STqfa94G",
+   "url": "https://x.com/i/status/2033538960736034908",
+   "full_text": "&gt; Find a team that’s been obsessively solving a painful problem for years (guest travel)\n&gt; Give them a bigger platform\n&gt; Let them keep building\nThat's the whole playbook. Welcome to Ramp, Juno! https://t.co/w8STqfa94G"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2035509464602652672"
+    ]
+   },
+   "created_at": "2026-03-22T00:10:59.000Z",
+   "edit_history_tweet_ids": [
+    "2035509510538715427"
+   ],
+   "id": "2035509510538715427",
+   "public_metrics": {
+    "bookmark_count": 25,
+    "impression_count": 93754,
+    "like_count": 476,
+    "quote_count": 3,
+    "reply_count": 24,
+    "retweet_count": 10
+   },
+   "referenced_tweets": [
+    {
+     "id": "2035448598909886830",
+     "type": "quoted"
+    }
+   ],
+   "text": "Funny you mention lemonade stands. My kids just launched theirs on Ramp. $5K ARR after day one. Currently raising a Series A.\n\nInvestors: DM me. They're very serious about unit economics. Margins on lemonade are unreal. Fully vertically integrated with lemons growing in the https://t.co/l2HAw3FkpW https://t.co/K9DgguYFoO",
+   "url": "https://x.com/i/status/2035509510538715427",
+   "note_tweet": {
+    "text": "Funny you mention lemonade stands. My kids just launched theirs on Ramp. $5K ARR after day one. Currently raising a Series A.\n\nInvestors: DM me. They're very serious about unit economics. Margins on lemonade are unreal. Fully vertically integrated with lemons growing in the backyard."
+   },
+   "full_text": "Funny you mention lemonade stands. My kids just launched theirs on Ramp. $5K ARR after day one. Currently raising a Series A.\n\nInvestors: DM me. They're very serious about unit economics. Margins on lemonade are unreal. Fully vertically integrated with lemons growing in the backyard."
+  },
+  {
+   "created_at": "2026-03-23T23:05:31.000Z",
+   "edit_history_tweet_ids": [
+    "2036217811064791246"
+   ],
+   "id": "2036217811064791246",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 5736,
+    "like_count": 75,
+    "quote_count": 1,
+    "reply_count": 6,
+    "retweet_count": 1
+   },
+   "referenced_tweets": [
+    {
+     "id": "2036165188899012655",
+     "type": "quoted"
+    }
+   ],
+   "text": "The Ramp Labs team is on 🔥 https://t.co/RrlgwQ1p3P",
+   "url": "https://x.com/i/status/2036217811064791246",
+   "full_text": "The Ramp Labs team is on 🔥 https://t.co/RrlgwQ1p3P"
+  },
+  {
+   "created_at": "2026-03-29T17:32:47.000Z",
+   "edit_history_tweet_ids": [
+    "2038308399532695673"
+   ],
+   "id": "2038308399532695673",
+   "in_reply_to_user_id": "275012622",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 14480,
+    "like_count": 34,
+    "quote_count": 1,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "referenced_tweets": [
+    {
+     "id": "2038231966114521535",
+     "type": "quoted"
+    }
+   ],
+   "text": "@rick_gerson is a legend 👌👌 https://t.co/ybxDRa8A9p",
+   "url": "https://x.com/i/status/2038308399532695673",
+   "full_text": "@rick_gerson is a legend 👌👌 https://t.co/ybxDRa8A9p"
+  },
+  {
+   "created_at": "2026-03-31T17:26:22.000Z",
+   "edit_history_tweet_ids": [
+    "2039031563577352674"
+   ],
+   "id": "2039031563577352674",
+   "public_metrics": {
+    "bookmark_count": 114,
+    "impression_count": 117389,
+    "like_count": 461,
+    "quote_count": 3,
+    "reply_count": 8,
+    "retweet_count": 16
+   },
+   "referenced_tweets": [
+    {
+     "id": "2039000539476713808",
+     "type": "quoted"
+    }
+   ],
+   "text": "5 minutes into meeting John he told me he wanted to start his own company. I told him Ramp was the best place to learn first. He took that seriously- built 0-&gt;1 products, ran hiring processes, operated like a founder from day one. A real builder and extremely high slope.\n\nNow https://t.co/GOvyZNoEBU",
+   "url": "https://x.com/i/status/2039031563577352674",
+   "note_tweet": {
+    "text": "5 minutes into meeting John he told me he wanted to start his own company. I told him Ramp was the best place to learn first. He took that seriously- built 0->1 products, ran hiring processes, operated like a founder from day one. A real builder and extremely high slope.\n\nNow Ramp is a Crosby customer. We're defined by speed and Crosby is the first law firm that actually matches it.\n\nNot surprised at all!"
+   },
+   "full_text": "5 minutes into meeting John he told me he wanted to start his own company. I told him Ramp was the best place to learn first. He took that seriously- built 0->1 products, ran hiring processes, operated like a founder from day one. A real builder and extremely high slope.\n\nNow Ramp is a Crosby customer. We're defined by speed and Crosby is the first law firm that actually matches it.\n\nNot surprised at all!"
+  },
+  {
+   "created_at": "2026-04-07T19:18:00.000Z",
+   "edit_history_tweet_ids": [
+    "2041596369777889569"
+   ],
+   "id": "2041596369777889569",
+   "public_metrics": {
+    "bookmark_count": 23,
+    "impression_count": 18187,
+    "like_count": 100,
+    "quote_count": 0,
+    "reply_count": 11,
+    "retweet_count": 9
+   },
+   "referenced_tweets": [
+    {
+     "id": "2041537264166088816",
+     "type": "quoted"
+    }
+   ],
+   "text": "Everyone's debating whether to tokenmaxx or not.\nNobody's asking the more basic question: do you even know what you're spending? How are you projecting it? \nRamp data: 4x growth in AI spend YoY.  $1T+ market in 2026. Most companies: \"it's in the cloud budget somewhere.\"\nThe CFO's https://t.co/rUTOXi84Is",
+   "url": "https://x.com/i/status/2041596369777889569",
+   "note_tweet": {
+    "text": "Everyone's debating whether to tokenmaxx or not.\nNobody's asking the more basic question: do you even know what you're spending? How are you projecting it? \nRamp data: 4x growth in AI spend YoY.  $1T+ market in 2026. Most companies: \"it's in the cloud budget somewhere.\"\nThe CFO's AI reckoning is coming. Fast."
+   },
+   "full_text": "Everyone's debating whether to tokenmaxx or not.\nNobody's asking the more basic question: do you even know what you're spending? How are you projecting it? \nRamp data: 4x growth in AI spend YoY.  $1T+ market in 2026. Most companies: \"it's in the cloud budget somewhere.\"\nThe CFO's AI reckoning is coming. Fast."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2042326027976728576"
+    ]
+   },
+   "created_at": "2026-04-09T19:37:39.000Z",
+   "edit_history_tweet_ids": [
+    "2042326092695159167"
+   ],
+   "id": "2042326092695159167",
+   "public_metrics": {
+    "bookmark_count": 29,
+    "impression_count": 34259,
+    "like_count": 118,
+    "quote_count": 10,
+    "reply_count": 9,
+    "retweet_count": 9
+   },
+   "referenced_tweets": [
+    {
+     "id": "2042301227610919055",
+     "type": "quoted"
+    }
+   ],
+   "text": "The same force driving your growth is your least-governed cost. You can tell me your AWS bill to the penny. Break it down by service, by team, by environment. You've been doing it for a decade.\nYour AI bill? You're guessing.\n\nNo tool in the market connects token-level usage, https://t.co/g4QaFPilJd https://t.co/DYDAdCvB1l",
+   "url": "https://x.com/i/status/2042326092695159167",
+   "note_tweet": {
+    "text": "The same force driving your growth is your least-governed cost. You can tell me your AWS bill to the penny. Break it down by service, by team, by environment. You've been doing it for a decade.\nYour AI bill? You're guessing.\n\nNo tool in the market connects token-level usage, invoice data, and card-level spend. So we built one. \nRamp AI Spend Intelligence is one place to track, govern, understand, and most importantly → optimize your AI spend. \nTry it today."
+   },
+   "full_text": "The same force driving your growth is your least-governed cost. You can tell me your AWS bill to the penny. Break it down by service, by team, by environment. You've been doing it for a decade.\nYour AI bill? You're guessing.\n\nNo tool in the market connects token-level usage, invoice data, and card-level spend. So we built one. \nRamp AI Spend Intelligence is one place to track, govern, understand, and most importantly → optimize your AI spend. \nTry it today."
+  },
+  {
+   "created_at": "2026-04-22T18:23:54.000Z",
+   "edit_history_tweet_ids": [
+    "2047018573340475595"
+   ],
+   "id": "2047018573340475595",
+   "public_metrics": {
+    "bookmark_count": 21,
+    "impression_count": 8874,
+    "like_count": 55,
+    "quote_count": 0,
+    "reply_count": 7,
+    "retweet_count": 2
+   },
+   "referenced_tweets": [
+    {
+     "id": "2046990245263286360",
+     "type": "quoted"
+    }
+   ],
+   "text": "The gap between the people building AI and the people whose work it's supposed to serve is the whole ballgame. Max is one of the few founders actually closing it. 🙌 https://t.co/se6r42Y1OW",
+   "url": "https://x.com/i/status/2047018573340475595",
+   "full_text": "The gap between the people building AI and the people whose work it's supposed to serve is the whole ballgame. Max is one of the few founders actually closing it. 🙌 https://t.co/se6r42Y1OW"
+  },
+  {
+   "conversation_id": "2057233266445275192",
+   "created_at": "2026-05-20T22:53:26.000Z",
+   "edit_history_tweet_ids": [
+    "2057233266445275192"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/ExaAILabs/stat…",
+      "end": 55,
+      "expanded_url": "https://twitter.com/ExaAILabs/status/2057132080317042697",
+      "start": 32,
+      "url": "https://t.co/T0EhZ53tFJ"
+     }
+    ]
+   },
+   "id": "2057233266445275192",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 6,
+    "impression_count": 6652,
+    "like_count": 34,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2057132080317042697",
+     "type": "quoted"
+    }
+   ],
+   "text": "Congratulations 🚀👌 Keep pushing https://t.co/T0EhZ53tFJ",
+   "url": "https://x.com/i/status/2057233266445275192",
+   "full_text": "Congratulations 🚀👌 Keep pushing https://t.co/T0EhZ53tFJ"
+  },
+  {
+   "conversation_id": "2062179254960275932",
+   "created_at": "2026-06-03T14:27:02.000Z",
+   "edit_history_tweet_ids": [
+    "2062179254960275932"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/eglyman/status…",
+      "end": 301,
+      "expanded_url": "https://twitter.com/eglyman/status/2062157392473624653",
+      "start": 278,
+      "url": "https://t.co/E4VvthGnwz"
+     }
+    ]
+   },
+   "id": "2062179254960275932",
+   "lang": "en",
+   "note_tweet": {
+    "text": "The best accounting firms already have the playbooks.\n\nNow they can run them automatically with Ramp Stack.\n\nWe’re launching Ramp Stack: a new way for CPAs to encode their expertise, automate reconciliations, close their clients’ books automatically, and more.\n\nThe result is a continuously improving system that learns from their feedback.\n\nLess manual work. More strategic advice.\n\nTell every CPA you know."
+   },
+   "public_metrics": {
+    "bookmark_count": 12,
+    "impression_count": 11985,
+    "like_count": 95,
+    "quote_count": 0,
+    "reply_count": 8,
+    "retweet_count": 3
+   },
+   "referenced_tweets": [
+    {
+     "id": "2062157392473624653",
+     "type": "quoted"
+    }
+   ],
+   "text": "The best accounting firms already have the playbooks.\n\nNow they can run them automatically with Ramp Stack.\n\nWe’re launching Ramp Stack: a new way for CPAs to encode their expertise, automate reconciliations, close their clients’ books automatically, and more.\n\nThe result is a https://t.co/E4VvthGnwz",
+   "url": "https://x.com/i/status/2062179254960275932",
+   "full_text": "The best accounting firms already have the playbooks.\n\nNow they can run them automatically with Ramp Stack.\n\nWe’re launching Ramp Stack: a new way for CPAs to encode their expertise, automate reconciliations, close their clients’ books automatically, and more.\n\nThe result is a continuously improving system that learns from their feedback.\n\nLess manual work. More strategic advice.\n\nTell every CPA you know."
+  },
+  {
+   "conversation_id": "2062532576179356120",
+   "created_at": "2026-06-04T13:51:00.000Z",
+   "edit_history_tweet_ids": [
+    "2062532576179356120"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 155,
+      "id": "1952461093449674752",
+      "start": 146,
+      "username": "RampLabs"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/eglyman/status…",
+      "end": 301,
+      "expanded_url": "https://twitter.com/eglyman/status/2062526944265048285",
+      "start": 278,
+      "url": "https://t.co/jlQOm9O9kD"
+     }
+    ]
+   },
+   "id": "2062532576179356120",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 155,
+       "id": "1952461093449674752",
+       "start": 146,
+       "username": "RampLabs"
+      }
+     ]
+    },
+    "text": "Most companies slow down at scale.\nRamp is accelerating.\n70,000+ businesses now run on Ramp. AI agents are becoming part of the finance team. And @RampLabs is shipping frontier experiments every week.\nToday: $ 44B.\nThe next chapter of finance will be agentic and we’re building it."
+   },
+   "public_metrics": {
+    "bookmark_count": 29,
+    "impression_count": 53623,
+    "like_count": 216,
+    "quote_count": 3,
+    "reply_count": 20,
+    "retweet_count": 15
+   },
+   "referenced_tweets": [
+    {
+     "id": "2062526944265048285",
+     "type": "quoted"
+    }
+   ],
+   "text": "Most companies slow down at scale.\nRamp is accelerating.\n70,000+ businesses now run on Ramp. AI agents are becoming part of the finance team. And @RampLabs is shipping frontier experiments every week.\nToday: $ 44B.\nThe next chapter of finance will be agentic and we’re building https://t.co/jlQOm9O9kD",
+   "url": "https://x.com/i/status/2062532576179356120",
+   "full_text": "Most companies slow down at scale.\nRamp is accelerating.\n70,000+ businesses now run on Ramp. AI agents are becoming part of the finance team. And @RampLabs is shipping frontier experiments every week.\nToday: $ 44B.\nThe next chapter of finance will be agentic and we’re building it."
+  },
+  {
+   "conversation_id": "2070140283572932942",
+   "created_at": "2026-06-25T13:41:19.000Z",
+   "edit_history_tweet_ids": [
+    "2070140283572932942",
+    "2070142998340382914"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 241,
+      "id": "19285200",
+      "start": 234,
+      "username": "Raulgs"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/eglyman/status…",
+      "end": 300,
+      "expanded_url": "https://twitter.com/eglyman/status/2070137496399155243",
+      "start": 277,
+      "url": "https://t.co/odtJzCtwgB"
+     }
+    ]
+   },
+   "id": "2070140283572932942",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 241,
+       "id": "19285200",
+       "start": 234,
+       "username": "raulgs"
+      }
+     ]
+    },
+    "text": "Eric and I have worked as a team for the past 12 years. This only makes it formal.\nStrategy decisions are increasingly technology and systems-design decisions, and we want the company built around that reality.\n\nStepping in as CTO is @raulgs. Rahul's superpower is being right early. He spots the bet worth making while everyone else is still forming an opinion. A lot of Ramp's best decisions trace back to that instinct, and now it's pointed at the whole technical org.\n\n@HamidDadkhah3 is taking on a new role as Head of Engineering. Hamid cares about what the customer actually achieved, not what we shipped, and he moves things over the line without waiting to be asked twice. Engineering orgs are supposed to slow down as they grow. Hamid takes that as a personal challenge.\n\nSpeed compounds. What used to take a year takes < 1 month now. Glad to have these two running it."
+   },
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1098,
+    "like_count": 27,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2070137496399155243",
+     "type": "quoted"
+    }
+   ],
+   "text": "Eric and I have worked as a team for the past 12 years. This only makes it formal.\nStrategy decisions are increasingly technology and systems-design decisions, and we want the company built around that reality.\n\nStepping in as CTO is @raulgs. Rahul's superpower is being right https://t.co/odtJzCtwgB",
+   "url": "https://x.com/i/status/2070140283572932942",
+   "full_text": "Eric and I have worked as a team for the past 12 years. This only makes it formal.\nStrategy decisions are increasingly technology and systems-design decisions, and we want the company built around that reality.\n\nStepping in as CTO is @raulgs. Rahul's superpower is being right early. He spots the bet worth making while everyone else is still forming an opinion. A lot of Ramp's best decisions trace back to that instinct, and now it's pointed at the whole technical org.\n\n@HamidDadkhah3 is taking on a new role as Head of Engineering. Hamid cares about what the customer actually achieved, not what we shipped, and he moves things over the line without waiting to be asked twice. Engineering orgs are supposed to slow down as they grow. Hamid takes that as a personal challenge.\n\nSpeed compounds. What used to take a year takes < 1 month now. Glad to have these two running it."
+  },
+  {
+   "conversation_id": "2070142998340382914",
+   "created_at": "2026-06-25T13:52:06.000Z",
+   "edit_history_tweet_ids": [
+    "2070140283572932942",
+    "2070142998340382914"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 242,
+      "id": "2933752790",
+      "start": 234,
+      "username": "rahulgs"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/eglyman/status…",
+      "end": 301,
+      "expanded_url": "https://twitter.com/eglyman/status/2070137496399155243",
+      "start": 278,
+      "url": "https://t.co/odtJzCtwgB"
+     }
+    ]
+   },
+   "id": "2070142998340382914",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 242,
+       "id": "2933752790",
+       "start": 234,
+       "username": "rahulgs"
+      }
+     ]
+    },
+    "text": "Eric and I have worked as a team for the past 12 years. This only makes it formal.\nStrategy decisions are increasingly technology and systems-design decisions, and we want the company built around that reality.\n\nStepping in as CTO is @rahulgs. Rahul's superpower is being right early. He spots the bet worth making while everyone else is still forming an opinion. A lot of Ramp's best decisions trace back to that instinct, and now it's pointed at the whole technical org.\n\n@HamidDadkhah3 is taking on a new role as Head of Engineering. Hamid cares about what the customer actually achieved, not what we shipped, and he moves things over the line without waiting to be asked twice. Engineering orgs are supposed to slow down as they grow. Hamid takes that as a personal challenge.\n\nSpeed compounds. What used to take a year takes < 1 month now. Glad to have these two running it."
+   },
+   "public_metrics": {
+    "bookmark_count": 48,
+    "impression_count": 125205,
+    "like_count": 418,
+    "quote_count": 8,
+    "reply_count": 39,
+    "retweet_count": 16
+   },
+   "referenced_tweets": [
+    {
+     "id": "2070137496399155243",
+     "type": "quoted"
+    }
+   ],
+   "text": "Eric and I have worked as a team for the past 12 years. This only makes it formal.\nStrategy decisions are increasingly technology and systems-design decisions, and we want the company built around that reality.\n\nStepping in as CTO is @rahulgs. Rahul's superpower is being right https://t.co/odtJzCtwgB",
+   "url": "https://x.com/i/status/2070142998340382914",
+   "full_text": "Eric and I have worked as a team for the past 12 years. This only makes it formal.\nStrategy decisions are increasingly technology and systems-design decisions, and we want the company built around that reality.\n\nStepping in as CTO is @rahulgs. Rahul's superpower is being right early. He spots the bet worth making while everyone else is still forming an opinion. A lot of Ramp's best decisions trace back to that instinct, and now it's pointed at the whole technical org.\n\n@HamidDadkhah3 is taking on a new role as Head of Engineering. Hamid cares about what the customer actually achieved, not what we shipped, and he moves things over the line without waiting to be asked twice. Engineering orgs are supposed to slow down as they grow. Hamid takes that as a personal challenge.\n\nSpeed compounds. What used to take a year takes < 1 month now. Glad to have these two running it."
+  },
+  {
+   "conversation_id": "2072385423104491868",
+   "created_at": "2026-07-01T18:22:42.000Z",
+   "edit_history_tweet_ids": [
+    "2072385423104491868"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/RampLabs/statu…",
+      "end": 299,
+      "expanded_url": "https://twitter.com/RampLabs/status/2072383318516187380",
+      "start": 276,
+      "url": "https://t.co/5Mo2kGIBjI"
+     }
+    ]
+   },
+   "id": "2072385423104491868",
+   "lang": "en",
+   "note_tweet": {
+    "text": "The trap with fine-tuning has always been that the learning lives inside one model's weights. With PorTAL, we pulled the task representation out of the base entirely. Learn it once, and porting to a new model is just refitting a thin converter, no retraining from scratch. It turns your fine-tunes into a memory bank that plugs into whatever model is best. Saving time and $$$"
+   },
+   "public_metrics": {
+    "bookmark_count": 88,
+    "impression_count": 27421,
+    "like_count": 164,
+    "quote_count": 0,
+    "reply_count": 4,
+    "retweet_count": 4
+   },
+   "referenced_tweets": [
+    {
+     "id": "2072383318516187380",
+     "type": "quoted"
+    }
+   ],
+   "text": "The trap with fine-tuning has always been that the learning lives inside one model's weights. With PorTAL, we pulled the task representation out of the base entirely. Learn it once, and porting to a new model is just refitting a thin converter, no retraining from scratch. It https://t.co/5Mo2kGIBjI",
+   "url": "https://x.com/i/status/2072385423104491868",
+   "full_text": "The trap with fine-tuning has always been that the learning lives inside one model's weights. With PorTAL, we pulled the task representation out of the base entirely. Learn it once, and porting to a new model is just refitting a thin converter, no retraining from scratch. It turns your fine-tunes into a memory bank that plugs into whatever model is best. Saving time and $$$"
+  },
+  {
+   "conversation_id": "2077759675441823969",
+   "created_at": "2026-07-16T14:18:04.000Z",
+   "edit_history_tweet_ids": [
+    "2077759675441823969"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/eglyman/status…",
+      "end": 302,
+      "expanded_url": "https://twitter.com/eglyman/status/2077755173032599830",
+      "start": 279,
+      "url": "https://t.co/ZNW0p94JPr"
+     }
+    ]
+   },
+   "id": "2077759675441823969",
+   "lang": "en",
+   "note_tweet": {
+    "entities": {
+     "urls": [
+      {
+       "display_url": "ramp.com/ai-cost-monito…",
+       "end": 857,
+       "expanded_url": "http://ramp.com/ai-cost-monitoring",
+       "start": 834,
+       "url": "https://t.co/T4WoKw9KkU"
+      }
+     ]
+    },
+    "text": "Your AI bill tells you almost nothing.\n\nIt shows the total. It cannot tell you which team spent it, what they bought, whether a cheaper model could do the same work, or where the cost belongs in the books.\n\nOne customer found $10K a month lost to prompt caching and fixed it the same day. Another turned off Fast Mode after Ramp showed it was creating 6x the token spend.\n\nWe built Ramp Token Spend Management to connect every token to an owner, use case, and decision. Across 1,300+ businesses, on average, Ramp identifies potential savings equal to 12% of monthly AI spend. One in three businesses has received a recommendation to evaluate a lower-cost model.\n\nAgentic AI will make the meter run faster. The companies that can explain every token will be the ones confident enough to use more of them.\n\nRamp’s solution is live now: https://t.co/T4WoKw9KkU"
+   },
+   "public_metrics": {
+    "bookmark_count": 29,
+    "impression_count": 25723,
+    "like_count": 138,
+    "quote_count": 1,
+    "reply_count": 11,
+    "retweet_count": 14
+   },
+   "referenced_tweets": [
+    {
+     "id": "2077755173032599830",
+     "type": "quoted"
+    }
+   ],
+   "text": "Your AI bill tells you almost nothing.\n\nIt shows the total. It cannot tell you which team spent it, what they bought, whether a cheaper model could do the same work, or where the cost belongs in the books.\n\nOne customer found $10K a month lost to prompt caching and fixed it the https://t.co/ZNW0p94JPr",
+   "url": "https://x.com/i/status/2077759675441823969",
+   "full_text": "Your AI bill tells you almost nothing.\n\nIt shows the total. It cannot tell you which team spent it, what they bought, whether a cheaper model could do the same work, or where the cost belongs in the books.\n\nOne customer found $10K a month lost to prompt caching and fixed it the same day. Another turned off Fast Mode after Ramp showed it was creating 6x the token spend.\n\nWe built Ramp Token Spend Management to connect every token to an owner, use case, and decision. Across 1,300+ businesses, on average, Ramp identifies potential savings equal to 12% of monthly AI spend. One in three businesses has received a recommendation to evaluate a lower-cost model.\n\nAgentic AI will make the meter run faster. The companies that can explain every token will be the ones confident enough to use more of them.\n\nRamp’s solution is live now: https://t.co/T4WoKw9KkU"
+  },
+  {
+   "conversation_id": "2079268900215070783",
+   "created_at": "2026-07-20T18:15:11.000Z",
+   "edit_history_tweet_ids": [
+    "2079268900215070783"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/vral/status/20…",
+      "end": 218,
+      "expanded_url": "https://twitter.com/vral/status/2079267940021477864",
+      "start": 195,
+      "url": "https://t.co/bdQydOFZUo"
+     }
+    ]
+   },
+   "id": "2079268900215070783",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 52,
+    "impression_count": 74952,
+    "like_count": 235,
+    "quote_count": 1,
+    "reply_count": 25,
+    "retweet_count": 10
+   },
+   "referenced_tweets": [
+    {
+     "id": "2079267940021477864",
+     "type": "quoted"
+    }
+   ],
+   "text": "Proud of this one. What started as an internal cost-saving hack now routes AI for 70,000 customers and today it's open to everyone.\n\nThe best model changes every week. Your code doesn't have to. https://t.co/bdQydOFZUo",
+   "url": "https://x.com/i/status/2079268900215070783",
+   "full_text": "Proud of this one. What started as an internal cost-saving hack now routes AI for 70,000 customers and today it's open to everyone.\n\nThe best model changes every week. Your code doesn't have to. https://t.co/bdQydOFZUo"
+  },
+  {
+   "conversation_id": "2079676667132268841",
+   "created_at": "2026-07-21T21:15:30.000Z",
+   "edit_history_tweet_ids": [
+    "2079676667132268841"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 24,
+      "id": "2555765836",
+      "start": 12,
+      "username": "FerdiDabitz"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/FerdiDabitz/st…",
+      "end": 72,
+      "expanded_url": "https://twitter.com/FerdiDabitz/status/2079533295142916463",
+      "start": 49,
+      "url": "https://t.co/LDlr7aDh03"
+     }
+    ]
+   },
+   "id": "2079676667132268841",
+   "lang": "en",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 6583,
+    "like_count": 36,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 1
+   },
+   "referenced_tweets": [
+    {
+     "id": "2079533295142916463",
+     "type": "quoted"
+    }
+   ],
+   "text": "Congrats 59 @FerdiDabitz and the Augustus team 👌 https://t.co/LDlr7aDh03",
+   "url": "https://x.com/i/status/2079676667132268841",
+   "full_text": "Congrats 59 @FerdiDabitz and the Augustus team 👌 https://t.co/LDlr7aDh03"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2085775229134004224"
+    ]
+   },
+   "created_at": "2026-08-07T17:09:35.000Z",
+   "edit_history_tweet_ids": [
+    "2085775372105503093"
+   ],
+   "id": "2085775372105503093",
+   "public_metrics": {
+    "bookmark_count": 155,
+    "impression_count": 131562,
+    "like_count": 320,
+    "quote_count": 3,
+    "reply_count": 50,
+    "retweet_count": 25
+   },
+   "text": "Most people judge AI models by what they can do today. @rahulgs judges the slope.\n\nWhen we started Ramp, people had tasted better software at home and could no longer tolerate the tools they were handed at work. So we built something better.\n\nSame thing is happening now with AI. https://t.co/AC4XKBa0TZ",
+   "url": "https://x.com/i/status/2085775372105503093",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 63,
+       "id": "2933752790",
+       "start": 55,
+       "username": "rahulgs"
+      },
+      {
+       "end": 693,
+       "id": "159337660",
+       "start": 685,
+       "username": "bcherny"
+      },
+      {
+       "end": 705,
+       "id": "1819261",
+       "start": 695,
+       "username": "Anthropic"
+      },
+      {
+       "end": 766,
+       "id": "24334629",
+       "start": 752,
+       "username": "austospumanto"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "youtube.com/watch?v=i4odXO…",
+       "end": 792,
+       "expanded_url": "https://www.youtube.com/watch?v=i4odXOmgMLw",
+       "start": 769,
+       "url": "https://t.co/sLQV0Q2VkK"
+      }
+     ]
+    },
+    "text": "Most people judge AI models by what they can do today. @rahulgs judges the slope.\n\nWhen we started Ramp, people had tasted better software at home and could no longer tolerate the tools they were handed at work. So we built something better.\n\nSame thing is happening now with AI. Our customers use these models every day. They know what speed and intelligence feel like — and anything that makes them repeat themselves or wait for an answer feels broken.\n\nRahul builds for that. Not for the best model today, but for where models will be in 3–6 months. Studying traces. Improving the harness. Cutting CI time. Giving agents real work with real guardrails.\n\nHe gets into all of it with @bcherny, @Anthropic's Head of Claude Code, and our staff engineer @austospumanto.\n\nhttps://t.co/sLQV0Q2VkK"
+   },
+   "full_text": "Most people judge AI models by what they can do today. @rahulgs judges the slope.\n\nWhen we started Ramp, people had tasted better software at home and could no longer tolerate the tools they were handed at work. So we built something better.\n\nSame thing is happening now with AI. Our customers use these models every day. They know what speed and intelligence feel like — and anything that makes them repeat themselves or wait for an answer feels broken.\n\nRahul builds for that. Not for the best model today, but for where models will be in 3–6 months. Studying traces. Improving the harness. Cutting CI time. Giving agents real work with real guardrails.\n\nHe gets into all of it with @bcherny, @Anthropic's Head of Claude Code, and our staff engineer @austospumanto.\n\nhttps://t.co/sLQV0Q2VkK"
+  },
+  {
+   "created_at": "2026-08-10T17:58:31.000Z",
+   "edit_history_tweet_ids": [
+    "2086874853508870587"
+   ],
+   "id": "2086874853508870587",
+   "public_metrics": {
+    "bookmark_count": 44,
+    "impression_count": 26539,
+    "like_count": 127,
+    "quote_count": 1,
+    "reply_count": 8,
+    "retweet_count": 13
+   },
+   "referenced_tweets": [
+    {
+     "id": "2085719067285938374",
+     "type": "quoted"
+    }
+   ],
+   "text": "Contrarians tend to do very well at Ramp. @shevchenkoaalex, who runs @ramplabs, is one of them.\n\nHigh-agency people doing hard work should have real say in what work is worth chasing. Especially when everyone else says \"that sounds too hard\" or \"that'll never work.\" Those are https://t.co/gvb4P2qWA1",
+   "url": "https://x.com/i/status/2086874853508870587",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 58,
+       "id": "1684716184871096320",
+       "start": 42,
+       "username": "shevchenkoaalex"
+      },
+      {
+       "end": 78,
+       "id": "1952461093449674752",
+       "start": 69,
+       "username": "ramplabs"
+      },
+      {
+       "end": 440,
+       "id": "1217595259829571586",
+       "start": 432,
+       "username": "tryramp"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "ramp.com/careers",
+       "end": 465,
+       "expanded_url": "http://ramp.com/careers",
+       "start": 442,
+       "url": "https://t.co/lWOk2b7taQ"
+      }
+     ]
+    },
+    "text": "Contrarians tend to do very well at Ramp. @shevchenkoaalex, who runs @ramplabs, is one of them.\n\nHigh-agency people doing hard work should have real say in what work is worth chasing. Especially when everyone else says \"that sounds too hard\" or \"that'll never work.\" Those are usually the projects worth trying.\n\nIf you hear \"impossible\" and enjoy proving people wrong through action, you're exactly who we want building with us at @tryramp: https://t.co/lWOk2b7taQ"
+   },
+   "full_text": "Contrarians tend to do very well at Ramp. @shevchenkoaalex, who runs @ramplabs, is one of them.\n\nHigh-agency people doing hard work should have real say in what work is worth chasing. Especially when everyone else says \"that sounds too hard\" or \"that'll never work.\" Those are usually the projects worth trying.\n\nIf you hear \"impossible\" and enjoy proving people wrong through action, you're exactly who we want building with us at @tryramp: https://t.co/lWOk2b7taQ"
+  },
+  {
+   "created_at": "2026-08-19T19:07:16.000Z",
+   "edit_history_tweet_ids": [
+    "2090153645287330291"
+   ],
+   "id": "2090153645287330291",
+   "public_metrics": {
+    "bookmark_count": 47,
+    "impression_count": 41828,
+    "like_count": 212,
+    "quote_count": 3,
+    "reply_count": 18,
+    "retweet_count": 14
+   },
+   "referenced_tweets": [
+    {
+     "id": "2090144932711575631",
+     "type": "quoted"
+    }
+   ],
+   "text": "The world has changed: choosing an AI model is now a full-time job.\n\nGPT-5.6 Luna, Sol, or Terra? Claude Opus 4.8 or Sonnet 5? Gemini 3.1 Pro, Kimi K3, or GLM 5.2? Medium, high, or xhigh reasoning? Best solve rate, lowest cost, or fastest response?\n\nAnd next week, the answer https://t.co/Ip1jFVgHFB",
+   "url": "https://x.com/i/status/2090153645287330291",
+   "note_tweet": {
+    "entities": {
+     "urls": [
+      {
+       "display_url": "router.com",
+       "end": 417,
+       "expanded_url": "http://router.com",
+       "start": 394,
+       "url": "https://t.co/NBLCBXwk6Q"
+      }
+     ]
+    },
+    "text": "The world has changed: choosing an AI model is now a full-time job.\n\nGPT-5.6 Luna, Sol, or Terra? Claude Opus 4.8 or Sonnet 5? Gemini 3.1 Pro, Kimi K3, or GLM 5.2? Medium, high, or xhigh reasoning? Best solve rate, lowest cost, or fastest response?\n\nAnd next week, the answer changes again.\n\nRamp Router keeps track so you don't have to. The right model for each task is now two lines of code: https://t.co/NBLCBXwk6Q"
+   },
+   "full_text": "The world has changed: choosing an AI model is now a full-time job.\n\nGPT-5.6 Luna, Sol, or Terra? Claude Opus 4.8 or Sonnet 5? Gemini 3.1 Pro, Kimi K3, or GLM 5.2? Medium, high, or xhigh reasoning? Best solve rate, lowest cost, or fastest response?\n\nAnd next week, the answer changes again.\n\nRamp Router keeps track so you don't have to. The right model for each task is now two lines of code: https://t.co/NBLCBXwk6Q"
+  },
+  {
+   "created_at": "2026-08-26T01:35:02.000Z",
+   "edit_history_tweet_ids": [
+    "2092425556272824496"
+   ],
+   "id": "2092425556272824496",
+   "public_metrics": {
+    "bookmark_count": 19,
+    "impression_count": 15129,
+    "like_count": 100,
+    "quote_count": 0,
+    "reply_count": 9,
+    "retweet_count": 5
+   },
+   "referenced_tweets": [
+    {
+     "id": "2092278344016408794",
+     "type": "quoted"
+    }
+   ],
+   "text": "We built Token Spend Management to understand AI costs and Router to use the most efficient model for the task.\n\nNow, both are available to customers. Inspect comes from the same instinct: if we need a better tool, we build it.\n\nLess than a year and over 1M+ sessions later, 75% https://t.co/8KeVVNOeBv",
+   "url": "https://x.com/i/status/2092425556272824496",
+   "note_tweet": {
+    "text": "We built Token Spend Management to understand AI costs and Router to use the most efficient model for the task.\n\nNow, both are available to customers. Inspect comes from the same instinct: if we need a better tool, we build it.\n\nLess than a year and over 1M+ sessions later, 75% of merged PRs at Ramp come from Inspect, our homegrown background agent.\n\nRead how Inspect changed the way we build software."
+   },
+   "full_text": "We built Token Spend Management to understand AI costs and Router to use the most efficient model for the task.\n\nNow, both are available to customers. Inspect comes from the same instinct: if we need a better tool, we build it.\n\nLess than a year and over 1M+ sessions later, 75% of merged PRs at Ramp come from Inspect, our homegrown background agent.\n\nRead how Inspect changed the way we build software."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2098103257532862466"
+    ]
+   },
+   "created_at": "2026-09-10T17:36:43.000Z",
+   "edit_history_tweet_ids": [
+    "2098103388969791938"
+   ],
+   "id": "2098103388969791938",
+   "public_metrics": {
+    "bookmark_count": 8,
+    "impression_count": 22293,
+    "like_count": 295,
+    "quote_count": 3,
+    "reply_count": 20,
+    "retweet_count": 10
+   },
+   "referenced_tweets": [
+    {
+     "id": "2098049270553383031",
+     "type": "quoted"
+    }
+   ],
+   "text": "This is actually happening!!! https://t.co/GnTWLUF0hG https://t.co/oz9Ubtmk2B",
+   "url": "https://x.com/i/status/2098103388969791938",
+   "full_text": "This is actually happening!!! https://t.co/GnTWLUF0hG https://t.co/oz9Ubtmk2B"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2099860948273991680",
+     "3_2099860948282396672"
+    ]
+   },
+   "created_at": "2026-09-15T14:00:39.000Z",
+   "edit_history_tweet_ids": [
+    "2099860952862621985"
+   ],
+   "id": "2099860952862621985",
+   "public_metrics": {
+    "bookmark_count": 116,
+    "impression_count": 69950,
+    "like_count": 561,
+    "quote_count": 13,
+    "reply_count": 26,
+    "retweet_count": 23
+   },
+   "text": "Ramp is finally live in the UK!\nEarlier this year, I wrote about wanting to make it easier to build a company in Europe. Very happy that more UK teams can now use what we've built.\n\nOur full-page apology is in the Financial Times. Sorry we're late 🇬🇧 https://t.co/SBBsAbVjNI",
+   "url": "https://x.com/i/status/2099860952862621985",
+   "full_text": "Ramp is finally live in the UK!\nEarlier this year, I wrote about wanting to make it easier to build a company in Europe. Very happy that more UK teams can now use what we've built.\n\nOur full-page apology is in the Financial Times. Sorry we're late 🇬🇧 https://t.co/SBBsAbVjNI"
+  },
+  {
+   "created_at": "2026-09-29T21:48:19.000Z",
+   "edit_history_tweet_ids": [
+    "2105052077462278259"
+   ],
+   "id": "2105052077462278259",
+   "public_metrics": {
+    "bookmark_count": 10,
+    "impression_count": 12120,
+    "like_count": 109,
+    "quote_count": 0,
+    "reply_count": 3,
+    "retweet_count": 1
+   },
+   "referenced_tweets": [
+    {
+     "id": "2104919238343266625",
+     "type": "quoted"
+    }
+   ],
+   "text": "I had the chance to work with @subawse over the past couple of years. So exciting to see her and the @llmh team take on this challenge. They are some the smartest high-agency operators out there. @alextaubman and crew are on a tear !!! Congrats. Now the real work starts 😉 https://t.co/OHUpgmuDGd",
+   "url": "https://x.com/i/status/2105052077462278259",
+   "full_text": "I had the chance to work with @subawse over the past couple of years. So exciting to see her and the @llmh team take on this challenge. They are some the smartest high-agency operators out there. @alextaubman and crew are on a tear !!! Congrats. Now the real work starts 😉 https://t.co/OHUpgmuDGd"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2110012148558741504"
+    ]
+   },
+   "created_at": "2026-10-13T14:17:54.000Z",
+   "edit_history_tweet_ids": [
+    "2110012155101876457"
+   ],
+   "id": "2110012155101876457",
+   "public_metrics": {
+    "bookmark_count": 105,
+    "impression_count": 22417,
+    "like_count": 280,
+    "quote_count": 1,
+    "reply_count": 15,
+    "retweet_count": 16
+   },
+   "referenced_tweets": [
+    {
+     "id": "2110007713396613568",
+     "type": "quoted"
+    }
+   ],
+   "text": "Giving everyone access to the best AI models is just the start. At Ramp, an account manager used Glass to automate capturing feature requests from customer calls. We went from logging about 300 by hand each month to capturing 20,000.\n\nGlass also prioritizes those requests and https://t.co/rblB0A4Acv https://t.co/52zR4XBpQN",
+   "url": "https://x.com/i/status/2110012155101876457",
+   "note_tweet": {
+    "text": "Giving everyone access to the best AI models is just the start. At Ramp, an account manager used Glass to automate capturing feature requests from customer calls. We went from logging about 300 by hand each month to capturing 20,000.\n\nGlass also prioritizes those requests and emails customers when something they asked for ships. We've sent over 5,000 of those emails.\n\nWe built Glass so one person’s better way of working could help the whole company. Today, we’re opening it up to others."
+   },
+   "full_text": "Giving everyone access to the best AI models is just the start. At Ramp, an account manager used Glass to automate capturing feature requests from customer calls. We went from logging about 300 by hand each month to capturing 20,000.\n\nGlass also prioritizes those requests and emails customers when something they asked for ships. We've sent over 5,000 of those emails.\n\nWe built Glass so one person’s better way of working could help the whole company. Today, we’re opening it up to others."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2110725085472710658"
+    ]
+   },
+   "created_at": "2026-10-15T13:31:34.000Z",
+   "edit_history_tweet_ids": [
+    "2110725272022770028"
+   ],
+   "id": "2110725272022770028",
+   "public_metrics": {
+    "bookmark_count": 57,
+    "impression_count": 64993,
+    "like_count": 463,
+    "quote_count": 18,
+    "reply_count": 43,
+    "retweet_count": 20
+   },
+   "text": "We've spent the better part of 2026 building the tools companies need to put AI to work: Stack, Token Spend Management, https://t.co/5ZQuBaIav2, and Glass.\n\nToday we raised $1.85B at $60B valuation. There are now 85,000 businesses on Ramp saving a combined $1B+ a month. \n\nWe https://t.co/xE0Hme8B3R",
+   "url": "https://x.com/i/status/2110725272022770028",
+   "note_tweet": {
+    "entities": {
+     "urls": [
+      {
+       "display_url": "Router.com",
+       "end": 143,
+       "expanded_url": "http://Router.com",
+       "start": 120,
+       "url": "https://t.co/x0WFBLoteu"
+      }
+     ]
+    },
+    "text": "We've spent the better part of 2026 building the tools companies need to put AI to work: Stack, Token Spend Management, https://t.co/x0WFBLoteu, and Glass.\n\nToday we raised $1.85B at $60B valuation. There are now 85,000 businesses on Ramp saving a combined $1B+ a month. \n\nWe still have so much to build."
+   },
+   "full_text": "We've spent the better part of 2026 building the tools companies need to put AI to work: Stack, Token Spend Management, https://t.co/x0WFBLoteu, and Glass.\n\nToday we raised $1.85B at $60B valuation. There are now 85,000 businesses on Ramp saving a combined $1B+ a month. \n\nWe still have so much to build."
+  },
+  {
+   "article": {
+    "title": "@Inspect Where’s The Bottleneck Now? "
+   },
+   "created_at": "2026-10-27T15:02:37.000Z",
+   "edit_history_tweet_ids": [
+    "2115096837736612130"
+   ],
+   "id": "2115096837736612130",
+   "public_metrics": {
+    "bookmark_count": 472,
+    "impression_count": 354752,
+    "like_count": 573,
+    "quote_count": 109,
+    "reply_count": 45,
+    "retweet_count": 62
+   },
+   "text": "https://t.co/HxYe8oNoeO",
+   "url": "https://x.com/i/status/2115096837736612130",
+   "full_text": "https://t.co/HxYe8oNoeO"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2117431560836120576"
+    ]
+   },
+   "created_at": "2026-11-03T01:39:59.000Z",
+   "edit_history_tweet_ids": [
+    "2117431563738612176"
+   ],
+   "id": "2117431563738612176",
+   "public_metrics": {
+    "bookmark_count": 30,
+    "impression_count": 21011,
+    "like_count": 297,
+    "quote_count": 6,
+    "reply_count": 10,
+    "retweet_count": 10
+   },
+   "referenced_tweets": [
+    {
+     "id": "2117404963697811757",
+     "type": "quoted"
+    }
+   ],
+   "text": "https://t.co/HQJqZxQ3dK https://t.co/cKEZh9ZNqW",
+   "url": "https://x.com/i/status/2117431563738612176",
+   "full_text": "https://t.co/HQJqZxQ3dK https://t.co/cKEZh9ZNqW"
+  },
+  {
+   "created_at": "2026-11-04T19:38:42.000Z",
+   "edit_history_tweet_ids": [
+    "2118065419206468074"
+   ],
+   "id": "2118065419206468074",
+   "public_metrics": {
+    "bookmark_count": 47,
+    "impression_count": 7598,
+    "like_count": 92,
+    "quote_count": 1,
+    "reply_count": 9,
+    "retweet_count": 5
+   },
+   "referenced_tweets": [
+    {
+     "id": "2118015457475350634",
+     "type": "quoted"
+    }
+   ],
+   "text": "The AI ecosystem is maturing. It's no longer just about training models and building harnesses around them. A new layer is forming around how specialized knowledge gets stored and served.\n\nOur Labs team has been running a series on this, exploring how to efficiently train and https://t.co/eW6GQ876w8",
+   "url": "https://x.com/i/status/2118065419206468074",
+   "note_tweet": {
+    "text": "The AI ecosystem is maturing. It's no longer just about training models and building harnesses around them. A new layer is forming around how specialized knowledge gets stored and served.\n\nOur Labs team has been running a series on this, exploring how to efficiently train and serve compressed KV caches. These give a model the knowledge of a long document without putting the whole document in its context, a new way to serve specialized intelligence.\n\nIn the latest installment, they found a way to train these cartridges that matches the standard recipe's accuracy in under half the training steps, and keep improving from there."
+   },
+   "full_text": "The AI ecosystem is maturing. It's no longer just about training models and building harnesses around them. A new layer is forming around how specialized knowledge gets stored and served.\n\nOur Labs team has been running a series on this, exploring how to efficiently train and serve compressed KV caches. These give a model the knowledge of a long document without putting the whole document in its context, a new way to serve specialized intelligence.\n\nIn the latest installment, they found a way to train these cartridges that matches the standard recipe's accuracy in under half the training steps, and keep improving from there."
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2125384866086658048"
+    ]
+   },
+   "created_at": "2026-11-25T00:23:35.000Z",
+   "edit_history_tweet_ids": [
+    "2125384871295975889"
+   ],
+   "id": "2125384871295975889",
+   "public_metrics": {
+    "bookmark_count": 12,
+    "impression_count": 8429,
+    "like_count": 124,
+    "quote_count": 0,
+    "reply_count": 4,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2125254907829551269",
+     "type": "quoted"
+    }
+   ],
+   "text": "Ramp moves at hyperspeed. Diego’s resting heart rate appears to be 12.\n\n@diegozaks is our Yoda. Cool, calm, collected, and wise. Lucky to be building with him. https://t.co/yOexq9eP6f https://t.co/aSoaHRo1Sn",
+   "url": "https://x.com/i/status/2125384871295975889",
+   "full_text": "Ramp moves at hyperspeed. Diego’s resting heart rate appears to be 12.\n\n@diegozaks is our Yoda. Cool, calm, collected, and wise. Lucky to be building with him. https://t.co/yOexq9eP6f https://t.co/aSoaHRo1Sn"
+  },
+  {
+   "created_at": "2026-11-25T20:29:22.000Z",
+   "edit_history_tweet_ids": [
+    "2125688315667968031"
+   ],
+   "id": "2125688315667968031",
+   "public_metrics": {
+    "bookmark_count": 27,
+    "impression_count": 7392,
+    "like_count": 124,
+    "quote_count": 1,
+    "reply_count": 9,
+    "retweet_count": 5
+   },
+   "referenced_tweets": [
+    {
+     "id": "2125627502802653330",
+     "type": "quoted"
+    }
+   ],
+   "text": "Why should models need to communicate through text? Our @RampLabs team built a translator between models internal states that can run up to 7.5x as fast as text communication. It still surfaces the models thoughts in text and maintains auditability. https://t.co/8f7MCxFUXD",
+   "url": "https://x.com/i/status/2125688315667968031",
+   "full_text": "Why should models need to communicate through text? Our @RampLabs team built a translator between models internal states that can run up to 7.5x as fast as text communication. It still surfaces the models thoughts in text and maintains auditability. https://t.co/8f7MCxFUXD"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2127815442416775169",
+     "3_2127815481822199808"
+    ]
+   },
+   "created_at": "2026-12-01T17:22:57.000Z",
+   "edit_history_tweet_ids": [
+    "2127815729374491102"
+   ],
+   "id": "2127815729374491102",
+   "public_metrics": {
+    "bookmark_count": 142,
+    "impression_count": 16004,
+    "like_count": 135,
+    "quote_count": 3,
+    "reply_count": 3,
+    "retweet_count": 5
+   },
+   "referenced_tweets": [
+    {
+     "id": "2127805650109665392",
+     "type": "quoted"
+    }
+   ],
+   "text": "Since punch cards, the person who understood the problem couldn't build the solution. The entire org Eng chart was built around that constraint.\n\nThat constraint is gone. Great deep dive from @Pragmatic_Eng on how we broke that constraint at @tryramp https://t.co/ZmDA2NnxAy https://t.co/HT73AbnaQ5",
+   "url": "https://x.com/i/status/2127815729374491102",
+   "full_text": "Since punch cards, the person who understood the problem couldn't build the solution. The entire org Eng chart was built around that constraint.\n\nThat constraint is gone. Great deep dive from @Pragmatic_Eng on how we broke that constraint at @tryramp https://t.co/ZmDA2NnxAy https://t.co/HT73AbnaQ5"
+  },
+  {
+   "created_at": "2026-12-08T21:25:49.000Z",
+   "edit_history_tweet_ids": [
+    "2130413562103222731"
+   ],
+   "id": "2130413562103222731",
+   "public_metrics": {
+    "bookmark_count": 58,
+    "impression_count": 20938,
+    "like_count": 152,
+    "quote_count": 3,
+    "reply_count": 7,
+    "retweet_count": 3
+   },
+   "referenced_tweets": [
+    {
+     "id": "2130317047267492336",
+     "type": "quoted"
+    }
+   ],
+   "text": "Our engineers stopped waiting on code and started waiting on design. Canvas fixes that by making the prototype the place where the team gives feedback, and the agent turns that feedback into the next version. https://t.co/YC8wktxwFq",
+   "url": "https://x.com/i/status/2130413562103222731",
+   "full_text": "Our engineers stopped waiting on code and started waiting on design. Canvas fixes that by making the prototype the place where the team gives feedback, and the agent turns that feedback into the next version. https://t.co/YC8wktxwFq"
+  },
+  {
+   "created_at": "2026-12-16T14:28:45.000Z",
+   "edit_history_tweet_ids": [
+    "2133207709906325770"
+   ],
+   "id": "2133207709906325770",
+   "public_metrics": {
+    "bookmark_count": 81,
+    "impression_count": 37112,
+    "like_count": 422,
+    "quote_count": 9,
+    "reply_count": 32,
+    "retweet_count": 25
+   },
+   "referenced_tweets": [
+    {
+     "id": "2133205388413558896",
+     "type": "quoted"
+    }
+   ],
+   "text": "If you’ve been at Ramp long enough, you know that when I hear “it’s on the roadmap,” I usually just open my laptop and come back with a prototype. We’ve spent the last year building the products so that anyone here can do the same.\n\nToday we raised $3B at a $78B valuation to keep https://t.co/3Rrj7wPoON",
+   "url": "https://x.com/i/status/2133207709906325770",
+   "note_tweet": {
+    "entities": {
+     "mentions": [
+      {
+       "end": 473,
+       "id": "1873355823423827970",
+       "start": 463,
+       "username": "rampglass"
+      },
+      {
+       "end": 484,
+       "id": "2121009051349786624",
+       "start": 476,
+       "username": "inspect"
+      },
+      {
+       "end": 497,
+       "id": "2090815920012754944",
+       "start": 486,
+       "username": "ramprouter"
+      }
+     ]
+    },
+    "text": "If you’ve been at Ramp long enough, you know that when I hear “it’s on the roadmap,” I usually just open my laptop and come back with a prototype. We’ve spent the last year building the products so that anyone here can do the same.\n\nToday we raised $3B at a $78B valuation to keep investing in the core platform that’s already saving 100k businesses over $1B and 1.5M hours every month.\n\nAND we’re opening up the products and tools that made that speed possible (@rampglass , @inspect, @ramprouter and more to come). Any business will be able to ship faster and fix issues without waiting for it to hit the roadmap."
+   },
+   "full_text": "If you’ve been at Ramp long enough, you know that when I hear “it’s on the roadmap,” I usually just open my laptop and come back with a prototype. We’ve spent the last year building the products so that anyone here can do the same.\n\nToday we raised $3B at a $78B valuation to keep investing in the core platform that’s already saving 100k businesses over $1B and 1.5M hours every month.\n\nAND we’re opening up the products and tools that made that speed possible (@rampglass , @inspect, @ramprouter and more to come). Any business will be able to ship faster and fix issues without waiting for it to hit the roadmap."
+  },
+  {
+   "created_at": "2026-12-16T17:38:25.000Z",
+   "edit_history_tweet_ids": [
+    "2133255439475442001"
+   ],
+   "id": "2133255439475442001",
+   "public_metrics": {
+    "bookmark_count": 62,
+    "impression_count": 94453,
+    "like_count": 382,
+    "quote_count": 8,
+    "reply_count": 24,
+    "retweet_count": 25
+   },
+   "referenced_tweets": [
+    {
+     "id": "2133226741279969544",
+     "type": "quoted"
+    }
+   ],
+   "text": "Had a lot of fun doing this with @davidsenra.\n\nA quiet meeting still bothers me more than a fight. If people aren’t arguing about something, they usually don’t care enough. Disagreement is a sign people actually give a shit. https://t.co/VBSAU4n6z1",
+   "url": "https://x.com/i/status/2133255439475442001",
+   "full_text": "Had a lot of fun doing this with @davidsenra.\n\nA quiet meeting still bothers me more than a fight. If people aren’t arguing about something, they usually don’t care enough. Disagreement is a sign people actually give a shit. https://t.co/VBSAU4n6z1"
+  }
+ ],
+ "media": {
+  "3_2032919382373113856": {
+   "height": 1024,
+   "media_key": "3_2032919382373113856",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HDZhaEtbIAAB42g.jpg",
+   "width": 1536
+  },
+  "3_2042326027976728576": {
+   "height": 2012,
+   "media_key": "3_2042326027976728576",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HFfMs6UWYAAwE45.jpg",
+   "width": 1952
+  },
+  "13_2025181362651611136": {
+   "height": 360,
+   "media_key": "13_2025181362651611136",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2025181362651611136/img/aitUUwRDEYrdOEdX.jpg",
+   "type": "video",
+   "width": 640
+  },
+  "13_2015532061239435265": {
+   "height": 1080,
+   "media_key": "13_2015532061239435265",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2015532061239435265/img/e5o5TY7kyML8EzdK.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "3_2021773358501965826": {
+   "height": 914,
+   "media_key": "3_2021773358501965826",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HA7IKGHbsAIypvq.jpg",
+   "width": 1284
+  },
+  "3_2127815442416775169": {
+   "height": 1620,
+   "media_key": "3_2127815442416775169",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HYeE3wjXsAE1crz.png",
+   "width": 1260
+  },
+  "3_2117431560836120576": {
+   "height": 941,
+   "media_key": "3_2117431560836120576",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HWKgyTPWgAAIATr.jpg",
+   "width": 1672
+  },
+  "3_2127815481822199808": {
+   "height": 1620,
+   "media_key": "3_2127815481822199808",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HYeE6DWWwAAn7t1.png",
+   "width": 1260
+  },
+  "3_2125384866086658048": {
+   "height": 1000,
+   "media_key": "3_2125384866086658048",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HX7iRmIWIAAW0p6.jpg",
+   "width": 1500
+  },
+  "3_2035509464602652672": {
+   "height": 4096,
+   "media_key": "3_2035509464602652672",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HD-VEs6WMAA5oxV.jpg",
+   "width": 3072
+  },
+  "3_2020709422469902336": {
+   "height": 1024,
+   "media_key": "3_2020709422469902336",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HAsAg3iacAAVjXJ.jpg",
+   "width": 747
+  },
+  "13_2085775229134004224": {
+   "height": 1080,
+   "media_key": "13_2085775229134004224",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2085775229134004224/img/X2MPDVFHok9HMm6t.jpg",
+   "type": "video",
+   "width": 1920
+  },
+  "3_2099860948273991680": {
+   "height": 2000,
+   "media_key": "3_2099860948273991680",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HSQ0aCuWEAAK2Fh.jpg",
+   "width": 1600
+  },
+  "3_2033537387469438977": {
+   "height": 3102,
+   "media_key": "3_2033537387469438977",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HDiTetGXgAE8Nsq.png",
+   "width": 2316
+  },
+  "3_2110012148558741504": {
+   "height": 1152,
+   "media_key": "3_2110012148558741504",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HUhE3qqaQAAdpRW.jpg",
+   "width": 2048
+  },
+  "3_2099860948282396672": {
+   "height": 2048,
+   "media_key": "3_2099860948282396672",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HSQ0aCwWUAAIP3b.jpg",
+   "width": 1651
+  },
+  "3_2110725085472710658": {
+   "height": 1350,
+   "media_key": "3_2110725085472710658",
+   "type": "photo",
+   "url": "https://pbs.twimg.com/media/HUrNSDobYAI_YHr.jpg",
+   "width": 1080
+  },
+  "13_2098103257532862466": {
+   "height": 1920,
+   "media_key": "13_2098103257532862466",
+   "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2098103257532862466/img/GTOF2WkSSi2jUtk4.jpg",
+   "type": "video",
+   "width": 1080
+  }
+ },
+ "pull_notes": "Highlights pull: monthly search windows (plus backfill windows where needed), query from:karimatiyeh -is:retweet -is:reply, up to 25 most recent posts per window. Original posts and quotes only. Not a complete archive."
+}

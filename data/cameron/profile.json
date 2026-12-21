@@ -1,0 +1,59 @@
+{
+ "created_at": "2011-02-12T05:41:28.000Z",
+ "description": "Co-Founder @gemini, @cypherpunk, @winklevosscap Guitars @marsjunction",
+ "entities": {
+  "description": {
+   "mentions": [
+    {
+     "end": 18,
+     "start": 11,
+     "username": "gemini"
+    },
+    {
+     "end": 31,
+     "start": 20,
+     "username": "cypherpunk"
+    },
+    {
+     "end": 47,
+     "start": 33,
+     "username": "winklevosscap"
+    },
+    {
+     "end": 69,
+     "start": 56,
+     "username": "marsjunction"
+    }
+   ]
+  },
+  "url": {
+   "urls": [
+    {
+     "display_url": "gemini.com",
+     "end": 23,
+     "expanded_url": "http://gemini.com",
+     "start": 0,
+     "url": "https://t.co/KezKM5EGpk"
+    }
+   ]
+  }
+ },
+ "id": "250980843",
+ "name": "Cameron Winklevoss",
+ "pinned_tweet_id": "2091271588184203288",
+ "profile_banner_url": "https://pbs.twimg.com/profile_banners/250980843/1792162404",
+ "profile_image_url": "https://pbs.twimg.com/profile_images/1924482493270364160/MQm9Pgmp_normal.jpg",
+ "protected": false,
+ "public_metrics": {
+  "followers_count": 787660,
+  "following_count": 2882,
+  "like_count": 11162,
+  "listed_count": 6793,
+  "media_count": 368,
+  "tweet_count": 9770
+ },
+ "url": "https://t.co/KezKM5EGpk",
+ "username": "cameron",
+ "verified": true,
+ "verified_type": "blue"
+}

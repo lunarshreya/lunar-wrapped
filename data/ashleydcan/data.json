@@ -1,0 +1,1266 @@
+{
+  "slug": "ashleydcan",
+  "handle": "AshleyDCan",
+  "category": "creator_analyst",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Ashley DCan",
+    "first_name": "Ashley",
+    "monogram": "AD",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "aave": "Aave",
+    "betpanda": "Betpanda",
+    "bot": "Bot",
+    "okx": "OKX",
+    "tiltrips": "TiltRips",
+    "xmoney": "XMoney",
+    "rainbetcom": "Rainbet",
+    "avaxteam1": "Avalanche Team1",
+    "noturavgbros": "NotUrAvgBros",
+    "ashleydcan": "Ashley DCan"
+  },
+  "cover": {
+    "photo": "media/2026-01/2026-01-28_2016558225215410378_0_photo.jpg",
+    "photo_position": "center 18%",
+    "headline_lines": [
+      "Daily News,",
+      "Zero Filter"
+    ],
+    "callouts": [
+      "FOUNDER · DAILY X NEWS",
+      "BRAIN ROT NEWS · 51 EPISODES",
+      "AVALANCHE TEAM1 MEMBER",
+      "PARTNER, RAINBET · NOTURAVGBROS",
+      "POKEMON · ZELDA · GTA 6",
+      "449 HIGHLIGHTS · 9.92M VIEWS"
+    ],
+    "edition_label": "ASHLEY DCAN · 2026 HIGHLIGHTS EDITION"
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · 25 POSTS · 445.1K VIEWS · 9,786 LIKES",
+        "blurb": "She started the year turning daily internet chaos into Brain Rot News, recovering a lost purse at the Miami airport, and sending morning check-ins from a Hawaii beach before flying straight back into a winter freeze.",
+        "script_left": "GM from Hawaii",
+        "script_right": "daily X news",
+        "photo": "media/2026-01/2026-01-29_2016928554911715409_0_photo.jpg",
+        "photo_position": "center 18%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-28_2016558225215410378_0_photo.jpg",
+          "media/2026-01/2026-01-26_2015811716014129510_0_photo.jpg",
+          "media/2026-01/2026-01-29_2016928554911715409_0_photo.jpg"
+        ],
+        "days": {
+          "24": {
+            "media": "",
+            "note": "Missing a 100x lesson on patience",
+            "sticky": true
+          },
+          "25": {
+            "media": "",
+            "note": "Locked inside from the winter freeze",
+            "sticky": true
+          },
+          "26": {
+            "media": "media/2026-01/2026-01-26_2015811716014129510_0_photo.jpg",
+            "caption": "Stay warm GM",
+            "note": "Miami airport returned lost purse"
+          },
+          "27": {
+            "media": "media/2026-01/2026-01-27_2016163001339130060_0_photo.jpg",
+            "caption": "GM from sky",
+            "note": "All-day flight to Hawaii"
+          },
+          "28": {
+            "media": "media/2026-01/2026-01-28_2016558225215410378_0_photo.jpg",
+            "caption": "GM from Hawaii",
+            "note": "Arrived in Hawaii for the week"
+          },
+          "29": {
+            "media": "media/2026-01/2026-01-29_2016928554911715409_0_photo.jpg",
+            "caption": "Real ones GM",
+            "note": "GM to all the real ones"
+          },
+          "30": {
+            "media": "media/2026-01/2026-01-30_2017295393827246193_0_photo.jpg",
+            "caption": "Happy Friday",
+            "note": "Brain Rot News from the road"
+          },
+          "31": {
+            "media": "media/2026-01/2026-01-31_2017623488299741656_0_photo.jpg",
+            "caption": "99.5K view GM",
+            "note": "Back to freezing weather from beach"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "A camera, a headline, and zero patience for spin.",
+        "sub": "February proved that speaking plainly about politics, crypto, and real life travels farther than polished press releases.",
+        "hero_num": "632.7K",
+        "hero_label": "views across 25 February posts",
+        "rows": [
+          {
+            "lead": "233.9K VIEWS",
+            "title": "Questioning deleted WLFI posts in real time",
+            "detail": "Her Feb 23 question about Eric Trump deleting WLFI tweets drew 3,174 likes and 188 bookmarks."
+          },
+          {
+            "lead": "76.5K VIEWS",
+            "title": "Turning a surprise at the Texas polls into a warning",
+            "detail": "After finding her voter registration in suspense, she filmed a clear breakdown for fellow Texans."
+          },
+          {
+            "lead": "30 YEARS",
+            "title": "Celebrating Pokemon Day with her original Pikachu",
+            "detail": "On Feb 27 she brought out the plush that started a thirty-year collector habit."
+          },
+          {
+            "lead": "NIGHTLY",
+            "title": "Brain Rot News kept rolling through every news cycle",
+            "detail": "From Olympic hockey gold to Jane Street headlines, she turned daily noise into crisp clips."
+          }
+        ],
+        "footer_rows": [
+          [
+            "February likes",
+            "15,940"
+          ],
+          [
+            "February bookmarks",
+            "538"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-27_2027388499704332431_0_photo.jpg",
+          "media/2026-02/2026-02-27_2027431224520720704_0_photo.jpg",
+          "media/2026-02/2026-02-28_2027752247279464760_0_photo.jpg"
+        ],
+        "days": {
+          "22": {
+            "media": "",
+            "note": "Brain Rot News: Olympic hockey gold",
+            "sticky": true
+          },
+          "23": {
+            "media": "",
+            "note": "WLFI tweets callout hit 233.9K views",
+            "sticky": true
+          },
+          "24": {
+            "media": "media/2026-02/2026-02-24_2026310581259534439_0_photo.jpg",
+            "caption": "Chase dreams GM",
+            "note": "GM to everyone still chasing their dreams"
+          },
+          "25": {
+            "media": "media/2026-02/2026-02-25_2026675873273852120_0_photo.jpg",
+            "caption": "Wear pink GM",
+            "note": "GM on Wednesdays we wear pink"
+          },
+          "26": {
+            "media": "media/2026-02/2026-02-26_2027031748744274117_0_photo.jpg",
+            "caption": "Insider traders GM",
+            "note": "GM except the insider traders"
+          },
+          "27": {
+            "media": "media/2026-02/2026-02-27_2027388499704332431_0_photo.jpg",
+            "caption": "Pokemon Day!",
+            "note": "30 years since her first Pikachu"
+          },
+          "28": {
+            "media": "",
+            "note": "Board of Peace line hit 1,234 likes",
+            "sticky": false
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · GOOD VIBES & LOUD RECEIPTS",
+        "bot_label": "25 POSTS · 388.9K VIEWS · 13,941 LIKES",
+        "photo1": "media/2026-03/2026-03-28_2037899362089549986_0_photo.jpg",
+        "tape1": "GM to the real ones",
+        "photo2": "media/2026-03/2026-03-29_2038266439467995370_0_photo.jpg",
+        "tape2": "good vibes only",
+        "notes": [
+          [
+            "Mar 24",
+            "Roasting net-worth Mac mini rigs now replaced by $20 tech."
+          ],
+          [
+            "Mar 26",
+            "Airdropped herself on video to celebrate the OKX X Drops Club."
+          ],
+          [
+            "Mar 27",
+            "Crypto reality check drew 45.9K views and 931 likes."
+          ],
+          [
+            "Mar 31",
+            "Who cares about April Fools when the news already looks like a joke."
+          ]
+        ],
+        "title": "good vibes, loud receipts"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-28_2037899362089549986_0_photo.jpg",
+          "media/2026-03/2026-03-29_2038266439467995370_0_photo.jpg",
+          "media/2026-03/2026-03-27_2037531606487912701_0_photo.jpg"
+        ],
+        "days": {
+          "24": {
+            "media": "media/derived/mar24_meme_fit.jpg",
+            "caption": "My life lately",
+            "note": "my life lately"
+          },
+          "25": {
+            "media": "media/2026-03/2026-03-25_2036820991913980007_0_photo.jpg",
+            "caption": "Kindness GM",
+            "note": "GM to the people who are kind"
+          },
+          "26": {
+            "media": "media/2026-03/2026-03-26_2037167118697857068_0_photo.jpg",
+            "caption": "Friday Eve GM",
+            "note": "GM Happy Friday Eve"
+          },
+          "27": {
+            "media": "media/2026-03/2026-03-27_2037531606487912701_0_photo.jpg",
+            "caption": "Best day GM",
+            "note": "Crypto reality check hit 45.9K views"
+          },
+          "28": {
+            "media": "media/2026-03/2026-03-28_2037899362089549986_0_photo.jpg",
+            "caption": "Golden hour",
+            "note": "GM to the real ones"
+          },
+          "29": {
+            "media": "media/2026-03/2026-03-29_2038266439467995370_0_photo.jpg",
+            "caption": "Good vibes",
+            "note": "GM to the people with good vibes"
+          },
+          "30": {
+            "media": "media/2026-03/2026-03-30_2038636185476542793_0_photo.jpg",
+            "caption": "Peace not war",
+            "note": "Daily Brain Rot News recap"
+          },
+          "31": {
+            "media": "media/2026-03/2026-03-31_2038983753918271560_0_photo.jpg",
+            "caption": "Stand up GM",
+            "note": "April Fools joke about modern news"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "One original video a day turned consistency into real payouts.",
+        "sub": "April was a masterclass in showing up on camera even when the rest of the timeline went quiet.",
+        "hero_num": "115.8K",
+        "hero_label": "views on her April 25 X creator payout breakdown",
+        "hits": [
+          {
+            "meta": "APRIL 25 · CREATOR ECONOMY",
+            "text": "Shared how posting original daily videos unlocked higher X creator payouts.",
+            "stat": "115.8K views · 94 saves"
+          },
+          {
+            "meta": "APRIL 28 · NOSTALGIA",
+            "text": "Rediscovered a twenty-year-old Pokemon binder straight out of storage.",
+            "stat": "12.6K views · 409 likes"
+          },
+          {
+            "meta": "APRIL 28 · TRAVEL MEMORY",
+            "text": "Remembered hiring a private chef in Costa Rica with a small crew of friends.",
+            "stat": "20.8K views · 436 likes"
+          }
+        ],
+        "mantra": {
+          "quote": "\"GM to the people who show up even when no one else does\"",
+          "meta": "April 29 · 32.0K views · 1,024 likes"
+        },
+        "footer_rows": [
+          [
+            "April views",
+            "513,760"
+          ],
+          [
+            "April likes",
+            "12,224"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-29_2049505158631977042_0_photo.jpg",
+          "media/2026-04/2026-04-30_2049861444355629338_0_photo.jpg",
+          "media/2026-04/2026-04-26_2048405437859459266_0_photo.jpg"
+        ],
+        "days": {
+          "24": {
+            "media": "",
+            "note": "Late-night internet commentary",
+            "sticky": true
+          },
+          "25": {
+            "media": "",
+            "note": "Creator payout breakdown: 115.8K views",
+            "sticky": true
+          },
+          "26": {
+            "media": "media/2026-04/2026-04-26_2048405437859459266_0_photo.jpg",
+            "caption": "Even haters GM",
+            "note": "Pokemon card market hits Brain Rot"
+          },
+          "27": {
+            "media": "",
+            "note": "Ready to kick the week off",
+            "sticky": false
+          },
+          "28": {
+            "media": "media/2026-04/2026-04-28_2049128468319748586_0_photo.jpg",
+            "caption": "No scammers GM",
+            "note": "GM to everyone except for the scammers"
+          },
+          "29": {
+            "media": "media/2026-04/2026-04-29_2049505158631977042_0_photo.jpg",
+            "caption": "Show up GM",
+            "note": "Show up even when no one else does"
+          },
+          "30": {
+            "media": "media/2026-04/2026-04-30_2049861444355629338_0_photo.jpg",
+            "caption": "Better world",
+            "note": "GM to people making the world better"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "MAY 2026 · 50 POSTS",
+        "top_right": "717.3K VIEWS · 21,732 LIKES",
+        "mid_caption": "Custom Pokemon sweater on May 11, childhood holos laid out for grading on May 13, and pure joy watching her niece fall in love with the exact same cards.",
+        "center_quote": "\"kids remind you of what collecting Pokemon cards is all about\"",
+        "photo": "media/2026-05/2026-05-13_2054584751072149551_0_photo.jpg",
+        "bot_label": "VINTAGE BINDERS · TILTRIPS · CLARITY ACT DAY"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-13_2054569330025611337_0_photo.jpg",
+          "media/2026-05/2026-05-13_2054584751072149551_0_photo.jpg",
+          "media/2026-05/2026-05-15_2055294548146790487_0_photo.jpg"
+        ],
+        "days": {
+          "10": {
+            "media": "",
+            "note": "ON TODAYS BRAIN ROT NEWS"
+          },
+          "11": {
+            "media": "",
+            "note": "Custom Pokemon sweater arrived",
+            "sticky": true
+          },
+          "12": {
+            "media": "media/2026-05/2026-05-12_2054206700186415568_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "Daily check-in on X"
+          },
+          "13": {
+            "media": "media/derived/may13_cards_fit.jpg",
+            "caption": "Vintage cards",
+            "note": "Childhood Pokemon cards for grading"
+          },
+          "14": {
+            "media": "media/2026-05/2026-05-14_2054927183630446925_0_photo.jpg",
+            "caption": "Clarity Act GM",
+            "note": "We are so back video hit 34.4K views"
+          },
+          "15": {
+            "media": "media/2026-05/2026-05-15_2055294548146790487_0_photo.jpg",
+            "caption": "Happy Friday",
+            "note": "Pokemon and Friday vibes"
+          },
+          "25": {
+            "media": "",
+            "note": "Happy Memorial Day from the timeline",
+            "sticky": true
+          },
+          "26": {
+            "media": "media/2026-05/2026-05-26_2059270896842395814_0_photo.jpg",
+            "caption": "Want peace GM",
+            "note": "GM to people who want peace"
+          },
+          "27": {
+            "media": "media/2026-05/2026-05-27_2059642531730563479_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "Daily check-in on X"
+          },
+          "28": {
+            "media": "media/2026-05/2026-05-28_2059999901811945640_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "Daily check-in on X"
+          },
+          "29": {
+            "media": "media/2026-05/2026-05-29_2060368752605110639_0_photo.jpg",
+            "caption": "Catch em all",
+            "note": "GM to the Pokemon crowd"
+          },
+          "30": {
+            "media": "media/2026-05/2026-05-30_2060730676727423345_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "Daily check-in on X"
+          },
+          "31": {
+            "media": "",
+            "note": "Collecting Pokemon cards with her niece",
+            "sticky": false
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/2026-06/2026-06-28_2071233219962277902_0_photo.jpg",
+        "headline1": "Touch Grass,",
+        "headline2": "Then Bring Receipts.",
+        "widget_title": "JUNE 2026 HIGHLIGHTS",
+        "big_stat": "739.2K Views",
+        "rows": [
+          [
+            "Original & quote posts",
+            "50 posts"
+          ],
+          [
+            "Active days in June",
+            "15 days"
+          ],
+          [
+            "Likes across June",
+            "20,667"
+          ],
+          [
+            "Top clip: Saylor $1.25B BTC",
+            "58.6K views"
+          ],
+          [
+            "Texas pit stop verdict",
+            "Buc-ee's"
+          ]
+        ],
+        "bottom_note": "Poolside sunlight by afternoon, Bitcoin headlines by night."
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-28_2071233219962277902_0_photo.jpg",
+          "media/2026-06/2026-06-14_2066159962057798138_0_photo.jpg",
+          "media/2026-06/2026-06-09_2064346886065045590_0_photo.jpg"
+        ],
+        "days": {
+          "8": {
+            "media": "",
+            "note": "Ripping packs, Knicks picks & OpenAI IPO"
+          },
+          "9": {
+            "media": "media/2026-06/2026-06-09_2064346886065045590_0_photo.jpg",
+            "caption": "Online GM",
+            "note": "GM to the chronically online"
+          },
+          "10": {
+            "media": "",
+            "note": "Buc-ee's is a Texas religious trip",
+            "sticky": true
+          },
+          "11": {
+            "media": "media/2026-06/2026-06-11_2065073996794585546_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "Daily check-in on X"
+          },
+          "12": {
+            "media": "",
+            "note": "Mid-June crypto and market watch",
+            "sticky": false
+          },
+          "13": {
+            "media": "media/2026-06/2026-06-13_2065800788706738274_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "Daily check-in on X"
+          },
+          "14": {
+            "media": "media/2026-06/2026-06-14_2066159962057798138_0_photo.jpg",
+            "caption": "Happy Sunday",
+            "note": "Sunday check-in with 1,153 likes"
+          },
+          "15": {
+            "media": "media/2026-06/2026-06-15_2066506344975228974_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "Daily check-in on X"
+          },
+          "24": {
+            "media": "",
+            "note": "ON TODAYS BRAIN ROT NEWS"
+          },
+          "25": {
+            "media": "",
+            "note": "GM to all the GTA enjoyers",
+            "sticky": true
+          },
+          "26": {
+            "media": "media/2026-06/2026-06-26_2070519188284649707_0_photo.jpg",
+            "caption": "Happy Friday",
+            "note": "Saylor BTC reaction video"
+          },
+          "27": {
+            "media": "media/2026-06/2026-06-27_2070875615801057501_0_photo.jpg",
+            "caption": "Best day ever",
+            "note": "GM hope you have the best day ever"
+          },
+          "28": {
+            "media": "media/2026-06/2026-06-28_2071233219962277902_0_photo.jpg",
+            "caption": "Touch grass",
+            "note": "Poolside touch grass GM: 1,266 likes"
+          },
+          "29": {
+            "media": "",
+            "note": "Saylor $1.25B BTC clip: 58.6K views",
+            "sticky": true
+          },
+          "30": {
+            "media": "",
+            "note": "Pokemon battle giveaway night",
+            "sticky": false
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "Metal in hand, payouts spent, and a community that feels like family.",
+        "sub": "July connected the dots between posting daily on X, unboxing XMoney, and showing up for the Avalanche crew.",
+        "hero_num": "826.8K",
+        "hero_label": "views across 50 July posts",
+        "rows": [
+          {
+            "lead": "60.1K VIEWS",
+            "title": "Unboxing the physical XMoney card on camera",
+            "detail": "Her July 27 card reveal earned 1,473 likes and 61 bookmarks."
+          },
+          {
+            "lead": "JULY 31",
+            "title": "Spending X creator earnings straight off the XMoney card",
+            "detail": "Calling it the future of social media after swiping her own post payouts."
+          },
+          {
+            "lead": "AVALANCHE",
+            "title": "Counting down to the Avax Summit family gathering",
+            "detail": "More than a conference, she wrote, a reunion of the coolest people on the internet."
+          },
+          {
+            "lead": "JULY 13",
+            "title": "Testing X mutuals visibility boosts with her followers",
+            "detail": "Her test-test clip earned 31.5K views and 790 likes in real time."
+          }
+        ],
+        "footer_rows": [
+          [
+            "July likes",
+            "22,995"
+          ],
+          [
+            "July bookmarks",
+            "548"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-27_2081743472835391726_0_photo.jpg",
+          "media/2026-07/2026-07-13_2076677155333820647_0_photo.jpg",
+          "media/2026-07/2026-07-15_2077388065199268260_0_photo.jpg"
+        ],
+        "days": {
+          "11": {
+            "media": "",
+            "note": "Mid-July crypto timeline banter",
+            "sticky": true
+          },
+          "12": {
+            "media": "media/2026-07/2026-07-12_2076310495452176464_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "ETH pumping meme hit 32.3K views"
+          },
+          "13": {
+            "media": "",
+            "note": "X mutuals visibility boost test",
+            "sticky": true
+          },
+          "14": {
+            "media": "",
+            "note": "Creator news and mid-month updates",
+            "sticky": false
+          },
+          "15": {
+            "media": "media/2026-07/2026-07-15_2077388065199268260_0_photo.jpg",
+            "caption": "Game day GM",
+            "note": "Mid-July check-in with 818 likes"
+          },
+          "26": {
+            "media": "",
+            "note": "The world may suck, you don't have to"
+          },
+          "27": {
+            "media": "media/2026-07/2026-07-27_2081743472835391726_0_photo.jpg",
+            "caption": "Amazing week GM",
+            "note": "GM hope you have an amazing week"
+          },
+          "28": {
+            "media": "",
+            "note": "XMoney pay requests going wild",
+            "sticky": true
+          },
+          "29": {
+            "media": "",
+            "note": "Crypto Clarity Act video breakdown",
+            "sticky": false
+          },
+          "30": {
+            "media": "",
+            "note": "Avax Summit feels like family",
+            "sticky": true
+          },
+          "31": {
+            "media": "media/2026-07/2026-07-31_2083188190051983470_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "Spent X payouts on her XMoney card"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "Twenty-five posts, two million views, and zero slowdown.",
+        "sub": "August was her highest-reach month, mixing poolside warmth, real grief, and unfiltered internet hype.",
+        "hero_num": "2.07M",
+        "hero_label": "views from just 25 August posts",
+        "rows": [
+          {
+            "lead": "154.0K VIEWS",
+            "title": "A two-word GM friends post that lit up the feed",
+            "detail": "Her Aug 26 morning check-in led the entire month in reach."
+          },
+          {
+            "lead": "133.8K VIEWS",
+            "title": "Pausing the feed to remember Tim Curry",
+            "detail": "One heartfelt post on Aug 26 struck a chord across the timeline."
+          },
+          {
+            "lead": "133.1K VIEWS",
+            "title": "Capturing the exact two moods of active trading",
+            "detail": "Short, honest, and instantly relatable to every crypto trader watching charts."
+          },
+          {
+            "lead": "130.8K VIEWS",
+            "title": "Losing her mind over the GTA 6 extended look",
+            "detail": "Her Aug 27 reaction foreshadowed the 120+ hours she would sink into the game."
+          }
+        ],
+        "footer_rows": [
+          [
+            "August likes",
+            "9,954"
+          ],
+          [
+            "Average views per post",
+            "82.7K"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-30_2094061961206005780_0_photo.jpg",
+          "media/2026-08/2026-08-31_2094428436131455068_0_photo.jpg",
+          "media/2026-08/2026-08-26_2092607462004154752_0_photo.jpg"
+        ],
+        "days": {
+          "25": {
+            "media": "",
+            "note": "Influencers when they're wrong about anything"
+          },
+          "26": {
+            "media": "media/2026-08/2026-08-26_2092607462004154752_0_photo.jpg",
+            "caption": "154K view GM",
+            "note": "154K GM, Tim Curry tribute, viral day"
+          },
+          "27": {
+            "media": "media/2026-08/2026-08-27_2092984114899046534_0_photo.jpg",
+            "caption": "No bears GM",
+            "note": "GM to everyone except for the bears"
+          },
+          "28": {
+            "media": "media/2026-08/2026-08-28_2093353361135616095_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "Daily check-in on X"
+          },
+          "29": {
+            "media": "media/2026-08/2026-08-29_2093698155967660289_0_photo.jpg",
+            "caption": "Great weekend",
+            "note": "Viral weekend across the timeline"
+          },
+          "30": {
+            "media": "media/2026-08/2026-08-30_2094061961206005780_0_photo.jpg",
+            "caption": "Poolside GM",
+            "note": "Straw hat summer check-in"
+          },
+          "31": {
+            "media": "media/2026-08/2026-08-31_2094428436131455068_0_photo.jpg",
+            "caption": "Happy new week",
+            "note": "Closed a 2.07M view August"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · 50 POSTS · 936.1K VIEWS",
+        "lines": [
+          "Peak NYC food.",
+          "Celebrity coin chaos.",
+          "Studio nights.",
+          "Chasing dreams."
+        ],
+        "detail_photo": "media/2026-09/2026-09-13_2099133901419446438_0_photo.jpg",
+        "main_photo": "media/2026-09/2026-09-30_2105300393630777686_0_photo.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-30_2105300393630777686_0_photo.jpg",
+          "media/2026-09/2026-09-13_2099133901419446438_0_photo.jpg",
+          "media/2026-09/2026-09-29_2104936224284676158_0_photo.jpg"
+        ],
+        "days": {
+          "9": {
+            "media": "media/2026-09/2026-09-09_2097745045247934521_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "Daily check-in on X"
+          },
+          "10": {
+            "media": "",
+            "note": "Celebrity memecoin season: 79.9K views",
+            "sticky": true
+          },
+          "11": {
+            "media": "media/2026-09/2026-09-11_2098409286049071569_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "Daily check-in on X"
+          },
+          "12": {
+            "media": "media/2026-09/2026-09-12_2098774734670344571_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "Daily check-in on X"
+          },
+          "13": {
+            "media": "media/2026-09/2026-09-13_2099133901419446438_0_photo.jpg",
+            "caption": "Try your best",
+            "note": "GM to the people who try their best"
+          },
+          "14": {
+            "media": "media/2026-09/2026-09-14_2099498897412391215_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "Daily check-in on X"
+          },
+          "15": {
+            "media": "media/2026-09/2026-09-15_2099832973965103335_0_photo.jpg",
+            "caption": "Guess where GM",
+            "note": "GM guess where I'm going today?"
+          },
+          "25": {
+            "media": "",
+            "note": "GM Happy Friday",
+            "sticky": true
+          },
+          "26": {
+            "media": "media/2026-09/2026-09-26_2103856908457378061_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "Grok bot creator rewards coverage"
+          },
+          "27": {
+            "media": "media/2026-09/2026-09-27_2104215670736994503_0_photo.jpg",
+            "caption": "Peace & love",
+            "note": "Sending peace love and good vibes"
+          },
+          "28": {
+            "media": "",
+            "note": "Daily news and internet commentary",
+            "sticky": true
+          },
+          "29": {
+            "media": "media/2026-09/2026-09-29_2104936224284676158_0_photo.jpg",
+            "caption": "Believe GM",
+            "note": "GM to people who believe in something"
+          },
+          "30": {
+            "media": "media/2026-09/2026-09-30_2105300393630777686_0_photo.jpg",
+            "caption": "Chase dreams",
+            "note": "Chasing dreams GM hit 53.2K views"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/oct_route_indigo_bg.jpg",
+        "search_text": "from collectible shelves to Elvira and Eevee Halloween",
+        "stops": [
+          {
+            "num": "01",
+            "label": "pikachu cards",
+            "photo": "media/2026-10/2026-10-14_2110490803869237264_0_photo.jpg"
+          },
+          {
+            "num": "02",
+            "label": "collectibles",
+            "photo": "media/2026-10/2026-10-15_2110762078864613781_0_photo.jpg"
+          },
+          {
+            "num": "03",
+            "label": "elvira",
+            "photo": "media/2026-10/2026-10-26_2114813671243428061_0_photo.jpg"
+          },
+          {
+            "num": "04",
+            "label": "graded slabs",
+            "photo": "media/2026-10/2026-10-25_2114483290552029354_0_photo.jpg"
+          }
+        ],
+        "leg_labels": [
+          "passport stamps",
+          "24,887 Oct likes"
+        ],
+        "mantra_note": "Oct 15: \"my name is Ashley and I'm addicted to collectibles\""
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-15_2110731511603335539_0_photo.jpg",
+          "media/2026-10/2026-10-25_2114483290552029354_0_photo.jpg",
+          "media/2026-10/2026-10-31_2116524045663371543_0_photo.jpg"
+        ],
+        "days": {
+          "9": {
+            "media": "",
+            "note": "Why are people scared to age naturally?"
+          },
+          "10": {
+            "media": "media/2026-10/2026-10-10_2108910199289581614_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "Daily check-in on X"
+          },
+          "11": {
+            "media": "media/2026-10/2026-10-11_2109292419858440238_0_photo.jpg",
+            "caption": "Amazing day",
+            "note": "Pokemon, crypto, anime timeline wish"
+          },
+          "12": {
+            "media": "",
+            "note": "Blokyz unboxing and post-trip bags",
+            "sticky": true
+          },
+          "13": {
+            "media": "media/2026-10/2026-10-13_2109997469509558607_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "Daily check-in on X"
+          },
+          "14": {
+            "media": "media/2026-10/2026-10-14_2110372182245200191_0_photo.jpg",
+            "caption": "GMalfoy",
+            "note": "GMalfoy"
+          },
+          "15": {
+            "media": "media/2026-10/2026-10-15_2110731511603335539_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "GM friends"
+          },
+          "25": {
+            "media": "media/2026-10/2026-10-25_2114483290552029354_0_photo.jpg",
+            "caption": "Pokemon grails",
+            "note": "Latest graded Pokemon grails"
+          },
+          "26": {
+            "media": "media/2026-10/2026-10-26_2114726780070248637_0_photo.jpg",
+            "caption": "Best week GM",
+            "note": "GM hope you have the best week ever"
+          },
+          "27": {
+            "media": "",
+            "note": "X Video Kickstart Bonus rollout",
+            "sticky": true
+          },
+          "28": {
+            "media": "media/2026-10/2026-10-28_2115441866351194591_0_photo.jpg",
+            "caption": "Be kind GM",
+            "note": "GM to the people who are kind"
+          },
+          "29": {
+            "media": "",
+            "note": "Late-October creator news recap",
+            "sticky": false
+          },
+          "30": {
+            "media": "media/2026-10/2026-10-30_2116170407091036546_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "Daily check-in on X"
+          },
+          "31": {
+            "media": "media/2026-10/2026-10-31_2116524045663371543_0_photo.jpg",
+            "caption": "Eevee spooky",
+            "note": "Happy Halloween in the Eevee beanie"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/2026-11/2026-11-12_2120994531252580436_0_photo.jpg",
+        "kicker": "NOVEMBER 2026 · 1.49M VIEWS · 56,684 LIKES · 2,891 BOOKMARKS",
+        "notes": [
+          "turned an NVIDIA interview joke into 331K views and 20.8K likes",
+          "filmed 51 episodes of Brain Rot News with zero filter",
+          "earned 1,645 bookmarks explaining the Biggoron sword in Ocarina of Time",
+          "posted 106 morning check-ins that actually feel like a friend",
+          "played GTA 6 nonstop with her husband between video shoots",
+          "fought Friday the 13th airline chaos for missing Breakpoint bags"
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-12_2120994531252580436_0_photo.jpg",
+          "media/2026-11/2026-11-12_2120994531252580436_14_photo.jpg",
+          "media/2026-11/2026-11-12_2120994531252580436_16_photo.jpg"
+        ],
+        "days": {
+          "11": {
+            "media": "",
+            "note": "NVIDIA interview joke: 331K views",
+            "sticky": true
+          },
+          "12": {
+            "media": "media/2026-11/2026-11-12_2120994531252580436_0_photo.jpg",
+            "caption": "20 travel pics",
+            "note": "Biggoron sword: 1,645 bookmarks"
+          },
+          "13": {
+            "media": "media/2026-11/2026-11-13_2121256034350092381_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "Love note to London before flight"
+          },
+          "14": {
+            "media": "media/2026-11/2026-11-14_2121617276331835690_0_photo.jpg",
+            "caption": "Missing bags",
+            "note": "Cancelled London Breakpoint flight"
+          },
+          "15": {
+            "media": "media/2026-11/2026-11-15_2121986246431900122_0_photo.jpg",
+            "caption": "Happy Sunday",
+            "note": "Finished Ocarina of Time remake"
+          },
+          "24": {
+            "media": "",
+            "note": "Playing GTA 6 nonstop with husband",
+            "sticky": true
+          },
+          "25": {
+            "media": "",
+            "note": "Worst year check-in: 221.3K views",
+            "sticky": true
+          },
+          "26": {
+            "media": "media/2026-11/2026-11-26_2125982026784514078_0_photo.jpg",
+            "caption": "Thanksgiving",
+            "note": "GM Happy Thanksgiving"
+          },
+          "27": {
+            "media": "media/2026-11/2026-11-27_2126331487394123827_0_photo.jpg",
+            "caption": "Happy Friday",
+            "note": "Black Friday timeline check-in"
+          },
+          "28": {
+            "media": "media/2026-11/2026-11-28_2126710477824864415_0_photo.jpg",
+            "caption": "GM friends",
+            "note": "WLFI callout hit 52.1K views"
+          },
+          "29": {
+            "media": "media/2026-11/2026-11-29_2127057824811450526_0_photo.jpg",
+            "caption": "Amazing day",
+            "note": "GM hope you have an amazing day"
+          },
+          "30": {
+            "media": "",
+            "note": "Fraud post hit 178.9K views",
+            "sticky": true
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "The Year In Words & Numbers",
+        "rows": [
+          "W K 2 0 2 6 F C 4 4 9 Y Q",
+          "M N E W S T C R Y P T O P",
+          "A Z P O K E M O N G G M T",
+          "S K B I T C O I N J D Y Q",
+          "H T R A D I N G K 9 . 9 M",
+          "L Z X M O N E Y L A V A X",
+          "E K H A W A I I Z 2 4 6 K",
+          "Y L Z E L D A W G T A X P",
+          "C B R A I N R O T G 1 2 1",
+          "W K C R E A T O R J D Y Q",
+          "M C O L L E C T I B L E S"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 0,
+            "col": 8,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 6,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 10,
+            "len": 2,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 9,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 9,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 9,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 8,
+            "len": 3,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 10,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 9,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 1,
+            "len": 12,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 2,
+          "col": 0,
+          "len": 6
+        },
+        "legend_words": "GM (106) · NEWS (52) · CRYPTO (33) · POKEMON (11) · TRADING (11) · BITCOIN (10) · GTA (6) · XMONEY · HAWAII · ZELDA · AVAX · ASHLEY",
+        "legend_numbers": "449 posts · 9.9M views · 246K likes · 121 active days · 2026",
+        "strip_left": "December Highlights: 120+ hours finishing GTA 6, new hair check-in, and Christmas X creator payouts",
+        "strip_right": "25 posts<br/>286.4K views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-16_2133223467914817885_0_photo.jpg",
+          "media/2026-12/2026-12-18_2133941262151467380_0_photo.jpg",
+          "media/2026-12/2026-12-19_2134301658905715128_0_photo.jpg"
+        ],
+        "days": {
+          "15": {
+            "media": "media/2026-12/2026-12-15_2132865792785940935_0_photo.jpg",
+            "caption": "Never give up GM",
+            "note": "GM to the people who never give up"
+          },
+          "16": {
+            "media": "media/2026-12/2026-12-16_2133223467914817885_0_photo.jpg",
+            "caption": "New hair GM",
+            "note": "New hair GM and 79.8K meme day"
+          },
+          "17": {
+            "media": "media/2026-12/2026-12-17_2133576619247722950_0_photo.jpg",
+            "caption": "Epstein files GM",
+            "note": "GM to everyone except for the people in the Epstein files"
+          },
+          "18": {
+            "media": "media/2026-12/2026-12-18_2133941262151467380_0_photo.jpg",
+            "caption": "Happy Friday",
+            "note": "X creator payouts before Christmas"
+          },
+          "19": {
+            "media": "media/2026-12/2026-12-19_2134301658905715128_0_photo.jpg",
+            "caption": "Amazing day",
+            "note": "GM hope you have an amazing day"
+          },
+          "20": {
+            "media": "media/2026-12/2026-12-20_2134677903627722914_0_photo.jpg",
+            "caption": "Kind GM",
+            "note": "GM to the people who are kind"
+          }
+        },
+        "offline_notes": {}
+      }
+    }
+  ],
+  "closing": {
+    "photos": [
+      "media/2026-11/2026-11-12_2120994531252580436_0_photo.jpg",
+      "media/2026-11/2026-11-12_2120994531252580436_14_photo.jpg",
+      "media/2026-02/2026-02-27_2027388499704332431_0_photo.jpg",
+      "media/2026-11/2026-11-12_2120994531252580436_16_photo.jpg",
+      "media/2026-12/2026-12-16_2133223467914817885_0_photo.jpg"
+    ],
+    "headline_html": "what a [[banger]] of a year",
+    "subhead": "Next year is gonna be a banger, I can feel it.",
+    "stats": [
+      {
+        "value": "449",
+        "label": "Posts"
+      },
+      {
+        "value": "9.92M",
+        "label": "Views"
+      },
+      {
+        "value": "246.0K",
+        "label": "Likes"
+      },
+      {
+        "value": "7,985",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 24 TO DEC 20, 2026 HIGHLIGHTS · 63,757 REPLIES · 121 ACTIVE DAYS"
+  }
+}

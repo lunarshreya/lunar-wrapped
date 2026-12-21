@@ -1,0 +1,967 @@
+{
+  "slug": "cameron",
+  "handle": "cameron",
+  "category": "founder_exec",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Cameron Winklevoss",
+    "first_name": "Cameron",
+    "monogram": "CW",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "gemini": "Gemini",
+    "cypherpunk": "Cypherpunk",
+    "winklevosscap": "Winklevoss Capital",
+    "shieldedlabs": "Shielded Labs",
+    "tyler": "Tyler",
+    "cftc": "CFTC",
+    "grok": "Grok",
+    "stephenking": "Stephen King",
+    "apexfintech": "Apex Fintech",
+    "_hummingbot": "Hummingbot",
+    "sinocrypto": "SinoCrypto",
+    "x": "X"
+  },
+  "cover": {
+    "photo": "media/qa-crops/cover-portrait-orange.jpg",
+    "photo_position": "center 30%",
+    "headline_lines": [
+      "Unstoppable",
+      "Private Money"
+    ],
+    "callouts": [
+      "CO-FOUNDER, GEMINI",
+      "CO-FOUNDER, CYPHERPUNK",
+      "WINKLEVOSS CAPITAL",
+      "BITCOIN & ZCASH",
+      "PRIVACY & POST-QUANTUM",
+      "{posts} HIGHLIGHT POSTS · {views} VIEWS"
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · {month_posts:01} HIGHLIGHT POSTS",
+        "blurb": "OPENED 2026 WITH A HAPPY NEW YEAR POST ON JAN 1. ON JAN 20 HE CALLED PRIVACY \"THE NEXT FRONTIER IN CRYPTO,\" AND ON JAN 27 HE SHOWED OFF THE ZCASH EDITION CARD: \"EARN UNSTOPPABLE PRIVATE MONEY EVERY TIME YOU SWIPE.\"",
+        "script_left": "meet",
+        "script_right": "Cameron",
+        "photo": "media/profile_pic.jpg",
+        "photo_position": "center 30%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-05/2026-05-10_2053298902485340528_0_photo.jpg",
+          "media/2026-06/2026-06-15_2066329092971188461_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Happy New Year!"
+          },
+          "4": {
+            "media": "",
+            "note": "",
+            "caption": ""
+          },
+          "13": {
+            "note": "94k"
+          },
+          "20": {
+            "note": "Privacy is the next frontier in crypto"
+          },
+          "27": {
+            "note": "Behold the Zcash edition"
+          },
+          "22": {
+            "media": "media/qa-crops/snow-portrait-fit.jpg",
+            "note": "💯 🙏",
+            "caption": "snow alert",
+            "position": "center"
+          },
+          "5": {
+            "note": "That's all you need to know."
+          },
+          "9": {
+            "note": "can confirm, one of the best"
+          },
+          "23": {
+            "note": "definitely going to get a pair of these"
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "february was mostly one-liners, until Gemini 2.0",
+        "sub": "a Gemini 2.0 message, short quote posts and sharp media criticism",
+        "hero_num": "{month_posts:02}",
+        "hero_label": "february highlight posts · {month_views:02} views · {month_likes:02} likes",
+        "rows": [
+          {
+            "lead": "Feb 5",
+            "title": "A Message on Gemini 2.0",
+            "detail": "AI, prediction markets, and focus (31,384 views, 19 bookmarks)"
+          },
+          {
+            "lead": "Feb 22",
+            "title": "Bomb Cyclone Incoming",
+            "detail": "A weather watch shared mid-month (35,000 views)"
+          },
+          {
+            "lead": "Feb 24",
+            "title": "Winning!",
+            "detail": "A short celebratory quote post (48,704 views, 861 likes)"
+          },
+          {
+            "lead": "Feb 25",
+            "title": "Media Criticism, His Top February Post",
+            "detail": "\"you don't hate the media enough\" (72,457 views, 2,175 likes)"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Feb style",
+            "Mostly emoji and one-line quote posts: 🤣, 👀, gm!"
+          ],
+          [
+            "Active days",
+            "{month_active_days:02} of 28 in the pull"
+          ],
+          [
+            "Bookmarks",
+            "{month_bookmarks:02} across the month's pulled posts"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-15_2066329092971188461_0_photo.jpg",
+          "media/2026-05/2026-05-10_2053298902485340528_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ]
+      }
+    },
+    {
+      "month": 3,
+      "layout": "log",
+      "left": {
+        "tone": "primary",
+        "title": "march went quiet, and answered in emoji",
+        "sub": "{month_posts:03} highlight posts across {month_active_days:03} active days, most of them a single emoji or line",
+        "hero_num": "{month_posts:03}",
+        "hero_label": "march highlight posts · {month_views:03} views · {month_likes:03} likes",
+        "rows": [
+          {
+            "lead": "Mar 4",
+            "title": "\"Excited for you! 🟠\"",
+            "detail": "Opened the month with a short quote post"
+          },
+          {
+            "lead": "Mar 5",
+            "title": "💯",
+            "detail": "His most viewed March pull (47,603 views, 333 likes)"
+          },
+          {
+            "lead": "Mar 19",
+            "title": "\"name a better combo\" and \"snappy!\"",
+            "detail": "Two short quote posts on the same day"
+          },
+          {
+            "lead": "Mar 14 to 29",
+            "title": "👀 and 💯, again and again",
+            "detail": "Seven more emoji quote posts closed out the month"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Active days",
+            "{month_active_days:03} of 31 in the pull"
+          ],
+          [
+            "Bookmarks",
+            "{month_bookmarks:03} across the month's pulled posts"
+          ],
+          [
+            "Views",
+            "{month_views:03} across {month_posts:03} highlight posts"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-10_2053298902485340528_0_photo.jpg",
+          "media/2026-06/2026-06-15_2066329092971188461_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ]
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "\"I thought bitcoin was dead?\"",
+        "sub": "april: bitcoin pushback, Zcash, machines as customers and a CFTC clearing license",
+        "hero_num": "{month_views:04}",
+        "hero_label": "views across {month_posts:04} highlight posts · {month_likes:04} likes",
+        "hits": [
+          {
+            "meta": "Top April Post · Apr 13",
+            "text": "\"Why is bitcoin hitting $74k? I thought bitcoin was dead?\"",
+            "stat": "230,001 views · 2,414 likes · 322 replies"
+          },
+          {
+            "meta": "Apr 8",
+            "text": "\"If you're bullish on AI and Quantum, then you're bullish on Zcash\"",
+            "stat": "104,388 views · 863 likes · 70 bookmarks"
+          }
+        ],
+        "mantra": {
+          "quote": "\"There is no asset in the world that washes out non-believers like bitcoin.\"",
+          "meta": "Cameron · Apr 17 · 2,172 likes"
+        },
+        "footer_rows": [
+          [
+            "Apr 20",
+            "Machines as customers: Gemini developer platform and MCP"
+          ],
+          [
+            "Apr 30",
+            "Gemini receives a CFTC Derivatives Clearing Organization license"
+          ],
+          [
+            "Active days",
+            "{month_active_days:04} of 30 in the pull"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-15_2066329092971188461_0_photo.jpg",
+          "media/2026-05/2026-05-10_2053298902485340528_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "16": {
+            "media": "media/qa-crops/apr16-presidential-center.jpg",
+            "note": "a monument to Democrat leadership",
+            "caption": "",
+            "position": "center"
+          },
+          "20": {
+            "media": "media/2026-04/2026-04-20_2046318486201491517_0_video.jpg",
+            "note": "more machines as customers than humans",
+            "caption": "",
+            "position": "center"
+          },
+          "8": {
+            "note": "bullish on AI and Quantum? bullish on Zcash"
+          },
+          "13": {
+            "note": "Why is bitcoin hitting $74k?"
+          },
+          "17": {
+            "note": "no asset washes out non-believers like bitcoin"
+          },
+          "19": {
+            "note": "this was an incredible piece of technology"
+          },
+          "30": {
+            "note": "Gemini receives a CFTC clearing license"
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "log",
+      "left": {
+        "tone": "ink",
+        "title": "may was the month Gemini kept shipping",
+        "sub": "ZEC on the card, a new Active Trader app, a Command Center, and 39 trillion reasons",
+        "hero_num": "{month_views:05}",
+        "hero_label": "may views across {month_posts:05} highlight posts · {month_likes:05} likes",
+        "rows": [
+          {
+            "lead": "May 6",
+            "title": "\"Earn ZEC every time you swipe\"",
+            "detail": "Zcash rewards arrive on the Gemini card"
+          },
+          {
+            "lead": "May 8",
+            "title": "\"1 ZEC = $600\"",
+            "detail": "86,793 views, 675 likes"
+          },
+          {
+            "lead": "May 20",
+            "title": "Active Trader mobile preview",
+            "detail": "\"Preview of the new Gemini Active Trader mobile interface.\""
+          },
+          {
+            "lead": "May 22",
+            "title": "\"39 trillion reasons to buy bitcoin\"",
+            "detail": "162,585 views, his top May post"
+          },
+          {
+            "lead": "May 28",
+            "title": "Command Center, powered by Grok",
+            "detail": "\"Locking in to my new Command Center powered by Grok. Amazing awaits\""
+          },
+          {
+            "lead": "May 29",
+            "title": "\"The Gemini Credit Card. It's the best.\"",
+            "detail": "\"There is no second best.\""
+          }
+        ],
+        "footer_rows": [
+          [
+            "Active days",
+            "{month_active_days:05} of 31 in the pull"
+          ],
+          [
+            "Bookmarks",
+            "{month_bookmarks:05} across the month's pulled posts"
+          ],
+          [
+            "Likes",
+            "{month_likes:05} across the month's pulled posts"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-10_2053298902485340528_0_photo.jpg",
+          "media/2026-06/2026-06-15_2066329092971188461_0_photo.jpg",
+          "media/2026-05/2026-05-20_2057212066667089996_0_video.jpg"
+        ],
+        "days": {
+          "20": {
+            "note": "Active Trader mobile preview",
+            "media": "media/2026-05/2026-05-20_2057188145561764222_0_photo.jpg",
+            "caption": "",
+            "position": "top"
+          },
+          "28": {
+            "note": "Command Center powered by Grok",
+            "media": "media/2026-05/2026-05-28_2060023860288725037_0_photo.jpg",
+            "caption": "",
+            "position": "center"
+          },
+          "29": {
+            "note": "The Gemini Credit Card. It's the best."
+          },
+          "10": {
+            "media": "media/2026-05/2026-05-10_2053298902485340528_0_photo.jpg",
+            "caption": "the vibe right now",
+            "note": "the vibe right now",
+            "position": "center"
+          },
+          "6": {
+            "note": "What happened to all the pieces?"
+          },
+          "17": {
+            "note": "what's the point of them?"
+          },
+          "18": {
+            "note": "How could you, Stephen King?"
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/qa-crops/solid-espresso.jpg",
+        "headline1": "june had one big Zcash day",
+        "headline2": "and still pulled 747.1K views from just nine posts",
+        "widget_title": "FEWEST PULLED POSTS OF 2026",
+        "big_stat": "{month_posts:06} posts",
+        "rows": [
+          [
+            "Jun 3",
+            "\"As of today you can now earn $HYPE every time you swipe!\""
+          ],
+          [
+            "Jun 5",
+            "\"It's still Zcash or communism.\" (278,343 views)"
+          ],
+          [
+            "Jun 5",
+            "Zcash security post: a vote of confidence (276,240 views)"
+          ],
+          [
+            "Jun 15",
+            "UFC 250 on the White House South Lawn"
+          ]
+        ],
+        "bottom_note": "5 active days in the pull, yet {month_views:06} views",
+        "kicker": "JUNE 2026 · {month_posts:06} HIGHLIGHT POSTS · FEWEST PULLED POSTS OF 2026",
+        "headline": "june had one big Zcash day",
+        "deck": "and still pulled 747.1K views from just nine posts",
+        "items": [
+          "Jun 3: \"As of today you can now earn $HYPE every time you swipe!\"",
+          "Jun 5: \"It's still Zcash or communism.\" (278,343 views)",
+          "Jun 5: Zcash security post: a vote of confidence (276,240 views)",
+          "Jun 15: UFC 250 on the White House South Lawn",
+          "5 active days in the pull, yet {month_views:06} views"
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-15_2066329092971188461_0_photo.jpg",
+          "media/2026-05/2026-05-10_2053298902485340528_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "5": {
+            "note": "It's still Zcash or communism."
+          },
+          "15": {
+            "note": "UFC 250!",
+            "caption": "UFC 250!",
+            "media": "media/2026-06/2026-06-15_2066329092971188461_0_photo.jpg",
+            "position": "center"
+          },
+          "3": {
+            "note": "earn $HYPE every time you swipe!"
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the companies he spent the year building",
+        "sub": "Gemini, Cypherpunk, Shielded Labs, and the builders plugging in",
+        "hero_num": "{month_views:07}",
+        "hero_label": "july views · {month_posts:07} highlight posts · stocks on Gemini Jul 7",
+        "rows": [
+          {
+            "lead": "Co-founder",
+            "title": "Gemini",
+            "detail": "Stocks, the credit card, ActiveTrader and the super app push"
+          },
+          {
+            "lead": "Co-founder",
+            "title": "Cypherpunk",
+            "detail": "Zcash mining and the Cypherpunk's Manifesto values"
+          },
+          {
+            "lead": "Jan 20",
+            "title": "Shielded Labs",
+            "detail": "Backed with Tyler to build Zcash, \"unstoppable private money\""
+          },
+          {
+            "lead": "Jul 31",
+            "title": "Hummingbot",
+            "detail": "Open source trading engine launched support for Gemini"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Jul 28",
+            "\"Time to rotate back into the hardest money in the universe\""
+          ],
+          [
+            "Jul 30",
+            "Preview of the new web trade module, in employee testing"
+          ],
+          [
+            "Active days",
+            "{month_active_days:07} of 31 in the pull"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-30_2082904949235564986_0_video.jpg",
+          "media/2026-05/2026-05-10_2053298902485340528_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "7": {
+            "note": "You can now trade stocks on Gemini"
+          },
+          "30": {
+            "note": "new web trade module preview",
+            "media": "media/derived/jul30_fit.jpg",
+            "caption": "",
+            "position": "center"
+          },
+          "28": {
+            "media": "media/qa-crops/jul28-portrait-fit.jpg",
+            "note": "The AI trade is over",
+            "caption": "",
+            "position": "center"
+          },
+          "1": {
+            "note": "this is not going to age well"
+          },
+          "15": {
+            "note": "Fortune favors the brave."
+          },
+          "16": {
+            "note": "Let the lads play."
+          },
+          "21": {
+            "note": "buying up tickets to prop up the Odyssey?"
+          },
+          "25": {
+            "note": "we used to be a proper country"
+          },
+          "31": {
+            "note": "Contra, hands down."
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "august, when Cypherpunk started mining",
+        "sub": "Cypherpunk Mining, the manifesto, and 24/5 stocks on Gemini",
+        "hero_num": "{month_posts:08}",
+        "hero_label": "august highlight posts, his busiest pulled month · {month_views:08} views",
+        "rows": [
+          {
+            "lead": "Aug 5",
+            "title": "Web Trade Module Goes Live",
+            "detail": "Trade crypto 24/7 and stocks 24/5"
+          },
+          {
+            "lead": "Aug 10",
+            "title": "ActiveTrader Mobile Overhaul",
+            "detail": "\"one of the biggest experience changes\" in the Gemini app"
+          },
+          {
+            "lead": "Aug 18",
+            "title": "Cypherpunk Mining Launches",
+            "detail": "Called the largest Zcash miner in the world (91,837 views, 150 bookmarks)"
+          },
+          {
+            "lead": "Aug 22",
+            "title": "Read the Cypherpunk's Manifesto",
+            "detail": "His pinned post (207,172 views, 317 bookmarks, most of the year)"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Aug 24",
+            "Apex Fintech partnership for crypto event contracts"
+          ],
+          [
+            "Aug 25",
+            "\"We just reclaimed 80k\" bitcoin"
+          ],
+          [
+            "Bookmarks",
+            "{month_bookmarks:08} across the month's pulled posts"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-15_2066329092971188461_0_photo.jpg",
+          "media/2026-07/2026-07-30_2082904949235564986_0_video.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "18": {
+            "note": "Cypherpunk Mining launches"
+          },
+          "22": {
+            "media": "media/2026-08/2026-08-22_2091271588184203288_0_photo.png",
+            "note": "read the Cypherpunk's Manifesto",
+            "caption": "",
+            "position": "top"
+          },
+          "25": {
+            "note": "We just reclaimed 80k bitcoin",
+            "media": "media/2026-08/2026-08-25_2092074966128726207_0_photo.jpg",
+            "caption": "",
+            "position": "center"
+          },
+          "21": {
+            "media": "media/2026-08/2026-08-21_2090802333395361893_0_photo.jpg",
+            "note": "Big buy wall support",
+            "caption": "",
+            "position": "center"
+          },
+          "10": {
+            "note": "our new ActiveTrader mobile interface"
+          },
+          "24": {
+            "note": "Don't get zidelined, get the Zcash Edition"
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · {month_posts:09} HIGHLIGHT POSTS · {month_views:09} VIEWS",
+        "lines": [
+          "the era of",
+          "unstoppable",
+          "private",
+          "money."
+        ],
+        "detail_photo": "media/qa-crops/robot-closing.jpg",
+        "main_photo": "media/qa-crops/apr16-presidential-center.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-15_2066329092971188461_0_photo.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-05/2026-05-10_2053298902485340528_0_photo.jpg"
+        ],
+        "days": {
+          "15": {
+            "note": "we can just unplug the severs",
+            "media": "",
+            "caption": ""
+          },
+          "17": {
+            "note": "Learn about an asset on X, trade it on Gemini"
+          },
+          "23": {
+            "note": "the era of unstoppable private money"
+          },
+          "16": {
+            "media": "media/derived/sep16_fit.jpg",
+            "note": "very clarifying",
+            "caption": "",
+            "position": "center"
+          },
+          "18": {
+            "media": "media/derived/sep18_fit.jpg",
+            "note": "Zigher",
+            "caption": "",
+            "position": "center"
+          },
+          "3": {
+            "note": "still only 1/80th of Bitcoin"
+          },
+          "5": {
+            "note": "stop sucking the beauty out of everything"
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "log",
+      "left": {
+        "tone": "primary",
+        "title": "four stops on the road to private money",
+        "sub": "from a Zcash card in January to shielded Zcash deposits in November",
+        "hero_num": "4",
+        "hero_label": "milestones from his 2026 posts, one for each stop",
+        "rows": [
+          {
+            "lead": "Jan 27",
+            "title": "The Zcash edition card",
+            "detail": "\"Behold the Zcash edition. Earn unstoppable private money every time you swipe.\""
+          },
+          {
+            "lead": "Apr 30",
+            "title": "A CFTC clearing license for Gemini",
+            "detail": "A Derivatives Clearing Organization license, \"a major building block for our super app\""
+          },
+          {
+            "lead": "Aug 18",
+            "title": "Cypherpunk Mining launches",
+            "detail": "Called the largest Zcash miner in the world (91,837 views, 150 bookmarks)"
+          },
+          {
+            "lead": "Nov 24",
+            "title": "Shielded Zcash on Gemini",
+            "detail": "\"the first exchange in the world to support shielded Zcash deposits and withdrawals\""
+          }
+        ],
+        "mantra": {
+          "quote": "\"Zcash is a technology that preserves and expands human rights.\"",
+          "meta": "Cameron · Oct 21"
+        },
+        "footer_rows": [
+          [
+            "October posts",
+            "{month_posts:10} highlight posts · {month_views:10} views"
+          ],
+          [
+            "Oct 2",
+            "\"Coding might be solved, but thinking is not.\""
+          ],
+          [
+            "Oct 30",
+            "\"It's time to end ZCG\" and the distractions that come with it"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-15_2066329092971188461_0_photo.jpg",
+          "media/2026-05/2026-05-10_2053298902485340528_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "2": {
+            "note": "Coding might be solved, but thinking is not."
+          },
+          "5": {
+            "note": "South America going right, a bellwether"
+          },
+          "30": {
+            "note": "Zcash governance: it's time to end ZCG"
+          },
+          "6": {
+            "note": "We're still building. Still feels early."
+          },
+          "21": {
+            "note": "Zcash preserves and expands human rights"
+          },
+          "24": {
+            "note": "biting your nose to spite your face"
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/qa-crops/cover-portrait-orange.jpg",
+        "kicker": "NOVEMBER 2026 · {month_posts:11} HIGHLIGHT POSTS · {month_likes:11} LIKES · {month_bookmarks:11} BOOKMARKS",
+        "notes": [
+          "signs off with \"Onward.\" 15 times across the pulled posts",
+          "calls Zcash unstoppable private money, from the card to shielded deposits",
+          "answers bitcoin doom with one-liners like \"I thought bitcoin was dead?\"",
+          "says \"It's still Zcash or communism.\"",
+          "previews Gemini products while they are still in testing",
+          "argues for open weight AI models \"to ensure liberty\""
+        ],
+        "bg_position": "center 25%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/profile_pic.jpg",
+          "media/2026-05/2026-05-10_2053298902485340528_0_photo.jpg",
+          "media/2026-06/2026-06-15_2066329092971188461_0_photo.jpg"
+        ],
+        "days": {
+          "14": {
+            "note": "good explanation of market dynamics"
+          },
+          "15": {
+            "note": "the most chaotic outcome is the most likely"
+          },
+          "24": {
+            "note": "first exchange with shielded Zcash deposits"
+          },
+          "25": {
+            "note": "Our interns work on real stuff"
+          },
+          "16": {
+            "note": "open weight models to ensure liberty"
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "rows": [
+          "Q W 2 0 2 6 X M P R K V A",
+          "O Z C A S H B L D K V Q P",
+          "N X B I T C O I N 2 1 7 A",
+          "W G E M I N I H J Q P X Z",
+          "A P R I V A C Y Q K J W X",
+          "R Q U A N T U M K V W P X",
+          "D C Y P H E R P U N K Q Z",
+          "X M O N E Y J 1 2 4 . 5 K",
+          "W C R Y P T O 1 0 . 8 5 M",
+          "K T R A D E H 7 8 8 K W D",
+          "P O N W A R D S T R A T G"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 9,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 7,
+            "len": 6,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "len": 10,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 7,
+            "len": 6,
+            "kind": "num"
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 7,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 1,
+          "col": 0,
+          "len": 6
+        },
+        "title": "the words he kept coming back to",
+        "legend_words": "ZCASH (33) · BITCOIN (24) · GEMINI (20) · ONWARD (15) · QUANTUM (12) · CRYPTO (11) · MONEY (10) · CYPHERPUNK (9) · PRIVACY (7) · TRADE (10)",
+        "legend_numbers": "217 highlight posts · 10.85M views · 124.5K likes · 788K followers · 2026",
+        "strip_left": "December: Honda Accord quantum rebuttal (Dec 6, 256,370 views), Winklevoss Capital site moves from Cloudflare to AWS (Dec 8, 378,656 views)",
+        "strip_right": "{month_posts:12} posts<br/>{month_views:12} views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-15_2066329092971188461_0_photo.jpg",
+          "media/profile_pic.jpg",
+          "media/2026-05/2026-05-10_2053298902485340528_0_photo.jpg"
+        ],
+        "days": {
+          "6": {
+            "note": "no one is going to steal your Honda Accord"
+          },
+          "8": {
+            "note": "migrated from Cloudflare to AWS",
+            "media": "media/derived/dec08_fit.jpg",
+            "caption": "",
+            "position": "center"
+          },
+          "19": {
+            "note": "Gemini building for a post-quantum future"
+          },
+          "5": {
+            "note": "much bigger fish to fry"
+          },
+          "7": {
+            "note": "We are in the best possible timeline."
+          },
+          "11": {
+            "note": "Bill Gates tried to launder his image"
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "photos": [
+      "media/qa-crops/cover-portrait-orange.jpg",
+      "media/2026-06/2026-06-15_2066329092971188461_0_photo.jpg",
+      "media/qa-crops/robot-stage-clean.jpg",
+      "media/qa-crops/apr16-presidential-center.jpg",
+      "media/qa-crops/jun15-whitehouse-flag.jpg"
+    ],
+    "subhead": "Zcash, Gemini and a post-quantum future. Privacy is normal. Onward.",
+    "stats": [
+      {
+        "value": "{posts}",
+        "label": "Highlight Posts"
+      },
+      {
+        "value": "{views}",
+        "label": "Views"
+      },
+      {
+        "value": "{likes}",
+        "label": "Likes"
+      },
+      {
+        "value": "{bookmarks}",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 1 TO DEC 20, 2026 · {active_days} ACTIVE DAYS · {replies} REPLIES · HIGHLIGHTS PULL",
+    "headline_html": "unstoppable, private, and [[onward]]"
+  }
+}

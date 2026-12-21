@@ -1,0 +1,1029 @@
+{
+  "slug": "0xngmi",
+  "handle": "0xngmi",
+  "category": "creator_analyst",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "0xngmi",
+    "first_name": "0xngmi",
+    "monogram": "0X",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "defillama": "DefiLlama",
+    "joeljohn": "Joel John",
+    "dlnews": "DL News",
+    "meta_mark_": "Meta Mark"
+  },
+  "cover": {
+    "photo": "media/derived/profile_pic_esrgan_x4.png",
+    "photo_position": "center 48%",
+    "headline_lines": [
+      "Rather Be Right",
+      "Than Make Money"
+    ],
+    "callouts": [
+      "BUILDING TRANSPARENT DEFI AT DEFILLAMA",
+      "OPEN DATA OVER PAID NARRATIVES",
+      "LLAMASWAP & LLAMAAI",
+      "CALM IN EVERY CRISIS",
+      "10.5M PULLED VIEWS",
+      "149 PULLED POSTS · 70.5K LIKES · 9,476 BOOKMARKS"
+    ],
+    "edition_label": "0xngmi · (2026 PULLED HIGHLIGHTS)"
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · 17 PULLED POSTS · 797.1K VIEWS",
+        "blurb": "STARTED 2026 DETERMINED TO GET DEFILLAMA'S SHIPPING SPEED BACK AFTER GROWING THE TEAM MORE THAN 2X, CLOSING A FIRST GOVERNMENT-LEVEL DATA SALE, AND PASSING $50B ON LLAMASWAP. MET THE TEAM IRL IN BUENOS AIRES, ORDERED LLAMA MEAT FOR DINNER, AND MANUALLY AUDITED APPROVAL CONTRACTS TO KEEP USERS SAFE.",
+        "script_left": "meet",
+        "script_right": "0xngmi",
+        "photo": "media/derived/profile_pic_esrgan_x4.png",
+        "photo_position": "center 45%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-02_2006919435626668543_0_photo.jpg",
+          "media/2026-01/2026-01-10_2010080635667525641_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "2025 recap: $50B LlamaSwap, 2x team",
+            "sticky": true
+          },
+          "2": {
+            "note": "Added sankeys & ate llama in Buenos Aires",
+            "media": "media/derived/jan02_sankey_fit.jpg",
+            "caption": "Sankey charts"
+          },
+          "3": {
+            "note": "Turned down money to keep DefiLlama neutral",
+            "sticky": true
+          },
+          "7": {
+            "note": "Uncovered a $2B dentists' fund buying a hotel"
+          },
+          "8": {
+            "note": "Opened free trials for LlamaAI users"
+          },
+          "9": {
+            "note": "Asked what sound LlamaAI should play"
+          },
+          "10": {
+            "note": "Waiter slop meme hit 3,802 likes",
+            "media": "media/derived/jan10_waiter_fit.jpg",
+            "caption": "3.8K likes"
+          },
+          "12": {
+            "note": "Wide coverage spots Pumpfun & HL early"
+          },
+          "13": {
+            "note": "Warned AI rush lets security bugs slip"
+          },
+          "14": {
+            "note": "Moved off Discord to stop DM scams"
+          },
+          "15": {
+            "note": "Added a Discord gateway to keep feedback"
+          },
+          "20": {
+            "note": "Why wallet logins break billing & alerts"
+          },
+          "21": {
+            "note": "Migrated LlamaPay to an in-house indexer"
+          },
+          "23": {
+            "note": "Uses Claude Code to audit node_modules"
+          },
+          "27": {
+            "note": "Audits every LlamaSwap approval by hand",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "four obsessions that ran his entire year",
+        "sub": "from fighting scam ads to stripping fake volume out of every chart",
+        "hero_num": "25",
+        "hero_label": "pulled posts in february · 1.5M views · 2,372 bookmarks",
+        "rows": [
+          {
+            "lead": "448.1K views",
+            "title": "Protecting users before they click",
+            "detail": "Built LlamaSearch (<6kb, >5k curated domains) after a Google scam ad drained a mid-six-figure wallet"
+          },
+          {
+            "lead": "275.2K views",
+            "title": "Refusing to let users swap into a wreck",
+            "detail": "LlamaSwap locks the swap button outright when a trade would wipe you out"
+          },
+          {
+            "lead": "3.8M views",
+            "title": "Calm math when the timeline panics",
+            "detail": "From the rsETH exploit to Binance's $144B custody table, he posted numbers while others yelled"
+          },
+          {
+            "lead": "133.6K views",
+            "title": "Shipping new open data every quarter",
+            "detail": "RWA value at risk, realized perp slippage, risk metrics, and the quantum readiness tracker"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Most bookmarked post of 2026",
+            "Scam Uniswap Google ad warning (745 bookmarks)"
+          ],
+          [
+            "February top tool launch",
+            "LlamaSearch over 5k whitelisted domains (718 bookmarks)"
+          ],
+          [
+            "February activity",
+            "15 active days · 10,919 likes · 2,372 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-11_2021653635982414291_0_photo.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "Equity taking value hurts crypto tokens"
+          },
+          "4": {
+            "note": "Built RWA dashboard tracking value at risk",
+            "sticky": true
+          },
+          "5": {
+            "note": "Asked why sentiment sank with no collapse"
+          },
+          "7": {
+            "note": "Tested orderbook depth to filter wash trades"
+          },
+          "8": {
+            "note": "Curators earned $13.3M with billions at risk"
+          },
+          "11": {
+            "note": "Rebuilding LlamaAI pipeline for 2x speed",
+            "media": "media/derived/feb11_zero_fit.jpg",
+            "caption": "Zero chain"
+          },
+          "13": {
+            "note": "Launched LlamaSearch over 5k safe domains",
+            "media": "",
+            "sticky": true
+          },
+          "16": {
+            "note": "Time-based unlocks invite short hedging"
+          },
+          "17": {
+            "note": "Tested a 4-hour query fast with LlamaAI"
+          },
+          "19": {
+            "note": "Scam Uniswap ad drained mid-six-figs wallet",
+            "media": "",
+            "sticky": true
+          },
+          "20": {
+            "note": "Watched whistleblower leak on scam ops"
+          },
+          "23": {
+            "note": "Pitched FHE for private LLM inference"
+          },
+          "24": {
+            "note": "Noted someone finally spotted a hidden detail"
+          },
+          "25": {
+            "note": "Refunded API users a full week after errors"
+          },
+          "28": {
+            "note": "Dubai attack cost asymmetry hit 2,291 likes"
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · WHEN THE DATA SPOKE LOUDER THAN THE DRAMA",
+        "bot_label": "20 PULLED POSTS · 833.1K VIEWS · 6,387 LIKES",
+        "photo1": "media/derived/mar_left_duopoly_fit.jpg",
+        "tape1": "DUOPOLIES",
+        "photo2": "media/derived/mar_left_aave_fit.jpg",
+        "tape2": "AAVE FLOWS",
+        "notes": [
+          [
+            "MAR 05",
+            "REBUILT LLAMAAI 2.0 FROM SCRATCH: 5X FASTER AND SMARTER ON COMPLEX QUERIES"
+          ],
+          [
+            "MAR 12",
+            "$50M SWAPPED FOR $36K ELSEWHERE WHILE LLAMASWAP LOCKED THE BUTTON (275.2K VIEWS)"
+          ],
+          [
+            "MAR 31",
+            "FIRST DEFILLAMA EVENT EVER AT ETHCC GOT OVERSUBSCRIBED BY 5X"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-06_2030015940935532724_0_photo.png",
+          "media/2026-03/2026-03-01_2028159931430351337_0_photo.png",
+          "media/2026-03/2026-03-12_2032182131498098900_0_photo.png"
+        ],
+        "days": {
+          "1": {
+            "note": "Aave inflows stayed steady through drama",
+            "media": "media/derived/mar01_aave_fit.jpg",
+            "caption": "Aave inflows"
+          },
+          "3": {
+            "note": "Said Aave-Chan was underpaid for impact"
+          },
+          "4": {
+            "note": "Asked why lending rates ignore loan LTV"
+          },
+          "5": {
+            "note": "Launched LlamaAI 2.0: 5x faster & sharper",
+            "sticky": true
+          },
+          "6": {
+            "note": "Most crypto verticals are now duopolies",
+            "media": "media/derived/mar06_duopoly_fit.jpg",
+            "caption": "Duopoly chart"
+          },
+          "11": {
+            "note": "DefiLlama data landed in Kobeissi Letter"
+          },
+          "12": {
+            "note": "$50M swapped for $36K; LlamaSwap blocks it",
+            "media": "media/derived/mar12_swap_fit.jpg",
+            "caption": "$50M bad swap"
+          },
+          "18": {
+            "note": "Gave LlamaAI a wallet; users spend 6h/day",
+            "sticky": true
+          },
+          "19": {
+            "note": "Shared drop-in Coinbase Commerce alternative"
+          },
+          "20": {
+            "note": "Flagged bias in OpenRouter model charts",
+            "media": "media/derived/mar20_bias_fit.jpg",
+            "caption": "Model bias"
+          },
+          "22": {
+            "note": "Exposed fake random-number arbitrage bot",
+            "media": "media/derived/mar22_code_fit.jpg",
+            "caption": "Fake arb code"
+          },
+          "23": {
+            "note": "Noted how close Balancer came to wind-down",
+            "media": ""
+          },
+          "24": {
+            "note": "Called VC funding data fully commoditized"
+          },
+          "26": {
+            "note": "RFVooors reaped a 3x on a discounted play",
+            "media": "media/derived/mar26_rfv_fit.jpg",
+            "caption": "RFV 3x jump"
+          },
+          "27": {
+            "note": "Open lending beats gated finance on efficiency"
+          },
+          "31": {
+            "note": "First DefiLlama ETHCC event 5x oversubscribed",
+            "sticky": true
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "when the rsETH hack hit, he ran the numbers",
+        "sub": "25 pulled posts in april: crisis math, risk metrics, and defending DeFi",
+        "hero_num": "1.3M",
+        "hero_label": "april views · 11,486 likes · 1,896 bookmarks",
+        "hits": [
+          {
+            "meta": "Apr 19 · Lending Outflows",
+            "text": "\"The rsETH hack is leading to withdrawals across all lending protocols, even on solana and unaffected protocols\"",
+            "stat": "246,627 views · 1,236 likes · 143 bookmarks"
+          },
+          {
+            "meta": "Apr 20 · LayerZero RPC Breakdown",
+            "text": "\"North Korea figured out which RPC providers LZ was using\" and \"AFAIK I was the only one who actually called it\"",
+            "stat": "149,953 views · 1,412 likes · 221 bookmarks"
+          }
+        ],
+        "mantra": {
+          "quote": "\"DeFi is gonna take a hit but it will not die\"",
+          "meta": "0xngmi · Apr 21, 2026 · 1,264 likes"
+        },
+        "footer_rows": [
+          [
+            "April launches",
+            "Token Rights framework (Apr 15) & Risk metrics (Apr 24)"
+          ],
+          [
+            "LlamaAI momentum",
+            "Usage grew 281% month-on-month, requiring 2 capacity migrations"
+          ],
+          [
+            "Hiring at DefiLlama",
+            "Async, no meetings, devs leading core products (723 bookmarks)"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-24_2047664718798610831_0_photo.jpg",
+          "media/2026-04/2026-04-19_2045853784077701356_0_photo.jpg",
+          "media/2026-04/2026-04-19_2045889200407429622_0_photo.jpg"
+        ],
+        "days": {
+          "8": {
+            "note": "Direct model APIs cut AI costs by 40%"
+          },
+          "12": {
+            "note": "User saved a week of work with LlamaAI"
+          },
+          "14": {
+            "note": "LlamaSwap users safe from CowSwap hack"
+          },
+          "15": {
+            "note": "Launched Token Rights framework at DefiLlama",
+            "sticky": true
+          },
+          "16": {
+            "note": "Built recovery page for stuck Foundation NFTs",
+            "media": ""
+          },
+          "17": {
+            "note": "Called Drift-Tether deal a call, not a bailout"
+          },
+          "19": {
+            "note": "Tracked -$6.2B Aave outflows & rsETH math",
+            "media": "media/derived/apr19_rseth_fit.jpg",
+            "caption": "rsETH outflows"
+          },
+          "20": {
+            "note": "Broke down North Korea's LZ RPC attack",
+            "media": "",
+            "sticky": true
+          },
+          "21": {
+            "note": "DeFi will take a hit but it will not die",
+            "sticky": true
+          },
+          "24": {
+            "note": "Launched Risk metrics across lending markets",
+            "media": "media/derived/apr24_risk_fit.jpg",
+            "caption": "Risk metrics"
+          },
+          "25": {
+            "note": "Another founder discovered LlamaAI at 4am",
+            "media": ""
+          },
+          "27": {
+            "note": "Opened async, no-meeting dev hiring (723 bkm)"
+          },
+          "28": {
+            "note": "LlamaAI grew 281% MoM; 2 April migrations"
+          },
+          "30": {
+            "note": "Asked how Erebor won a bank charter so fast"
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "may 2026 · 6 pulled posts · 217.4K views",
+        "top_right": "1,938 likes · 5 active days",
+        "mid_caption": "maybe my siblings were right when they said im a workaholic llamao",
+        "center_quote": "⠀⠀⠀⠀⠀⠀For the last two weeks, ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀with the research acquisition, ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ive been working 12-14h/day",
+        "photo": "media/derived/may_indigo_editorial_bg.jpg",
+        "bot_label": "dlresearch merges into defillama, faster page loads, and cutting inflated chain tvl"
+      },
+      "calendar": {
+        "heroes": [],
+        "days": {
+          "7": {
+            "note": "DLResearch merging directly into DefiLlama",
+            "sticky": true
+          },
+          "15": {
+            "note": "Working 12 to 14h days after the acquisition",
+            "sticky": true
+          },
+          "22": {
+            "note": "False-alarm bug reports: cardiac arrest speedrun"
+          },
+          "27": {
+            "note": "Cut inflated chain TVL & sped up DefiLlama",
+            "sticky": true
+          },
+          "31": {
+            "note": "Asked how teams run tech interviews with AI"
+          }
+        },
+        "offline_notes": {
+          "3": "heads down building",
+          "11": "merging research",
+          "19": "shipping faster",
+          "25": "optimizing pages"
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/derived/jun_indigo_editorial_bg.jpg",
+        "headline1": "quiet on the feed, busy shipping",
+        "headline2": "what happened while june looked calm from the outside",
+        "widget_title": "SIX PULLED POSTS THAT MOVED THE PRODUCT FORWARD",
+        "big_stat": "206.3K views",
+        "rows": [
+          [
+            "Jun 1 milestone",
+            "LlamaAI hit a new organic all-time high in usage"
+          ],
+          [
+            "Jun 16 methodology",
+            "Debated switching revenue metrics from annualized to TTM"
+          ],
+          [
+            "Jun 25 launch",
+            "Unveiled offchain attestation & bank balance verification"
+          ],
+          [
+            "Jun 29 mood",
+            "1,112 likes on the trenches cow comic"
+          ]
+        ],
+        "bottom_note": "6 active days · 2,488 likes · 176 bookmarks",
+        "bg_position": "center 40%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-29_2071473408060047845_0_photo.jpg",
+          "media/2026-06/2026-06-16_2067011346609119642_0_photo.png"
+        ],
+        "days": {
+          "1": {
+            "note": "LlamaAI hit a new organic all-time high",
+            "sticky": true
+          },
+          "2": {
+            "note": "Tokenholders got nothing in Helium arm deal",
+            "media": ""
+          },
+          "16": {
+            "note": "Polled users on annualized vs TTM revenue",
+            "media": "media/derived/jun16_ttm_fit.jpg",
+            "caption": "TTM vs annual"
+          },
+          "17": {
+            "note": "Dropped a quick Llama comic reaction",
+            "media": ""
+          },
+          "25": {
+            "note": "Launched offchain bank attestation service",
+            "sticky": true
+          },
+          "29": {
+            "note": "Trenches cow comic drew 1,112 likes",
+            "media": "media/derived/jun29_cow_fit.jpg",
+            "caption": "Trenches cow"
+          }
+        },
+        "offline_notes": {
+          "8": "deep build week",
+          "12": "data pipeline work",
+          "21": "off the timeline"
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the products and people he stood behind",
+        "sub": "from MiCA dashboards to drawing hard lines on independence",
+        "hero_num": "564.9K",
+        "hero_label": "july views across 11 pulled posts · 4,266 likes · 865 bookmarks",
+        "rows": [
+          {
+            "lead": "Jul 1 · 109.5K",
+            "title": "EU CEX Alternatives for MiCA",
+            "detail": "Built a live dashboard of fees, EU orderbook liquidity, KYC rules, and 20% fee rebates"
+          },
+          {
+            "lead": "Jul 2 · 76.4K",
+            "title": "Drawing a clean line on DL News",
+            "detail": "Told users plainly that DL News was sold and has zero connection to DefiLlama"
+          },
+          {
+            "lead": "Jul 3 · 295 bkm",
+            "title": "Growing the new research bench",
+            "detail": "Opened hiring for a DeFi research analyst after merging DLResearch in-house"
+          },
+          {
+            "lead": "Jul 6 · 112.9K",
+            "title": "LlamaSwap disables wreck trades",
+            "detail": "Buttons stay locked when a route would wipe a user out: protection over warnings"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Risk philosophy (Jul 4)",
+            "Show users every way they could lose money, cover their blind spots"
+          ],
+          [
+            "Offbeat rabbit holes",
+            "Auroville's 1970s network state (Jul 17) & Neal Stephenson's L1 (Jul 25)"
+          ],
+          [
+            "July activity",
+            "8 active days · 865 bookmarks · 2 clean product charts"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-02_2072618744770101722_0_photo.jpg",
+          "media/2026-07/2026-07-06_2074205390707757558_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Shipped EU CEX dashboard as MiCA took effect",
+            "sticky": true
+          },
+          "2": {
+            "note": "DL News was sold; no link to DefiLlama now",
+            "media": "media/derived/jul02_mica_fit.jpg",
+            "caption": "MiCA CEX grid"
+          },
+          "3": {
+            "note": "Hiring a new DeFi research analyst (295 bkm)",
+            "sticky": true
+          },
+          "4": {
+            "note": "Risk data covers blind spots, not ratings"
+          },
+          "6": {
+            "note": "LlamaSwap locks buttons on wreck trades",
+            "media": "media/derived/jul06_swap_fit.jpg",
+            "caption": "Safe swap lock"
+          },
+          "10": {
+            "note": "Google profits from scam ads; use LlamaSearch"
+          },
+          "17": {
+            "note": "India's 1970s Auroville was a network state"
+          },
+          "25": {
+            "note": "Neal Stephenson's L1 quietly shut down"
+          }
+        },
+        "offline_notes": {
+          "14": "building in silence",
+          "21": "research sprints"
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "how a llama actually does due diligence",
+        "sub": "baiting a fake app store drainer, checking lunch noise levels, and holder payouts",
+        "hero_num": "297.7K",
+        "hero_label": "august views across 7 pulled posts · 2,546 likes",
+        "rows": [
+          {
+            "lead": "Aug 13",
+            "title": "Adverse selection in voluntary audits",
+            "detail": "Noted that when verification is optional, the projects eager for it can skew the signal"
+          },
+          {
+            "lead": "Aug 15 · 106.3K",
+            "title": "Sacrificed a test wallet to kill a fake app",
+            "detail": "After months of trademark reports, letting the fake Apple Store app drain a small wallet got it removed in days"
+          },
+          {
+            "lead": "Aug 15 · 52.3K",
+            "title": "80.9% of Hyperliquid RWA traders stay RWA",
+            "detail": "Checked the data instead of guessing whether RWA onboarding flips users into crypto perps"
+          },
+          {
+            "lead": "Aug 28 · 55.4K",
+            "title": "Protocols paying holders went up only",
+            "detail": "Charted the steady climb in DeFi protocols sharing dividends or buybacks with holders"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Peak 0xngmi moment (Aug 15)",
+            "Asked a restaurant front desk to check noise levels before lunch"
+          ],
+          [
+            "Accidental HR scare (Aug 18)",
+            "Named a 1:1 'discussion' and made a teammate think he was fired"
+          ],
+          [
+            "August activity",
+            "4 active days · 163 bookmarks · 282 replies"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-28_2093221415889555799_0_photo.png"
+        ],
+        "days": {
+          "13": {
+            "note": "Voluntary verification invites adverse bias"
+          },
+          "15": {
+            "note": "Baited fake Apple app to get it taken down",
+            "sticky": true
+          },
+          "18": {
+            "note": "Named a 1:1 'discussion' and scared a dev",
+            "sticky": true
+          },
+          "28": {
+            "note": "Protocols paying holders went up only",
+            "media": "media/derived/aug28_holders_fit.jpg",
+            "caption": "Holder payouts"
+          }
+        },
+        "offline_notes": {
+          "5": "heads down shipping",
+          "10": "testing wallets",
+          "22": "quiet weekend"
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · 4 PULLED POSTS · 282.3K VIEWS",
+        "lines": [
+          "realized",
+          "perp",
+          "slippage",
+          "measured."
+        ],
+        "detail_photo": "media/derived/sep_detail_slippage_fit.jpg",
+        "main_photo": "media/derived/sep_main_slippage_fit.jpg"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-16_2100020670411206755_0_photo.png"
+        ],
+        "days": {
+          "6": {
+            "note": "Short answer to bad data: just use DefiLlama"
+          },
+          "11": {
+            "note": "Simulated onchain withdrawals for real APY",
+            "sticky": true
+          },
+          "16": {
+            "note": "Launched realized perp slippage metric",
+            "media": "media/derived/sep16_slippage_fit.jpg",
+            "caption": "Perp slippage"
+          },
+          "22": {
+            "note": "Hosted DefiLlama Singapore for Token2049",
+            "sticky": true
+          }
+        },
+        "offline_notes": {
+          "3": "yield simulation",
+          "19": "singapore prep",
+          "27": "post-token2049"
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/oct_indigo_editorial_bg.jpg",
+        "search_text": "four moments that drove 3.84M views in october",
+        "stops": [
+          {
+            "num": "01",
+            "label": "vc deal chart",
+            "photo": "media/2026-10/2026-10-24_2114079604080300380_0_photo.png",
+            "fit": "contain"
+          },
+          {
+            "num": "02",
+            "label": "unlock charts",
+            "photo": "media/2026-10/2026-10-26_2114756960621121542_0_photo.jpg",
+            "fit": "contain"
+          },
+          {
+            "num": "03",
+            "label": "binance $144b",
+            "photo": "media/2026-10/2026-10-29_2115936225341137054_0_photo.png",
+            "fit": "contain"
+          },
+          {
+            "num": "04",
+            "label": "cve machines chart",
+            "photo": "media/2026-10/2026-10-24_2114077162403987818_0_photo.png",
+            "fit": "contain"
+          }
+        ],
+        "leg_labels": [
+          "Oct 24 to 29",
+          "3.38M views"
+        ],
+        "mantra_note": "Oct 29: \"Binance has 144bn of assets under custody, with USDT and USDC frozen the total loss now is around ~1bn, which is only 0.69%\""
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-29_2115936225341137054_0_photo.png",
+          "media/2026-10/2026-10-26_2114756960621121542_0_photo.jpg",
+          "media/2026-10/2026-10-24_2114079604080300380_0_photo.png"
+        ],
+        "days": {
+          "24": {
+            "note": "Half of top 25 crypto VCs invest outside crypto",
+            "media": "media/derived/oct24_vc_fit.jpg",
+            "caption": "VC shift chart"
+          },
+          "26": {
+            "note": "Charted Anthropic vs SpaceX 1-year unlocks",
+            "media": "media/derived/oct26_unlock_fit.jpg",
+            "caption": "Unlock charts"
+          },
+          "29": {
+            "note": "Binance loss is 0.69% of $144B custody (3.38M)",
+            "media": "media/derived/oct29_cex_fit.jpg",
+            "caption": "3.38M views"
+          },
+          "30": {
+            "note": "TitanBuilder MEV hit $24.7M in 24h",
+            "sticky": true
+          }
+        },
+        "offline_notes": {
+          "7": "building CEX data",
+          "15": "unlock research",
+          "21": "pre-crisis calm"
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/nov_indigo_editorial_bg.jpg",
+        "kicker": "NOVEMBER 2026 · 2 PULLED POSTS · 155.1K VIEWS · 2,067 LIKES",
+        "title_html": "reasons to follow (or unfollow) 0xngmi",
+        "notes": [
+          "turned down real money at DefiLlama just to stay neutral",
+          "personally audits approval contracts so LlamaSwap users stay safe",
+          "will sacrifice a test wallet just to get a fake app banned",
+          "scoured all of Buenos Aires to feed his team llama meat",
+          "names a casual 1:1 'discussion' and accidentally scares his team",
+          "posts calm balance-sheet math while the entire timeline panics"
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-14_2121714360284570043_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Only $2.5B left Binance, under 2% of custody",
+            "media": "media/derived/nov01_bin_fit.jpg",
+            "caption": "$2.5B outflow"
+          },
+          "14": {
+            "note": "Waking up to another price drop comic",
+            "media": "media/derived/nov14_again_fit.jpg",
+            "caption": "Again? comic"
+          }
+        },
+        "offline_notes": {
+          "6": "rebuilding yields",
+          "10": "quiet build month",
+          "20": "quantum prep",
+          "26": "shipping behind scenes"
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "the words that defined his 2026",
+        "rows": [
+          "Q K 2 0 2 6 M R T V P X N",
+          "W D E F I L L A M A K Z R",
+          "L X U S E R S Q 1 4 9 B J",
+          "L P L L A M A A I V H C T",
+          "A N A A V E X 1 0 . 5 M D",
+          "M R B I N A N C E W K P F",
+          "A V L L A M A S W A P Z Q",
+          "G T Q U A N T U M R X H S",
+          "K M 7 0 . 5 K P N D V W B",
+          "J R W 9 4 7 6 X T Q L M P",
+          "C F H D E F I Z N K V R X"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 9,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 8,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 7,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "len": 9,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 9,
+            "col": 3,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 3,
+            "len": 4,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 2,
+          "col": 0,
+          "len": 5
+        },
+        "legend_words": "DEFILLAMA (30) · USERS (15) · LLAMAAI (10) · AAVE (9) · BINANCE (7) · LLAMASWAP (7) · QUANTUM (6) · DEFI (14)",
+        "legend_numbers": "2026 · 149 PULLED POSTS · 10.5M VIEWS · 70.5K LIKES · 9,476 BOOKMARKS",
+        "strip_left": "Closed the year launching the Quantum Readiness tracker (#1 page on DefiLlama) and hitting 90% verified yields coverage.",
+        "strip_right": "14 pulled posts<br/>470.6K views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-08_2130242336986890312_0_photo.jpg",
+          "media/2026-12/2026-12-05_2129218520164819022_0_photo.jpg",
+          "media/2026-12/2026-12-05_2129159191348527296_0_photo.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "NSA 2031 quantum timeline vs $200B panic",
+            "media": "media/derived/dec03_nsa_fit.jpg",
+            "caption": "NSA advisory"
+          },
+          "4": {
+            "note": "Old crypto group chats: everyone moved jobs"
+          },
+          "5": {
+            "note": "64.3% of BTC is already quantum-safe",
+            "media": "media/derived/dec05_btc_fit.jpg",
+            "caption": "64.3% BTC safe"
+          },
+          "7": {
+            "note": "Warned of malicious PRs sneaking drainers"
+          },
+          "8": {
+            "note": "Launched Quantum Readiness tracker by chain",
+            "media": "media/derived/dec08_quantum_fit.jpg",
+            "caption": "Quantum dash"
+          },
+          "10": {
+            "note": "Quantum tracker hit #1 page on DefiLlama",
+            "sticky": true
+          },
+          "14": {
+            "note": "Zero-cost AI video bred addictive fruit slop"
+          },
+          "19": {
+            "note": "10-month yields rebuild hit 90% coverage",
+            "sticky": true
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "headline_html": "stay transparent, [[verify]] everything",
+    "subhead": "149 pulled posts from Jan 1 to Dec 20, 2026: calm numbers in every crisis, zero paid narratives, and open data for all of DeFi.",
+    "photos": [
+      "media/2026-03/2026-03-06_2030015940935532724_0_photo.png",
+      "media/2026-01/2026-01-10_2010080635667525641_0_photo.jpg",
+      "media/2026-08/2026-08-28_2093221415889555799_0_photo.png",
+      "media/2026-12/2026-12-08_2130242336986890312_0_photo.jpg",
+      "media/2026-11/2026-11-14_2121714360284570043_0_photo.jpg"
+    ],
+    "stats": [
+      {
+        "value": "149",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "10.5M",
+        "label": "Pulled Views"
+      },
+      {
+        "value": "70.5K",
+        "label": "Likes"
+      },
+      {
+        "value": "9,476",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "0xngmi · Jan 1 to Dec 20, 2026 · 101 active days"
+  }
+}

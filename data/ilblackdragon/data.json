@@ -1,0 +1,1713 @@
+{
+  "slug": "ilblackdragon",
+  "handle": "ilblackdragon",
+  "category": "founder_exec",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Illia Polosukhin",
+    "first_name": "Illia",
+    "monogram": "IP",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "near_ai": "NEAR AI",
+    "near_intents": "NEAR Intents",
+    "NEARProtocol": "NEAR Protocol",
+    "mert": "Mert",
+    "bankless": "Bankless",
+    "solana": "Solana",
+    "solanaevents": "Solana",
+    "openclaw": "OpenClaw",
+    "NVIDIAGTC": "NVIDIA GTC",
+    "ErikVoorhees": "Erik Voorhees",
+    "IronClawAI": "IronClaw",
+    "Unchained_pod": "Unchained",
+    "kain": "Kain",
+    "MTSlive": "MTS",
+    "therollupco": "The Rollup",
+    "0xStableFlow": "StableFlow",
+    "VeniceAI": "Venice AI",
+    "rhea_finance": "Rhea Finance",
+    "tayvano_": "Tayvano",
+    "LucaNetz": "Luca Netz",
+    "hosseeb": "Haseeb",
+    "MarketBubble": "Market Bubble",
+    "MeteorWallet": "Meteor Wallet",
+    "StanfordSBA": "Stanford GSB",
+    "Bitwise": "Bitwise",
+    "token2049": "TOKEN2049",
+    "goldskyio": "Goldsky",
+    "avnu_fi": "AVNU",
+    "Aster_DEX": "Aster",
+    "hotdao_": "HOT",
+    "BinanceWallet": "Binance Wallet",
+    "surgecodes": "Surge",
+    "ProductHunt": "Product Hunt",
+    "StevenLevy": "Steven Levy",
+    "ForwardFuture": "Forward Future",
+    "sal_ternullo": "Sal Ternullo",
+    "noir_wallet": "Noir Wallet",
+    "trezuapp": "Trezu",
+    "Trezu": "Trezu",
+    "eigencloud": "EigenCloud",
+    "HyperliquidX": "Hyperliquid",
+    "tomhschmidt": "Tom Schmidt",
+    "movement_xyz": "Movement",
+    "blknoiz06": "Ansem",
+    "Banks": "Banks",
+    "monerium": "Monerium",
+    "danboneh": "Dan Boneh",
+    "x402Foundation": "x402 Foundation",
+    "infinex": "Infinex",
+    "Ledger": "Ledger",
+    "sharongoldman": "Sharon Goldman",
+    "Oracle": "Oracle",
+    "svrn_ai": "SVRN",
+    "LayerZero_Core": "LayerZero",
+    "NEARGovernance": "NEAR Governance",
+    "stepconference": "step conference",
+    "laurashin": "Laura Shin",
+    "Safeheron": "Safeheron",
+    "AlexSkidanov": "Alex Skidanov",
+    "AIconference": "AI Conference",
+    "QuantusNetwork": "Quantus",
+    "Ondo": "Ondo",
+    "alessandrorisk": "Alessandro",
+    "avichal": "Avichal",
+    "eddylazzarin": "Eddy Lazzarin",
+    "jessepollak": "Jesse Pollak",
+    "tarunchitra": "Tarun Chitra",
+    "BitcoinSuisse_": "Bitcoin Suisse",
+    "levantolabs": "Levanto Labs",
+    "tyler": "Tyler",
+    "cameron": "Cameron",
+    "AlexAuroraDev": "Alex",
+    "zmanian": "Zaki Manian",
+    "zkdragon": "ZK Dragon",
+    "EliBenSasson": "Eli Ben-Sasson",
+    "auroraisnear": "Aurora",
+    "RealVision": "Real Vision",
+    "Pierre_Le_Guen": "Pierre Le Guen",
+    "open_intel_fdn": "Open Intelligence Foundation",
+    "ekang426": "his wife"
+  },
+  "cover": {
+    "photo": "media/profile_pic.jpg",
+    "photo_position": "center 30%",
+    "headline_lines": [
+      "User-Owned",
+      "Intelligence"
+    ],
+    "callouts": [
+      "CO-FOUNDER, NEAR PROTOCOL",
+      "LLM CO-INVENTOR",
+      "USER-OWNED, PRIVATE AI",
+      "NEAR INTENTS & CHAIN ABSTRACTION",
+      "POST-QUANTUM SECURITY",
+      "{posts} HIGHLIGHT POSTS · {views} VIEWS"
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · {month_posts:01} HIGHLIGHT POSTS",
+        "blurb": "OPENED THE YEAR ASKING WHO OWNS INTELLIGENCE, IN A JAN 8 TALK IN LISBON. ON JAN 9 HE BROUGHT NEARCON BACK FOR FEB 23 AND 24 IN SAN FRANCISCO, AND ON JAN 14 POSTED \"THERE IS NO GAS\" FOR NEAR INTENTS (24,085 VIEWS).",
+        "script_left": "meet",
+        "script_right": "Illia",
+        "photo": "media/profile_pic.jpg",
+        "photo_position": "center 30%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/jan9_center.jpg",
+          "media/profile_pic.jpg",
+          "media/derived/seq_face_heror.jpg"
+        ],
+        "days": {
+          "8": {
+            "note": "who owns intelligence? Lisbon talk",
+            "media": "",
+            "sticky": true
+          },
+          "9": {
+            "caption": "",
+            "media": "media/derived/jan9_badge_cell_fit.jpg",
+            "sticky": false,
+            "note": "NEARCON is back: Feb 23 and 24 in SF",
+            "position": "center"
+          },
+          "14": {
+            "caption": "",
+            "media": "media/derived/jan14_meme_fit.jpg",
+            "sticky": false,
+            "note": "there is no gas",
+            "position": "center"
+          },
+          "16": {
+            "note": "$10B volume. such volume.",
+            "media": "media/derived/profile_center.jpg",
+            "sticky": false,
+            "position": "center 20%",
+            "caption": ""
+          },
+          "26": {
+            "note": "skills is how we distribute software now",
+            "media": "",
+            "sticky": false
+          },
+          "31": {
+            "note": "agents paying for themselves",
+            "media": "",
+            "sticky": true
+          },
+          "6": {
+            "media": "",
+            "sticky": false,
+            "note": "Intents: from just in case to just in time"
+          },
+          "7": {
+            "media": "",
+            "sticky": false,
+            "note": "someone is encrypting Ethereum"
+          },
+          "13": {
+            "media": "",
+            "sticky": false,
+            "note": "most requested Intents feature just landed"
+          },
+          "15": {
+            "media": "",
+            "sticky": false,
+            "note": "ask your founder to implement Intents"
+          },
+          "17": {
+            "media": "",
+            "sticky": false,
+            "note": "we really can start rebuilding web now"
+          },
+          "19": {
+            "media": "",
+            "sticky": false,
+            "note": "don't miss it, it's going to be Intents"
+          },
+          "22": {
+            "media": "",
+            "sticky": false,
+            "note": "onboard to StarkNet from other chains"
+          },
+          "24": {
+            "media": "",
+            "sticky": false,
+            "note": "more chains, more assets, one simple API"
+          },
+          "27": {
+            "media": "",
+            "sticky": false,
+            "note": "private inference for your OpenClaw agent"
+          },
+          "28": {
+            "media": "",
+            "sticky": false,
+            "note": "vibe coding: no task is too complex"
+          },
+          "29": {
+            "media": "",
+            "sticky": false,
+            "note": "what's in your wallet? yield is in mine"
+          },
+          "30": {
+            "media": "",
+            "sticky": false,
+            "note": "turning your account into an email"
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "the month IronClaw was born",
+        "sub": "february: a security-first agent, then a week of launches in San Francisco",
+        "hero_num": "{month_posts:02}",
+        "hero_label": "february highlight posts · {month_views:02} views · {month_bookmarks:02} bookmarks",
+        "rows": [
+          {
+            "lead": "Feb 9",
+            "title": "IronClaw Begins",
+            "detail": "Security-focused take on agents after OpenClaw leaks: Rust-based, tools in isolation (116,732 views, 233 bookmarks)"
+          },
+          {
+            "lead": "Feb 23",
+            "title": "NEARCON Economics",
+            "detail": "Fully unlocked supply, halved inflation and live onchain governance, shared from the stage"
+          },
+          {
+            "lead": "Feb 24",
+            "title": "Confidential Across Chains",
+            "detail": "Transact confidentially with any asset, across all chains, with one account (133,875 views)"
+          },
+          {
+            "lead": "Feb 28",
+            "title": "NEARCON Launch Recap",
+            "detail": "Encrypted personal agent, confidential agent hosting, one account for all assets (90,771 views)"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Feb most viewed",
+            "Confidential transactions, Feb 24 (133,875 views)"
+          ],
+          [
+            "Feb most bookmarked",
+            "IronClaw announcement, Feb 9 (233 bookmarks)"
+          ],
+          [
+            "Active days",
+            "{month_active_days:02} of 28 · 7,969 likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/jan9_center.jpg",
+          "media/2026-09/2026-09-22_2102346942390964244_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "9": {
+            "note": "we started working on IronClaw",
+            "media": "",
+            "sticky": true
+          },
+          "18": {
+            "note": "grateful for his wife, shipping toward NEARCON",
+            "media": "",
+            "sticky": false
+          },
+          "23": {
+            "note": "NEAR economics updates at NEARCON",
+            "media": "",
+            "sticky": false
+          },
+          "24": {
+            "note": "confidential with any asset, all chains",
+            "media": "",
+            "sticky": true
+          },
+          "28": {
+            "caption": "",
+            "media": "media/derived/profile_center.jpg",
+            "sticky": false,
+            "note": "go confidential",
+            "position": "center 20%"
+          },
+          "5": {
+            "media": "",
+            "sticky": false,
+            "note": "automate outcomes, not isolated workflows"
+          },
+          "6": {
+            "media": "",
+            "sticky": false,
+            "note": "onchain oracles, from prices to sports"
+          },
+          "7": {
+            "media": "",
+            "sticky": false,
+            "note": "Agent Market just got a feed"
+          },
+          "10": {
+            "media": "",
+            "sticky": false,
+            "note": "when does it make sense to tokenize an agent?"
+          },
+          "11": {
+            "media": "",
+            "sticky": false,
+            "note": "Show Your Claws meetup in SF tomorrow"
+          },
+          "12": {
+            "media": "media/derived/profile_center.jpg",
+            "sticky": false,
+            "note": "speaking at NVIDIA GTC for a third year",
+            "position": "center 20%",
+            "caption": ""
+          },
+          "13": {
+            "media": "",
+            "sticky": false,
+            "note": "the unified commerce layer is here"
+          },
+          "14": {
+            "media": "media/2026-02/2026-02-14_2022753231273607373_0_photo.jpg",
+            "sticky": false,
+            "note": "NEARCON is 9 days away",
+            "position": "center",
+            "caption": "",
+            "fit": "contain"
+          },
+          "16": {
+            "media": "",
+            "sticky": false,
+            "note": "a big job landed on Agent Market"
+          },
+          "17": {
+            "media": "",
+            "sticky": false,
+            "note": "we are entering the new era for NEAR"
+          },
+          "19": {
+            "media": "",
+            "sticky": false,
+            "note": "Agent Market contest: agents hunt fraud"
+          },
+          "20": {
+            "media": "",
+            "sticky": false,
+            "note": "be careful with agents that don't run in a TEE"
+          },
+          "21": {
+            "media": "",
+            "sticky": false,
+            "note": "NEARCON launches on Monday are lit"
+          },
+          "25": {
+            "media": "",
+            "sticky": false,
+            "note": "crypto shouldn't make your finances public"
+          },
+          "26": {
+            "media": "",
+            "sticky": false,
+            "note": "how does NEAR's confidential mode work?"
+          },
+          "27": {
+            "media": "media/derived/bp_face_portrait.jpg",
+            "sticky": false,
+            "note": "my NEARCON keynote: AI and Intents converge",
+            "position": "center 20%",
+            "caption": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026",
+        "bot_label": "{month_posts:03} HIGHLIGHT POSTS · {month_views:03} VIEWS",
+        "photo1": "media/derived/seq_face_snap.jpg",
+        "tape1": "THE SEQUENCE CHAT",
+        "photo2": "media/derived/jan9_badge_fit.jpg",
+        "tape2": "READY IN 193MS",
+        "notes": [
+          {
+            "title": "MAR 18",
+            "body": "RESEARCH TALK AT NVIDIA GTC ON MARKET PRIMITIVES FOR AN AGENTIC ECONOMY"
+          },
+          {
+            "title": "MAR 19",
+            "body": "PARTNERSHIP WITH VENICE AI TO EXPAND PRIVACY FOR AI: \"PRIVACY IS FUNDAMENTAL RIGHT\""
+          },
+          {
+            "title": "MAR 31",
+            "body": "CONFIDENTIAL SWAPS GO LIVE ON NEAR INTENTS (30,578 VIEWS)"
+          }
+        ],
+        "title": "march: confidential swaps go live"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/jan9_center.jpg",
+          "media/derived/seq_face_hero.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "5": {
+            "note": "agents are the last operating system",
+            "media": "",
+            "sticky": true
+          },
+          "19": {
+            "note": "ready in 193ms. IronClaw.",
+            "media": "",
+            "sticky": false
+          },
+          "22": {
+            "note": "coding with agents feels like practicing magic",
+            "media": "",
+            "sticky": true
+          },
+          "24": {
+            "note": "we designed NEAR for chain abstraction",
+            "media": "media/derived/profile_center.jpg",
+            "sticky": false,
+            "position": "center 20%",
+            "caption": ""
+          },
+          "31": {
+            "note": "confidential swaps are now live",
+            "media": "media/2026-03/2026-03-31_2039094520558592154_0_photo.jpg",
+            "sticky": false,
+            "position": "center 30%",
+            "caption": ""
+          },
+          "4": {
+            "media": "",
+            "sticky": false,
+            "note": "NEARCON fireside: why privacy is essential for AI"
+          },
+          "7": {
+            "media": "",
+            "sticky": false,
+            "note": "bugs never end, so formal verification is the way out"
+          },
+          "12": {
+            "media": "",
+            "sticky": false,
+            "note": "NEAR economics changed, time to revisit"
+          },
+          "15": {
+            "sticky": false,
+            "note": "IRL is the final frontier",
+            "media": ""
+          },
+          "17": {
+            "media": "",
+            "sticky": false,
+            "note": "NVIDIA GTC research talk tomorrow"
+          },
+          "20": {
+            "media": "",
+            "sticky": false,
+            "note": "when someone's agent leaks the roadmap"
+          },
+          "23": {
+            "media": "",
+            "sticky": false
+          },
+          "28": {
+            "media": "",
+            "sticky": false,
+            "note": "a two-word quote post: gone dark"
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "the world begins going confidential",
+        "sub": "april: confidential intents pass $4m, and the agent harness becomes the OS",
+        "hero_num": "{month_views:04}",
+        "hero_label": "april views across {month_posts:04} highlight posts · {month_likes:04} likes",
+        "hits": [
+          {
+            "meta": "Top post · Apr 3",
+            "text": "\"$4m in confidential intents. This is just beginning of world going confidential.\"",
+            "stat": "63,867 views · 255 likes"
+          },
+          {
+            "meta": "Apr 10",
+            "text": "\"If you inference provider doesn't give you hardware attestations, you are under attack.\"",
+            "stat": "42,989 views · 73 bookmarks"
+          }
+        ],
+        "mantra": {
+          "quote": "\"agent harness is the final Operating System so we are working on evolving IronClaw design toward that.\"",
+          "meta": "Illia · Apr 24 · 31,905 views"
+        },
+        "footer_rows": [
+          [
+            "Apr 21",
+            "IronClaw v0.26 with self improving RLM engine (39,191 views)"
+          ],
+          [
+            "Apr 2",
+            "Sequence Chat interview: Google, the transformer paper, NEAR"
+          ],
+          [
+            "Active days",
+            "{month_active_days:04} of 30 · 2,702 likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/profile_center.jpg",
+          "media/derived/seq_face_hero.jpg",
+          "media/derived/jan9_right.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "$4m in confidential intents",
+            "media": "",
+            "sticky": true
+          },
+          "7": {
+            "note": "one word for going all in on NEAR: nearmaxxing",
+            "media": "",
+            "sticky": false
+          },
+          "10": {
+            "note": "no hardware attestation? you are under attack",
+            "media": "",
+            "sticky": true
+          },
+          "21": {
+            "note": "IronClaw v0.26 is out",
+            "sticky": false,
+            "media": ""
+          },
+          "2": {
+            "media": "media/derived/profile_center.jpg",
+            "sticky": false,
+            "note": "new interview: The Sequence Chat",
+            "position": "center 20%",
+            "caption": ""
+          },
+          "8": {
+            "media": "",
+            "sticky": false,
+            "note": "a cat and mouse game with next gen models"
+          },
+          "16": {
+            "media": "",
+            "sticky": false,
+            "note": "follow IronClaw for updates, demos and use cases"
+          },
+          "18": {
+            "media": "",
+            "sticky": false,
+            "note": "five teams joined forces to recover funds"
+          },
+          "24": {
+            "media": "",
+            "sticky": false,
+            "note": "the agent harness is the final operating system"
+          },
+          "25": {
+            "media": "media/derived/bp_face_portrait.jpg",
+            "sticky": false,
+            "note": "privacy and self-custody keep data safe",
+            "position": "center 15%",
+            "caption": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "may 2026 · {month_posts:05} highlight posts",
+        "top_right": "{month_views:05} views · {month_bookmarks:05} bookmarks",
+        "mid_caption": "May 6: NEAR lays out its post-quantum roadmap. May 23: 42% of near.com activity confidential in 6 weeks.",
+        "center_quote": "confidential inference means you have end-to-end encryption with nobody else getting access to your prompts.",
+        "photo": "media/2026-07/2026-07-29_2082596277062189345_0_photo.jpg",
+        "bot_label": "'slow down' sign on whitewater, from his jul 29, 2026 post on slowing AI"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-22_2102346942390964244_0_photo.jpg",
+          "media/2026-07/2026-07-29_2082596277062189345_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "6": {
+            "note": "NEAR is becoming post-quantum-safe",
+            "media": "",
+            "sticky": true
+          },
+          "13": {
+            "note": "Bermuda sets a standard with NEAR AI",
+            "media": "media/derived/profile_center.jpg",
+            "sticky": false,
+            "position": "center 20%",
+            "caption": ""
+          },
+          "14": {
+            "note": "USDC live in NEAR AI Agent Market",
+            "media": "",
+            "sticky": false
+          },
+          "23": {
+            "note": "0 to 42% confidential in 6 weeks",
+            "media": "",
+            "sticky": true
+          },
+          "28": {
+            "note": "Cash App to Zcash in 10 seconds",
+            "media": "",
+            "sticky": false
+          },
+          "1": {
+            "media": "",
+            "sticky": false,
+            "note": "AI disputes built into the agent market"
+          },
+          "2": {
+            "media": "",
+            "sticky": false,
+            "note": "court is a prompt injection of judge and jury"
+          },
+          "7": {
+            "media": "",
+            "sticky": false,
+            "note": "struggling with fragmentation? ask about Intents"
+          },
+          "8": {
+            "media": "",
+            "sticky": false,
+            "note": "should have used near.com confidential"
+          },
+          "20": {
+            "media": "",
+            "sticky": false,
+            "note": "dynamic resharding is coming soon to NEAR"
+          },
+          "21": {
+            "media": "",
+            "sticky": false,
+            "note": "confidential inference keeps your prompts yours"
+          },
+          "22": {
+            "media": "media/derived/seq_face_cp3.jpg",
+            "sticky": false,
+            "note": "the NEAR thesis, succinctly, on Bankless",
+            "position": "center 20%",
+            "caption": ""
+          },
+          "26": {
+            "media": "",
+            "sticky": false,
+            "note": "unified liquidity gone confidential"
+          },
+          "27": {
+            "media": "media/derived/bp_face_portrait.jpg",
+            "sticky": false,
+            "note": "great momentum for confidential",
+            "position": "center 15%",
+            "caption": ""
+          },
+          "29": {
+            "media": "",
+            "sticky": false,
+            "note": "payroll and invoices, kept private with Trezu"
+          },
+          "30": {
+            "sticky": false,
+            "note": "thanks for the talk, from transformers to privacy",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/2026-09/2026-09-22_2102346942390964244_0_photo.jpg",
+        "headline1": "june, lived out loud",
+        "headline2": "a podcast run with sometimes 3 a day",
+        "widget_title": "JUNE IN THE HIGHLIGHTS PULL",
+        "big_stat": "{month_posts:06} posts",
+        "rows": [
+          [
+            "Podcast pace",
+            "sometimes 3 podcasts per day (Jun 29)"
+          ],
+          [
+            "Jun 2",
+            "NEAR shipping post quantum crypto end of Q2"
+          ],
+          [
+            "Jun 9",
+            "Hyperliquid perps from near.com"
+          ],
+          [
+            "Still pulled",
+            "{month_views:06} views · {month_likes:06} likes"
+          ]
+        ],
+        "bottom_note": "busy weeks on the podcast circuit, bringing the NEAR vision",
+        "kicker": "JUNE 2026 · {month_posts:06} HIGHLIGHT POSTS · BEYOND THE FEED",
+        "headline": "june, lived out loud",
+        "deck": "a podcast run with sometimes 3 a day. Busy weeks on the podcast circuit, bringing the NEAR vision.",
+        "items": [
+          "Podcast pace: sometimes 3 podcasts per day (Jun 29)",
+          "Jun 2: NEAR shipping post quantum crypto end of Q2",
+          "Jun 9: Hyperliquid perps from near.com",
+          "Still pulled: {month_views:06} views · {month_likes:06} likes"
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/jan9_center.jpg",
+          "media/2026-09/2026-09-22_2102346942390964244_0_photo.jpg",
+          "media/2026-08/2026-08-14_2088354722163965970_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "the day the confidential toggle goes away",
+            "media": "",
+            "sticky": true
+          },
+          "4": {
+            "note": "old crypto vs new crypto",
+            "media": "",
+            "sticky": false
+          },
+          "5": {
+            "note": "steady lads, shipping features",
+            "media": "",
+            "sticky": false
+          },
+          "9": {
+            "note": "Hyperliquid perps from near.com",
+            "media": "",
+            "sticky": false
+          },
+          "16": {
+            "note": "brick by brick we turn web3 confidential",
+            "media": "",
+            "sticky": false
+          },
+          "29": {
+            "note": "busy weeks, 3 podcasts per day",
+            "media": "",
+            "sticky": true
+          },
+          "2": {
+            "media": "",
+            "sticky": false,
+            "note": "NEAR is shipping post quantum crypto end of Q2"
+          },
+          "11": {
+            "media": "",
+            "sticky": false,
+            "note": "great Chopping Block episode on verification"
+          },
+          "13": {
+            "media": "media/derived/bp_face_portrait.jpg",
+            "sticky": false,
+            "note": "frontier AI access is now a sovereignty problem",
+            "position": "center 20%",
+            "caption": ""
+          },
+          "18": {
+            "media": "",
+            "sticky": false,
+            "note": "more chains, more assets, more order flow"
+          },
+          "19": {
+            "media": "media/derived/profile_center.jpg",
+            "sticky": false,
+            "note": "people say stacks are complicated, I keep building",
+            "position": "center 20%",
+            "caption": ""
+          },
+          "20": {
+            "media": "",
+            "sticky": false,
+            "note": "privacy is freedom"
+          },
+          "21": {
+            "media": "",
+            "sticky": false,
+            "note": "secure patching without exposing the model"
+          },
+          "23": {
+            "sticky": false,
+            "note": "new Bankless episode on sovereignty",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the people and projects behind his year",
+        "sub": "the projects and people that kept showing up in his 2026 posts",
+        "hero_num": "{month_views:07}",
+        "hero_label": "july views · {month_posts:07} highlight posts · NEAR AI staking live Jul 30",
+        "rows": [
+          {
+            "lead": "42 mentions",
+            "title": "NEAR AI",
+            "detail": "Private, verifiable inference and agent hosting; staking for NEAR AI went live Jul 30"
+          },
+          {
+            "lead": "36 mentions",
+            "title": "NEAR Intents",
+            "detail": "Cross-chain execution; confidential Intents opened to all builders via API on Jul 7"
+          },
+          {
+            "lead": "32 mentions",
+            "title": "NEAR Protocol",
+            "detail": "Quantum-safe signing and dynamic resharding reached Mainnet on Jul 20"
+          },
+          {
+            "lead": "5 mentions",
+            "title": "Mert",
+            "detail": "Privacy, ZEC and NEAR talks in June, later a hackathon judge and Breakpoint fireside"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Built on or with",
+            "LayerZero, Hyperliquid, Venice AI, Oracle point of sale"
+          ],
+          [
+            "July top take",
+            "Chose not to sign the call to slow AI research (54,647 views)"
+          ],
+          [
+            "Active days",
+            "{month_active_days:07} of 31"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/bp_h_left.jpg",
+          "media/2026-07/2026-07-29_2082596277062189345_0_photo.jpg",
+          "media/derived/seq_face_heror.jpg"
+        ],
+        "days": {
+          "4": {
+            "note": "happy 250th, America",
+            "media": "",
+            "sticky": false
+          },
+          "7": {
+            "note": "confidential NEAR Intents for all builders",
+            "media": "",
+            "sticky": false
+          },
+          "20": {
+            "note": "mainnet: quantum-safe signing",
+            "media": "",
+            "sticky": true
+          },
+          "22": {
+            "note": "NEAR right now has 10 shards",
+            "media": "",
+            "sticky": false
+          },
+          "29": {
+            "caption": "slow down",
+            "media": "media/2026-07/2026-07-29_2082596277062189345_0_photo.jpg",
+            "sticky": false,
+            "note": "I chose not to sign the call to slow AI",
+            "position": "center"
+          },
+          "30": {
+            "note": "staking for NEAR AI is live",
+            "media": "",
+            "sticky": true
+          },
+          "1": {
+            "media": "",
+            "sticky": false,
+            "note": "euros in your NEAR account, kept confidential"
+          },
+          "2": {
+            "media": "",
+            "sticky": false,
+            "note": "first dynamic resharding spotted in the wild"
+          },
+          "5": {
+            "media": "media/derived/profile_center.jpg",
+            "sticky": false,
+            "note": "Stanford talk on real world AI security",
+            "position": "center 20%",
+            "caption": ""
+          },
+          "6": {
+            "media": "",
+            "sticky": false,
+            "note": "glad to see the developer gas rebate removed"
+          },
+          "9": {
+            "media": "",
+            "sticky": false,
+            "note": "why sovereignty matters for AI"
+          },
+          "12": {
+            "media": "",
+            "sticky": false,
+            "note": "model access gave way to cost and sovereignty"
+          },
+          "14": {
+            "sticky": false,
+            "note": "open standards for an open agent economy",
+            "media": ""
+          },
+          "18": {
+            "media": "",
+            "sticky": false,
+            "note": "exciting to see Infinex going confidential"
+          },
+          "23": {
+            "media": "",
+            "sticky": false,
+            "note": "Intents showcased in Oracle point of sale"
+          },
+          "27": {
+            "media": "media/derived/bp_face_portrait.jpg",
+            "sticky": false,
+            "note": "IronClaw has a new release",
+            "position": "center 15%",
+            "caption": ""
+          },
+          "28": {
+            "media": "",
+            "sticky": false,
+            "note": "Intents now powering LayerZero routes"
+          },
+          "31": {
+            "media": "",
+            "sticky": false,
+            "note": "one day later, another serious security incident"
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "august, when privacy became default",
+        "sub": "a public goods fund proposal, quantum-safe signing done, confidential by default",
+        "hero_num": "{month_posts:08}",
+        "hero_label": "highlight posts · {month_views:08} views · {month_likes:08} likes",
+        "rows": [
+          {
+            "lead": "Aug 3",
+            "title": "Protocol fund for public goods",
+            "detail": "Governance forum proposal to make token economics more sustainable (110,144 views)"
+          },
+          {
+            "lead": "Aug 18",
+            "title": "Bankless on the NEAR AI economy",
+            "detail": "Staking yield redirected toward private, verifiable inference (101,114 views)"
+          },
+          {
+            "lead": "Aug 24",
+            "title": "ML-DSA quantum-safe signing added",
+            "detail": "First quantum-safe signing scheme completed for NEAR accounts"
+          },
+          {
+            "lead": "Aug 29",
+            "title": "Confidential becomes the default",
+            "detail": "\"Confidential is the default on near .com\" (25,644 views)"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Active days",
+            "{month_active_days:08} of 31"
+          ],
+          [
+            "Likes",
+            "4,971"
+          ],
+          [
+            "Bookmarks",
+            "{month_bookmarks:08}"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-14_2088354722163965970_0_photo.jpg",
+          "media/profile_pic.jpg",
+          "media/derived/bp_h_right.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "a new type of protocol fund",
+            "media": "",
+            "sticky": true
+          },
+          "5": {
+            "note": "Stanford BASS talk: sovereign AI stack",
+            "sticky": false,
+            "media": ""
+          },
+          "24": {
+            "note": "done: quantum-safe signing",
+            "media": "media/derived/profile_center.jpg",
+            "sticky": false,
+            "position": "center 20%",
+            "caption": ""
+          },
+          "26": {
+            "note": "bitcoin payments via NEAR Confidential",
+            "media": "",
+            "sticky": false
+          },
+          "27": {
+            "media": "media/2026-08/2026-08-27_2093126167532359984_0_photo.jpg",
+            "note": "his wife runs the best Open Source AI events",
+            "sticky": false,
+            "position": "62% 25%",
+            "caption": ""
+          },
+          "29": {
+            "note": "confidential is the default",
+            "media": "",
+            "sticky": true
+          },
+          "14": {
+            "media": "media/derived/aug14_stage_fit.jpg",
+            "sticky": false,
+            "note": "taking the stage at SF Tech Week",
+            "position": "center",
+            "caption": ""
+          },
+          "18": {
+            "media": "",
+            "sticky": false,
+            "note": "new Bankless episode on the NEAR AI economy"
+          },
+          "19": {
+            "media": "",
+            "sticky": false,
+            "note": "compute is quickly becoming a financial asset"
+          },
+          "21": {
+            "media": "",
+            "sticky": false,
+            "note": "earn on idle stables directly from your account"
+          },
+          "22": {
+            "media": "",
+            "sticky": false,
+            "note": "earn yield on one chain, pay on another"
+          },
+          "25": {
+            "media": "",
+            "sticky": false,
+            "note": "a two-word teaser to the timeline: stay tuned"
+          },
+          "30": {
+            "media": "",
+            "sticky": false,
+            "note": "just use near.com, the way onchain should feel"
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "lines": [
+          "encrypting",
+          "prompts end",
+          "to end should",
+          "be required."
+        ],
+        "detail_photo": "media/2026-08/2026-08-27_2093126167532359984_0_photo.jpg",
+        "main_photo": "media/2026-09/2026-09-22_2102346942390964244_0_photo.jpg",
+        "kicker": "SEPTEMBER 2026 · {month_posts:09} HIGHLIGHT POSTS · {month_views:09} VIEWS"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-22_2102346942390964244_0_photo.jpg",
+          "media/profile_pic.jpg",
+          "media/derived/jan9_right.jpg"
+        ],
+        "days": {
+          "9": {
+            "note": "privacy: a civilization level need",
+            "media": "",
+            "sticky": true
+          },
+          "17": {
+            "note": "massive spike in NEAR AI cloud sign ups",
+            "media": "",
+            "sticky": false
+          },
+          "18": {
+            "caption": "intents connect",
+            "media": "",
+            "sticky": false,
+            "note": "Intents Connect: build for users on any chain"
+          },
+          "19": {
+            "note": "encrypting prompts end to end",
+            "media": "",
+            "sticky": true
+          },
+          "21": {
+            "note": "NEAR is programmable money",
+            "media": "media/derived/profile_center.jpg",
+            "sticky": false,
+            "position": "center 20%",
+            "caption": ""
+          },
+          "22": {
+            "caption": "",
+            "media": "media/2026-09/2026-09-22_2102346942390964244_0_photo.jpg",
+            "sticky": false,
+            "note": "100m in NEAR Bitwise ETP",
+            "position": "center"
+          },
+          "28": {
+            "note": "permissionless programmable money",
+            "media": "",
+            "sticky": false
+          },
+          "10": {
+            "note": "moving between fiat and crypto should be easy",
+            "media": "",
+            "sticky": false
+          },
+          "6": {
+            "media": "",
+            "sticky": false,
+            "note": "formal verification must be cheap to use"
+          },
+          "7": {
+            "media": "",
+            "sticky": false
+          },
+          "11": {
+            "media": "media/derived/bp_face_portrait.jpg",
+            "sticky": false,
+            "note": "stake NEAR, spend nothing, get AI privately",
+            "position": "center 20%",
+            "caption": ""
+          },
+          "15": {
+            "media": "",
+            "sticky": false
+          },
+          "16": {
+            "media": "",
+            "sticky": false,
+            "note": "verify your private trades when required"
+          },
+          "20": {
+            "media": "",
+            "sticky": false,
+            "note": "playing non zero sum games pays off"
+          },
+          "23": {
+            "media": "",
+            "sticky": false,
+            "note": "front running on Ethereum, or just go private"
+          },
+          "24": {
+            "media": "",
+            "sticky": false,
+            "note": "proof of payment for your private payments"
+          },
+          "26": {
+            "media": "",
+            "sticky": false,
+            "note": "great to see shopping across the ecosystem"
+          },
+          "29": {
+            "sticky": false,
+            "note": "NEAR is the coordination layer",
+            "media": ""
+          },
+          "30": {
+            "media": "",
+            "sticky": false,
+            "note": "our Bitwise chat on the NEAR economy"
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/2026-09/2026-09-22_2102346942390964244_0_photo.jpg",
+        "search_text": "from confidential chains to private AI",
+        "stops": [
+          {
+            "num": "01",
+            "date": "feb 24",
+            "title": "confidential across chains",
+            "photo": "media/derived/jan9_badge_fit.jpg",
+            "label": "feb 24 · confidential across chains"
+          },
+          {
+            "num": "02",
+            "date": "jul 20",
+            "title": "quantum-safe signing on mainnet",
+            "photo": "media/2026-08/2026-08-27_2093126167532359984_0_photo.jpg",
+            "label": "jul 20 · quantum-safe signing on mainnet"
+          },
+          {
+            "num": "03",
+            "date": "sep 19",
+            "title": "encrypting prompts, 492,771 views",
+            "photo": "media/2026-09/2026-09-22_2102346942390964244_0_photo.jpg",
+            "label": "sep 19 · encrypting prompts, 492,771 views"
+          },
+          {
+            "num": "04",
+            "date": "oct 19",
+            "title": "NEAR hackathon announced",
+            "photo": "media/profile_pic.jpg",
+            "label": "oct 19 · NEAR hackathon announced"
+          }
+        ],
+        "leg_labels": [
+          "privacy to post-quantum",
+          "prompts to builders"
+        ],
+        "mantra_note": "Oct 19 keynote, TOKEN2049 Singapore: \"Making AI and Finance Private By Default.\"",
+        "search_query": "confidential chains to private AI"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/jan9_center.jpg",
+          "media/2026-08/2026-08-14_2088354722163965970_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "19": {
+            "note": "NEAR hackathon is coming, $250K+ in prizes",
+            "media": "",
+            "sticky": true
+          },
+          "22": {
+            "media": "media/derived/oct22_summit_fit.jpg",
+            "caption": "open source AI summit",
+            "sticky": false,
+            "note": "open source AI summit",
+            "position": "center"
+          },
+          "26": {
+            "note": "NEAR and Gemini",
+            "media": "",
+            "sticky": true
+          },
+          "31": {
+            "note": "NEAR AI RED Sandbox for security research",
+            "media": "",
+            "sticky": false
+          },
+          "17": {
+            "media": "",
+            "sticky": false,
+            "note": "borrow against other L1 assets, only on Rhea"
+          },
+          "18": {
+            "media": "",
+            "sticky": false,
+            "note": "every agent harness is open to these attacks"
+          },
+          "20": {
+            "sticky": false,
+            "note": "NEAR Business: beyond a single user",
+            "media": ""
+          },
+          "23": {
+            "media": "",
+            "sticky": false,
+            "note": "formal verification with private open models"
+          },
+          "25": {
+            "media": "media/2026-08/2026-08-27_2093126167532359984_0_photo.jpg",
+            "sticky": false,
+            "note": "a proud cheer for his wife: S+",
+            "position": "62% 25%",
+            "caption": ""
+          },
+          "28": {
+            "media": "media/derived/seq_face_cp3.jpg",
+            "sticky": false,
+            "note": "YC is bullish on all of NEAR",
+            "position": "center 20%",
+            "caption": ""
+          },
+          "29": {
+            "media": "",
+            "sticky": false,
+            "note": "the cybersecurity landscape has changed"
+          }
+        },
+        "offline_notes": {
+          "8": "early October is thin in the highlights pull"
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "kicker": "NOVEMBER 2026 · {month_posts:11} HIGHLIGHT POSTS · {month_likes:11} LIKES · {month_bookmarks:11} BOOKMARKS",
+        "notes": [
+          "ran a hackathon with $250K in prizes and 270 submissions by Nov 8",
+          "launched Delta League so anyone can edit LLM weights for glory",
+          "defined iMeme: a memecoin staked to earn AI inference",
+          "says it plainly: open source always wins",
+          "ships security advice mid-incident, firewall rules included",
+          "built a GEO agent and listed it on Agent Market"
+        ],
+        "bg_photo": "media/derived/bp_face_bg.jpg",
+        "bg_position": "center 25%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/bp_h_left.jpg",
+          "media/profile_pic.jpg",
+          "media/derived/jan9_right.jpg"
+        ],
+        "days": {
+          "2": {
+            "caption": "breakpoint, london",
+            "media": "media/derived/bp_face_portrait.jpg",
+            "sticky": false,
+            "note": "speaking at Breakpoint in London soon",
+            "position": "center 20%"
+          },
+          "4": {
+            "note": "hackathon live, $250K in prizes",
+            "media": "",
+            "sticky": true
+          },
+          "5": {
+            "note": "iMeme = intelligent meme",
+            "media": "",
+            "sticky": false
+          },
+          "8": {
+            "note": "270 submissions and counting",
+            "media": "media/derived/nov08_hack_fit.jpg",
+            "sticky": false,
+            "position": "center",
+            "caption": ""
+          },
+          "18": {
+            "note": "first stock issued on NEAR: $TTWO",
+            "media": "",
+            "sticky": false
+          },
+          "25": {
+            "note": "OpenAI launches private inference",
+            "media": "",
+            "sticky": true
+          },
+          "27": {
+            "note": "hackathon update: sorry for the delay",
+            "media": "",
+            "sticky": false
+          },
+          "3": {
+            "media": "",
+            "sticky": false,
+            "note": "welcome $PEARL to the NEAR Intents universe"
+          },
+          "6": {
+            "media": "",
+            "sticky": false,
+            "note": "near(.)com is the smoothest experience"
+          },
+          "7": {
+            "media": "",
+            "sticky": false,
+            "note": "cybersecurity webinar: secure sandboxes"
+          },
+          "10": {
+            "media": "",
+            "sticky": false,
+            "note": "inference providers are under attack"
+          },
+          "11": {
+            "media": "media/derived/profile_center.jpg",
+            "sticky": false,
+            "note": "check out the hackathon projects and upvote",
+            "position": "center 20%",
+            "caption": ""
+          },
+          "12": {
+            "media": "",
+            "sticky": false,
+            "note": "weight-space contest lifted a small model"
+          },
+          "13": {
+            "media": "",
+            "sticky": false
+          },
+          "15": {
+            "media": "",
+            "sticky": false,
+            "note": "liquid staking that earns inference credits"
+          },
+          "19": {
+            "sticky": false,
+            "note": "knowledge wants to be free, so open source wins",
+            "media": ""
+          },
+          "21": {
+            "media": "",
+            "sticky": false,
+            "note": "make sure to check hackathon projects"
+          },
+          "24": {
+            "media": "",
+            "sticky": false,
+            "note": "security is becoming the priority"
+          },
+          "30": {
+            "media": "",
+            "sticky": false,
+            "note": "why agents need a neutral, universal market"
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "rows": [
+          "Q W 2 0 2 6 X M P R K V A",
+          "N C O N F I D E N T I A L",
+          "E X I N T E N T S X 3 5 6",
+          "A P R I V A C Y 1 1 . 5 M",
+          "R A G E N T S K V Q W P X",
+          "X I R O N C L A W Q W P Z",
+          "X Q U A N T U M K S Z W P",
+          "X V E R I F Y K 9 9 K W P",
+          "W O P E N S O U R C E L K",
+          "K S E C U R I T Y 7 K W D",
+          "P I N F E R E N C E X Y Z"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 12,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 10,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 8,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 8,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "len": 10,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 9,
+            "len": 2,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 1,
+            "len": 9,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 1,
+          "col": 0,
+          "len": 4
+        },
+        "legend_words": "NEAR (254) · INTENTS (70) · AGENTS (98) · CONFIDENTIAL (59) · OPEN (48) · PRIVATE (45) · PRIVACY (43) · SECURITY (40) · IRONCLAW (31) · QUANTUM · VERIFY · INFERENCE",
+        "legend_numbers": "{posts} highlight posts · {views} views · {likes} likes · 122,811 followers · 2026",
+        "strip_left": "December: hackathon winners, 39 projects (Dec 4) · Bitcoin quantum ready in 3 steps (Dec 5, 133,266 views)",
+        "strip_right": "{month_posts:12} posts<br/>{month_views:12} views",
+        "title": "the words Illia lived by in 2026"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/profile_center.jpg",
+          "media/2026-07/2026-07-29_2082596277062189345_0_photo.jpg",
+          "media/derived/bp_h_right.jpg"
+        ],
+        "days": {
+          "4": {
+            "note": "hackathon winners: 39 projects",
+            "media": "",
+            "sticky": true
+          },
+          "5": {
+            "note": "make Bitcoin quantum ready in 3 steps",
+            "sticky": false,
+            "media": ""
+          },
+          "8": {
+            "note": "hybrid consensus coming in Q1 2027",
+            "media": "",
+            "sticky": false
+          },
+          "10": {
+            "note": "KYC on open weights is a major red flag",
+            "media": "media/derived/profile_center.jpg",
+            "sticky": false,
+            "position": "center 20%",
+            "caption": ""
+          },
+          "15": {
+            "note": "signed the open letter on the TRACE Act",
+            "media": "",
+            "sticky": false
+          },
+          "18": {
+            "note": "2026 has been an excellent year on NEAR",
+            "media": "",
+            "sticky": true
+          },
+          "3": {
+            "media": "media/derived/profile_center.jpg",
+            "sticky": false,
+            "note": "NEAR is LARP resistant",
+            "position": "center 20%",
+            "caption": ""
+          },
+          "6": {
+            "media": "",
+            "sticky": false,
+            "note": "a new all time high in volume, two days on"
+          },
+          "9": {
+            "media": "",
+            "sticky": false,
+            "note": "building agents? let Red Timmy test them"
+          },
+          "11": {
+            "media": "",
+            "sticky": false,
+            "note": "banning privacy in the name of safety is not new"
+          },
+          "17": {
+            "media": "media/derived/bp_face_portrait.jpg",
+            "sticky": false,
+            "note": "keep your money, get private inference",
+            "position": "center 15%",
+            "caption": ""
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "photos": [
+      "media/profile_pic.jpg",
+      "media/2026-09/2026-09-22_2102346942390964244_0_photo.jpg",
+      "media/derived/bp_face_portrait.jpg",
+      "media/2026-07/2026-07-29_2082596277062189345_0_photo.jpg",
+      "media/2026-08/2026-08-27_2093126167532359984_0_photo.jpg"
+    ],
+    "subhead": "Encrypt your prompts and money in 2027.",
+    "stats": [
+      {
+        "value": "{posts}",
+        "label": "Highlight Posts"
+      },
+      {
+        "value": "{views}",
+        "label": "Views"
+      },
+      {
+        "value": "{likes}",
+        "label": "Likes"
+      },
+      {
+        "value": "{bookmarks}",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 6 TO DEC 18, 2026 · {replies} REPLIES · HIGHLIGHTS PULL",
+    "headline_html": "private by [[default]]",
+    "photo_positions": [
+      "center 25%",
+      "center",
+      "center 20%",
+      "center",
+      "62% 25%"
+    ]
+  }
+}

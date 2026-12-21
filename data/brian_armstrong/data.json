@@ -1,0 +1,2412 @@
+{
+  "slug": "brian_armstrong",
+  "handle": "brian_armstrong",
+  "category": "founder_exec",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Brian Armstrong",
+    "first_name": "Brian",
+    "monogram": "BA",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "coinbase": "Coinbase",
+    "base": "Base",
+    "baseapp": "Base App",
+    "coinbasedev": "Coinbase Developers",
+    "coinbaseduck": "Coinbase",
+    "coinbasewallet": "Coinbase Wallet",
+    "coinbasebiz": "Coinbase",
+    "davidsenra": "David Senra",
+    "dhh": "DHH",
+    "newlimit": "NewLimit",
+    "jessepollak": "Jesse Pollak",
+    "standwithcrypto": "Stand With Crypto",
+    "iampaulgrewal": "Paul Grewal",
+    "jerallaire": "Jeremy Allaire",
+    "potus": "the President",
+    "hesterpeirce": "Hester Peirce",
+    "chairmanselig": "Chairman Selig",
+    "secscottbessent": "Scott Bessent",
+    "secpaulatkins": "Paul Atkins",
+    "secpaulsatkins": "Paul Atkins",
+    "cointracker": "CoinTracker",
+    "ti_morse": "Tyler",
+    "rickrubin": "Rick Rubin",
+    "wef": "WEF",
+    "bermudapremier": "the Premier of Bermuda",
+    "citi": "Citi",
+    "solana": "Solana",
+    "garrytan": "Garry Tan",
+    "patrickc": "Patrick Collison",
+    "morganstanley": "Morgan Stanley",
+    "leaderjohnthune": "Leader Thune",
+    "heymakio": "Makio",
+    "researchhub": "ResearchHub"
+  },
+  "cover": {
+    "photo": "media/2026-05/2026-05-13_2054552885376016718_0_video.jpg",
+    "photo_position": "center 30%",
+    "headline_lines": [
+      "Building for",
+      "People & Agents"
+    ],
+    "callouts": [
+      "CEO & CO-FOUNDER, COINBASE",
+      "CO-FOUNDER, RESEARCHHUB & NEWLIMIT",
+      "ONCHAIN ECONOMY",
+      "AGENTIC FINANCE",
+      "CLARITY ACT & CRYPTO POLICY",
+      "{posts} HIGHLIGHT POSTS · {views} VIEWS"
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · {month_posts:01} HIGHLIGHT POSTS",
+        "blurb": "OPENED 2026 AIMING FOR AN EVEN BIGGER YEAR AFTER A BIG 2025. ON JAN 14 HE SAID COINBASE COULD NOT SUPPORT THE SENATE BANKING DRAFT AS WRITTEN, THEN FLEW TO DAVOS TO TALK ECONOMIC FREEDOM AND BACKED BERMUDA'S MOVE ONCHAIN.",
+        "script_left": "meet",
+        "script_right": "Brian",
+        "photo": "media/2026-01/2026-01-28_2016301179324490236_0_video.jpg",
+        "photo_position": "center 25%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/qa-crops/hero-davos-pinkties.jpg",
+          "media/qa-crops/hero-bermuda.jpg",
+          "media/qa-crops/hero-capitol.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "sticky": false
+          },
+          "2": {
+            "media": "",
+            "sticky": false
+          },
+          "3": {
+            "media": "",
+            "sticky": false
+          },
+          "4": {
+            "media": "",
+            "sticky": false
+          },
+          "5": {
+            "media": "",
+            "sticky": false
+          },
+          "6": {
+            "media": "",
+            "sticky": false
+          },
+          "7": {
+            "media": "",
+            "note": "listen to the urge to vibe code",
+            "sticky": false
+          },
+          "8": {
+            "media": "",
+            "note": "crypto, as easy as a lightswitch",
+            "sticky": false
+          },
+          "9": {
+            "media": "",
+            "note": "great video, time to build",
+            "sticky": false
+          },
+          "10": {
+            "media": "",
+            "note": "tokenized stocks will be huge",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "sticky": false
+          },
+          "12": {
+            "media": "",
+            "sticky": false
+          },
+          "13": {
+            "media": "",
+            "sticky": false
+          },
+          "14": {
+            "media": "",
+            "note": "can't support the bill as written",
+            "sticky": true
+          },
+          "15": {
+            "media": "",
+            "note": "American voters want crypto",
+            "sticky": false
+          },
+          "16": {
+            "media": "",
+            "note": "inevitable: faster, cheaper, more global",
+            "sticky": false
+          },
+          "17": {
+            "media": "",
+            "note": "the White House has been constructive",
+            "sticky": false
+          },
+          "18": {
+            "media": "",
+            "sticky": false
+          },
+          "19": {
+            "media": "media/2026-01/2026-01-19_2013285736544350639_0_video.jpg",
+            "note": "just arrived in Davos for WEF",
+            "sticky": true
+          },
+          "20": {
+            "media": "media/derived/0120_2026-01-20_2013753296440242357_0_video_fit.jpg",
+            "note": "if you don't know, now you know",
+            "sticky": false,
+            "caption": "now you know"
+          },
+          "21": {
+            "media": "",
+            "sticky": false
+          },
+          "22": {
+            "media": "",
+            "sticky": false
+          },
+          "23": {
+            "media": "",
+            "note": "😂",
+            "sticky": false
+          },
+          "24": {
+            "media": "media/2026-01/2026-01-24_2015130657429598703_2_photo.jpg",
+            "note": "wrapped up our week in Davos",
+            "sticky": false,
+            "caption": "Satoshi's vision"
+          },
+          "25": {
+            "media": "",
+            "note": "make capital formation easier",
+            "sticky": false
+          },
+          "26": {
+            "media": "",
+            "note": "even the haters will be using it",
+            "sticky": false
+          },
+          "27": {
+            "media": "",
+            "note": "precious metals on Coinbase",
+            "sticky": false
+          },
+          "28": {
+            "media": "media/2026-01/2026-01-28_2016301179324490236_0_video.jpg",
+            "note": "Bermuda brings its economy onchain",
+            "sticky": false,
+            "position": "center 30%"
+          },
+          "29": {
+            "media": "",
+            "note": "market structure moves forward",
+            "sticky": false
+          },
+          "30": {
+            "media": "",
+            "note": "agree, let's do it",
+            "sticky": false
+          },
+          "31": {
+            "media": "",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "the everything exchange",
+        "sub": "february: a super bowl ad, stocks, and the ceo back in the code",
+        "hero_num": "{month_posts:02}",
+        "hero_label": "february highlight posts · {month_views:02} views · {month_likes:02} likes",
+        "rows": [
+          {
+            "lead": "Feb 9",
+            "title": "Super Bowl Ad Day",
+            "detail": "\"Had a great time at the Super Bowl today!\" (1,336,354 views)"
+          },
+          {
+            "lead": "Feb 18",
+            "title": "Crypto Backed Loans Expand",
+            "detail": "Borrow USDC against XRP, DOGE, ADA and LTC, plus BTC and ETH"
+          },
+          {
+            "lead": "Feb 24",
+            "title": "Stocks Land on Coinbase",
+            "detail": "Another step toward tokenized equities"
+          },
+          {
+            "lead": "Feb 25",
+            "title": "CEO Back in the Code Base",
+            "detail": "Coding again thanks to AI (1,095,449 views)"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Feb top post",
+            "Super Bowl day post (1,336,354 views)"
+          ],
+          [
+            "Feb most liked",
+            "Volatile markets take, Feb 7 (7,608 likes)"
+          ],
+          [
+            "Active days",
+            "{month_active_days:02} of 28"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/qa-crops/hero-superbowl-selfie.jpg",
+          "media/qa-crops/hero-beige-window.jpg",
+          "media/qa-crops/hero-superbowl-jerseys.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "sticky": false
+          },
+          "2": {
+            "media": "",
+            "sticky": false
+          },
+          "3": {
+            "media": "",
+            "sticky": false
+          },
+          "4": {
+            "media": "",
+            "note": "Base is the onchain home for AI agents",
+            "sticky": false
+          },
+          "5": {
+            "media": "",
+            "note": "opportunities in every market",
+            "sticky": false
+          },
+          "6": {
+            "media": "",
+            "note": "crypto and AI, just getting started",
+            "sticky": false
+          },
+          "7": {
+            "media": "",
+            "note": "it's been a volatile few days",
+            "sticky": false
+          },
+          "8": {
+            "media": "",
+            "note": "good progress for agentic engineering",
+            "sticky": false
+          },
+          "9": {
+            "media": "media/2026-02/2026-02-09_2020705249569436040_0_photo.jpg",
+            "note": "Super Bowl ad day",
+            "sticky": true,
+            "position": "center 30%",
+            "caption": "Super Bowl ad idea"
+          },
+          "10": {
+            "media": "",
+            "note": "tax season: a new form this year",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "sticky": false
+          },
+          "12": {
+            "media": "",
+            "sticky": false
+          },
+          "13": {
+            "media": "",
+            "sticky": false
+          },
+          "14": {
+            "media": "",
+            "sticky": false
+          },
+          "15": {
+            "media": "",
+            "note": "retail users kept buying the dip",
+            "sticky": false
+          },
+          "16": {
+            "media": "",
+            "note": "exactly",
+            "sticky": false
+          },
+          "17": {
+            "media": "",
+            "note": "why Coinbase is under-appreciated",
+            "sticky": false
+          },
+          "18": {
+            "media": "",
+            "note": "market structure is making progress",
+            "sticky": false
+          },
+          "19": {
+            "media": "",
+            "note": "how large the crypto market is",
+            "sticky": false
+          },
+          "20": {
+            "media": "",
+            "note": "capital goes where it's welcome",
+            "sticky": false
+          },
+          "21": {
+            "media": "",
+            "note": "stablecoins are the way",
+            "sticky": false
+          },
+          "22": {
+            "media": "",
+            "note": "amen",
+            "sticky": false
+          },
+          "23": {
+            "media": "",
+            "note": "inflation is a regressive tax",
+            "sticky": false
+          },
+          "24": {
+            "media": "",
+            "note": "stocks are now tradable on Coinbase",
+            "sticky": false
+          },
+          "25": {
+            "media": "",
+            "note": "the CEO is back in the code base",
+            "sticky": true
+          },
+          "26": {
+            "media": "",
+            "note": "stock trading feedback welcome",
+            "sticky": false
+          },
+          "27": {
+            "media": "",
+            "note": "ignore price, keep innovating",
+            "sticky": false
+          },
+          "28": {
+            "media": "",
+            "note": "x402 will change how agents pay",
+            "sticky": false
+          }
+        }
+      },
+      "stats": {
+        "media_days": 7
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026",
+        "bot_label": "{month_posts:03} POSTS · {month_views:03} VIEWS",
+        "photo1": "media/qa-crops/mar05.jpg",
+        "tape1": "SEND MONEY ABROAD",
+        "photo2": "media/2026-03/2026-03-24_2036570669236765044_0_video.jpg",
+        "tape2": "SMARTER BANK CEOS",
+        "notes": [
+          {
+            "title": "MAR 04",
+            "body": "BEST HIRES WERE TOTALLY UNQUALIFIED ON PAPER (4,167 BOOKMARKS)"
+          },
+          {
+            "title": "MAR 09",
+            "body": "MORE AI AGENTS THAN HUMANS MAKING TRANSACTIONS (4.8M VIEWS)"
+          },
+          {
+            "title": "MAR 10",
+            "body": "THE 20 MILLIONTH BITCOIN WAS MINED YESTERDAY"
+          }
+        ],
+        "title": "march hired for grit and watched agents transact"
+      },
+      "calendar": {
+        "heroes": [
+          "media/qa-crops/hero-beige-window.jpg",
+          "media/qa-crops/hero-chair-plant.jpg",
+          "media/qa-crops/hero-june-podium.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "sticky": false
+          },
+          "2": {
+            "media": "",
+            "sticky": false
+          },
+          "3": {
+            "media": "",
+            "sticky": false
+          },
+          "4": {
+            "media": "media/derived/0304_2026-03-04_2029313020921290848_0_video_fit.jpg",
+            "note": "best hires, unqualified on paper",
+            "sticky": false,
+            "caption": "unqualified on paper"
+          },
+          "5": {
+            "media": "",
+            "note": "comfortable looking stupid",
+            "sticky": false
+          },
+          "6": {
+            "media": "",
+            "note": "the Everything Exchange goes global",
+            "sticky": false
+          },
+          "7": {
+            "media": "",
+            "sticky": false
+          },
+          "8": {
+            "media": "",
+            "note": "crypto breaks down fundraising barriers",
+            "sticky": false
+          },
+          "9": {
+            "media": "",
+            "note": "more AI agents than humans transacting",
+            "sticky": true
+          },
+          "10": {
+            "media": "",
+            "note": "the 20 millionth Bitcoin was mined",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "sticky": false
+          },
+          "12": {
+            "media": "",
+            "note": "stuck inside an outdated system",
+            "sticky": false
+          },
+          "13": {
+            "media": "",
+            "note": "freedom to invest is a human right",
+            "sticky": false
+          },
+          "14": {
+            "media": "",
+            "note": "stealth mode is almost always a mistake",
+            "sticky": true
+          },
+          "15": {
+            "media": "",
+            "note": "everything you need in one app",
+            "sticky": false
+          },
+          "16": {
+            "media": "",
+            "note": "a mountain covered in fog",
+            "sticky": false
+          },
+          "17": {
+            "media": "",
+            "note": "getting old shouldn't be inevitable",
+            "sticky": false
+          },
+          "18": {
+            "media": "",
+            "note": "behind the scenes of our ad",
+            "sticky": false
+          },
+          "19": {
+            "media": "",
+            "note": "when do agentic payments overtake?",
+            "sticky": false
+          },
+          "20": {
+            "media": "",
+            "note": "Bitcoin checks and balances inflation",
+            "sticky": false
+          },
+          "21": {
+            "media": "",
+            "note": "",
+            "sticky": false
+          },
+          "22": {
+            "media": "",
+            "note": "decentralized finance, anywhere",
+            "sticky": false
+          },
+          "23": {
+            "media": "",
+            "note": "great chat with Tyler",
+            "sticky": false
+          },
+          "24": {
+            "media": "media/derived/0324_2026-03-24_2036570669236765044_0_video_fit.jpg",
+            "note": "more banks leaning into stablecoins",
+            "sticky": false,
+            "caption": "banks and stablecoins"
+          },
+          "25": {
+            "media": "",
+            "note": "ETF perpetuals, 24/7",
+            "sticky": false
+          },
+          "26": {
+            "media": "",
+            "note": "mortgage backed by Bitcoin or USDC",
+            "sticky": false
+          },
+          "27": {
+            "media": "",
+            "note": "a bug on push notifications, fixing",
+            "sticky": false
+          },
+          "28": {
+            "media": "",
+            "note": "all of this on one platform",
+            "sticky": false
+          },
+          "29": {
+            "media": "",
+            "sticky": false
+          },
+          "30": {
+            "media": "",
+            "sticky": false
+          },
+          "31": {
+            "media": "",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "april, for builders",
+        "sub": "book lists, strategy games and the agentic economy",
+        "hero_num": "{month_views:04}",
+        "hero_label": "views across {month_posts:04} highlight posts · {month_likes:04} likes",
+        "hits": [
+          {
+            "meta": "Top April Post · Apr 23",
+            "text": "\"A few good books worth reading\", led by Atlas Shrugged",
+            "stat": "2,390,157 views · 6,404 likes · 5,542 bookmarks"
+          },
+          {
+            "meta": "Apr 18",
+            "text": "On spending his teens and 20s playing Starcraft and Civilization",
+            "stat": "1,376,206 views · 13,858 likes · 3,597 bookmarks"
+          }
+        ],
+        "mantra": {
+          "quote": "\"People are capable of far more than they think, on far shorter timelines.\"",
+          "meta": "Brian · Apr 24 · 12,086 likes"
+        },
+        "footer_rows": [
+          [
+            "Apr 20",
+            "Launched Agentic market, a discovery layer for x402 services"
+          ],
+          [
+            "Active days",
+            "{month_active_days:04} of 30"
+          ],
+          [
+            "Also in April",
+            "\"It's time to pass the Clarity Act\" (Apr 10)"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/qa-crops/hero-interns-ny.jpg",
+          "media/qa-crops/hero-capitol.jpg",
+          "media/qa-crops/hero-beige-window.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "sticky": false
+          },
+          "2": {
+            "media": "",
+            "sticky": false
+          },
+          "3": {
+            "media": "",
+            "sticky": false
+          },
+          "4": {
+            "media": "",
+            "sticky": false
+          },
+          "5": {
+            "media": "",
+            "sticky": false
+          },
+          "6": {
+            "media": "media/derived/0406_2026-04-06_2041262763318636764_0_video_fit.jpg",
+            "note": "Wozniak left HP to found Apple",
+            "sticky": false,
+            "caption": "Wozniak left HP"
+          },
+          "7": {
+            "media": "media/derived/0407_2026-04-07_2041608328069996590_0_video_fit.jpg",
+            "note": "entrepreneurs and anti-authority",
+            "sticky": false,
+            "caption": "anti-authority streak"
+          },
+          "8": {
+            "media": "",
+            "note": "stablecoin rewards won't harm banks",
+            "sticky": false
+          },
+          "9": {
+            "media": "",
+            "note": "money couldn't move on weekends",
+            "sticky": false
+          },
+          "10": {
+            "media": "",
+            "note": "it's time to pass the Clarity Act",
+            "sticky": true
+          },
+          "11": {
+            "media": "",
+            "note": "Base is now even faster",
+            "sticky": false
+          },
+          "12": {
+            "media": "",
+            "sticky": false
+          },
+          "13": {
+            "media": "",
+            "note": "fair point, will look into it",
+            "sticky": false
+          },
+          "14": {
+            "media": "",
+            "note": "aging, the root cause",
+            "sticky": false
+          },
+          "15": {
+            "media": "",
+            "note": "moving fast now",
+            "sticky": false
+          },
+          "16": {
+            "media": "",
+            "note": "agentic commerce isn't priced in",
+            "sticky": false
+          },
+          "17": {
+            "media": "",
+            "note": "Civilization IV and Baba Yetu",
+            "sticky": false
+          },
+          "18": {
+            "media": "",
+            "note": "teens spent on Starcraft and Civ",
+            "sticky": false
+          },
+          "19": {
+            "media": "",
+            "note": "Terran. I wanted the humans to win.",
+            "sticky": false
+          },
+          "20": {
+            "media": "",
+            "note": "launched Agentic market",
+            "sticky": false
+          },
+          "21": {
+            "media": "",
+            "note": "the Finding Satoshi documentary",
+            "sticky": false
+          },
+          "22": {
+            "media": "",
+            "note": "stablecoins are coming to the UK",
+            "sticky": false
+          },
+          "23": {
+            "media": "",
+            "note": "a few good books worth reading",
+            "sticky": true
+          },
+          "24": {
+            "media": "",
+            "note": "capable of far more, far sooner",
+            "sticky": false
+          },
+          "25": {
+            "media": "",
+            "note": "speed of execution is rising",
+            "sticky": false
+          },
+          "26": {
+            "media": "",
+            "note": "stablecoin payouts in 190+ countries",
+            "sticky": false
+          },
+          "27": {
+            "media": "",
+            "note": "$60B spent on remittance fees",
+            "sticky": false
+          },
+          "28": {
+            "media": "",
+            "sticky": false
+          },
+          "29": {
+            "media": "",
+            "note": "it ends with stablecoins accepted",
+            "sticky": false
+          },
+          "30": {
+            "media": "",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "may 2026 · {month_posts:05} highlight posts",
+        "top_right": "{month_views:05} views · {month_bookmarks:05} bookmarks",
+        "mid_caption": "May 5 layoff email: 23.7M views, his most viewed pulled post.",
+        "center_quote": "The crypto market structure bill has PASSED the Senate Banking Committee with a bi-partisan vote!",
+        "photo": "media/derived/may-puzzle-right.jpg",
+        "bot_label": "real brian posts · from the 2026 archive",
+        "photo_position": "center center"
+      },
+      "calendar": {
+        "heroes": [
+          "media/qa-crops/hero-capitol.jpg",
+          "media/qa-crops/hero-beige-window.jpg",
+          "media/qa-crops/hero-davos-pinkties.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "note": "mark it up",
+            "sticky": false
+          },
+          "2": {
+            "media": "",
+            "sticky": false
+          },
+          "3": {
+            "media": "",
+            "sticky": false
+          },
+          "4": {
+            "media": "",
+            "sticky": false
+          },
+          "5": {
+            "media": "",
+            "note": "the hard call to reduce Coinbase by ~14%",
+            "sticky": true
+          },
+          "6": {
+            "media": "",
+            "sticky": false
+          },
+          "7": {
+            "media": "media/derived/0507_2026-05-07_2052481076430262509_0_video_fit.jpg",
+            "note": "a generational shift onchain",
+            "sticky": false,
+            "caption": "generational shift"
+          },
+          "8": {
+            "media": "",
+            "note": "outage postmortem",
+            "sticky": false
+          },
+          "9": {
+            "media": "",
+            "sticky": false
+          },
+          "10": {
+            "media": "",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "note": "going live",
+            "sticky": false
+          },
+          "12": {
+            "media": "",
+            "sticky": false
+          },
+          "13": {
+            "media": "media/derived/0513_2026-05-13_2054552885376016718_0_video_fit.jpg",
+            "note": "CLARITY is closer than ever",
+            "sticky": false,
+            "caption": "CLARITY is closer"
+          },
+          "14": {
+            "media": "media/derived/0514_2026-05-14_2054879408503300502_0_video_fit.jpg",
+            "note": "CLARITY passes Senate Banking",
+            "sticky": true,
+            "caption": "CLARITY passes Senate"
+          },
+          "15": {
+            "media": "",
+            "note": "14 years: from wallet to exchange",
+            "sticky": false
+          },
+          "16": {
+            "media": "",
+            "sticky": false
+          },
+          "17": {
+            "media": "",
+            "sticky": false
+          },
+          "18": {
+            "media": "",
+            "note": "the agentic economy, on Base",
+            "sticky": false
+          },
+          "19": {
+            "media": "",
+            "sticky": false
+          },
+          "20": {
+            "media": "",
+            "note": "make your own custom stablecoins",
+            "sticky": false
+          },
+          "21": {
+            "media": "media/derived/0521_2026-05-21_2057554832861319245_0_video_fit.jpg",
+            "note": "putting ideas into the world",
+            "sticky": false,
+            "caption": "ideas into the world"
+          },
+          "22": {
+            "media": "",
+            "note": "10,000 BTC: two pizzas to ~$768M",
+            "sticky": false
+          },
+          "23": {
+            "media": "",
+            "sticky": false
+          },
+          "24": {
+            "media": "",
+            "note": "where finance still needs an update",
+            "sticky": false
+          },
+          "25": {
+            "media": "",
+            "sticky": false
+          },
+          "26": {
+            "media": "media/derived/0526_2026-05-26_2059383249789501938_0_video_fit.jpg",
+            "note": "mission, determination, thick skin",
+            "sticky": false,
+            "caption": "mission and thick skin"
+          },
+          "27": {
+            "media": "",
+            "note": "direct deposit is live",
+            "sticky": false
+          },
+          "28": {
+            "media": "media/derived/0528_2026-05-28_2060112045576462577_0_video_fit.jpg",
+            "note": "the free market of ideas",
+            "sticky": false,
+            "caption": "free market of ideas"
+          },
+          "29": {
+            "media": "",
+            "note": "",
+            "sticky": false
+          },
+          "30": {
+            "media": "",
+            "note": "great progress",
+            "sticky": false
+          },
+          "31": {
+            "media": "",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/2026-06/2026-06-19_2067810633928581355_0_photo.jpg",
+        "headline1": "june, on stage",
+        "headline2": "interns in new york, a big product week, ai spend",
+        "widget_title": "JUNE TOP POST · AI SPEND",
+        "big_stat": "4,320,169 views",
+        "rows": [
+          [
+            "Jun 18",
+            "Impromptu talk to the interns in New York"
+          ],
+          [
+            "Jun 19",
+            "On stage for a big week of Coinbase announcements"
+          ],
+          [
+            "Jun 27",
+            "Keeping AI spend flat while token usage grows"
+          ],
+          [
+            "Pulled June",
+            "{month_posts:06} highlight posts · {month_views:06} views"
+          ]
+        ],
+        "bottom_note": "Jun 29: 14 years ago Coinbase was a place to buy Bitcoin",
+        "kicker": "JUNE 2026 · {month_posts:06} HIGHLIGHT POSTS · {month_views:06} VIEWS",
+        "headline": "june, on stage",
+        "deck": "interns in new york, a big product week, ai spend",
+        "items": [
+          "Jun 18 · Impromptu talk to the interns in New York",
+          "Jun 19 · On stage for a big week of Coinbase announcements",
+          "Jun 27 · Keeping AI spend flat while token usage grows",
+          "Pulled June · {month_posts:06} highlight posts · {month_views:06} views",
+          "Jun 29: 14 years ago Coinbase was a place to buy Bitcoin"
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/qa-crops/hero-june-crowd.jpg",
+          "media/qa-crops/hero-interns-ny.jpg",
+          "media/qa-crops/hero-june-podium.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "sticky": false
+          },
+          "2": {
+            "media": "",
+            "sticky": false
+          },
+          "3": {
+            "media": "",
+            "sticky": false
+          },
+          "4": {
+            "media": "",
+            "note": "competition with China",
+            "sticky": false
+          },
+          "5": {
+            "media": "",
+            "note": "crypto is more than the Bitcoin price",
+            "sticky": false
+          },
+          "6": {
+            "media": "",
+            "note": "thank you for your service",
+            "sticky": false
+          },
+          "7": {
+            "media": "media/derived/0607_2026-06-07_2063714787091956179_0_video_fit.jpg",
+            "note": "the energy of your younger self",
+            "sticky": false,
+            "caption": "your younger self"
+          },
+          "8": {
+            "media": "",
+            "note": "demand for intelligence is near infinite",
+            "sticky": false
+          },
+          "9": {
+            "media": "",
+            "note": "fast, cheap, global payment rails",
+            "sticky": false
+          },
+          "10": {
+            "media": "",
+            "note": "global crypto perps approved in the US",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "sticky": false
+          },
+          "12": {
+            "media": "",
+            "sticky": false
+          },
+          "13": {
+            "media": "",
+            "sticky": false
+          },
+          "14": {
+            "media": "",
+            "sticky": false
+          },
+          "15": {
+            "media": "",
+            "sticky": false
+          },
+          "16": {
+            "media": "",
+            "sticky": false
+          },
+          "17": {
+            "media": "",
+            "note": "seems worth doing",
+            "sticky": false
+          },
+          "18": {
+            "media": "",
+            "note": "impromptu talk to the NY interns",
+            "sticky": true
+          },
+          "19": {
+            "media": "media/derived/0619_2026-06-19_2067810633928581355_2_photo_fit.jpg",
+            "note": "on stage for a big product week",
+            "sticky": false,
+            "caption": "big product week"
+          },
+          "20": {
+            "media": "",
+            "note": "a Dallas buyers club",
+            "sticky": false
+          },
+          "21": {
+            "media": "",
+            "sticky": false
+          },
+          "22": {
+            "media": "",
+            "sticky": false
+          },
+          "23": {
+            "media": "",
+            "sticky": false
+          },
+          "24": {
+            "media": "",
+            "sticky": false
+          },
+          "25": {
+            "media": "",
+            "sticky": false
+          },
+          "26": {
+            "media": "media/derived/0626_2026-06-26_2070557703601090942_0_video_fit.jpg",
+            "note": "barely even a winter",
+            "sticky": false
+          },
+          "27": {
+            "media": "",
+            "note": "keep AI spend flat as usage grows",
+            "sticky": true
+          },
+          "28": {
+            "media": "media/derived/0628_2026-06-28_2071281723967721794_0_video_fit.jpg",
+            "note": "the financial account for the intelligence age",
+            "sticky": false,
+            "caption": "intelligence age"
+          },
+          "29": {
+            "media": "media/derived/0629_2026-06-29_2071621462864080963_0_video_fit.jpg",
+            "note": "14 years, from buying Bitcoin to more",
+            "sticky": false,
+            "caption": "14 years of Coinbase"
+          },
+          "30": {
+            "media": "",
+            "note": "AI will make software more secure",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the companies he builds",
+        "sub": "coinbase, base and the teams he kept crediting",
+        "hero_num": "{month_views:07}",
+        "hero_label": "july views · {month_posts:07} highlight posts · new profile photo Jul 16",
+        "rows": [
+          {
+            "lead": "CEO",
+            "title": "Coinbase",
+            "detail": "The everything exchange and the financial account for agents"
+          },
+          {
+            "lead": "Chain",
+            "title": "Base",
+            "detail": "\"Making bold bets\" with Base chain and Base App (Mar 25)"
+          },
+          {
+            "lead": "Co-founder",
+            "title": "NewLimit",
+            "detail": "Longevity: \"hopefully it will be optional in the future\" (Mar 17)"
+          },
+          {
+            "lead": "Co-founder",
+            "title": "ResearchHub",
+            "detail": "Listed alongside NewLimit in his profile bio"
+          }
+        ],
+        "footer_rows": [
+          [
+            "July top post",
+            "\"New profile photo - who dis\" (1,892,916 views)"
+          ],
+          [
+            "July 30",
+            "\"The biggest financial shift of our lifetime is starting\""
+          ],
+          [
+            "Active days",
+            "{month_active_days:07} of 31"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/qa-crops/hero-capitol-door.jpg",
+          "media/qa-crops/hero-chair-plant.jpg",
+          "media/qa-crops/hero-davos-pinkties.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "note": "the Constitution, missing two things",
+            "sticky": false
+          },
+          "2": {
+            "media": "",
+            "note": "thanks for pulling this off",
+            "sticky": false
+          },
+          "3": {
+            "media": "media/derived/0703_2026-07-03_2073136445200695760_0_video_fit.jpg",
+            "note": "one of the most AI-enabled companies",
+            "sticky": false,
+            "caption": "AI-enabled company"
+          },
+          "4": {
+            "media": "",
+            "note": "250 years of disruption",
+            "sticky": false
+          },
+          "5": {
+            "media": "",
+            "note": "taking a look with the team",
+            "sticky": false
+          },
+          "6": {
+            "media": "",
+            "sticky": false
+          },
+          "7": {
+            "media": "",
+            "note": "the web has native monetization",
+            "sticky": false
+          },
+          "8": {
+            "media": "",
+            "note": "on it",
+            "sticky": false
+          },
+          "9": {
+            "media": "",
+            "sticky": false
+          },
+          "10": {
+            "media": "",
+            "note": "MiFID license granted for Coinbase UK",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "sticky": false
+          },
+          "12": {
+            "media": "",
+            "sticky": false
+          },
+          "13": {
+            "media": "",
+            "sticky": false
+          },
+          "14": {
+            "media": "",
+            "sticky": false
+          },
+          "15": {
+            "media": "",
+            "sticky": false
+          },
+          "16": {
+            "media": "",
+            "note": "new profile photo, who dis",
+            "sticky": true
+          },
+          "17": {
+            "media": "",
+            "note": "engineers getting closer to loops",
+            "sticky": false
+          },
+          "18": {
+            "media": "",
+            "note": "based",
+            "sticky": false
+          },
+          "19": {
+            "media": "",
+            "note": "hiring an engineer for legal",
+            "sticky": false
+          },
+          "20": {
+            "media": "",
+            "note": "on the profile picture buzz",
+            "sticky": false
+          },
+          "21": {
+            "media": "",
+            "sticky": false
+          },
+          "22": {
+            "media": "",
+            "sticky": false
+          },
+          "23": {
+            "media": "",
+            "sticky": false
+          },
+          "24": {
+            "media": "",
+            "sticky": false
+          },
+          "25": {
+            "media": "",
+            "note": "preparing for quantum computing",
+            "sticky": false
+          },
+          "26": {
+            "media": "",
+            "note": "crypto is a general purpose technology",
+            "sticky": false
+          },
+          "27": {
+            "media": "media/derived/0727_2026-07-27_2081845113924255947_0_video_fit.jpg",
+            "note": "Clarity at the 1-yard line",
+            "sticky": false,
+            "caption": "Clarity at 1-yard line"
+          },
+          "28": {
+            "media": "",
+            "note": "the midterms are coming",
+            "sticky": false
+          },
+          "29": {
+            "media": "media/derived/0729_2026-07-29_2082589505601601961_0_photo_fit.jpg",
+            "note": "it's time to get CLARITY done",
+            "sticky": true,
+            "caption": "get CLARITY done"
+          },
+          "30": {
+            "media": "media/derived/0730_2026-07-30_2082921033649004786_0_video_fit.jpg",
+            "note": "the biggest financial shift is starting",
+            "sticky": false,
+            "caption": "financial shift starts"
+          },
+          "31": {
+            "media": "",
+            "note": "here to help with secure storage",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "august put bitcoin into homes and agents into markets",
+        "sub": "{month_active_days:08} active days in the pulled august posts",
+        "hero_num": "{month_posts:08}",
+        "hero_label": "highlight posts · {month_views:08} views · {month_likes:08} likes",
+        "rows": [
+          {
+            "lead": "Aug 19",
+            "title": "Vision board: CLARITY, Uptober, bull run",
+            "detail": "His top August post (958,991 views · 11,726 likes)"
+          },
+          {
+            "lead": "Aug 25",
+            "title": "Train the AI to write like you",
+            "detail": "Assemble docs, Slack and X into a markdown profile"
+          },
+          {
+            "lead": "Aug 28",
+            "title": "Bitcoin as a home down payment",
+            "detail": "Use Bitcoin as collateral without selling (504,587 views)"
+          },
+          {
+            "lead": "Aug 31",
+            "title": "AI agents can trade stocks",
+            "detail": "\"AiFi (agentic finance) is here.\""
+          }
+        ],
+        "footer_rows": [
+          [
+            "Aug 25",
+            "\"Go try the idea. Fall flat on your face if you have to.\""
+          ],
+          [
+            "Likes",
+            "{month_likes:08}"
+          ],
+          [
+            "Bookmarks",
+            "{month_bookmarks:08}"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/qa-crops/hero-chair-plant.jpg",
+          "media/qa-crops/hero-superbowl-selfie.jpg",
+          "media/qa-crops/hero-bermuda.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "sticky": false
+          },
+          "2": {
+            "media": "",
+            "sticky": false
+          },
+          "3": {
+            "media": "",
+            "note": "1 in 4 Americans hold crypto",
+            "sticky": false
+          },
+          "4": {
+            "media": "",
+            "note": "going direct is the best comms",
+            "sticky": false
+          },
+          "5": {
+            "media": "",
+            "note": "evaluate the proposal on the merits",
+            "sticky": false
+          },
+          "6": {
+            "media": "",
+            "note": "the Senate has had CLARITY for a year",
+            "sticky": true
+          },
+          "7": {
+            "media": "",
+            "note": "the Senate didn't move CLARITY",
+            "sticky": false
+          },
+          "8": {
+            "media": "",
+            "note": "technology is the great equalizer",
+            "sticky": false
+          },
+          "9": {
+            "media": "",
+            "note": "crypto doesn't get enough credit",
+            "sticky": false
+          },
+          "10": {
+            "media": "",
+            "note": "great graph",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "sticky": false
+          },
+          "12": {
+            "media": "",
+            "sticky": false
+          },
+          "13": {
+            "media": "",
+            "note": "could an AI model go rogue?",
+            "sticky": false
+          },
+          "14": {
+            "media": "",
+            "note": "you're welcome",
+            "sticky": false
+          },
+          "15": {
+            "media": "",
+            "note": "really impressive",
+            "sticky": false
+          },
+          "16": {
+            "media": "",
+            "note": "🙌",
+            "sticky": false
+          },
+          "17": {
+            "media": "",
+            "note": "watching AiFi develop in real time",
+            "sticky": false
+          },
+          "18": {
+            "media": "",
+            "note": "modernizing the financial system",
+            "sticky": false
+          },
+          "19": {
+            "media": "",
+            "note": "vision board: CLARITY, Uptober, bull run",
+            "sticky": true
+          },
+          "20": {
+            "media": "media/2026-08/2026-08-20_2090253129837170899_0_video.jpg",
+            "note": "make America the crypto capital",
+            "sticky": false,
+            "position": "center 15%",
+            "caption": "crypto capital of the world"
+          },
+          "21": {
+            "media": "",
+            "sticky": false
+          },
+          "22": {
+            "media": "",
+            "note": "agents can trade derivatives in the US",
+            "sticky": false
+          },
+          "23": {
+            "media": "",
+            "note": "crypto gives people a way out",
+            "sticky": false
+          },
+          "24": {
+            "media": "",
+            "note": "the best place to trade every asset",
+            "sticky": false
+          },
+          "25": {
+            "media": "",
+            "note": "go try the idea",
+            "sticky": false
+          },
+          "26": {
+            "media": "",
+            "note": "🙌",
+            "sticky": false
+          },
+          "27": {
+            "media": "",
+            "sticky": false
+          },
+          "28": {
+            "media": "media/derived/0828_2026-08-28_2093436212694651227_0_video_fit.jpg",
+            "note": "Bitcoin as a home down payment",
+            "sticky": false,
+            "caption": "Bitcoin down payment"
+          },
+          "29": {
+            "media": "",
+            "note": "Apple didn't predict Uber or Coinbase",
+            "sticky": false
+          },
+          "30": {
+            "media": "",
+            "sticky": false
+          },
+          "31": {
+            "media": "media/derived/0831_2026-08-31_2094235364516913447_0_video_fit.jpg",
+            "note": "clear rules are an opportunity",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "lines": [
+          "grok leads",
+          "agentic",
+          "traders on",
+          "coinbase."
+        ],
+        "detail_photo": "media/qa-crops/sep14.jpg",
+        "main_photo": "media/2026-10/2026-10-29_2115898044830847448_0_video.jpg",
+        "kicker": "SEPTEMBER 2026 · {month_posts:09} HIGHLIGHT POSTS · {month_views:09} VIEWS"
+      },
+      "calendar": {
+        "heroes": [
+          "media/qa-crops/hero-beige-window.jpg",
+          "media/qa-crops/hero-capitol.jpg",
+          "media/qa-crops/hero-chair-plant.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "sticky": false
+          },
+          "2": {
+            "media": "",
+            "note": "building an Omarchy plugin",
+            "sticky": false
+          },
+          "3": {
+            "media": "",
+            "note": "charts got an upgrade",
+            "sticky": false
+          },
+          "4": {
+            "media": "",
+            "sticky": false
+          },
+          "5": {
+            "media": "",
+            "sticky": false
+          },
+          "6": {
+            "media": "",
+            "note": "capital formation starting on Base",
+            "sticky": false
+          },
+          "7": {
+            "media": "",
+            "sticky": false
+          },
+          "8": {
+            "media": "",
+            "note": "sounds right",
+            "sticky": false
+          },
+          "9": {
+            "media": "",
+            "note": "let's go",
+            "sticky": false
+          },
+          "10": {
+            "media": "",
+            "note": "neutral infrastructure for finance",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "sticky": false
+          },
+          "12": {
+            "media": "",
+            "note": "great start",
+            "sticky": false
+          },
+          "13": {
+            "media": "",
+            "note": "community banks and stablecoins",
+            "sticky": false
+          },
+          "14": {
+            "media": "media/derived/0914_2026-09-14_2099511113947681070_0_video_fit.jpg",
+            "note": "real, fully backed tokenized stocks",
+            "sticky": false
+          },
+          "15": {
+            "media": "",
+            "note": "CLARITY didn't advance today",
+            "sticky": true
+          },
+          "16": {
+            "media": "",
+            "note": "the CFTC and SEC are stepping up",
+            "sticky": false
+          },
+          "17": {
+            "media": "",
+            "note": "every bank will use digital assets",
+            "sticky": false
+          },
+          "18": {
+            "media": "",
+            "note": "bring stock perps onshore",
+            "sticky": false
+          },
+          "19": {
+            "media": "",
+            "note": "responding to the WSJ story",
+            "sticky": false
+          },
+          "20": {
+            "media": "",
+            "note": "can't thank this group enough",
+            "sticky": false
+          },
+          "21": {
+            "media": "",
+            "sticky": false
+          },
+          "22": {
+            "media": "",
+            "sticky": false
+          },
+          "23": {
+            "media": "",
+            "sticky": false
+          },
+          "24": {
+            "media": "",
+            "sticky": false
+          },
+          "25": {
+            "media": "",
+            "note": "Grok leads agentic traders",
+            "sticky": true
+          },
+          "26": {
+            "media": "",
+            "note": "equity markets are moving onchain",
+            "sticky": false
+          },
+          "27": {
+            "media": "",
+            "note": "every backend needs a /feedback endpoint",
+            "sticky": false
+          },
+          "28": {
+            "media": "",
+            "note": "the midterms are 5 weeks away",
+            "sticky": false
+          },
+          "29": {
+            "media": "",
+            "note": "welcome to the team",
+            "sticky": false
+          },
+          "30": {
+            "media": "",
+            "note": "the financial account for super intelligence",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/2026-10/2026-10-09_2108440678183399462_1_photo.jpg",
+        "search_text": "from davos to the everything exchange",
+        "stops": [
+          {
+            "num": "01",
+            "label": "jan 24 · davos",
+            "photo": "media/qa-crops/stop-davos.jpg",
+            "date": "jan 24",
+            "title": "davos"
+          },
+          {
+            "num": "02",
+            "label": "may 14 · clarity vote",
+            "photo": "media/2026-05/2026-05-13_2054552885376016718_0_video.jpg",
+            "date": "may 14",
+            "title": "clarity vote"
+          },
+          {
+            "num": "03",
+            "label": "jun 19 · on stage",
+            "photo": "media/qa-crops/stop-stage.jpg",
+            "date": "jun 19",
+            "title": "on stage"
+          },
+          {
+            "num": "04",
+            "label": "oct 9 · trading contest",
+            "photo": "media/2026-10/2026-10-09_2108440678183399462_0_photo.jpg",
+            "date": "oct 9",
+            "title": "trading contest",
+            "position": "30% 30%"
+          }
+        ],
+        "leg_labels": [
+          "policy to product",
+          "stage to arena"
+        ],
+        "mantra_note": "Oct 3: \"Now Citi is partnering with us to bring stablecoins to institutions.\"",
+        "search_query": "from davos to the everything exchange"
+      },
+      "calendar": {
+        "heroes": [
+          "media/qa-crops/hero-arena.jpg",
+          "media/qa-crops/hero-arena-crowd.jpg",
+          "media/qa-crops/hero-arena-players.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "sticky": false
+          },
+          "2": {
+            "media": "",
+            "note": "thank you, Hester Peirce",
+            "sticky": false
+          },
+          "3": {
+            "media": "",
+            "note": "we've come a long way from 2012",
+            "sticky": false
+          },
+          "4": {
+            "media": "",
+            "note": "congrats, Base Batch 004",
+            "sticky": false
+          },
+          "5": {
+            "media": "",
+            "note": "tech is becoming culture",
+            "sticky": false
+          },
+          "6": {
+            "media": "",
+            "note": "stock options trading is live",
+            "sticky": false
+          },
+          "7": {
+            "media": "",
+            "note": "Coinbase Pro is coming back",
+            "sticky": false
+          },
+          "8": {
+            "media": "",
+            "note": "USDC coming to Samsung Wallet",
+            "sticky": false
+          },
+          "9": {
+            "media": "",
+            "note": "first IRL trading competition",
+            "sticky": true,
+            "caption": "trading competition"
+          },
+          "10": {
+            "media": "",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "sticky": false
+          },
+          "12": {
+            "media": "",
+            "sticky": false
+          },
+          "13": {
+            "media": "",
+            "sticky": false
+          },
+          "14": {
+            "media": "",
+            "note": "not bad",
+            "sticky": false
+          },
+          "15": {
+            "media": "",
+            "note": "Coinbase plugin for Omarchy Linux",
+            "sticky": false
+          },
+          "16": {
+            "media": "",
+            "note": "good ideas dismissed as impractical",
+            "sticky": false
+          },
+          "17": {
+            "media": "",
+            "note": "the most AI-enabled financial account",
+            "sticky": false
+          },
+          "18": {
+            "media": "",
+            "note": "the beauty of 24/7 markets",
+            "sticky": false
+          },
+          "19": {
+            "media": "",
+            "note": "crypto settles instantly",
+            "sticky": false
+          },
+          "20": {
+            "media": "",
+            "note": "removing the waiting in finance",
+            "sticky": false
+          },
+          "21": {
+            "media": "",
+            "sticky": false
+          },
+          "22": {
+            "media": "",
+            "note": "build the future. have fun.",
+            "sticky": true
+          },
+          "23": {
+            "media": "",
+            "note": "incredibly bullish on stablecoins",
+            "sticky": false
+          },
+          "24": {
+            "media": "",
+            "sticky": false
+          },
+          "25": {
+            "media": "",
+            "sticky": false
+          },
+          "26": {
+            "media": "",
+            "note": "net-new gold with alchemy",
+            "sticky": false
+          },
+          "27": {
+            "media": "",
+            "sticky": false
+          },
+          "28": {
+            "media": "",
+            "note": "don't make us start an inverse index",
+            "sticky": false
+          },
+          "29": {
+            "media": "media/2026-10/2026-10-29_2115898044830847448_0_video.jpg",
+            "note": "time for a modern financial system",
+            "sticky": false
+          },
+          "30": {
+            "media": "",
+            "note": "blocking sends to compromised wallets",
+            "sticky": false
+          },
+          "31": {
+            "media": "",
+            "note": "🙌",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/2026-11/2026-11-25_2125691472104014076_0_video.jpg",
+        "kicker": "NOVEMBER 2026 · {month_posts:11} HIGHLIGHT POSTS · {month_likes:11} LIKES · {month_bookmarks:11} BOOKMARKS",
+        "notes": [
+          "runs one lead agent per area of focus, plus a chief of staff agent",
+          "says blocking agents from your app is short sighted",
+          "predicts 99.999% of transactions will happen between agents",
+          "shared the Coinbase email behind his most viewed post",
+          "posts hiring, book and startup advice people bookmark",
+          "keeps pushing stablecoins for faster cross-border payments"
+        ],
+        "bg_position": "center 20%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/qa-crops/hero-chair-plant.jpg",
+          "media/qa-crops/hero-capitol.jpg",
+          "media/qa-crops/hero-bermuda.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "sticky": false
+          },
+          "2": {
+            "media": "",
+            "note": "a new sign up page for agents",
+            "sticky": false
+          },
+          "3": {
+            "media": "",
+            "note": "thinking about agentic finance",
+            "sticky": false
+          },
+          "4": {
+            "media": "",
+            "note": "security is never done",
+            "sticky": false
+          },
+          "5": {
+            "media": "",
+            "note": "everyone can express an opinion",
+            "sticky": false
+          },
+          "6": {
+            "media": "",
+            "note": "pro tokenization of our stock",
+            "sticky": false
+          },
+          "7": {
+            "media": "",
+            "note": "one lead agent per area of focus",
+            "sticky": true
+          },
+          "8": {
+            "media": "",
+            "sticky": false
+          },
+          "9": {
+            "media": "",
+            "note": "trusted custody, onchain",
+            "sticky": false
+          },
+          "10": {
+            "media": "",
+            "note": "Base, home for onchain finance",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "sticky": false
+          },
+          "12": {
+            "media": "",
+            "sticky": false
+          },
+          "13": {
+            "media": "",
+            "note": "AI lets founders get more done",
+            "sticky": false
+          },
+          "14": {
+            "media": "media/derived/1114_2026-11-14_2121664460549238903_0_photo_fit.jpg",
+            "note": "legends",
+            "sticky": false
+          },
+          "15": {
+            "media": "",
+            "note": "tokenized equities are about access",
+            "sticky": false
+          },
+          "16": {
+            "media": "",
+            "note": "owning assets vs working for wages",
+            "sticky": false
+          },
+          "17": {
+            "media": "",
+            "note": "a coordination layer for AI",
+            "sticky": false
+          },
+          "18": {
+            "media": "",
+            "note": "99.999% of transactions between agents",
+            "sticky": true
+          },
+          "19": {
+            "media": "",
+            "note": "crypto options live for non-US users",
+            "sticky": false
+          },
+          "20": {
+            "media": "",
+            "note": "my current AI workflow",
+            "sticky": false
+          },
+          "21": {
+            "media": "",
+            "sticky": false
+          },
+          "22": {
+            "media": "",
+            "sticky": false
+          },
+          "23": {
+            "media": "",
+            "sticky": false
+          },
+          "24": {
+            "media": "",
+            "note": "the 3 largest IPOs in history",
+            "sticky": false
+          },
+          "25": {
+            "media": "media/derived/1125_2026-11-25_2125691472104014076_0_video_fit.jpg",
+            "note": "Bitcoin is as important as ever",
+            "sticky": false,
+            "caption": "Bitcoin still matters"
+          },
+          "26": {
+            "media": "media/2026-11/2026-11-26_2126056995681870320_0_video.jpg",
+            "note": "thankful for a golden age of builders",
+            "sticky": false
+          },
+          "27": {
+            "media": "",
+            "note": "happy birthday Ethereum",
+            "sticky": false
+          },
+          "28": {
+            "media": "media/2026-11/2026-11-28_2126800608258662863_0_video.jpg",
+            "note": "open weight models",
+            "sticky": false,
+            "position": "25% 30%"
+          },
+          "29": {
+            "media": "",
+            "note": "UI improvements coming",
+            "sticky": false
+          },
+          "30": {
+            "media": "media/derived/1130_2026-11-30_2127207819581788500_0_video_fit.jpg",
+            "sticky": false
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "rows": [
+          "Q W 2 0 2 6 X M P R K V A",
+          "Z C O I N B A S E B L D X",
+          "C X C R Y P T O H 8 1 7 Z",
+          "O F I N A N C I A L Q P X",
+          "I S T A B L E C O I N S M",
+          "N C L A R I T Y K 3 . 9 M",
+          "B O N C H A I N F R A G E",
+          "A A G E N T I C J 1 . 3 M",
+          "S B I T C O I N Z X B N P",
+          "E T R A D I N G H 1 6 8 K",
+          "P L A G E N T S X K V Q W"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 9,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "len": 9,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "len": 11,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 5,
+            "col": 9,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 9,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 9,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 2,
+          "col": 0,
+          "len": 8
+        },
+        "legend_words": "COINBASE (229) · CRYPTO (166) · FINANCIAL (114) · AGENTS (72) · BASE (67) · STABLECOINS (49) · CLARITY (40) · ONCHAIN (39) · AGENTIC (35) · BITCOIN (40)",
+        "legend_numbers": "817 highlight posts · 186.3M views · 1.3M likes · 3.9M followers · 2026",
+        "strip_left": "December: startup ideas post (13,665 bookmarks), Coinbase One Card stock rewards, agentic finance article",
+        "strip_right": "{month_posts:12} posts<br/>{month_views:12} views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/qa-crops/hero-horse.jpg",
+          "media/qa-crops/hero-capitol.jpg",
+          "media/qa-crops/hero-davos-pinkties.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "sticky": false
+          },
+          "2": {
+            "media": "",
+            "sticky": false
+          },
+          "3": {
+            "media": "",
+            "sticky": false
+          },
+          "4": {
+            "media": "",
+            "note": "powerful. thank you to this group.",
+            "sticky": false
+          },
+          "5": {
+            "media": "",
+            "note": "love the builder energy",
+            "sticky": false
+          },
+          "6": {
+            "media": "",
+            "note": "this is the trade happening now",
+            "sticky": false
+          },
+          "7": {
+            "media": "",
+            "note": "BTC will be quantum ready",
+            "sticky": false
+          },
+          "8": {
+            "media": "",
+            "note": "Take-Two is a metaverse company",
+            "sticky": false
+          },
+          "9": {
+            "media": "",
+            "note": "agency is underrated",
+            "sticky": false
+          },
+          "10": {
+            "media": "",
+            "note": "respect",
+            "sticky": false
+          },
+          "11": {
+            "media": "",
+            "note": "cryptography gets upgraded across chains",
+            "sticky": false
+          },
+          "12": {
+            "media": "",
+            "note": "preparing for post-quantum for years",
+            "sticky": false
+          },
+          "13": {
+            "media": "",
+            "note": "so much opportunity in the world",
+            "sticky": false
+          },
+          "14": {
+            "media": "",
+            "note": "yep",
+            "sticky": false
+          },
+          "15": {
+            "media": "media/derived/1215_2026-12-15_2132961150505820187_0_video_fit.jpg",
+            "note": "Coinbase One Card stock rewards",
+            "sticky": true,
+            "caption": "Coinbase One Card"
+          },
+          "16": {
+            "media": "",
+            "note": "also true at Coinbase",
+            "sticky": false
+          },
+          "17": {
+            "media": "",
+            "note": "the most AI-enabled financial account",
+            "sticky": false
+          },
+          "18": {
+            "media": "",
+            "sticky": false
+          },
+          "19": {
+            "media": "",
+            "note": "three approaches to startup ideas",
+            "sticky": true
+          },
+          "20": {
+            "media": "",
+            "sticky": false
+          },
+          "21": {
+            "media": "",
+            "sticky": false
+          },
+          "22": {
+            "media": "",
+            "sticky": false
+          },
+          "23": {
+            "media": "",
+            "sticky": false
+          },
+          "24": {
+            "media": "",
+            "sticky": false
+          },
+          "25": {
+            "media": "",
+            "sticky": false
+          },
+          "26": {
+            "media": "",
+            "sticky": false
+          },
+          "27": {
+            "media": "",
+            "sticky": false
+          },
+          "28": {
+            "media": "",
+            "sticky": false
+          },
+          "29": {
+            "media": "",
+            "sticky": false
+          },
+          "30": {
+            "media": "",
+            "sticky": false
+          },
+          "31": {
+            "media": "",
+            "sticky": false
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "photos": [
+      "media/qa-crops/close-davos-pinkties.jpg",
+      "media/qa-crops/hero-superbowl-selfie.jpg",
+      "media/qa-crops/close-bermuda.jpg",
+      "media/qa-crops/close-chair-plant.jpg",
+      "media/qa-crops/close-capitol.jpg"
+    ],
+    "subhead": "Agents, stablecoins, more economic freedom. See you onchain in 2027.",
+    "stats": [
+      {
+        "value": "{posts}",
+        "label": "Highlight Posts"
+      },
+      {
+        "value": "{views}",
+        "label": "Views"
+      },
+      {
+        "value": "{likes}",
+        "label": "Likes"
+      },
+      {
+        "value": "{bookmarks}",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 7 TO DEC 20, 2026 · {replies} REPLIES · HIGHLIGHTS PULL",
+    "headline_html": "built for people and [[agents]]"
+  }
+}

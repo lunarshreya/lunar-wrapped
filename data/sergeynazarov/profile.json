@@ -1,0 +1,53 @@
+{
+ "created_at": "2009-06-10T22:03:05.000Z",
+ "description": "Co-founder of @Chainlink: industry-standard for creating the verifiable web and bringing the whole world onchain. We're Hiring: https://t.co/0xiQfsV9Sz",
+ "entities": {
+  "description": {
+   "mentions": [
+    {
+     "end": 24,
+     "start": 14,
+     "username": "Chainlink"
+    }
+   ],
+   "urls": [
+    {
+     "display_url": "chainlinklabs.com/careers",
+     "end": 151,
+     "expanded_url": "http://chainlinklabs.com/careers",
+     "start": 128,
+     "url": "https://t.co/0xiQfsV9Sz"
+    }
+   ]
+  },
+  "url": {
+   "urls": [
+    {
+     "display_url": "chain.link",
+     "end": 23,
+     "expanded_url": "https://chain.link/",
+     "start": 0,
+     "url": "https://t.co/uJ3rrkzUos"
+    }
+   ]
+  }
+ },
+ "id": "46238620",
+ "name": "Sergey Nazarov",
+ "pinned_tweet_id": "1653571195147542531",
+ "profile_banner_url": "https://pbs.twimg.com/profile_banners/46238620/1398577491",
+ "profile_image_url": "https://pbs.twimg.com/profile_images/751118197126991873/eSXubsCD_normal.jpg",
+ "protected": false,
+ "public_metrics": {
+  "followers_count": 185425,
+  "following_count": 51,
+  "like_count": 283,
+  "listed_count": 1889,
+  "media_count": 172,
+  "tweet_count": 958
+ },
+ "url": "https://t.co/uJ3rrkzUos",
+ "username": "SergeyNazarov",
+ "verified": true,
+ "verified_type": "blue"
+}

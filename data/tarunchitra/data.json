@@ -1,0 +1,1345 @@
+{
+  "slug": "tarunchitra",
+  "handle": "tarunchitra",
+  "category": "founder_exec",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Tarun Chitra",
+    "first_name": "Tarun",
+    "monogram": "TC",
+    "role": "Gauntlet, Robot Ventures, Aera & The Chopping Block",
+    "location": "Brooklyn, NY",
+    "portrait": "media/2026-08/2026-08-25_2092330682559443270_0_photo.jpg"
+  },
+  "archive": {
+    "pull_mode": "highlights",
+    "note": "257 pulled original posts and quote posts from Jan 9 to Dec 20, 2026 (211 quote posts, 140 active days, 3.06M views)."
+  },
+  "mention_names": {
+    "gauntlet_xyz": "Gauntlet",
+    "robotventures": "Robot Ventures",
+    "aerafinance": "Aera",
+    "_choppingblock": "The Chopping Block",
+    "zeroknowledgefm": "Zero Knowledge",
+    "nousresearch": "Nous Research",
+    "0xnagu": "Nagu",
+    "wafer_ai": "Wafer",
+    "deshawresearch": "D. E. Shaw Research",
+    "hosseeb": "Haseeb",
+    "openrouter": "OpenRouter",
+    "vercel": "Vercel",
+    "chamath": "Chamath",
+    "quasimatt": "Matt",
+    "miranda__christ": "Miranda Christ",
+    "ani_pai": "Ani Pai",
+    "theyisun": "Yi Sun",
+    "vnovakovski": "Vlad Novakovski",
+    "lindaxie": "Linda Xie",
+    "hadickm": "Rob Hadick",
+    "tomhschmidt": "Tom Schmidt",
+    "victatorships": "Victor",
+    "conejocapital": "Conejo Capital",
+    "malleshpai": "Mallesh Pai",
+    "sui414": "Sui",
+    "ks_kulk": "Kshitij Kulkarni",
+    "theo_diamandis": "Theo Diamandis",
+    "namikmuduroglu": "Namik",
+    "mathematics_inc": "Mathematics Inc",
+    "angeris": "Guillermo Angeris",
+    "alokvasudev": "Alok Vasudev",
+    "primeintellect": "Prime Intellect",
+    "gwartygwart": "Gwart",
+    "mingxdynasty": "Ming",
+    "__alpoge__": "Levent Alpoge",
+    "shengwuli": "Shengwu Li",
+    "matheusvxf": "Matheus Ferreira",
+    "lukepiette": "Luke Piette",
+    "mzeller": "Marc Zeller",
+    "ilblackdragon": "Illia Polosukhin",
+    "miaferrariii": "Mia",
+    "thestalwart": "Joe Weisenthal",
+    "lahamed2": "Liaquat Ahamed",
+    "annarrose": "Anna Rose",
+    "stevehou": "Steve Hou",
+    "carmenli": "Carmen Li",
+    "theeconomist": "The Economist",
+    "shaughnessy119": "Tom Shaughnessy",
+    "dillonrolnick": "Dillon Rolnick",
+    "distributedg": "Distributed Global",
+    "abdulelsayed": "Abdul El-Sayed",
+    "fireworksai_hq": "Fireworks AI",
+    "sunnya97": "Sunny Aggarwal",
+    "zkdragon": "zkDragon",
+    "lsquaredleland": "Leland Lee",
+    "calblockchain": "Blockchain at Berkeley",
+    "tim_roughgarden": "Tim Roughgarden",
+    "meckaai": "Mecka AI"
+  },
+  "cover": {
+    "photo": "media/2026-11/2026-11-10_2120282393206521973_0_photo.jpg",
+    "photo_position": "center 42%",
+    "edition_label": "Tarun Chitra · 2026 Edition",
+    "headline_lines": [
+      "Proofs, Perps",
+      "and Markets"
+    ],
+    "callouts": [
+      "Gauntlet and Robot Ventures",
+      "Brooklyn via Delaware",
+      "257 pulled posts in 2026",
+      "3.06M views on the feed",
+      "211 sharp quote posts",
+      "39 overheard dispatches"
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · BROOKLYN TO THE FEED",
+        "blurb": "A physicist and mechanism designer who spent 2026 watching Lean check Fields Medal proofs, showing why AI inference is crypto market structure in disguise, and dropping 211 quote posts with zero patience for hype.",
+        "script_left": "meet",
+        "script_right": "Tarun",
+        "photo": "media/2026-08/2026-08-25_2092330682559443270_0_photo.jpg",
+        "photo_position": "center 28%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-10_2120282393206521973_0_photo.jpg",
+          "media/2026-08/2026-08-25_2092330682559443270_0_photo.jpg",
+          "media/2026-08/2026-08-25_2092322448922562711_0_photo.jpg"
+        ],
+        "days": {
+          "9": {
+            "media": "",
+            "note": "Language models fixing Lean proofs to paper quality."
+          },
+          "15": {
+            "media": "",
+            "note": "NYC AI bets from 2015 and Chopping Block takes."
+          },
+          "19": {
+            "media": "",
+            "note": "Published ADL perps corrections and code with Nagu."
+          },
+          "20": {
+            "media": "",
+            "note": "Praised Arthur bridging SDEs to witness encryption."
+          },
+          "21": {
+            "media": "",
+            "note": "Excited to see this year's research submissions."
+          },
+          "30": {
+            "media": "",
+            "note": "Two decades knowing Yi and Vlad ship trading infra."
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "Still Sovereign",
+        "sub": "Turning down the easy AI startup pitch while fixing autodeleveraging math on the page.",
+        "hero_num": "188.8K",
+        "hero_label": "Views across 10 pulled posts while the market shook out",
+        "rows": [
+          {
+            "lead": "FEB 05",
+            "title": "Hard to leave the sovereign world yet",
+            "detail": "Fielding 'crypto is dead, join my AI startup' pitches while hoping individual sovereignty survives. 33.6K views."
+          },
+          {
+            "lead": "FEB 05",
+            "title": "Prediction market microstructure",
+            "detail": "Pointed the feed toward Danning's analysis as a distraction from falling knives. 19.5K views."
+          },
+          {
+            "lead": "FEB 23",
+            "title": "Autoformalization hits Fields Medal math",
+            "detail": "First glimpse of machines checking elite proofs before March blew the doors off."
+          },
+          {
+            "lead": "FEB 24",
+            "title": "New ADL paper with Nagu + Walter shoutout",
+            "detail": "Added execution costs to the autodeleveraging paper (22.6K views) and boosted Walter (45.2K views)."
+          }
+        ],
+        "footer_rows": [
+          [
+            "February pulled posts",
+            "10 posts across 8 active days"
+          ],
+          [
+            "Highest reach in Feb",
+            "45.2K views · 138 bookmarks (Feb 24)"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-10_2120282393206521973_0_photo.jpg",
+          "media/2026-07/2026-07-27_2081600609619177913_0_photo.jpg",
+          "media/2026-08/2026-08-25_2092330682559443270_0_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "media": "",
+            "note": "Overheard: Spot the difference in market spin."
+          },
+          "4": {
+            "media": "",
+            "note": "Privacy and payments math in one emoji line."
+          },
+          "5": {
+            "media": "",
+            "note": "Hard to leave the sovereign world for AI hype."
+          },
+          "10": {
+            "media": "",
+            "note": "Overheard from an LP on venture capital cycles."
+          },
+          "12": {
+            "media": "",
+            "note": "Quick reminder: Saturday submission deadline."
+          },
+          "17": {
+            "media": "",
+            "note": "Rooting for purple velvet suits in the Fund V photo."
+          },
+          "23": {
+            "media": "",
+            "note": "Autoformalization starts verifying Fields Medal math."
+          },
+          "24": {
+            "media": "",
+            "note": "New ADL paper with execution costs, plus Walter."
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "log",
+      "left": {
+        "tone": "ink",
+        "title": "Proofs in Silicon",
+        "sub": "The month machine-checked math stopped feeling theoretical and started feeling personal.",
+        "hero_num": "42.9K",
+        "hero_label": "Views on Mar 2 when Fields Medal autoformalization broke through",
+        "rows": [
+          {
+            "lead": "MAR 02",
+            "title": "RH will be solved in my lifetime",
+            "detail": "Autoformalization jumped from Erdos problems to multiple Fields Medal results at 10% of mathlib's size."
+          },
+          {
+            "lead": "MAR 04",
+            "title": "When machines outrun combinatorics",
+            "detail": "Admitted combinatorics felt like a beloved craft suddenly taken over by something smarter."
+          },
+          {
+            "lead": "MAR 06",
+            "title": "Congestion costs in solver and RFQ markets",
+            "detail": "Revisited Mallesh, Kshitij, and Theo's paper on why MEV and intent markets bottleneck."
+          },
+          {
+            "lead": "MAR 14",
+            "title": "Naming it Ramanujan Day for agents",
+            "detail": "Imagined future models celebrating unexpected leaps that unlock proofs nobody saw coming."
+          }
+        ],
+        "mantra": {
+          "quote": "If you could not ask good questions before autoformalization, machines will not teach you how.",
+          "meta": "OVERHEARD FROM A NEVANLINNA PRIZE WINNER · MAR 04"
+        },
+        "footer_rows": [
+          [
+            "March pulled posts",
+            "7 posts across 6 active days"
+          ],
+          [
+            "Total March views",
+            "81.3K views · 500 likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-27_2081600609619177913_0_photo.jpg",
+          "media/2026-11/2026-11-10_2120282393206521973_0_photo.jpg",
+          "media/2026-10/2026-10-25_2114370019870257348_0_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "media": "",
+            "note": "Fields Medal autoformalization: RH in my lifetime."
+          },
+          "4": {
+            "media": "",
+            "note": "Combinatorics feels stolen by smarter machines."
+          },
+          "6": {
+            "media": "",
+            "note": "Solver and RFQ congestion costs in blockchains."
+          },
+          "10": {
+            "media": "",
+            "note": "Overheard: PiHKAL as the real longevity festschrift."
+          },
+          "14": {
+            "media": "",
+            "note": "Calling it Ramanujan Day for unexpected proofs."
+          },
+          "16": {
+            "media": "",
+            "note": "Credit Rules Everything Around Me."
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "Four Quiet Notes",
+        "sub": "A sparse four-post April where every line was pared down to pure signal.",
+        "hero_num": "4",
+        "hero_label": "Pulled posts from Apr 26 to Apr 30 before the summer surge",
+        "hits": [
+          {
+            "meta": "APR 26 · GEOMETRY",
+            "text": "The Finite Field Kakeya Conjecture was no fluke, and maybe the 3D one will turn out the same.",
+            "stat": "7,993 views · 30 likes · 8 bookmarks"
+          },
+          {
+            "meta": "APR 28 · ONE WORD",
+            "text": "Hyperstition.",
+            "stat": "2,606 views · 14 likes"
+          },
+          {
+            "meta": "APR 29 · OPTIMIZATION",
+            "text": "Not all gradients are equal.",
+            "stat": "3,350 views · 28 likes"
+          }
+        ],
+        "mantra": {
+          "quote": "Quiet months are where the next six months of theses get sharpened off the timeline.",
+          "meta": "APR 26 TO APR 30 · 17.1K VIEWS ACROSS 4 PULLED POSTS"
+        },
+        "footer_rows": [
+          [
+            "Active days in April",
+            "4 late-month days (Apr 26 to 30)"
+          ],
+          [
+            "Total April engagement",
+            "101 likes · 15 bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-25_2092330682559443270_0_photo.jpg",
+          "media/2026-11/2026-11-10_2120282393206521973_0_photo.jpg",
+          "media/2026-08/2026-08-25_2092322448922562711_0_photo.jpg"
+        ],
+        "days": {
+          "26": {
+            "media": "",
+            "note": "Finite Field Kakeya Conjecture was no fluke."
+          },
+          "28": {
+            "media": "",
+            "note": "One word on the timeline: Hyperstition."
+          },
+          "29": {
+            "media": "",
+            "note": "Not all gradients are equal."
+          },
+          "30": {
+            "media": "",
+            "note": "Overheard: Namik trying to get you to the gym."
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "log",
+      "left": {
+        "tone": "paper",
+        "title": "Bits to Atoms",
+        "sub": "Why DeFi collateral outlives model hype, and why old physics papers still follow you around.",
+        "hero_num": "16",
+        "hero_label": "Pulled posts bridging protocol security, Hermes agents, and the ABC conjecture",
+        "rows": [
+          {
+            "lead": "MAY 05",
+            "title": "Designing DeFi in a hard market",
+            "detail": "Stronger mechanisms, deeper security, and AI hardening matter most when the tide goes out."
+          },
+          {
+            "lead": "MAY 11",
+            "title": "A backhanded Nature Reviews citation",
+            "detail": "His old glass physics paper got cited as proof we still know nothing about dynamic heterogeneity."
+          },
+          {
+            "lead": "MAY 16",
+            "title": "Cheering Teknium's hero arc",
+            "detail": "May's top pulled post at 10.9K views and 79 likes, backing open-source builders."
+          },
+          {
+            "lead": "MAY 21",
+            "title": "Collateral is data centers, not models",
+            "detail": "DeFi survives because owning collateral beats chasing the fifth-place neolab. 10.2K views."
+          },
+          {
+            "lead": "MAY 28",
+            "title": "ABC conjecture vs. crypto math",
+            "detail": "Autoformalization chases the secrets of the universe while crypto math hunts groups of unknown order."
+          }
+        ],
+        "footer_rows": [
+          [
+            "May pulled totals",
+            "98.5K views · 534 likes across 10 days"
+          ],
+          [
+            "Top May post",
+            "10.9K views · Teknium hero arc (May 16)"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-10_2120282393206521973_0_photo.jpg",
+          "media/2026-08/2026-08-04_2084455019827654994_1_photo.jpg",
+          "media/2026-08/2026-08-25_2092330682559443270_0_photo.jpg"
+        ],
+        "days": {
+          "5": {
+            "media": "",
+            "note": "Designing DeFi matters most in a hard market."
+          },
+          "6": {
+            "media": "",
+            "note": "Overheard: March grave dancers humbled by May."
+          },
+          "7": {
+            "media": "",
+            "note": "Fast inference profits funding FHE and Hermes."
+          },
+          "11": {
+            "media": "",
+            "note": "Nature Reviews cited his old glass physics paper."
+          },
+          "14": {
+            "media": "",
+            "note": "Chains that survived never grave danced on rivals."
+          },
+          "16": {
+            "media": "",
+            "note": "The hero arc Teknium is on is truly inspiring."
+          },
+          "21": {
+            "media": "",
+            "note": "DeFi collateral beats chasing fifth-place neolabs."
+          },
+          "22": {
+            "media": "",
+            "note": "Hidden beauty like Dolbeault cohomology plots."
+          },
+          "28": {
+            "media": "",
+            "note": "Autoformalization aspires to solve ABC by 2027."
+          },
+          "29": {
+            "media": "",
+            "note": "Quiet nod to Mathematics Inc on the feed."
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "log",
+      "left": {
+        "tone": "primary",
+        "title": "Early Fracking Era",
+        "sub": "When compute trading looked like pre-ETF Bitcoin and trustless payouts still mattered.",
+        "hero_num": "265",
+        "hero_label": "Bookmarks on Jun 30, his second most-saved post of 2026",
+        "hits": [
+          {
+            "meta": "JUN 22 · MARKET STRUCTURE",
+            "text": "Introducing crypto market structure to token pricing means one principle rules: own MEV and routing, own the market.",
+            "stat": "17.3K views · 70 likes · 45 bookmarks"
+          },
+          {
+            "meta": "JUN 30 · COMPUTE TRADING",
+            "text": "Compute trading feels closer to the early fracking boom or pre-ETF Bitcoin than a mature commodities market.",
+            "stat": "40.3K views · 230 likes · 265 bookmarks"
+          }
+        ],
+        "rows": [
+          {
+            "lead": "JUN 05",
+            "title": "Delaware aura on the comeback",
+            "detail": "Admitted it has been tough claiming Delaware for a decade, but the tide is turning."
+          },
+          {
+            "lead": "JUN 18",
+            "title": "Trustless payouts still matter",
+            "detail": "Reminded crypto-adjacent observers that guaranteed counterparty settlement is the real prize."
+          }
+        ],
+        "footer_rows": [
+          [
+            "June pulled totals",
+            "15 posts · 227.9K views · 392 bookmarks"
+          ],
+          [
+            "Peak June reach",
+            "96.1K views · calling out DeSci token hype (Jun 28)"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-17_2067270274454569058_0_photo.jpg",
+          "media/2026-11/2026-11-10_2120282393206521973_0_photo.jpg",
+          "media/2026-08/2026-08-25_2092322448922562711_0_photo.jpg"
+        ],
+        "days": {
+          "4": {
+            "media": "",
+            "note": "Overheard: Every 2020s company becomes a neolab."
+          },
+          "5": {
+            "media": "",
+            "note": "Delaware aura is finally on the way back."
+          },
+          "7": {
+            "media": "",
+            "note": "Crypto research, nevermind."
+          },
+          "17": {
+            "media": "media/derived/0617_zhipu_fit.jpg",
+            "caption": "",
+            "note": "17 tokenized SpaceX names, zero tokenized Zhipu."
+          },
+          "18": {
+            "media": "",
+            "note": "Trustless counterparty payouts are the real anchor."
+          },
+          "21": {
+            "media": "",
+            "note": "Great pre-training data from crypto market roasts."
+          },
+          "22": {
+            "media": "",
+            "note": "Own MEV and routing to own AI token pricing."
+          },
+          "24": {
+            "media": "",
+            "note": "Overheard on where the sharpest ZK minds pivoted."
+          },
+          "25": {
+            "media": "",
+            "note": "Nearest neighbor math puts Wafer at 100x."
+          },
+          "28": {
+            "media": "",
+            "note": "Called out dubious DeSci token promotion (96.1K views)."
+          },
+          "30": {
+            "media": "",
+            "note": "Compute trading feels like the early fracking boom."
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "The Open Stack",
+        "sub": "Translating open-source AI directly into DeFi primitives and backing the builders shipping in the open.",
+        "hero_num": "541.5K",
+        "hero_label": "Views across 29 pulled posts as summer hit full speed",
+        "rows": [
+          {
+            "lead": "JUL 08",
+            "title": "Lighter engineers and Ulrich Drepper",
+            "detail": "Credited Lighter's team for actually reading the systems manual. 31.9K views, 124 bookmarks."
+          },
+          {
+            "lead": "JUL 11",
+            "title": "The DeFi guide to open-source AI",
+            "detail": "Harnesses are Wallets, Routers are DEX aggregators, Models are Protocols, Inference is LPs. 35.5K views."
+          },
+          {
+            "lead": "JUL 16",
+            "title": "Surfing the modelnet with Nous Research",
+            "detail": "Pointed straight to Hermes as the clean way to ride the great model unbundling."
+          },
+          {
+            "lead": "JUL 22",
+            "title": "Jane Street and Hangzhou over SF hubris",
+            "detail": "Called out Northern California AI gaslighting while quant desks and Hangzhou shipped. 86.6K views."
+          },
+          {
+            "lead": "JUL 28",
+            "title": "Reading 25 to 30 AI proofs in one week",
+            "detail": "Noted the aesthetic 20% all found a clean new representation before touching the problem."
+          }
+        ],
+        "footer_rows": [
+          [
+            "July pulled totals",
+            "29 posts · 3,160 likes · 820 bookmarks"
+          ],
+          [
+            "Active days in July",
+            "18 days across the month"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-27_2081600609619177913_0_photo.jpg",
+          "media/2026-11/2026-11-10_2120282393206521973_0_photo.jpg",
+          "media/2026-08/2026-08-25_2092330682559443270_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "note": "Physicists leaving academia weekly for neolabs."
+          },
+          "7": {
+            "media": "",
+            "note": "Overheard: Midtown's old Pfizer HQ joke."
+          },
+          "8": {
+            "media": "",
+            "note": "Lighter engineers got Ulrich Drepper right."
+          },
+          "9": {
+            "media": "",
+            "note": "Overheard: Prime Intellect stands out in DeSci."
+          },
+          "11": {
+            "media": "",
+            "note": "DeFi guide to open AI: harnesses are wallets."
+          },
+          "14": {
+            "media": "",
+            "note": "Overheard on open model founder game theory."
+          },
+          "16": {
+            "media": "",
+            "note": "Surfing the great unbundling with Nous Hermes."
+          },
+          "18": {
+            "media": "",
+            "note": "Pushing back on DC lawfare against open source."
+          },
+          "19": {
+            "media": "",
+            "note": "Yann LeCun dunking on Haseeb on the 2026 card."
+          },
+          "20": {
+            "media": "",
+            "note": "Math and econ folks leaving academia fast."
+          },
+          "22": {
+            "media": "",
+            "note": "Jane Street and Hangzhou outshipping SF hubris."
+          },
+          "23": {
+            "media": "",
+            "note": "Semon in Paris and NYC, plus crypto-to-AI rugs."
+          },
+          "24": {
+            "media": "",
+            "note": "Someone beat Gwart to a conjecture meme."
+          },
+          "25": {
+            "media": "",
+            "note": "Overheard bartender: can an agent pour this drink?"
+          },
+          "27": {
+            "media": "media/2026-07/2026-07-27_2081600609619177913_0_photo.jpg",
+            "caption": "Open vs closed",
+            "note": "Waiting for Maxwell to debate open weights."
+          },
+          "28": {
+            "media": "",
+            "note": "Read 25 to 30 AI counterexample proofs this week."
+          },
+          "29": {
+            "media": "",
+            "note": "Diamond-iO feels early; AI safety irony."
+          },
+          "30": {
+            "media": "",
+            "note": "Wishing Gerko posted off LinkedIn too."
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "AUGUST 2026 · 36 PULLED POSTS",
+        "bot_label": "384.6K VIEWS · 16 ACTIVE DAYS",
+        "photo1": "media/2026-08/2026-08-25_2092322448922562711_0_photo.jpg",
+        "tape1": "RED PLENTY",
+        "photo2": "media/2026-08/2026-08-23_2091331331372523837_0_photo.jpg",
+        "tape2": "HERMES ATH",
+        "notes": [
+          [
+            "AUG 03",
+            "Hermes hit an OpenRouter all-time high right into a spot GPU squeeze."
+          ],
+          [
+            "AUG 05",
+            "The D. E. Shaw Research diaspora is quietly powering half the field."
+          ],
+          [
+            "AUG 24",
+            "Started testing AI harnesses just to make DeFi vaults smarter."
+          ],
+          [
+            "AUG 31",
+            "Everything in open-weight LLM land is still Persi Diaconis and MCMC."
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-23_2091331331372523837_0_photo.jpg",
+          "media/2026-08/2026-08-25_2092322448922562711_0_photo.jpg",
+          "media/2026-08/2026-08-25_2092330682559443270_0_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "media": "",
+            "note": "Entering the Golden Age of Ultrafinitism."
+          },
+          "3": {
+            "media": "",
+            "note": "Hermes hits OpenRouter ATH during GPU crunch."
+          },
+          "4": {
+            "media": "media/derived/0804_fields_purity_fit.jpg",
+            "caption": "",
+            "note": "Before and after: fields arranged by purity."
+          },
+          "5": {
+            "media": "",
+            "note": "The D. E. Shaw Research diaspora pays off."
+          },
+          "6": {
+            "media": "",
+            "note": "Cooperative game theory impossibility strikes."
+          },
+          "10": {
+            "media": "",
+            "note": "Pointed out Hermes is number one on OpenRouter."
+          },
+          "11": {
+            "media": "",
+            "note": "Miranda Christ and Sam Gunn on watermarking."
+          },
+          "15": {
+            "media": "",
+            "note": "Overheard diplomat on SF vs Guangzhou AI."
+          },
+          "23": {
+            "media": "media/derived/0823_hermes_ath_fit.jpg",
+            "caption": "",
+            "note": "When does Nous Research hit 3T tokens?"
+          },
+          "24": {
+            "media": "",
+            "note": "AI harness journey began with DeFi vaults."
+          },
+          "25": {
+            "media": "media/derived/0825_red_plenty_fit.jpg",
+            "caption": "",
+            "note": "Closed labs vs worldwide markets, Red Plenty."
+          },
+          "26": {
+            "media": "",
+            "note": "Overheard: 3T tokens a day vs vaporware rounds."
+          },
+          "27": {
+            "media": "",
+            "note": "Overheard in Bhutan on dressing like a clown."
+          },
+          "28": {
+            "media": "",
+            "note": "Algebraic dimension paper refutation thoughts."
+          },
+          "30": {
+            "media": "",
+            "note": "Speculative decoding vs prefill chip trade-offs."
+          },
+          "31": {
+            "media": "",
+            "note": "Persi Diaconis MCMC and Vercel vs OpenRouter."
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "lines": [
+          "Abundance is much",
+          "more fun to dream",
+          "about than closed",
+          "labs playing defense"
+        ],
+        "detail_photo": "media/2026-09/2026-09-14_2099505970263065006_0_photo.jpg",
+        "main_photo": "media/derived/sep_left_lineup_fit.jpg",
+        "kicker": "SEPTEMBER 2026 · 49 PULLED POSTS · 601.4K VIEWS"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-29_2105058362228662717_0_photo.jpg",
+          "media/2026-09/2026-09-14_2099505970263065006_0_photo.jpg",
+          "media/2026-11/2026-11-10_2120282393206521973_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "note": "Abundance is a better dream than closed labs."
+          },
+          "2": {
+            "media": "",
+            "note": "FTC learning Shengwu Li's auction credibility."
+          },
+          "3": {
+            "media": "",
+            "note": "Hermes mentioned, plus Haseeb cartoon banter."
+          },
+          "4": {
+            "media": "",
+            "note": "Overheard: Googling Fatcoin got dog GLP-1 ads."
+          },
+          "5": {
+            "media": "",
+            "note": "John Jumper was my first boss; timing in science."
+          },
+          "6": {
+            "media": "",
+            "note": "Hardware diversity and independent credit cycles."
+          },
+          "7": {
+            "media": "",
+            "note": "Overheard: DeFi summer vs Facebook Marketplace."
+          },
+          "8": {
+            "media": "",
+            "note": "Due diligence returns; math professor zinger."
+          },
+          "9": {
+            "media": "",
+            "note": "Quantum money papers vs post-quantum hype."
+          },
+          "10": {
+            "media": "",
+            "note": "95% of podcasts in 2026 run the same ad."
+          },
+          "11": {
+            "media": "",
+            "note": "Who will build the first AI Tornado Cash?"
+          },
+          "12": {
+            "media": "",
+            "note": "Second chances matter; wishing Caroline well."
+          },
+          "14": {
+            "media": "media/2026-09/2026-09-14_2099505970263065006_0_photo.jpg",
+            "caption": "Strange Bedfellows",
+            "note": "Strange Bedfellows I and II, 2025 to 2026."
+          },
+          "15": {
+            "media": "",
+            "note": "Hoping The Chopping Block moves past politics."
+          },
+          "21": {
+            "media": "",
+            "note": "Checked in on his 2027 Near prediction with Illia."
+          },
+          "22": {
+            "media": "",
+            "note": "An errant 1/3 exponent hints at Tracy-Widom."
+          },
+          "23": {
+            "media": "",
+            "note": "Declining the memecoin trader recruiter pitch."
+          },
+          "25": {
+            "media": "",
+            "note": "The main reason never to use Instinct (93.8K views)."
+          },
+          "27": {
+            "media": "",
+            "note": "Praised Liaquat Ahamed's 1873 railroad debt book."
+          },
+          "28": {
+            "media": "",
+            "note": "Robot Ventures accidentally top-10 in inference."
+          },
+          "29": {
+            "media": "media/derived/0929_lineup_fit.jpg",
+            "caption": "1,169 likes",
+            "note": "Lawsuit rivals lined up; heading to Singapore."
+          },
+          "30": {
+            "media": "",
+            "note": "Miranda Christ's pseudorandom codes and Jensen."
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "build_log",
+      "left": {
+        "title": "The Crack Spread",
+        "sub": "Why open-weight inference behaves like high-frequency trading, and why complexity proofs stole the week.",
+        "hero_num": "306",
+        "hero_label": "Bookmarks on Oct 25, his single most-saved post of 2026",
+        "hits": [
+          {
+            "meta": "OCT 25 · MOST BOOKMARKED POST OF 2026",
+            "text": "The inference market is basically crypto; never forget who wins the distribution and crack spread war in the end.",
+            "stat": "50.4K views · 262 likes · 306 bookmarks"
+          },
+          {
+            "meta": "OCT 28 · COMPLEXITY PROOFS",
+            "text": "Comparing the OpenAI and Anthropic ETH proofs: simple polynomial decompositions against heavier machinery.",
+            "stat": "36.4K views · 562 likes · 177 bookmarks"
+          }
+        ],
+        "rows": [
+          {
+            "lead": "OCT 26",
+            "title": "Inference providers are trading firms",
+            "detail": "Teams who run inference like HFT outperform teams who run it like slow enterprise SaaS. 111 bookmarks."
+          },
+          {
+            "lead": "OCT 27",
+            "title": "Mexico City plans on MXNB",
+            "detail": "Excited to skip FX fees on the next trip to Maximo and Em."
+          }
+        ],
+        "footer_rows": [
+          [
+            "October pulled totals",
+            "23 posts · 278.4K views across 10 days"
+          ],
+          [
+            "October bookmarks",
+            "821 bookmarks · highest month of 2026"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-25_2114370019870257348_0_photo.jpg",
+          "media/2026-11/2026-11-10_2120282393206521973_0_photo.jpg",
+          "media/2026-08/2026-08-25_2092322448922562711_0_photo.jpg"
+        ],
+        "days": {
+          "19": {
+            "media": "",
+            "note": "Crypto legal history repeating in AI defenses."
+          },
+          "21": {
+            "media": "",
+            "note": "Corporate policy vs ethos, plus inference honeypots."
+          },
+          "22": {
+            "media": "",
+            "note": "Crypto gets mocked first, then copied later."
+          },
+          "23": {
+            "media": "",
+            "note": "Founder VC reference check and Economist takes."
+          },
+          "25": {
+            "media": "media/2026-10/2026-10-25_2114370019870257348_0_photo.jpg",
+            "caption": "Villani's revenge",
+            "note": "Inference market is crypto (306 bookmarks)."
+          },
+          "26": {
+            "media": "",
+            "note": "Inference as HFT, Nous podcast, ANT ticker joke."
+          },
+          "27": {
+            "media": "",
+            "note": "P vs NP comfort, plus Maximo and Em trip plans."
+          },
+          "28": {
+            "media": "",
+            "note": "OpenAI vs Anthropic ETH proofs (562 likes)."
+          },
+          "29": {
+            "media": "",
+            "note": "Replacing hash PoW with worst-case ETH problems."
+          },
+          "30": {
+            "media": "",
+            "note": "Overheard cryptographer on complexity results."
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/nov_bg_exhibit_gallery.jpg",
+        "kicker": "NOVEMBER 2026 · 41 PULLED POSTS · 4,433 LIKES",
+        "notes": [
+          "Connects Smale's 9th problem directly to Red Plenty.",
+          "Treats open-weight AI routers like DeFi DEX aggregators.",
+          "Logged 39 overheard dispatches from bartenders to diplomats.",
+          "Backs Tim Sweeney and open weights with equal heat.",
+          "Knows every 2011 math paper and every perp exploit.",
+          "Zero patience for hype videos or unhedged AI VCs."
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-10_2120282393206521973_0_photo.jpg",
+          "media/2026-11/2026-11-25_2125711998037917992_0_photo.jpg",
+          "media/2026-08/2026-08-25_2092330682559443270_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "media": "",
+            "note": "Dillon's Nous speech and coarse-graining physics."
+          },
+          "3": {
+            "media": "",
+            "note": "Trusting people with P(crypto doom) > P(doom)."
+          },
+          "4": {
+            "media": "",
+            "note": "Overheard: Moving my data center to space."
+          },
+          "5": {
+            "media": "",
+            "note": "Vilfredo Pareto rolling over at AI VC jargon."
+          },
+          "6": {
+            "media": "",
+            "note": "Number sieve exponent gains rattle cryptography."
+          },
+          "9": {
+            "media": "",
+            "note": "2016 D. E. Shaw intern Jerry Ma and routing talk."
+          },
+          "10": {
+            "media": "media/derived/1110_swarm_fit.jpg",
+            "caption": "",
+            "note": "Swarm graph topology and Fireworks AI hack."
+          },
+          "13": {
+            "media": "",
+            "note": "ZDR feels like DeFi privacy: promised, rare."
+          },
+          "14": {
+            "media": "",
+            "note": "Impressed by Tim Sweeney backing Jensen (2K likes)."
+          },
+          "16": {
+            "media": "",
+            "note": "Universe conspiring to land the funniest exhibit."
+          },
+          "17": {
+            "media": "",
+            "note": "DESRES U-series lives on; NVDA bar watch parties."
+          },
+          "18": {
+            "media": "",
+            "note": "Overheard: Blockchain at Berkeley's fast pivot."
+          },
+          "19": {
+            "media": "",
+            "note": "Quiet big win for Nous Research, plus Tatsu."
+          },
+          "21": {
+            "media": "",
+            "note": "Max-LTV crypto loans to buy DRAM derivatives."
+          },
+          "22": {
+            "media": "",
+            "note": "Overheard on math coping with AI automation."
+          },
+          "23": {
+            "media": "",
+            "note": "Only sensible Chopping Block call on a comeback."
+          },
+          "24": {
+            "media": "",
+            "note": "Geometric Complexity Theory and ASIC veterans."
+          },
+          "25": {
+            "media": "media/derived/1125_red_plenty_fit.jpg",
+            "caption": "",
+            "note": "Red Plenty meets fast LP solving and Smale's 9th."
+          },
+          "26": {
+            "media": "",
+            "note": "Gowers-Gerko Theorem on pro-AI mathematicians."
+          },
+          "28": {
+            "media": "",
+            "note": "Waiting for GTA VI is in PSPACE papers."
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "rows": [
+          "K V I N F E R E N C E V P",
+          "G V C R Y P T O Y 2 5 7 P",
+          "A V M A R K E T Y 2 1 1 P",
+          "U V H E R M E S Y 1 4 0 P",
+          "N V M A T H V 3 . 0 6 M P",
+          "T V D E F I V 2 2 . 8 K P",
+          "L V P R O O F P 5 1 8 0 P",
+          "E V A I G L E A N G 3 9 P",
+          "T V O P E N V P 2 0 2 6 P",
+          "K V R O U T I N G G K V P",
+          "K V P C O M P U T E K V P"
+        ],
+        "highlights": [
+          {
+            "kind": "word",
+            "row": 0,
+            "col": 2,
+            "len": 9
+          },
+          {
+            "kind": "word",
+            "row": 1,
+            "col": 2,
+            "len": 6
+          },
+          {
+            "kind": "num",
+            "row": 1,
+            "col": 9,
+            "len": 3
+          },
+          {
+            "kind": "word",
+            "row": 2,
+            "col": 2,
+            "len": 6
+          },
+          {
+            "kind": "num",
+            "row": 2,
+            "col": 9,
+            "len": 3
+          },
+          {
+            "kind": "word",
+            "row": 3,
+            "col": 2,
+            "len": 6
+          },
+          {
+            "kind": "num",
+            "row": 3,
+            "col": 9,
+            "len": 3
+          },
+          {
+            "kind": "word",
+            "row": 4,
+            "col": 2,
+            "len": 4
+          },
+          {
+            "kind": "num",
+            "row": 4,
+            "col": 7,
+            "len": 5
+          },
+          {
+            "kind": "word",
+            "row": 5,
+            "col": 2,
+            "len": 4
+          },
+          {
+            "kind": "num",
+            "row": 5,
+            "col": 7,
+            "len": 5
+          },
+          {
+            "kind": "word",
+            "row": 6,
+            "col": 2,
+            "len": 5
+          },
+          {
+            "kind": "num",
+            "row": 6,
+            "col": 8,
+            "len": 4
+          },
+          {
+            "kind": "word",
+            "row": 7,
+            "col": 2,
+            "len": 2
+          },
+          {
+            "kind": "word",
+            "row": 7,
+            "col": 5,
+            "len": 4
+          },
+          {
+            "kind": "num",
+            "row": 7,
+            "col": 10,
+            "len": 2
+          },
+          {
+            "kind": "word",
+            "row": 8,
+            "col": 2,
+            "len": 4
+          },
+          {
+            "kind": "num",
+            "row": 8,
+            "col": 8,
+            "len": 4
+          },
+          {
+            "kind": "word",
+            "row": 9,
+            "col": 2,
+            "len": 7
+          },
+          {
+            "kind": "word",
+            "row": 10,
+            "col": 3,
+            "len": 7
+          }
+        ],
+        "vertical": {
+          "row": 1,
+          "col": 0,
+          "len": 8
+        },
+        "legend_words": "AI (35) · CRYPTO (23) · MARKET (13) · INFERENCE (11) · OPEN (11) · MATH (10) · HERMES (9) · DEFI (8) · PROOF (6) · LEAN (3) · ROUTING (3) · COMPUTE (3) · Vertical: GAUNTLET",
+        "legend_numbers": "257 pulled posts · 211 quote posts · 3.06M views · 22.8K likes · 5,180 bookmarks · 140 active days · 39 OH dispatches · 2026",
+        "strip_left": "Pulled highlights · Jan 9 to Dec 20, 2026",
+        "strip_right": "257 posts · 140 active days"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-09_2130511085233197064_0_photo.jpg",
+          "media/2026-11/2026-11-10_2120282393206521973_0_photo.jpg",
+          "media/2026-07/2026-07-27_2081600609619177913_0_photo.jpg"
+        ],
+        "days": {
+          "7": {
+            "media": "",
+            "note": "Anon Satoshi-like Lean provers and Mecka cohost."
+          },
+          "8": {
+            "media": "",
+            "note": "Vitalik's honest pragmatism and the Mumford map."
+          },
+          "9": {
+            "media": "media/derived/1209_elevator_fit.jpg",
+            "caption": "",
+            "note": "Compute brokers as dropshippers; 2026 elevator."
+          },
+          "10": {
+            "media": "",
+            "note": "Ramanujan reached the singularity in the 1920s."
+          },
+          "12": {
+            "media": "",
+            "note": "Clean linear algebra and combinatorics triumph."
+          },
+          "15": {
+            "media": "",
+            "note": "Great artists generalize beyond human intuition."
+          },
+          "16": {
+            "media": "",
+            "note": "Gauntlet's 2018 office roots and clinical AI data."
+          },
+          "17": {
+            "media": "",
+            "note": "Zermelo-Fraenkel or Zach Frankel: both parse."
+          },
+          "20": {
+            "media": "",
+            "note": "Closing out December with three watchful eyes."
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "headline_html": "proofs checked, [[markets]] cleared",
+    "subhead": "257 pulled posts, 211 sharp quotes, and zero patience for closed-weight hubris. Back on the feed in 2027.",
+    "photos": [
+      "media/2026-11/2026-11-10_2120282393206521973_0_photo.jpg",
+      "media/2026-08/2026-08-25_2092322448922562711_0_photo.jpg",
+      "media/2026-10/2026-10-25_2114370019870257348_0_photo.jpg",
+      "media/2026-08/2026-08-25_2092330682559443270_0_photo.jpg",
+      "media/derived/closing_cp5_sep14_fit.jpg"
+    ],
+    "stats": [
+      {
+        "value": "257",
+        "label": "Pulled Posts"
+      },
+      {
+        "value": "3.06M",
+        "label": "Views"
+      },
+      {
+        "value": "22.8K",
+        "label": "Likes"
+      },
+      {
+        "value": "5,180",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "Tarun Chitra · 257 pulled originals and quotes (Jan 9 to Dec 20)"
+  }
+}

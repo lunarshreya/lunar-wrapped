@@ -1,0 +1,1023 @@
+{
+  "slug": "jackmallers",
+  "handle": "jackmallers",
+  "category": "founder_exec",
+  "palette_id": "taupe-charcoal",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Jack Mallers",
+    "first_name": "Jack",
+    "monogram": "JM",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "Strike": "Strike",
+    "WhiteHouse": "the White House",
+    "Kimi_Moonshot": "Kimi Moonshot",
+    "RayDalio": "Ray Dalio",
+    "TheBitcoinConf": "The Bitcoin Conference"
+  },
+  "cover": {
+    "photo": "media/2026-12/2026-12-03_2128556573639442548_0_video.jpg",
+    "photo_position": "center 30%",
+    "headline_lines": [
+      "Fix the Money.",
+      "Fix the World."
+    ],
+    "callouts": [
+      "STRIKE CEO",
+      "BITCOIN ONLY",
+      "BITCOIN FINANCIAL SERVICES",
+      "CHICAGO, IL",
+      "STAY HUMBLE. STACK SATS.",
+      "{posts} HIGHLIGHT POSTS · {views} VIEWS"
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · {month_posts:01} HIGHLIGHT POSTS",
+        "blurb": "OPENED 2026 WITH FOUR VIDEO POSTS ON FIAT. ON JAN 7, \"VENEZUELA ISN'T ABOUT OIL\" CALLED THE POST-1971 FIAT SYSTEM DEAD (221,180 VIEWS). ON JAN 13 HE ARGUED \"THE FED HAS NEVER BEEN INDEPENDENT.\"",
+        "script_left": "meet",
+        "script_right": "Jack",
+        "photo": "media/2026-01/2026-01-29_2016913390220750860_0_video.jpg",
+        "photo_position": "center 30%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-29_2016913390220750860_0_video.jpg",
+          "media/2026-01/2026-01-21_2014022546790719537_0_video.jpg",
+          "media/2026-01/2026-01-07_2008985350266565008_0_video.jpg"
+        ],
+        "days": {
+          "7": {
+            "note": "Venezuela isn't about oil. Buy bitcoin.",
+            "media": "media/2026-01/2026-01-07_2008985350266565008_0_video.jpg",
+            "caption": "Venezuela: buy bitcoin."
+          },
+          "13": {
+            "note": "The Fed has never been independent",
+            "media": "media/2026-01/2026-01-13_2011167873654530365_0_video.jpg",
+            "caption": "The Fed."
+          },
+          "21": {
+            "note": "Bitcoin and the Nasdaq diverged. Why?",
+            "caption": "Diverged. Why?",
+            "media": "media/2026-01/2026-01-21_2014022546790719537_0_video.jpg"
+          },
+          "29": {
+            "note": "Gold running is bullish for Bitcoin",
+            "media": "media/2026-01/2026-01-29_2016913390220750860_0_video.jpg",
+            "caption": "Gold running."
+          }
+        }
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "bitcoin is not a software stock.",
+        "sub": "february: a painful drawdown, and the case that bitcoin is a public utility",
+        "hero_num": "{month_views:02}",
+        "hero_label": "february views · {month_posts:02} highlight posts · {month_likes:02} likes",
+        "rows": [
+          {
+            "lead": "Feb 3",
+            "title": "A Neutral Public Utility",
+            "detail": "\"Like fire, water, or the internet.\" 669,551 views and 1,251 bookmarks, his most bookmarked pulled post"
+          },
+          {
+            "lead": "Feb 5",
+            "title": "Strike Weathered the Storm",
+            "detail": "Massive influx of traffic and volume, all services fully operational. \"Proof of work.\""
+          },
+          {
+            "lead": "Feb 9",
+            "title": "Hard Asset, Not Tech",
+            "detail": "This dip may be how Bitcoin stops trading like tech and starts trading like a hard asset"
+          },
+          {
+            "lead": "Feb 26",
+            "title": "Fix the Money, Fix the World",
+            "detail": "Keynote: money is information, and debasing it debases you (369 bookmarks)"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Feb top post",
+            "Public utility post (669,551 views)"
+          ],
+          [
+            "Feb most liked",
+            "Same post (8,093 likes)"
+          ],
+          [
+            "Active days",
+            "{month_active_days:02} of 28 · {month_media_days:02} media days"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-18_2024227621467217931_0_video.jpg",
+          "media/2026-02/2026-02-24_2026328777588875357_0_video.jpg",
+          "media/2026-12/2026-12-05_2129307977270055165_0_video.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "Bitcoin is a neutral public utility",
+            "media": "media/2026-02/2026-02-03_2018760677511319763_0_video.jpg",
+            "caption": "Neutral utility"
+          },
+          "5": {
+            "note": "Strike: massive influx of traffic",
+            "media": ""
+          },
+          "6": {
+            "note": "Built by Bitcoiners, for Bitcoiners",
+            "media": ""
+          },
+          "9": {
+            "note": "Tech stock, or a hard asset?",
+            "media": ""
+          },
+          "18": {
+            "note": "Is Bitcoin the smoke alarm?",
+            "media": "media/2026-02/2026-02-18_2024227621467217931_0_video.jpg",
+            "caption": "Bitcoin (orange)"
+          },
+          "26": {
+            "note": "Fix the money, fix the world",
+            "media": ""
+          },
+          "10": {
+            "media": "",
+            "has_post": true
+          },
+          "12": {
+            "media": ""
+          },
+          "24": {
+            "caption": "Money printer?",
+            "media": "media/2026-02/2026-02-24_2026328777588875357_0_video.jpg"
+          }
+        }
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026",
+        "bot_label": "{month_posts:03} HIGHLIGHT POSTS · {month_views:03} VIEWS",
+        "photo1": "media/derived/mar4_bill_snap.jpg",
+        "tape1": "LINE OF CREDIT",
+        "photo2": "media/2026-12/2026-12-03_2128556573639442548_0_video.jpg",
+        "tape2": "JACK MALLERS",
+        "notes": [
+          {
+            "title": "MAR 03",
+            "body": "ANNOUNCING THE STRIKE BITCOIN LINE OF CREDIT: 400,589 VIEWS AND 1,201 BOOKMARKS"
+          },
+          {
+            "title": "MAR 04",
+            "body": "PAID HIS ELECTRICITY BILL WITH STRIKE USING HIS BITCOIN LINE OF CREDIT. NO SATS SOLD."
+          },
+          {
+            "title": "MAR 05",
+            "body": "STRIKE IN NEW YORK: BITLICENSE SECURED FOR THE FINANCE CAPITAL OF THE WORLD"
+          }
+        ],
+        "title": "march 2026"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/mar4_bill_hero.jpg",
+          "media/2026-02/2026-02-24_2026328777588875357_0_video.jpg",
+          "media/2026-12/2026-12-05_2129307977270055165_0_video.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "Announcing the Bitcoin Line of Credit",
+            "media": ""
+          },
+          "4": {
+            "note": "My electricity bill? Paid with Strike",
+            "media": ""
+          },
+          "5": {
+            "note": "Strike in New York, BitLicense secured",
+            "media": ""
+          },
+          "11": {
+            "note": "Fiat is perpetual war, debt, inflation",
+            "media": "media/2026-03/2026-03-11_2031764211735437545_0_video.jpg"
+          }
+        }
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "there is no second best.",
+        "sub": "reserve currency talk, and a photo post that pulled 9,353 likes",
+        "hero_num": "{month_views:04}",
+        "hero_label": "views across {month_posts:04} highlight posts · {month_likes:04} likes",
+        "hits": [
+          {
+            "meta": "Apr 18",
+            "text": "A post with four photos, including black and white Chicago shots, became April's most liked",
+            "stat": "420,596 views · 9,353 likes · 120 bookmarks"
+          },
+          {
+            "meta": "Apr 8",
+            "text": "\"Is Bitcoin actually competing to be the future world reserve currency?\" His answer: \"Yes.\"",
+            "stat": "207,947 views · 3,903 likes · 191 bookmarks"
+          }
+        ],
+        "mantra": {
+          "quote": "\"Fiat is deception, debt, and war. Opt out, buy bitcoin.\"",
+          "meta": "Jack · Apr 1 · 124,520 views"
+        },
+        "footer_rows": [
+          [
+            "Apr 9",
+            "The Strait is still closed: the ultimate fight is monetary"
+          ],
+          [
+            "Apr 29",
+            "The Bitcoin Company, Nakamoto Stage, The Bitcoin Conference"
+          ],
+          [
+            "Active days",
+            "{month_active_days:04} of 30 · {month_media_days:04} media days"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-18_2045608002955194435_2_photo.jpg",
+          "media/2026-04/2026-04-09_2042322386528194750_0_video.jpg",
+          "media/2026-04/2026-04-18_2045608002955194435_1_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Fiat is deception, debt, and war",
+            "media": "media/2026-04/2026-04-01_2039367393361674680_0_video.jpg",
+            "caption": "Fiat is deception"
+          },
+          "8": {
+            "note": "World reserve currency? Yes.",
+            "media": ""
+          },
+          "9": {
+            "note": "The Strait is still closed",
+            "media": "media/2026-04/2026-04-18_2045608002955194435_1_photo.jpg",
+            "caption": "Strait closed"
+          },
+          "18": {
+            "note": "Chicago in black and white",
+            "media": "media/2026-04/2026-04-18_2045608002955194435_2_photo.jpg"
+          },
+          "29": {
+            "note": "The Bitcoin Company, Nakamoto Stage",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "may 2026 · {month_posts:05} highlight posts",
+        "top_right": "{month_views:05} views · {month_bookmarks:05} bookmarks",
+        "mid_caption": "May 5: his vision for a Bitcoin company with both profit and conviction. In the middle of a war, a country chose Bitcoin to settle trade.",
+        "center_quote": "​              Fiat did this.               Bitcoin fixes this.",
+        "photo": "media/derived/may_jack_textfree.jpg",
+        "bot_label": "real jack posts · may 2026",
+        "photo_position": "center 30%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-26_2059363671323660766_0_video.jpg",
+          "media/2026-05/2026-05-19_2056846507123355830_0_video.jpg",
+          "media/2026-05/2026-05-12_2054284685509841305_0_video.jpg"
+        ],
+        "days": {
+          "4": {
+            "note": "Debasing the currency turns everyone into a speculator",
+            "media": ""
+          },
+          "5": {
+            "note": "The dream Bitcoin company.",
+            "media": "media/derived/jack_sep23_crop.jpg"
+          },
+          "12": {
+            "note": "Fiat did this. Bitcoin fixes this.",
+            "caption": "Fiat did this.",
+            "media": "media/2026-05/2026-05-12_2054284685509841305_0_video.jpg"
+          },
+          "19": {
+            "note": "a country chose Bitcoin to settle trade",
+            "media": ""
+          },
+          "26": {
+            "note": "Money should be a receipt",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/derived/jun_jack_portrait_bg.jpg",
+        "headline1": "buy when everyone doubts.",
+        "headline2": "bear markets, ego, and a human renaissance",
+        "widget_title": "JUNE'S TOP PULLED POST",
+        "big_stat": "223.6K views",
+        "rows": [
+          [
+            "Jun 3",
+            "Everybody wants to buy the dip until it's time to buy the dip"
+          ],
+          [
+            "Jun 5",
+            "Liquidation-proof loans teased for eligible Strike customers"
+          ],
+          [
+            "Jun 16",
+            "Ego is the most expensive burden a person can carry"
+          ],
+          [
+            "Jun 23",
+            "The Human Renaissance: Bitcoin, AI and human creativity"
+          ]
+        ],
+        "bottom_note": "June closed on \"Stay humble. Stack sats.\" and a call to kill your ego",
+        "kicker": "JUNE 2026 · {month_posts:06} HIGHLIGHT POSTS",
+        "headline": "buy when everyone doubts.",
+        "deck": "bear markets, ego, and a human renaissance",
+        "items": [
+          "Jun 3: Everybody wants to buy the dip until it's time to buy the dip",
+          "Jun 5: Liquidation-proof loans teased for eligible Strike customers",
+          "Jun 16: Ego is the most expensive burden a person can carry",
+          "Jun 23: The Human Renaissance: Bitcoin, AI and human creativity",
+          "June closed on \"Stay humble. Stack sats.\" and a call to kill your ego"
+        ],
+        "bg_position": "center center"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-21_2068759966593200166_0_video.jpg",
+          "media/2026-05/2026-05-12_2054284685509841305_0_video.jpg",
+          "media/2026-12/2026-12-05_2129307977270055165_0_video.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "buy the dip until it's time to buy the dip",
+            "media": ""
+          },
+          "11": {
+            "note": "Stay humble. Stack sats.",
+            "media": "media/2026-06/2026-06-11_2065066747963613459_0_video.jpg"
+          },
+          "16": {
+            "note": "Ego is the most expensive burden",
+            "media": "media/2026-06/2026-06-16_2066960318593474716_0_video.jpg"
+          },
+          "21": {
+            "note": "Who absorbs the loss?",
+            "media": "media/2026-06/2026-06-21_2068759966593200166_0_video.jpg"
+          },
+          "23": {
+            "note": "The Human Renaissance",
+            "caption": "Renaissance.",
+            "media": "media/2026-06/2026-06-23_2069448332607467539_0_video.jpg"
+          },
+          "5": {
+            "note": "Liquidation-proof loans are next.",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "he builds for the people who hold.",
+        "sub": "Strike, Bitcoiners, and the July decision that drew 2.07M views",
+        "hero_num": "{month_views:07}",
+        "hero_label": "july views, his biggest pulled month · {month_posts:07} highlight posts",
+        "rows": [
+          {
+            "lead": "Home base",
+            "title": "Strike",
+            "detail": "\"Strike is my home.\" MiCA authorization across all 27 EU states on Jul 1"
+          },
+          {
+            "lead": "Jul 7",
+            "title": "Volatility-Proof Loans",
+            "detail": "Bitcoin-backed loans the price can never liquidate (385,706 views, 614 bookmarks)"
+          },
+          {
+            "lead": "Jul 21",
+            "title": "Twenty One Step-Down",
+            "detail": "\"I've decided to step down as CEO of Twenty One.\" 2,073,732 views, his most viewed pulled post"
+          },
+          {
+            "lead": "Jul 31",
+            "title": "Coldcard Warning",
+            "detail": "Called one of the most serious wallet security incidents Bitcoin has seen (742,625 views)"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Jul 22",
+            "Letter to Strike investors: profitable, growing, expanding"
+          ],
+          [
+            "Jul 23",
+            "Essay: The Last Honest Market"
+          ],
+          [
+            "Active days",
+            "{month_active_days:07} of 31"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-21_2079543739815497742_0_video.jpg",
+          "media/2026-07/2026-07-14_2077102079676461099_0_video.jpg",
+          "media/2026-07/2026-07-31_2083224256976953706_0_video.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Strike live across all 27 EU states",
+            "media": ""
+          },
+          "7": {
+            "note": "Volatility-proof loans by Strike.",
+            "media": ""
+          },
+          "21": {
+            "note": "stepping down as CEO of Twenty One",
+            "caption": "Stepping down.",
+            "media": "media/2026-07/2026-07-21_2079543739815497742_0_video.jpg"
+          },
+          "22": {
+            "note": "The letter to Strike investors.",
+            "media": ""
+          },
+          "23": {
+            "note": "The Last Honest Market",
+            "media": ""
+          },
+          "31": {
+            "note": "Coldcard users, please pay attention",
+            "media": ""
+          },
+          "2": {
+            "note": "Bitcoin bear markets are brutal.",
+            "media": ""
+          },
+          "10": {
+            "note": "Bitcoin belongs to the people, not Wall Street.",
+            "media": "",
+            "has_post": true
+          },
+          "14": {
+            "note": "Satoshi solved digital scarcity. Bitcoin solved money.",
+            "media": "media/2026-07/2026-07-14_2077102079676461099_0_video.jpg",
+            "caption": "Digital scarcity"
+          }
+        }
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "don't assume you have time.",
+        "sub": "{month_active_days:08} active days, his busiest pulled month",
+        "hero_num": "{month_posts:08}",
+        "hero_label": "highlight posts · {month_views:08} views · {month_likes:08} likes",
+        "rows": [
+          {
+            "lead": "Aug 1",
+            "title": "Coldcard Follow-Up",
+            "detail": "\"Don't assume you have time.\" Strike team offered help, customer or not (252,377 views)"
+          },
+          {
+            "lead": "Aug 2",
+            "title": "AI Code Review, Daily",
+            "detail": "An agentic system reviews Strike's codebase daily with frontier AI models"
+          },
+          {
+            "lead": "Aug 5",
+            "title": "Red Team of AI Agents",
+            "detail": "Frontier AI agents challenge Strike's systems 24/7"
+          },
+          {
+            "lead": "Aug 27",
+            "title": "Strike Private",
+            "detail": "Welcomed Trey to lead Strike Private: building the Bitcoin financial institution"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Aug 19",
+            "Has Bitcoin had a real bull run since 2021? (138,442 views)"
+          ],
+          [
+            "Aug 11",
+            "\"AI didn't break Bitcoin. AI made human mistakes cheaper to find.\""
+          ],
+          [
+            "Bookmarks",
+            "{month_bookmarks:08}"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-18_2089777539128631494_0_video.jpg",
+          "media/2026-12/2026-12-03_2128556573639442548_0_video.jpg",
+          "media/2026-08/2026-08-18_2089777539128631494_0_video.jpg"
+        ],
+        "days": {
+          "1": {
+            "note": "Don't assume you have time",
+            "media": ""
+          },
+          "2": {
+            "note": "AI reviews our codebase daily.",
+            "media": ""
+          },
+          "5": {
+            "note": "A red team of AI agents, 24/7.",
+            "media": ""
+          },
+          "11": {
+            "note": "AI didn't break Bitcoin",
+            "media": ""
+          },
+          "20": {
+            "note": "Study Japan. Buy Bitcoin.",
+            "media": "media/2026-08/2026-08-20_2090562506980753665_0_video.jpg",
+            "caption": "Study Japan."
+          },
+          "25": {
+            "note": "Stay humble. Stack sats. HODL.",
+            "media": "",
+            "has_post": true
+          },
+          "27": {
+            "note": "Trey is leading Strike Private.",
+            "media": ""
+          },
+          "19": {
+            "note": "Has Bitcoin had a real bull run since 2021?",
+            "media": ""
+          },
+          "21": {
+            "note": "Demand always finds supply.",
+            "media": "media/2026-08/2026-08-21_2090867353672098147_0_video.jpg",
+            "caption": "Demand finds supply."
+          },
+          "18": {
+            "caption": "Hardest money.",
+            "media": "media/2026-08/2026-08-18_2089777539128631494_0_video.jpg"
+          },
+          "13": {
+            "note": "Broken money turns everyone into a speculator.",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "lines": [
+          "we want to be",
+          "your bitcoin",
+          "company.",
+          "bitcoin only."
+        ],
+        "detail_photo": "media/derived/jack_sep23_crop.jpg",
+        "main_photo": "media/2026-09/2026-09-03_2095634760148091138_0_video.jpg",
+        "kicker": "SEPTEMBER 2026 · {month_posts:09} HIGHLIGHT POSTS · {month_views:09} VIEWS"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-03_2095634760148091138_0_video.jpg",
+          "media/2026-09/2026-09-22_2102441776552591561_0_video.jpg",
+          "media/2026-09/2026-09-03_2095522685891621296_0_video.jpg"
+        ],
+        "days": {
+          "3": {
+            "note": "anyone, anywhere can call into my show",
+            "caption": "Call-in show.",
+            "media": "media/2026-09/2026-09-03_2095634760148091138_0_video.jpg"
+          },
+          "9": {
+            "note": "Maybe buy bitcoin",
+            "media": ""
+          },
+          "15": {
+            "note": "We want to be your Bitcoin company",
+            "media": ""
+          },
+          "21": {
+            "note": "Crashes loudly, recovers quietly.",
+            "media": ""
+          },
+          "22": {
+            "note": "$40,000,000,000,000. How big is the debt?",
+            "media": "media/2026-09/2026-09-22_2102441776552591561_0_video.jpg"
+          },
+          "23": {
+            "note": "21 million. All the clarity we needed.",
+            "media": "media/derived/jack_sep23_crop.jpg",
+            "caption": "21 million."
+          },
+          "14": {
+            "note": "Nobody can slow down Bitcoin.",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/derived/solid_charcoal_soft.jpg",
+        "search_text": "a year of Strike launches, so you never have to sell.",
+        "stops": [
+          {
+            "num": "01",
+            "label": "mar 3 · bitcoin line of credit",
+            "photo": "media/derived/jack_dec05_crop.jpg",
+            "date": "mar 3",
+            "title": "bitcoin line of credit",
+            "position": "center 25%"
+          },
+          {
+            "num": "02",
+            "label": "jul 7 · volatility-proof loans",
+            "photo": "media/2026-07/2026-07-21_2079543739815497742_0_video.jpg",
+            "date": "jul 7",
+            "title": "volatility-proof loans"
+          },
+          {
+            "num": "03",
+            "label": "oct 6 · bitcoin interest on cash",
+            "photo": "media/derived/jack_sep23_crop.jpg",
+            "date": "oct 6",
+            "title": "bitcoin interest on cash"
+          },
+          {
+            "num": "04",
+            "label": "oct 7 · stacks",
+            "photo": "media/derived/jack_dec15_crop.jpg",
+            "date": "oct 7",
+            "title": "stacks",
+            "position": "center 25%"
+          }
+        ],
+        "leg_labels": [
+          "borrow without selling",
+          "save and organize"
+        ],
+        "mantra_note": "Oct 6: \"Announcing Bitcoin Interest on Cash.\" 3.6% interest, paid out in bitcoin, on Strike.",
+        "search_query": "a year of Strike launches"
+      },
+      "calendar": {
+        "heroes": [
+          "media/derived/oct6_interest_nopip.jpg",
+          "media/2026-10/2026-10-07_2107883686448251010_0_video.jpg",
+          "media/2026-04/2026-04-18_2045608002955194435_2_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "note": "It's never too late to buy bitcoin",
+            "media": ""
+          },
+          "6": {
+            "note": "Announcing Bitcoin Interest on Cash",
+            "media": ""
+          },
+          "7": {
+            "note": "Announcing Stacks",
+            "media": ""
+          },
+          "13": {
+            "note": "Welcome to fiscal dominance",
+            "media": ""
+          },
+          "20": {
+            "note": "More money than your parents, afford less.",
+            "media": "",
+            "has_post": true
+          },
+          "28": {
+            "note": "My dad always said... until bitcoin.",
+            "caption": "Until bitcoin.",
+            "media": "",
+            "has_post": true
+          },
+          "14": {
+            "note": "The US sold euros to support Japan. Why?",
+            "media": ""
+          },
+          "30": {
+            "note": "Complexity is the enemy.",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/2026-12/2026-12-03_2128556573639442548_0_video.jpg",
+        "kicker": "NOVEMBER 2026 · {month_posts:11} HIGHLIGHT POSTS · {month_likes:11} LIKES · {month_bookmarks:11} BOOKMARKS",
+        "notes": [
+          "brought back \"buy the dip until it's time to buy the dip\" in November",
+          "calls bear markets where legacies are made",
+          "signs off with \"Stay humble. Stack sats.\"",
+          "believes everything you want is on the other side of hard",
+          "counts 17 years of Bitcoin surviving every obituary",
+          "pays his own electricity bill with a Bitcoin line of credit"
+        ],
+        "bg_position": "center 20%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-19_2123501297274069221_0_video.jpg",
+          "media/2026-07/2026-07-21_2079543739815497742_0_video.jpg",
+          "media/2026-12/2026-12-03_2128556573639442548_0_video.jpg"
+        ],
+        "days": {
+          "17": {
+            "note": "buy the dip until it's time to buy the dip",
+            "media": ""
+          },
+          "19": {
+            "note": "Bear markets introduce you to conviction",
+            "media": "media/2026-11/2026-11-19_2123501297274069221_0_video.jpg"
+          },
+          "21": {
+            "note": "Bear markets are where legacies are made",
+            "media": ""
+          },
+          "24": {
+            "note": "Everything you want is on the other side of hard.",
+            "media": ""
+          },
+          "28": {
+            "note": "Tick tock, next block.",
+            "media": ""
+          }
+        }
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "rows": [
+          "Q W 2 0 2 6 X M P R K V A",
+          "B B I T C O I N E R S L D",
+          "I X M O N E Y H 1 3 . 4 M",
+          "T F I A T Q D E B T P W K",
+          "C S T R I K E 2 0 6 K M Z",
+          "O G O L D K V Q W P L X N",
+          "I Q U A N T U M R S X B N",
+          "N S T A C K S J 1 7 K M Q",
+          "W D I P B E A R Q Z X B N",
+          "K S A T S H 9 4 W D F L X",
+          "P L C H I C A G O K V Q W"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 10,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 8,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 3,
+            "col": 6,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 7,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 7,
+            "col": 8,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "len": 3,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 4,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "len": 4,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 6,
+            "len": 2,
+            "kind": "num"
+          },
+          {
+            "row": 10,
+            "col": 2,
+            "len": 7,
+            "kind": "word"
+          }
+        ],
+        "vertical": {
+          "row": 1,
+          "col": 0,
+          "len": 7
+        },
+        "legend_words": "BITCOIN (116) · MONEY (29) · BUY (15) · FIAT (14) · DEBT (14) · BITCOINERS (11) · GOLD (8) · SATS (7) · STRIKE · STACKS · QUANTUM · CHICAGO",
+        "legend_numbers": "94 highlight posts · 13.4M views · 206K likes · 712,950 followers · 2026",
+        "strip_left": "December: \"Bitcoin is not broken\" (442,125 views, 13,594 likes), Emergency Press Conference on quantum",
+        "strip_right": "{month_posts:12} posts<br/>{month_views:12} views",
+        "title": "the words he kept coming back to."
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-03_2128556573639442548_0_video.jpg",
+          "media/2026-12/2026-12-05_2129307977270055165_0_video.jpg",
+          "media/2026-04/2026-04-18_2045608002955194435_1_photo.jpg"
+        ],
+        "days": {
+          "2": {
+            "note": "Be greedy when others are fearful",
+            "media": ""
+          },
+          "3": {
+            "note": "Emergency Press Conference: Is Bitcoin broken? No.",
+            "caption": "Not broken.",
+            "media": "media/2026-12/2026-12-03_2128556573639442548_0_video.jpg"
+          },
+          "4": {
+            "note": "Bitcoin is not broken. Buying more.",
+            "media": ""
+          },
+          "5": {
+            "note": "Bitcoin is preparing to become quantum-proof",
+            "media": "media/derived/jack_dec15_crop.jpg",
+            "caption": "Quantum-proof."
+          },
+          "8": {
+            "note": "Don't trust. Verify.",
+            "media": ""
+          },
+          "11": {
+            "note": "Strike now pays 3.85% on cash",
+            "media": "",
+            "has_post": true
+          },
+          "15": {
+            "note": "Strike is much more than a buy button",
+            "media": "media/2026-12/2026-12-15_2132948983786152292_0_video.jpg"
+          },
+          "18": {
+            "note": "Bitcoin price is reacting to liquidity",
+            "media": ""
+          },
+          "9": {
+            "note": "You come at the king, you best not miss.",
+            "media": ""
+          },
+          "16": {
+            "note": "I know that they must print.",
+            "media": "media/derived/jack_dec05_crop.jpg"
+          },
+          "1": {
+            "note": "You are not bullish enough.",
+            "media": ""
+          }
+        }
+      }
+    }
+  ],
+  "closing": {
+    "photos": [
+      "media/2026-12/2026-12-03_2128556573639442548_0_video.jpg",
+      "media/2026-04/2026-04-18_2045608002955194435_2_photo.jpg",
+      "media/2026-07/2026-07-21_2079543739815497742_0_video.jpg",
+      "media/derived/jack_dec05_crop.jpg",
+      "media/2026-12/2026-12-05_2129307977270055165_0_video.jpg"
+    ],
+    "subhead": "From bill pay to Bitcoin interest on cash. The work continues in 2027.",
+    "stats": [
+      {
+        "value": "{posts}",
+        "label": "Highlight Posts"
+      },
+      {
+        "value": "{views}",
+        "label": "Views"
+      },
+      {
+        "value": "{likes}",
+        "label": "Likes"
+      },
+      {
+        "value": "{bookmarks}",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 7 TO DEC 18, 2026 · {replies} REPLIES · HIGHLIGHTS PULL",
+    "headline_html": "stay humble, [[stack sats]]"
+  }
+}

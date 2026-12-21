@@ -1,0 +1,1696 @@
+{
+  "slug": "melt_dem",
+  "handle": "Melt_Dem",
+  "category": "creator_analyst",
+  "palette_id": "soft-indigo",
+  "year": 2026,
+  "as_of": "2026-12-20",
+  "identity": {
+    "display_name": "Meltem Demirors",
+    "first_name": "Meltem",
+    "monogram": "MD",
+    "portrait": "media/profile_pic.jpg"
+  },
+  "archive": {
+    "posts_file": "posts_2026.json",
+    "media_paths_file": "media_paths.json",
+    "pull_mode": "highlights"
+  },
+  "mention_names": {
+    "640oxford": "640 Oxford",
+    "AWSstartups": "AWS Startups",
+    "Aravolta_X25": "Aravolta",
+    "CalcoreAI": "Calcore AI",
+    "ClickHouseDB": "ClickHouse",
+    "ComputeDesk": "Compute Desk",
+    "CoreWeave": "CoreWeave",
+    "CriticalJordan": "Jordan",
+    "CriticalKatie": "Katie",
+    "CrucibleCap": "Crucible",
+    "CrusoeAI": "Crusoe",
+    "DUALIPA": "Dua Lipa",
+    "HarryStebbings": "Harry Stebbings",
+    "Hut8Corp": "Hut 8",
+    "Kalshi": "Kalshi",
+    "LeonWMarshall": "Leon Marshall",
+    "MTSlive": "MTS",
+    "Modular": "Modular",
+    "NousResearch": "Nous Research",
+    "OpenRouter": "OpenRouter",
+    "OrnnExchange": "Ornn",
+    "PillarHQ": "Pillar",
+    "PostgreSQL": "PostgreSQL",
+    "PrimeIntellect": "Prime Intellect",
+    "SchramIAm": "Schram",
+    "SemiAnalysis_": "SemiAnalysis",
+    "SolanaConf": "Solana Conference",
+    "SpectralCom": "Spectral",
+    "TeraWulfInc": "TeraWulf",
+    "TryBrickroad": "Brickroad",
+    "USDai_Official": "USDai",
+    "VeniceAI": "Venice",
+    "VerneRobotics": "Verne Robotics",
+    "airweaveUSA": "Airweave",
+    "alexatallah": "Alex Atallah",
+    "allisonstern": "Allison Stern",
+    "apolloglobal": "Apollo",
+    "arkhai_io": "Arkhai",
+    "bavaria_kush": "Kush",
+    "cfcstmoritz": "CFC St. Moritz",
+    "chief_seer_sdx": "the Shatterdome founder",
+    "contrarianmarco": "Marco",
+    "decisivepointvc": "Decisive Point",
+    "ditzikow": "Ditzikow",
+    "drivenets": "DriveNets",
+    "drmichaellevin": "Michael Levin",
+    "eightsleep": "Eight Sleep",
+    "elastic": "Elastic",
+    "elonmusk": "Elon Musk",
+    "hyperbolic_labs": "Hyperbolic",
+    "itsanhonour_": "Honour",
+    "jimbelosic": "Jim Belosic",
+    "kellyjgreer": "Kelly",
+    "kterrani": "Kurt Terrani",
+    "levirybalov": "Levi Rybalov",
+    "marblegroupxyz": "Marble",
+    "meetgranola": "Granola",
+    "miramurati": "Mira Murati",
+    "mtballensweig": "Ballensweig",
+    "netbackyard": "Net Backyard",
+    "nickgrossman": "Nick Grossman",
+    "nikitabier": "Nikita Bier",
+    "nirvanalabsai": "Nirvana",
+    "noxmetals": "Nox Metals",
+    "opensea": "OpenSea",
+    "ostium": "Ostium",
+    "reindsummit": "Reindustrialize Summit",
+    "sequoia": "Sequoia",
+    "serenavc": "Serena",
+    "spc": "SPC",
+    "standardnuclear": "Standard Nuclear",
+    "sthenc": "Sthenc",
+    "superpower": "Superpower",
+    "thomasehendrix": "Thomas Hendrix",
+    "togethercompute": "Together AI",
+    "wayne_nelmz": "Wayne",
+    "westmagco": "Westmag",
+    "Melt_Dem": "Meltem"
+  },
+  "cover": {
+    "photo": "media/derived/profile_pic_esrgan_x4.jpg",
+    "photo_position": "center 20%",
+    "headline_lines": [
+      "Where Energy",
+      "Meets Markets"
+    ],
+    "edition_label": "MELTEM DEMIRORS · 2026 WRAPPED",
+    "callouts": [
+      "GP, CRUCIBLE",
+      "ENERGY · COMPUTE · MATERIALS",
+      "THERMODYNAMICS ENJOYER",
+      "344K FOLLOWERS · NYC",
+      "383 posts · 180 DAYS",
+      "9.9M VIEWS · 57K LIKES"
+    ]
+  },
+  "months": [
+    {
+      "month": 1,
+      "layout": "meet",
+      "left": {
+        "kicker": "JANUARY 2026 · {month_posts:01} posts · {month_views:01} VIEWS",
+        "blurb": "SHE OPENED 2026 WITH 26 PORTFOLIO COMPANIES, A SCI FI READING LIST, AND GOLD RUNNING PAST $5K. JANUARY BECAME HER BIGGEST MONTH BY VIEWS, 1.81M ACROSS 49 posts, AS AGENTS STARTED TALKING TO EACH OTHER.",
+        "script_left": "meet",
+        "script_right": "Meltem",
+        "photo": "media/derived/profile_pic_esrgan_x4.jpg",
+        "photo_position": "center 18%"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-01/2026-01-25_2015554958213382280_0_photo.jpg",
+          "media/2026-01/2026-01-23_2014504346235380036_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "5": {
+            "has_post": true,
+            "media": "",
+            "note": "Privacy talk, one laptop, tracking on"
+          },
+          "6": {
+            "has_post": true,
+            "media": "media/derived/cal_01_06_fit.jpg",
+            "caption": "26 companies",
+            "note": "Starting 2026 with 26 portfolio companies"
+          },
+          "7": {
+            "has_post": true,
+            "media": "media/derived/cal_01_07_fit.jpg",
+            "caption": "Wormhole talk",
+            "note": "Revisiting the 2021 talk on financial computation"
+          },
+          "8": {
+            "has_post": true,
+            "media": "",
+            "note": "The master plan is coming together"
+          },
+          "9": {
+            "has_post": true,
+            "media": "",
+            "note": "Praying for the people of Iran"
+          },
+          "12": {
+            "has_post": true,
+            "media": "media/derived/cal_01_12_fit.jpg",
+            "caption": "Framework",
+            "note": "Infrastructure investment framework for 2026"
+          },
+          "13": {
+            "has_post": true,
+            "media": "",
+            "note": "Bought levered long gold, onchain"
+          },
+          "14": {
+            "has_post": true,
+            "media": "",
+            "note": "Two founders asked to be LPs in fund two"
+          },
+          "23": {
+            "has_post": true,
+            "media": "media/derived/cal_01_23_fit.jpg",
+            "caption": "Spot the diff",
+            "note": "Spot the difference (416.0K views, top of 2026)"
+          },
+          "24": {
+            "has_post": true,
+            "media": "",
+            "note": "My conspiracy theories for 2026"
+          },
+          "25": {
+            "has_post": true,
+            "media": "media/2026-01/2026-01-25_2015554958213382280_0_photo.jpg",
+            "caption": "Puzzles",
+            "note": "Winter storm, staying home, spacing out on puzzles"
+          },
+          "26": {
+            "has_post": true,
+            "media": "",
+            "note": "Gold smashed through $5k, ran to $5.1k"
+          },
+          "27": {
+            "has_post": true,
+            "media": "media/derived/cal_01_27_fit.jpg",
+            "caption": "Orbital repair",
+            "note": "Orbital data centers and the repair problem"
+          },
+          "29": {
+            "has_post": true,
+            "media": "",
+            "note": "Crucible was first investor in each"
+          },
+          "30": {
+            "has_post": true,
+            "media": "",
+            "note": "Watching the agents build a civilization"
+          },
+          "31": {
+            "has_post": true,
+            "media": "",
+            "note": "How i feel today, a very long list"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 2,
+      "layout": "narratives",
+      "left": {
+        "title": "heat became the real bottleneck",
+        "sub": "february, when the data center thesis moved from power to power density",
+        "hero_num": "{month_views:02}",
+        "hero_label": "february views across {month_posts:02} posts · {month_likes:02} likes · {month_bookmarks:02} bookmarks",
+        "rows": [
+          {
+            "lead": "Feb 23",
+            "title": "From “Adoption” to Annexation",
+            "detail": "Her X Article on the end state of institutional adoption drew 217.5K views and 686 bookmarks"
+          },
+          {
+            "lead": "Feb 23",
+            "title": "Power density and heat",
+            "detail": "The data center thread argued the next bottleneck isn’t power itself (451 bookmarks)"
+          },
+          {
+            "lead": "Feb 12",
+            "title": "Cognitive security meetup",
+            "detail": "Hosted the first one in SF, with the next planned for NYC and a reading list to share"
+          },
+          {
+            "lead": "Feb 16",
+            "title": "Energy, compute, crypto",
+            "detail": "Bring the electron economy onchain, slowly then all at once"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Feb 26",
+            "12 years in the asylum, her X anniversary"
+          ],
+          [
+            "Feb 27",
+            "Backed Brickroad, a new primitive for data as an asset"
+          ],
+          [
+            "February rhythm",
+            "{month_active_days:02} active days · {month_bookmarks:02} bookmarks"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-02/2026-02-23_2026070796314030413_0_photo.png",
+          "media/2026-02/2026-02-26_2027019469214626047_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "10": {
+            "has_post": true,
+            "media": "media/derived/cal_02_10_fit.jpg",
+            "caption": "Grid love",
+            "note": "Electrical infrastructure is for lovers"
+          },
+          "11": {
+            "has_post": true,
+            "media": "",
+            "note": "We are just going vertical now"
+          },
+          "12": {
+            "has_post": true,
+            "media": "",
+            "note": "Hosted first cognitive security meetup, SF"
+          },
+          "15": {
+            "has_post": true,
+            "media": "",
+            "note": "Almost time for a new Q1 meme"
+          },
+          "16": {
+            "has_post": true,
+            "media": "",
+            "note": "Energy, compute, crypto, slowly then all at once"
+          },
+          "23": {
+            "has_post": true,
+            "media": "media/derived/cal_02_23_fit.jpg",
+            "caption": "Heat & density",
+            "note": "Power density and heat, the next bottleneck (451 bookmarks)"
+          },
+          "24": {
+            "has_post": true,
+            "media": "",
+            "note": "Time to build a lot more data centers"
+          },
+          "25": {
+            "has_post": true,
+            "media": "",
+            "note": "New economics of AGI paper just dropped"
+          },
+          "26": {
+            "has_post": true,
+            "media": "media/derived/cal_02_26_fit.jpg",
+            "caption": "12 years",
+            "note": "12 years in the asylum, X anniversary"
+          },
+          "27": {
+            "has_post": true,
+            "media": "",
+            "note": "Backed Brickroad, data as an asset"
+          },
+          "28": {
+            "has_post": true,
+            "media": "media/2026-02/2026-02-28_2027773490837721458_0_photo.jpg",
+            "caption": "Crypto x AI",
+            "note": "The current state of crypto x AI"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 3,
+      "layout": "scrapbook",
+      "left": {
+        "top_label": "MARCH 2026 · {month_posts:03} posts",
+        "bot_label": "{month_views:03} VIEWS · {month_likes:03} LIKES",
+        "photo1": "media/2026-03/2026-03-13_2032561866195493182_0_photo.jpg",
+        "tape1": "team zissou",
+        "photo2": "media/2026-03/2026-03-17_2034012315297747207_0_photo.jpg",
+        "tape2": "window cat",
+        "notes": [
+          [
+            "MAR 09",
+            "PRINTED A POLLY POCKET SIZED POWER AND COOLING REPORT FOR GTC"
+          ],
+          [
+            "MAR 26",
+            "HER ONLY ANGEL INVESTMENT LAST YEAR WAS A PEPTIDE COMPANY: PEOPLE WANT AGENCY OVER THEIR HEALTH"
+          ],
+          [
+            "MAR 30",
+            "PUBLISHED HER MANIFESTO, CAPITAL MARKETS MAXIMALISM"
+          ]
+        ],
+        "title": "red suits and peptides"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-03/2026-03-13_2032561866195493182_0_photo.jpg",
+          "media/2026-03/2026-03-17_2034012315297747207_0_photo.jpg",
+          "media/2026-03/2026-03-09_2031047234419073385_0_photo.jpg"
+        ],
+        "days": {
+          "5": {
+            "has_post": true,
+            "media": "",
+            "note": "Miami workshop: investing after ASI"
+          },
+          "7": {
+            "has_post": true,
+            "media": "",
+            "note": "Mapping the physical world in 3D"
+          },
+          "8": {
+            "has_post": true,
+            "media": "media/derived/cal_03_08_fit.jpg",
+            "caption": "Sisyphus",
+            "note": "Current state of affairs: is Sisyphus happy?"
+          },
+          "9": {
+            "has_post": true,
+            "media": "media/2026-03/2026-03-09_2031047234419073385_0_photo.jpg",
+            "caption": "Pocket report",
+            "note": "Polly Pocket sized power and cooling report"
+          },
+          "10": {
+            "has_post": true,
+            "media": "",
+            "note": "Should i get an Eight Sleep?"
+          },
+          "11": {
+            "has_post": true,
+            "media": "",
+            "note": "Data center pitch night before GTC"
+          },
+          "12": {
+            "has_post": true,
+            "media": "",
+            "note": "Calling all grid nerds"
+          },
+          "13": {
+            "has_post": true,
+            "media": "media/2026-03/2026-03-13_2032561866195493182_0_photo.jpg",
+            "caption": "Team Zissou",
+            "note": "Firmly team Zissou here at Crucible"
+          },
+          "14": {
+            "has_post": true,
+            "media": "media/derived/cal_03_14_fit.jpg",
+            "caption": "GPU Economy",
+            "note": "The GPU Economy debates, downtown SF"
+          },
+          "15": {
+            "has_post": true,
+            "media": "",
+            "note": "LLMs as compression of human knowledge"
+          },
+          "17": {
+            "has_post": true,
+            "media": "media/2026-03/2026-03-17_2034012315297747207_0_photo.jpg",
+            "caption": "Window cat",
+            "note": "Window cat"
+          },
+          "18": {
+            "has_post": true,
+            "media": "",
+            "note": "GTC giving 2017 ICO mania vibes"
+          },
+          "23": {
+            "has_post": true,
+            "media": "",
+            "note": "Plastics, a $1T opaque market"
+          },
+          "24": {
+            "has_post": true,
+            "media": "",
+            "note": "I don’t know what first principles is"
+          },
+          "26": {
+            "has_post": true,
+            "media": "media/derived/cal_03_26_fit.jpg",
+            "caption": "Peptides",
+            "note": "Only angel investment last year: a peptide company"
+          },
+          "27": {
+            "has_post": true,
+            "media": "",
+            "note": "Looking for data sold to hedge funds"
+          },
+          "28": {
+            "has_post": true,
+            "media": "",
+            "note": "Long compute"
+          },
+          "30": {
+            "has_post": true,
+            "media": "media/derived/cal_03_30_fit.jpg",
+            "caption": "Manifesto",
+            "note": "My new manifesto: Capital Markets Maximalism"
+          },
+          "31": {
+            "has_post": true,
+            "media": "",
+            "note": "Fund atoms or energy? Find a financial engineer"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 4,
+      "layout": "stat_hits",
+      "left": {
+        "title": "two gods, one barbell",
+        "sub": "april split her attention between racks and cooling on one side, peptides on the other",
+        "hero_num": "{month_views:04}",
+        "hero_label": "april views across {month_posts:04} posts · {month_likes:04} likes · {month_bookmarks:04} bookmarks",
+        "hits": [
+          {
+            "meta": "APR 22 · 100.8K VIEWS · 343 BOOKMARKS",
+            "text": "Everything you need to know about racks, power, cooling, and Nvidia’s shift to 800 volt direct current, from a 30 page report",
+            "stat": "Written with Kelly over months, published a few months earlier"
+          },
+          {
+            "meta": "APR 25 · TWO INDUSTRIES",
+            "text": "“two ten trillion dollar industries forming” around AI and peptides",
+            "stat": "Machine god and human god, in her words"
+          },
+          {
+            "meta": "APR 15 · MATIUM SEED",
+            "text": "Led Matium’s seed round to bring structure to a trillion dollar plastics market",
+            "stat": "About 10% of the industry already using the platform"
+          }
+        ],
+        "footer_rows": [
+          [
+            "April 16",
+            "Celebrating milestones with founders: the portfolio is growing up"
+          ],
+          [
+            "April 20",
+            "Argued crypto venture is on hard mode and needs domain competence"
+          ],
+          [
+            "April rhythm",
+            "{month_active_days:04} active days · {month_likes:04} likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-04/2026-04-16_2044886785663119837_0_photo.jpg",
+          "media/2026-04/2026-04-22_2046780209844695357_0_photo.jpg",
+          "media/profile_pic.jpg"
+        ],
+        "days": {
+          "15": {
+            "has_post": true,
+            "media": "",
+            "note": "Led Matium’s seed, plastics markets"
+          },
+          "16": {
+            "has_post": true,
+            "media": "media/2026-04/2026-04-16_2044886785663119837_0_photo.jpg",
+            "caption": "Milestones",
+            "note": "Early stage investing is a rollercoaster"
+          },
+          "17": {
+            "has_post": true,
+            "media": "",
+            "note": "This is Pillar"
+          },
+          "20": {
+            "has_post": true,
+            "media": "",
+            "note": "Crypto VC and the founder quality gap"
+          },
+          "21": {
+            "has_post": true,
+            "media": "",
+            "note": "Give me compression or give me death"
+          },
+          "22": {
+            "has_post": true,
+            "media": "media/derived/cal_04_22_fit.jpg",
+            "caption": "Peptides meme",
+            "note": "It's time for my quarterly meme"
+          },
+          "23": {
+            "has_post": true,
+            "media": "",
+            "note": "Semaglutide story: i will not be stopped"
+          },
+          "24": {
+            "has_post": true,
+            "media": "",
+            "note": "French utilities and behind the meter policy"
+          },
+          "25": {
+            "has_post": true,
+            "media": "",
+            "note": "Two ten trillion dollar industries forming"
+          },
+          "26": {
+            "has_post": true,
+            "media": "",
+            "note": "Founders texting on a Sunday night"
+          },
+          "28": {
+            "has_post": true,
+            "media": "",
+            "note": "GPUs still going brrrrr"
+          },
+          "29": {
+            "has_post": true,
+            "media": "",
+            "note": "Visited the new Net Backyard office"
+          },
+          "30": {
+            "has_post": true,
+            "media": "",
+            "note": "A bachelorette party and a clown stripper"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 5,
+      "layout": "puzzle",
+      "left": {
+        "top_left": "MAY 2026 · {month_posts:05} posts",
+        "top_right": "{month_views:05} VIEWS · {month_bookmarks:05} BOOKMARKS",
+        "photo": "media/2026-05/2026-05-10_2053564620611207430_0_photo.jpg",
+        "mid_caption": "Between Blokus tournaments and robotics reports, she spent Mother’s Day grateful to the women who shaped her.",
+        "bot_label": "MAY 10 · MOTHER’S DAY · SENDING GRATITUDE AND LOVE TO ALL OF THE MOMS",
+        "center_quote": "“the greatest to ever do it”"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-05/2026-05-10_2053564620611207430_0_photo.jpg",
+          "media/2026-05/2026-05-31_2061234878088372405_0_photo.jpg",
+          "media/2026-05/2026-05-23_2058234777568702946_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "has_post": true,
+            "media": "",
+            "note": "A wallet can earn GPU interest now"
+          },
+          "2": {
+            "has_post": true,
+            "media": "",
+            "note": "Very long on risk management automation"
+          },
+          "4": {
+            "has_post": true,
+            "media": "",
+            "note": "Winners of the 10T data center buildout"
+          },
+          "5": {
+            "has_post": true,
+            "media": "",
+            "note": "Hosting a Blokus round robin in NYC"
+          },
+          "6": {
+            "has_post": true,
+            "media": "",
+            "note": "Compute supercycle confirmed"
+          },
+          "8": {
+            "has_post": true,
+            "media": "",
+            "note": "You should be playing Blokus"
+          },
+          "9": {
+            "has_post": true,
+            "media": "",
+            "note": "Mother Ventures announces Fund I"
+          },
+          "10": {
+            "has_post": true,
+            "media": "media/2026-05/2026-05-10_2053564620611207430_0_photo.jpg",
+            "caption": "For the moms",
+            "note": "Gratitude and love to all of the moms"
+          },
+          "11": {
+            "has_post": true,
+            "media": "",
+            "note": "You said make data centers beautiful?"
+          },
+          "13": {
+            "has_post": true,
+            "media": "media/2026-05/2026-05-13_2054613964579844199_0_photo.jpg",
+            "caption": "Haters",
+            "note": "Having haters is the greatest accomplishment"
+          },
+          "21": {
+            "has_post": true,
+            "media": "",
+            "note": "Shatterdome energy is out of stealth"
+          },
+          "23": {
+            "has_post": true,
+            "media": "media/2026-05/2026-05-23_2058234777568702946_0_photo.jpg",
+            "caption": "Live free",
+            "note": "Live free or die baby"
+          },
+          "24": {
+            "has_post": true,
+            "media": "",
+            "note": "Getting ready for Detroit"
+          },
+          "25": {
+            "has_post": true,
+            "media": "",
+            "note": "Data center water use claims reach the Pope"
+          },
+          "26": {
+            "has_post": true,
+            "media": "media/derived/cal_05_26_fit.jpg",
+            "caption": "3 months ahead",
+            "note": "Our research puts you 3 months ahead"
+          },
+          "27": {
+            "has_post": true,
+            "media": "",
+            "note": "Verne Robotics, every business deserves a robot"
+          },
+          "29": {
+            "has_post": true,
+            "media": "media/derived/cal_05_29_fit.jpg",
+            "caption": "Robots",
+            "note": "Industrial robotics report thread"
+          },
+          "30": {
+            "has_post": true,
+            "media": "",
+            "note": "Your agent can now sling compute"
+          },
+          "31": {
+            "has_post": true,
+            "media": "media/2026-05/2026-05-31_2061234878088372405_0_photo.jpg",
+            "caption": "In the tree",
+            "note": "The wammin are inside the tree"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 6,
+      "layout": "offscreen",
+      "left": {
+        "bg_photo": "media/2026-06/2026-06-25_2069946594154164420_0_photo.jpg",
+        "headline1": "how it started",
+        "headline2": "how it’s going: a planted park, a Michigan homecoming, an engagement",
+        "widget_title": "JUNE 2026 · LIFE OFF THE TIMELINE",
+        "big_stat": "{month_posts:06}",
+        "rows": [
+          [
+            "Posts in June",
+            "{month_posts:06}"
+          ],
+          [
+            "Jun 13",
+            "Planted a downtown NYC park"
+          ],
+          [
+            "Jun 22",
+            "Engaged: meltem x meltem"
+          ],
+          [
+            "Jun 25",
+            "New Hampshire sunset"
+          ],
+          [
+            "Views in June",
+            "{month_views:06}"
+          ]
+        ],
+        "bottom_note": "She planted flowers with the Crucible squad, went home to Michigan for the first time since graduation, and got engaged."
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-06/2026-06-22_2069131526005031013_1_photo.png",
+          "media/2026-06/2026-06-13_2065931326864142374_0_photo.jpg",
+          "media/2026-06/2026-06-25_2069946594154164420_0_photo.jpg"
+        ],
+        "days": {
+          "13": {
+            "has_post": true,
+            "media": "media/2026-06/2026-06-13_2065931326864142374_0_photo.jpg",
+            "caption": "Park planted",
+            "note": "Cleaned and planted a downtown NYC park"
+          },
+          "14": {
+            "has_post": true,
+            "media": "media/2026-06/2026-06-14_2066020443677425741_0_photo.jpg",
+            "caption": "Arch at night",
+            "note": "Reindustrialize roll call, see you in Detroit"
+          },
+          "15": {
+            "has_post": true,
+            "media": "",
+            "note": "Back to Michigan, grateful for the dream"
+          },
+          "17": {
+            "has_post": true,
+            "media": "media/2026-06/2026-06-17_2067073118342885655_0_photo.jpg",
+            "caption": "Detroit party",
+            "note": "Preindustrialize party hosted by friends"
+          },
+          "19": {
+            "has_post": true,
+            "media": "",
+            "note": "The ticker is STDN"
+          },
+          "22": {
+            "has_post": true,
+            "media": "media/2026-06/2026-06-22_2069131526005031013_1_photo.png",
+            "caption": "Engaged",
+            "note": "How it started, how it’s going: engaged"
+          },
+          "23": {
+            "has_post": true,
+            "media": "",
+            "note": "Researching industrial sensing"
+          },
+          "24": {
+            "has_post": true,
+            "media": "",
+            "note": "Accelerando, a book for the agentic economy"
+          },
+          "25": {
+            "has_post": true,
+            "media": "media/2026-06/2026-06-25_2069946594154164420_0_photo.jpg",
+            "caption": "NH sunset",
+            "note": "A girl, her green egg, a New Hampshire sunset"
+          },
+          "26": {
+            "has_post": true,
+            "media": "",
+            "note": "Planning our first AGM, asking LPs"
+          },
+          "29": {
+            "has_post": true,
+            "media": "media/derived/cal_06_29_fit.jpg",
+            "caption": "World as model",
+            "note": "Kicking off The World as Model series"
+          },
+          "30": {
+            "has_post": true,
+            "media": "media/derived/cal_06_30_fit.jpg",
+            "caption": "Cubist art",
+            "note": "Guernica, Picasso's cubist masterpiece"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 7,
+      "layout": "tribe",
+      "left": {
+        "title": "the founders she flew to Oak Ridge for",
+        "sub": "july, when a day one bet on nuclear fuel rang the bell at the NYSE",
+        "hero_num": "{month_views:07}",
+        "hero_label": "july views across {month_posts:07} posts · {month_likes:07} likes · {month_bookmarks:07} bookmarks",
+        "rows": [
+          {
+            "lead": "Jul 17",
+            "title": "Standard Nuclear goes public",
+            "detail": "She flew to Oak Ridge in October 2024; the assets were bought out of bankruptcy that December"
+          },
+          {
+            "lead": "Jul 24",
+            "title": "Crypto native compute builders",
+            "detail": "Named neoclouds, token markets and agent teams building the compute frontier (228 bookmarks)"
+          },
+          {
+            "lead": "Jul 21",
+            "title": "Frontier labs as trading firms",
+            "detail": "Every frontier lab that lives long enough will see itself become a trading firm"
+          },
+          {
+            "lead": "Jul 09",
+            "title": "Nirvana builds for agents",
+            "detail": "Four years optimizing egress for blockchain indexing turned out to matter for agents"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Jul 30",
+            "Defended a fund manager on a generational run (117.2K views)"
+          ],
+          [
+            "July rhythm",
+            "{month_active_days:07} active days · {month_likes:07} likes"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-07/2026-07-17_2078119313878237567_0_photo.jpg",
+          "media/2026-07/2026-07-17_2078119313878237567_1_photo.jpg",
+          "media/2026-07/2026-07-16_2077591162026689013_1_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "has_post": true,
+            "media": "",
+            "note": "A new atomic age begins"
+          },
+          "3": {
+            "has_post": true,
+            "media": "",
+            "note": "Price itself contains information"
+          },
+          "5": {
+            "has_post": true,
+            "media": "",
+            "note": "Pillar is a category defining company"
+          },
+          "7": {
+            "has_post": true,
+            "media": "",
+            "note": "Physical AI is about representing the world"
+          },
+          "9": {
+            "has_post": true,
+            "media": "",
+            "note": "What makes a VC worth backing"
+          },
+          "10": {
+            "has_post": true,
+            "media": "",
+            "note": "Notes from Q1 whiteboarding sessions"
+          },
+          "11": {
+            "has_post": true,
+            "media": "",
+            "note": "Cooking"
+          },
+          "13": {
+            "has_post": true,
+            "media": "",
+            "note": "Being a hater is a negative EV strategy"
+          },
+          "14": {
+            "has_post": true,
+            "media": "",
+            "note": "Responding to messages from 37 weeks ago"
+          },
+          "16": {
+            "has_post": true,
+            "media": "media/2026-07/2026-07-16_2077591162026689013_1_photo.jpg",
+            "caption": "Summer wins",
+            "note": "Summer of Albanian baddies winning"
+          },
+          "17": {
+            "has_post": true,
+            "media": "media/2026-07/2026-07-17_2078119313878237567_0_photo.jpg",
+            "caption": "STDN IPO",
+            "note": "Congrats to Standard Nuclear on their IPO"
+          },
+          "21": {
+            "has_post": true,
+            "media": "",
+            "note": "Every frontier lab becomes a trading firm"
+          },
+          "22": {
+            "has_post": true,
+            "media": "",
+            "note": "Everything is markets in the end"
+          },
+          "23": {
+            "has_post": true,
+            "media": "media/derived/cal_07_23_fit.jpg",
+            "caption": "H100 curve",
+            "note": "Dispatch from Crucible Compute"
+          },
+          "24": {
+            "has_post": true,
+            "media": "",
+            "note": "Crypto native founders build compute"
+          },
+          "28": {
+            "has_post": true,
+            "media": "",
+            "note": "Who insures companies building agents?"
+          },
+          "30": {
+            "has_post": true,
+            "media": "",
+            "note": "Let the man cook, he is on a run"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 8,
+      "layout": "build_log",
+      "left": {
+        "title": "the first megawatt, and the tomatoes",
+        "sub": "august mixed compute milestones with gardens, new art, and a hard family diagnosis",
+        "hero_num": "{month_views:08}",
+        "hero_label": "august views across {month_posts:08} posts · {month_likes:08} likes · {month_bookmarks:08} bookmarks",
+        "rows": [
+          {
+            "lead": "Aug 12",
+            "title": "Crucible Compute deploys its first mW",
+            "detail": "First megawatt of B300s deployed and contracted, with an open call to come build"
+          },
+          {
+            "lead": "Aug 07",
+            "title": "Crucible turns two",
+            "detail": "Reflected on venture platforms changing as infrastructure economics shift"
+          },
+          {
+            "lead": "Aug 15",
+            "title": "Collecting Mia Chaplin",
+            "detail": "Taste is refined by living with things you love, not by writing manifestos"
+          },
+          {
+            "lead": "Aug 21",
+            "title": "A family Alzheimer’s diagnosis",
+            "detail": "Asked for research groups and protocols, determined to plan for the change"
+          }
+        ],
+        "footer_rows": [
+          [
+            "Aug 19",
+            "Introduced Kelly to light homesteading and magical tomatoes"
+          ],
+          [
+            "Aug 10",
+            "“doomerism is immoral” followed by “believe in something”"
+          ]
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-08/2026-08-19_2090135927616098457_0_photo.jpg",
+          "media/2026-08/2026-08-15_2088638568474300461_0_photo.jpg",
+          "media/2026-08/2026-08-12_2087353477114786033_0_photo.jpg"
+        ],
+        "days": {
+          "4": {
+            "has_post": true,
+            "media": "",
+            "note": "We need a pro data center psy op"
+          },
+          "7": {
+            "has_post": true,
+            "media": "",
+            "note": "Clocks, my new obsession"
+          },
+          "10": {
+            "has_post": true,
+            "media": "",
+            "note": "Doomerism is immoral. Believe in something"
+          },
+          "11": {
+            "has_post": true,
+            "media": "",
+            "note": "Cognitive security is a national imperative"
+          },
+          "12": {
+            "has_post": true,
+            "media": "media/2026-08/2026-08-12_2087353477114786033_0_photo.jpg",
+            "caption": "First mW",
+            "note": "Crucible Compute: first mW of B300s deployed"
+          },
+          "14": {
+            "has_post": true,
+            "media": "",
+            "note": "It’s all happening"
+          },
+          "15": {
+            "has_post": true,
+            "media": "media/2026-08/2026-08-15_2088638568474300461_0_photo.jpg",
+            "caption": "New art",
+            "note": "Adding Mia Chaplin pieces to my collection"
+          },
+          "16": {
+            "has_post": true,
+            "media": "",
+            "note": "AI safety in a nutshell"
+          },
+          "19": {
+            "has_post": true,
+            "media": "media/2026-08/2026-08-19_2090135927616098457_0_photo.jpg",
+            "caption": "Tomatoes",
+            "note": "Light homesteading, magical tomatoes this year"
+          },
+          "21": {
+            "has_post": true,
+            "media": "",
+            "note": "A family member diagnosed with Alzheimers"
+          },
+          "23": {
+            "has_post": true,
+            "media": "media/derived/cal_08_23_fit.jpg",
+            "caption": "Midterms",
+            "note": "Data centers become the midterm battleground"
+          },
+          "24": {
+            "has_post": true,
+            "media": "",
+            "note": "Bitcoin and gold rallying, AI bleeding"
+          },
+          "25": {
+            "has_post": true,
+            "media": "",
+            "note": "Physics sim exploding right now"
+          },
+          "26": {
+            "has_post": true,
+            "media": "",
+            "note": "Beautiful things are happening in America"
+          },
+          "27": {
+            "has_post": true,
+            "media": "",
+            "note": "Why we invested in Nirvana"
+          },
+          "28": {
+            "has_post": true,
+            "media": "media/2026-08/2026-08-28_2093362552373645669_0_photo.png",
+            "caption": "Isotopes",
+            "note": "Should we write an isotope enrichment report?"
+          },
+          "29": {
+            "has_post": true,
+            "media": "",
+            "note": "Startups optimizing every GPU"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 9,
+      "layout": "stagger",
+      "left": {
+        "kicker": "SEPTEMBER 2026 · {month_posts:09} posts · {month_views:09} VIEWS",
+        "lines": [
+          "we learned to",
+          "program information.",
+          "now we program",
+          "matter."
+        ],
+        "detail_photo": "media/2026-09/2026-09-26_2103918857790308581_0_photo.jpg",
+        "main_photo": "media/2026-09/2026-09-30_2105131301527523767_0_photo.png"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-09/2026-09-26_2103918857790308581_0_photo.jpg",
+          "media/2026-09/2026-09-30_2105131301527523767_0_photo.png",
+          "media/2026-09/2026-09-29_2105045819120582956_0_photo.jpg"
+        ],
+        "days": {
+          "4": {
+            "has_post": true,
+            "media": "",
+            "note": "Closer than ever to making sci fi reality"
+          },
+          "6": {
+            "has_post": true,
+            "media": "",
+            "note": "A new era of consumer health"
+          },
+          "7": {
+            "has_post": true,
+            "media": "media/2026-09/2026-09-07_2097096441428647943_0_photo.jpg",
+            "caption": "Live free",
+            "note": "Live free or die"
+          },
+          "8": {
+            "has_post": true,
+            "media": "",
+            "note": "Infrastructure is hard mode"
+          },
+          "9": {
+            "has_post": true,
+            "media": "",
+            "note": "Barbell portfolio: peptides and AI"
+          },
+          "10": {
+            "has_post": true,
+            "media": "",
+            "note": "Compute markets are a demand story"
+          },
+          "11": {
+            "has_post": true,
+            "media": "media/derived/cal_09_11_fit.jpg",
+            "caption": "2020 slides",
+            "note": "Looking back at my 2020 presentations"
+          },
+          "12": {
+            "has_post": true,
+            "media": "",
+            "note": "Lord of the flies, but actually"
+          },
+          "14": {
+            "has_post": true,
+            "media": "media/derived/cal_09_14_fit.jpg",
+            "caption": "Verne Robotics",
+            "note": "Physical AI, with portco Verne Robotics featured"
+          },
+          "15": {
+            "has_post": true,
+            "media": "",
+            "note": "Is instinct useful to anyone?"
+          },
+          "22": {
+            "has_post": true,
+            "media": "",
+            "note": "Only champagne and Diet Coke tonight"
+          },
+          "24": {
+            "has_post": true,
+            "media": "",
+            "note": "The taxi situation in New York is dire"
+          },
+          "25": {
+            "has_post": true,
+            "media": "",
+            "note": "Chopping it up on data center credit"
+          },
+          "26": {
+            "has_post": true,
+            "media": "media/2026-09/2026-09-26_2103918857790308581_0_photo.jpg",
+            "caption": "Garden",
+            "note": "My garden is having an incredible year"
+          },
+          "27": {
+            "has_post": true,
+            "media": "",
+            "note": "When will the token subsidy end?"
+          },
+          "28": {
+            "has_post": true,
+            "media": "media/2026-09/2026-09-28_2104610363899580737_0_photo.png",
+            "caption": "Supra party",
+            "note": "Crucible hosted a party for Supra"
+          },
+          "29": {
+            "has_post": true,
+            "media": "media/2026-09/2026-09-29_2105045819120582956_0_photo.jpg",
+            "caption": "Time book",
+            "note": "Off to Boulder and NIST’s atomic clocks"
+          },
+          "30": {
+            "has_post": true,
+            "media": "media/2026-09/2026-09-30_2105131301527523767_0_photo.png",
+            "caption": "Plasma",
+            "note": "Now we’re learning to program matter"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 10,
+      "layout": "route",
+      "left": {
+        "bg_photo": "media/2026-10/2026-10-25_2114502828416708990_0_photo.jpg",
+        "search_text": "Meltem’s fall, from credit crunch to first AGM",
+        "leg_labels": [],
+        "stops": [
+          {
+            "num": "01",
+            "label": "Oct 14 · Large pine cones",
+            "photo": "media/2026-10/2026-10-14_2110245502726164841_0_photo.jpg"
+          },
+          {
+            "num": "02",
+            "label": "Oct 22 · First tungsten hedge",
+            "photo": "media/derived/oct22_stop_tungsten_readable.jpg",
+            "position": "center",
+            "fit": "contain"
+          },
+          {
+            "num": "03",
+            "label": "Oct 25 · Fall lake view",
+            "photo": "media/2026-10/2026-10-25_2114502828416708990_0_photo.jpg"
+          },
+          {
+            "num": "04",
+            "label": "Oct 30 · First AGM",
+            "photo": "media/2026-10/2026-10-30_2115968172751020327_0_photo.jpg"
+          }
+        ],
+        "mantra_note": "October ended with the only photo she had from Crucible’s first AGM: 10/10, no notes."
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-10/2026-10-25_2114502828416708990_0_photo.jpg",
+          "media/2026-10/2026-10-14_2110245502726164841_0_photo.jpg",
+          "media/2026-10/2026-10-30_2115968172751020327_0_photo.jpg"
+        ],
+        "days": {
+          "7": {
+            "has_post": true,
+            "media": "",
+            "note": "Honour moves to an operating role"
+          },
+          "8": {
+            "has_post": true,
+            "media": "",
+            "note": "Texting dad: applied math was highest EV"
+          },
+          "9": {
+            "has_post": true,
+            "media": "",
+            "note": "Plastic straws back on the menu"
+          },
+          "12": {
+            "has_post": true,
+            "media": "",
+            "note": "Will agents change deposit stickiness?"
+          },
+          "14": {
+            "has_post": true,
+            "media": "media/2026-10/2026-10-14_2110245502726164841_0_photo.jpg",
+            "caption": "Pine cones",
+            "note": "No context needed, the pine cones were large"
+          },
+          "15": {
+            "has_post": true,
+            "media": "",
+            "note": "Snacks for the peanut gallery"
+          },
+          "16": {
+            "has_post": true,
+            "media": "",
+            "note": "Optimism is a discipline, not a trait"
+          },
+          "19": {
+            "has_post": true,
+            "media": "",
+            "note": "First follower, plasma knowledge arrives"
+          },
+          "21": {
+            "has_post": true,
+            "media": "",
+            "note": "Capital markets maximalism is here"
+          },
+          "22": {
+            "has_post": true,
+            "media": "",
+            "note": "First ever tungsten hedge, capital markets"
+          },
+          "23": {
+            "has_post": true,
+            "media": "",
+            "note": "Open source, open weights, can’t lose"
+          },
+          "25": {
+            "has_post": true,
+            "media": "media/2026-10/2026-10-25_2114502828416708990_0_photo.jpg",
+            "caption": "Fall lake view",
+            "note": "Live free or die, fall edition"
+          },
+          "26": {
+            "has_post": true,
+            "media": "",
+            "note": "GPU loans that echo the ASIC lending boom"
+          },
+          "30": {
+            "has_post": true,
+            "media": "media/2026-10/2026-10-30_2115968172751020327_0_photo.jpg",
+            "caption": "AGM shoes",
+            "note": "The only photo from Crucible’s first AGM"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 11,
+      "layout": "reasons",
+      "left": {
+        "bg_photo": "media/derived/nov_indigo_editorial_bg.jpg",
+        "kicker": "NOVEMBER 2026 · {month_posts:11} posts · {month_bookmarks:11} BOOKMARKS",
+        "title_html": "reasons to follow (or unfollow) meltem",
+        "notes": [
+          "She will type so ten times in a row because local models and open weights remind her of early Bitcoin.",
+          "She hands every AGM guest a letter with one book and three people to meet.",
+          "She believes every frontier lab eventually becomes a trading firm.",
+          "She calls oil and gas the original deep tech, and means it.",
+          "She asks why Docusign still exists, loudly, and 888 people liked it.",
+          "She thinks clocks and time keeping are the next obsession worth chasing."
+        ]
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-11/2026-11-22_2124620698383740997_0_photo.jpg",
+          "media/2026-11/2026-11-20_2123813361045381222_0_photo.jpg",
+          "media/2026-12/2026-12-08_2130121653770399906_1_photo.jpg"
+        ],
+        "days": {
+          "5": {
+            "has_post": true,
+            "media": "media/derived/cal_11_05_fit.jpg",
+            "caption": "Slow Hunch",
+            "note": "On The Slow Hunch: fifteen years at the physical/digital nexus"
+          },
+          "6": {
+            "has_post": true,
+            "media": "media/derived/cal_11_06_fit.jpg",
+            "caption": "On air",
+            "note": "Me today"
+          },
+          "7": {
+            "has_post": true,
+            "media": "",
+            "note": "Why does Docusign still exist (888 likes)"
+          },
+          "10": {
+            "has_post": true,
+            "media": "",
+            "note": "New compute lender just dropped"
+          },
+          "12": {
+            "has_post": true,
+            "media": "",
+            "note": "He’s posting again"
+          },
+          "17": {
+            "has_post": true,
+            "media": "",
+            "note": "Power is the bottleneck of this cycle"
+          },
+          "18": {
+            "has_post": true,
+            "media": "media/derived/cal_11_18_fit.jpg",
+            "caption": "WACC",
+            "note": "Rates rule everything around me"
+          },
+          "20": {
+            "has_post": true,
+            "media": "media/derived/cal_11_20_fit.jpg",
+            "caption": "Book list",
+            "note": "AGM book list: a letter, a book, three people"
+          },
+          "21": {
+            "has_post": true,
+            "media": "",
+            "note": "Me, looking at my brokerage account"
+          },
+          "22": {
+            "has_post": true,
+            "media": "media/2026-11/2026-11-22_2124620698383740997_0_photo.jpg",
+            "caption": "Touch grass",
+            "note": "Touching grass: fall in New Hampshire is magical"
+          },
+          "23": {
+            "has_post": true,
+            "media": "",
+            "note": "Return of the king"
+          },
+          "30": {
+            "has_post": true,
+            "media": "",
+            "note": "A huggable robot from Verne"
+          }
+        },
+        "offline_notes": {}
+      }
+    },
+    {
+      "month": 12,
+      "layout": "matrix",
+      "left": {
+        "title": "2026 in Letters & Numbers",
+        "rows": [
+          "L A 2 0 2 6 C O M P U T E",
+          "M E N E R G Y E L 3 8 3 M",
+          "M M A R K E T S C 9 . 9 M",
+          "E M P E P T I D E S T S A",
+          "L C R U C I B L E M 5 7 K",
+          "T B I T C O I N L T M B P",
+          "E P L A S M A C 1 6 . 3 K",
+          "M C L O C K S M G L C G M",
+          "C H B L O K U S A S I R I",
+          "E L O C A L W E I G H T S",
+          "R C A P I T A L E 1 8 0 O"
+        ],
+        "highlights": [
+          {
+            "row": 0,
+            "col": 2,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 0,
+            "col": 6,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 1,
+            "col": 9,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 2,
+            "col": 9,
+            "len": 4,
+            "kind": "num"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "len": 8,
+            "kind": "word"
+          },
+          {
+            "row": 4,
+            "col": 10,
+            "len": 3,
+            "kind": "num"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 6,
+            "col": 8,
+            "len": 5,
+            "kind": "num"
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "len": 6,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "len": 5,
+            "kind": "word"
+          },
+          {
+            "row": 9,
+            "col": 6,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 1,
+            "len": 7,
+            "kind": "word"
+          },
+          {
+            "row": 10,
+            "col": 9,
+            "len": 3,
+            "kind": "num"
+          }
+        ],
+        "vertical": {
+          "row": 2,
+          "col": 0,
+          "len": 6
+        },
+        "legend_words": "MELTEM · COMPUTE · ENERGY · MARKETS · PEPTIDES · CRUCIBLE · BITCOIN · PLASMA · CLOCKS · BLOKUS · LOCAL · WEIGHTS · CAPITAL",
+        "legend_numbers": "383 posts · 180 active days · 9.9M views · 57K likes · 16.3K bookmarks · 416.0K top post · 2026",
+        "strip_left": "December closed with a crash out mood, a debate on SAFE pricing, and a Christmas tree themed as a winter pheasant hunt.",
+        "strip_right": "{month_posts:12} posts<br/>{month_views:12} views"
+      },
+      "calendar": {
+        "heroes": [
+          "media/2026-12/2026-12-19_2134295390681960821_0_photo.jpg",
+          "media/2026-12/2026-12-08_2130121653770399906_1_photo.jpg",
+          "media/2026-12/2026-12-08_2130121653770399906_0_photo.jpg"
+        ],
+        "days": {
+          "1": {
+            "has_post": true,
+            "media": "media/derived/cal_12_01_fit.jpg",
+            "caption": "Energy talk",
+            "note": "Talking all things energy with the SPC NYC community"
+          },
+          "3": {
+            "has_post": true,
+            "media": "media/derived/cal_12_03_fit.jpg",
+            "caption": "Seen",
+            "note": "Wow i’ve never felt so seen"
+          },
+          "4": {
+            "has_post": true,
+            "media": "",
+            "note": "Oil and gas is the original deep tech"
+          },
+          "8": {
+            "has_post": true,
+            "media": "media/2026-12/2026-12-08_2130121653770399906_0_photo.jpg",
+            "caption": "Ciphers",
+            "note": "Every cipher eventually meets its match"
+          },
+          "9": {
+            "has_post": true,
+            "media": "",
+            "note": "December is going to be a crash out month"
+          },
+          "10": {
+            "has_post": true,
+            "media": "",
+            "note": "How did $3M at $30M SAFE become standard"
+          },
+          "11": {
+            "has_post": true,
+            "media": "",
+            "note": "In markets, price carries signal"
+          },
+          "12": {
+            "has_post": true,
+            "media": "",
+            "note": "Proud investor in Matium"
+          },
+          "15": {
+            "has_post": true,
+            "media": "",
+            "note": "Calcore raises a €31M seed"
+          },
+          "16": {
+            "has_post": true,
+            "media": "",
+            "note": "Fueling America’s renaissance"
+          },
+          "17": {
+            "has_post": true,
+            "media": "media/derived/cal_12_17_fit.jpg",
+            "caption": "Theology",
+            "note": "Computational theology reaches the mainstream"
+          },
+          "19": {
+            "has_post": true,
+            "media": "media/2026-12/2026-12-19_2134295390681960821_0_photo.jpg",
+            "caption": "Winter tree",
+            "note": "Tree theme: a winter pheasant hunt"
+          }
+        },
+        "offline_notes": {}
+      }
+    }
+  ],
+  "closing": {
+    "headline_html": "everything is [[markets]]",
+    "subhead": "383 posts, 9.9M views, and one long argument that energy, compute and materials all end up as markets.",
+    "photos": [
+      "media/derived/profile_pic_esrgan_x4.jpg",
+      "media/2026-06/2026-06-22_2069131526005031013_1_photo.png",
+      "media/2026-03/2026-03-13_2032561866195493182_0_photo.jpg",
+      "media/2026-11/2026-11-22_2124620698383740997_0_photo.jpg",
+      "media/2026-12/2026-12-19_2134295390681960821_0_photo.jpg"
+    ],
+    "stats": [
+      {
+        "value": "383",
+        "label": "Posts"
+      },
+      {
+        "value": "9.9M",
+        "label": "Views"
+      },
+      {
+        "value": "57K",
+        "label": "Likes"
+      },
+      {
+        "value": "16.3K",
+        "label": "Bookmarks"
+      }
+    ],
+    "bottom_left": "JAN 5 TO DEC 19, 2026 · 8,076 REPLIES · HIGHLIGHTS",
+    "photo_fits": [
+      "cover",
+      "cover",
+      "contain",
+      "cover",
+      "cover"
+    ]
+  }
+}
